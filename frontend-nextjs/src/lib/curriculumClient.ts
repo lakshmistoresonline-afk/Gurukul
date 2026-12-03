@@ -1556,12 +1556,159 @@ function resolveChapterTitle(grade: string, subjectCode: string, chapterNum: num
   // 3. Master Title Fallbacks for Class 6
   if (String(grade) === '6') {
     if (subjectCode === 'ENG') {
-      const eng6Titles = [
+      const titles = [
         "A Bottle of Dew", "The Friendship", "The Magic Powder", "The Way the Kite Flies",
         "A Lesson for All", "The Clever Jackal", "The Old Sage's Wisdom", "The Worth of a Skill",
         "The Great Indian Bustard", "The Starry Sky", "Yoga—a Way of Life"
       ];
-      if (eng6Titles[chapterNum - 1]) return eng6Titles[chapterNum - 1];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'HIN') {
+      const titles = [
+        "वह चिड़िया जो", "बचपन", "नादान दोस्त", "चाँद से थोड़ी सी गप्पें", "अक्षरों का महत्व",
+        "पार नज़र के", "साथी हाथ बढ़ाना", "ऐसे-ऐसे", "टिकट अलबम", "झाँसी की रानी"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'MAT') {
+      const titles = [
+        "Knowing Our Numbers", "Whole Numbers", "Playing with Numbers", "Basic Geometrical Ideas",
+        "Understanding Elementary Shapes", "Integers", "Fractions", "Decimals", "Data Handling",
+        "Mensuration", "Algebra", "Ratio and Proportion"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SCI') {
+      const titles = [
+        "Components of Food", "Sorting Materials into Groups", "Separation of Substances",
+        "Getting to Know Plants", "Body Movements", "The Living Organisms — Characteristics & Habitats",
+        "Motion and Measurement of Distances", "Light, Shadows and Reflections", "Electricity and Circuits",
+        "Fun with Magnets", "Air Around Us"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SOC') {
+      const titles = [
+        "What, Where, How and When?", "From Hunting–Gathering to Growing Food", "In the Earliest Cities",
+        "What Books and Burials Tell Us", "Kingdoms, Kings and an Early Republic", "New Questions and Ideas",
+        "From a Kingdom to an Empire", "Villages, Towns and Trade", "New Empires and Kingdoms", "Buildings, Paintings and Books"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+  }
+
+  // 4. Master Title Fallbacks for Class 7
+  if (String(grade) === '7') {
+    if (subjectCode === 'HIN') {
+      const titles = [
+        "हम पंछी उन्मुक्त गगन के", "दादी माँ", "हिमालय की बेटियाँ", "कठपुतली", "मिठाईवाला",
+        "रक्त और हमारा शरीर", "पापा खो गए", "शाम - एक किसान", "चिड़िया की बच्ची", "अपूर्व अनुभव"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SCI') {
+      const titles = [
+        "Nutrition in Plants", "Nutrition in Animals", "Heat", "Acids, Bases and Salts",
+        "Physical and Chemical Changes", "Respiration in Organisms", "Transportation in Animals and Plants",
+        "Reproduction in Plants", "Motion and Time", "Electric Current and its Effects", "Light", "Forests: Our Lifeline"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+  }
+
+  // 5. Master Title Fallbacks for Class 8
+  if (String(grade) === '8') {
+    if (subjectCode === 'HIN') {
+      const titles = [
+        "ध्वनि", "लाख की चूड़ियाँ", "बस की यात्रा", "दीवानों की हस्ती", "चिठ्ठियों की अनूठी दुनिया",
+        "भगवान के डाकिए", "क्या निराश हुआ जाए", "यह सब से कठिन समय नहीं", "कबीर की साखियाँ", "कामचोर"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SCI') {
+      const titles = [
+        "Crop Production and Management", "Microorganisms: Friend and Foe", "Coal and Petroleum",
+        "Combustion and Flame", "Conservation of Plants and Animals", "Reproduction in Animals",
+        "Reaching the Age of Adolescence", "Force and Pressure", "Friction", "Sound",
+        "Chemical Effects of Electric Current", "Some Natural Phenomena", "Light"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+  }
+
+  // 6. Master Title Fallbacks for Class 9
+  if (String(grade) === '9') {
+    if (subjectCode === 'HIN') {
+      const titles = [
+        "दुख का अधिकार", "एवेरेस्ट : मेरी शिखर यात्रा", "तुम कब जाओगे, अतिथि",
+        "वैज्ञानिक चेतना के वाहक चन्द्र शेखर वेंकट रमन", "शुक्रतारे के समान", "पद (रैदास)",
+        "दोहे (रहीम)", "गीत - अगीत", "अग्निपथ", "नए इलाके में - खुशबू रचते हैं हाथ"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'MAT') {
+      const titles = [
+        "Number Systems", "Polynomials", "Coordinate Geometry", "Linear Equations in Two Variables",
+        "Introduction to Euclid's Geometry", "Lines and Angles", "Triangles", "Quadrilaterals",
+        "Circles", "Heron's Formula", "Surface Areas and Volumes", "Statistics", "Probability"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SCI') {
+      const titles = [
+        "Matter in Our Surroundings", "Is Matter Around Us Pure", "Atoms and Molecules",
+        "Structure of the Atom", "The Fundamental Unit of Life", "Tissues", "Motion",
+        "Force and Laws of Motion", "Gravitation", "Work and Energy", "Sound", "Improvement in Food Resources"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SOC') {
+      const titles = [
+        "The French Revolution", "Socialism in Europe & Russian Revolution", "Nazism and the Rise of Hitler",
+        "Forest Society and Colonialism", "Pastoralists in the Modern World", "India - Size and Location",
+        "Physical Features of India", "Drainage", "Climate", "Natural Vegetation and Wildlife",
+        "Population", "What is Democracy? Why Democracy?", "Constitutional Design", "Electoral Politics",
+        "Working of Institutions", "Democratic Rights", "The Story of Village Palampur & People as Resource"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+  }
+
+  // 7. Master Title Fallbacks for Class 10
+  if (String(grade) === '10') {
+    if (subjectCode === 'HIN') {
+      const titles = [
+        "साखी (कबीर)", "पद (मीरा)", "दोहे (बिहारी)", "मनुष्यता", "पर्वत प्रदेश में पावस",
+        "तोप", "कर चले हम फ़िदा", "आत्मत्राण", "बड़े भाई साहब"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'MAT') {
+      const titles = [
+        "Real Numbers", "Polynomials", "Pair of Linear Equations in Two Variables", "Quadratic Equations",
+        "Arithmetic Progressions", "Triangles", "Coordinate Geometry", "Introduction to Trigonometry",
+        "Some Applications of Trigonometry", "Circles", "Areas Related to Circles", "Surface Areas and Volumes", "Statistics", "Probability"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SCI') {
+      const titles = [
+        "Chemical Reactions and Equations", "Acids, Bases and Salts", "Metals and Non-metals",
+        "Carbon and its Compounds", "Life Processes", "Control and Coordination",
+        "How do Organisms Reproduce?", "Heredity and Evolution", "Light – Reflection and Refraction",
+        "The Human Eye and the Colourful World", "Electricity", "Magnetic Effects of Electric Current", "Our Environment"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
+    }
+    if (subjectCode === 'SOC') {
+      const titles = [
+        "The Rise of Nationalism in Europe", "Nationalism in India", "The Making of a Global World",
+        "The Age of Industrialisation", "Print Culture and the Modern World", "Resources and Development",
+        "Forest and Wildlife Resources", "Water Resources", "Agriculture", "Minerals and Energy Resources",
+        "Manufacturing Industries", "Lifelines of National Economy", "Power Sharing", "Federalism",
+        "Gender, Religion and Caste", "Political Parties", "Outcomes of Democracy"
+      ];
+      if (titles[chapterNum - 1]) return titles[chapterNum - 1];
     }
   }
 
