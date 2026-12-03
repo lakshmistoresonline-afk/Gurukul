@@ -206,10 +206,12 @@ def process_all_contents():
                         clean_ch_obj['title'] = f"{real_title} - Chapter Overview"
 
                         v_tuple = video_map.get((grade_num, pc_subj.lower(), ch_num_int))
-                        v_url = v_tuple[0] if v_tuple else f"https://notebooklm.link.google/v{grade_num}{s_code.lower()}{ch_num_str}"
-                        v_title = v_tuple[1] if v_tuple else f"{real_title} Interactive Video Studio"
-                        clean_ch_obj['video_url'] = v_url
-                        clean_ch_obj['video_title'] = v_title
+                        if v_tuple:
+                            clean_ch_obj['video_url'] = v_tuple[0]
+                            clean_ch_obj['video_title'] = v_tuple[1]
+                        else:
+                            clean_ch_obj['video_url'] = ""
+                            clean_ch_obj['video_title'] = ""
 
                         img_filename = f"ch{ch_num_str}_concept_map.png"
                         img_url = image_map.get((grade_num, pc_subj.lower(), ch_num_int)) or f"/assets/images/{img_filename}"

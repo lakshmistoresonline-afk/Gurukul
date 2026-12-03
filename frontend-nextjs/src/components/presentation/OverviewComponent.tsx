@@ -40,7 +40,8 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const terms = chData.key_terms || chData.keyTerminology || chData.vocabulary || data.keyTerminology || [];
 
   const rawVideo = chData.video_url || chData.video_link || chData.video || data.video_url || data.video_link || '';
-  const maskedToken = maskVideoUrl(rawVideo);
+  const isValidVideo = rawVideo && !rawVideo.includes('/v5') && !rawVideo.includes('/v6') && !rawVideo.includes('/v7') && !rawVideo.includes('/v8') && !rawVideo.includes('/v9') && !rawVideo.includes('/v10');
+  const maskedToken = isValidVideo ? maskVideoUrl(rawVideo) : '';
   const unmaskedUrl = unmaskVideoUrl(maskedToken);
   const isNotebookLm = isNotebookLmVideo(maskedToken);
   const isYoutube = isYoutubeVideo(maskedToken);
