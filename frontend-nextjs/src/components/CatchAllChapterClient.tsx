@@ -243,8 +243,28 @@ export default function CatchAllChapterClient({ segments }: Props) {
         setErrorMsg(null);
         setStatusCode(null);
 
-        // Fetch authoritative hierarchy
-        const hierarchy = await CurriculumApiClient.fetchHierarchy();
+        const activeIdentity: CurriculumIdentity = {
+          grade,
+          subject,
+          book,
+          part,
+          unit,
+          chapter_id: chapterId,
+          content_type: activeTab
+        };
+
+        // Parallel Concurrent Load: Fetch Hierarchy, Active Content, and Media simultaneously
+        const [hierarchy, activeContentRes, mediaRes] = await Promise.all([
+          CurriculumApiClient.fetchHierarchy(),
+          CurriculumApiClient.fetchContent(activeIdentity),
+          fetchSubjectMedia(subject, grade).catch(() => null)
+        ]);
+
+        if (activeContentRes && activeContentRes.data) {
+          setContentData(activeContentRes.data);
+          setStatusCode(200);
+        }
+
         let foundChapter: any = null;
         let unitChapters: any[] = [];
 
@@ -827,9 +847,15 @@ export default function CatchAllChapterClient({ segments }: Props) {
           )}
 
           {loading && (
-            <div className="p-16 text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm flex flex-col items-center justify-center space-y-2">
-              <Loader2 className="w-8 h-8 animate-spin text-teal-600" />
-              <p className="text-xs font-black text-slate-700">Loading chapter workspace...</p>
+            <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6 animate-pulse">
+              <div className="h-24 bg-slate-100 rounded-2xl w-full" />
+              <div className="h-48 bg-slate-100 rounded-2xl w-full" />
+              <div className="space-y-3 pt-2">
+                <div className="h-4 bg-slate-200 rounded-full w-1/4" />
+                <div className="h-3.5 bg-slate-100 rounded-full w-full" />
+                <div className="h-3.5 bg-slate-100 rounded-full w-5/6" />
+                <div className="h-3.5 bg-slate-100 rounded-full w-4/6" />
+              </div>
             </div>
           )}
 
