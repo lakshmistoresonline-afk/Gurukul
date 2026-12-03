@@ -1,20 +1,44 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Constructions and Tilings",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch6",
-    "chapter_number": 6,
-    "title": "Regular Hexagon Construction",
-    "url": "/assets/images/ch6_regular_hexagon_construction.png",
-    "caption": "Construction of regular hexagon using straightedge and compass showing 6 central 60° equilateral triangles.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 25,
-        "y_percent": 25,
-        "w_percent": 50,
-        "h_percent": 50,
-        "label": "Central Equilateral Triangles",
-        "popover_text": "6 equilateral triangles meet at center O with 60° angles."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -22,7 +46,7 @@
   "question_papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 6 Practice Paper (Perpendicular Bisector & Equidistance)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -31,83 +55,7 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What compass radius setting is required when constructing the perpendicular bisector of segment XY?",
-              "options": [
-                "A) Exactly equal to XY",
-                "B) Strictly greater than half of XY (>0.5 XY)",
-                "C) Less than half of XY",
-                "D) Any radius"
-              ],
-              "correct_answer": "B) Strictly greater than half of XY (>0.5 XY)",
-              "marks": 1
-            },
-            {
-              "question_number": 2,
-              "question_text": "Any point located on the perpendicular bisector of segment AB is:",
-              "options": [
-                "A) Equidistant from endpoints A and B",
-                "B) Closer to A than B",
-                "C) At right angles to midpoint only",
-                "D) 10 cm from AB"
-              ],
-              "correct_answer": "A) Equidistant from endpoints A and B",
-              "marks": 1
-            }
-          ]
-        },
-        {
-          "section_name": "Section B (Short Answer Questions)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Which two classical instruments are exclusively permitted in geometric constructions?",
-              "marking_scheme_answer": "An unmarked straightedge (ruler) and a pair of compasses.",
-              "marks": 2
-            },
-            {
-              "question_number": 2,
-              "question_text": "Is it necessary to use the same compass radius for arcs above and below segment XY when constructing its perpendicular bisector? Explain.",
-              "marking_scheme_answer": "No. Radius for top arcs can differ from bottom arcs, provided top arcs from X and Y are equal to each other (>0.5 XY) and bottom arcs from X and Y are equal to each other.",
-              "marks": 3
-            }
-          ]
-        },
-        {
-          "section_name": "Section C (Long Answer Questions)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Draw segment XY = 8 cm. Describe step-by-step how to construct its perpendicular bisector line AB using ruler and compass. Prove why AX = AY.",
-              "marking_scheme_answer": "Steps: 1) Draw XY = 8 cm. 2) Set compass radius > 4 cm. Draw arcs above and below XY from X and Y meeting at A and B. 3) Join AB meeting XY at M. Proof: In ΔAMX and ΔAMY, MX = MY, ∠AMX = ∠AMY = 90°, AM = AM. By SAS, ΔAMX ≅ ΔAMY, so AX = AY by CPCT.",
-              "marks": 5
-            }
-          ]
-        },
-        {
-          "section_name": "Section D (Case-Study Question)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "An artist constructs a symmetrical human eye outline. The upper and lower eyelid arcs meet at corners P and Q (PQ = 6 cm). (a) What line contains the center points for both arcs? (b) Prove that any center point C on this line satisfies CP = CQ.",
-              "marking_scheme_answer": "(a) The center points lie on the perpendicular bisector of segment PQ. (b) By SAS triangle congruence (ΔCMP ≅ ΔCMQ where M is midpoint of PQ), CP = CQ.",
-              "marks": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 6 Practice Paper (Angle Bisector & Copying Angles)",
-      "total_marks": 25,
-      "time_allowed_minutes": 45,
-      "sections": [
-        {
-          "section_name": "Section A (MCQs)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Which triangle congruence criterion is applied when copying an angle using ruler and compass?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
                 "A) SSS Criterion",
                 "B) SAS Criterion",
@@ -119,14 +67,14 @@
             },
             {
               "question_number": 2,
-              "question_text": "An angle bisector divides an angle of 74° into two angles measuring:",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 30° each",
-                "B) 37° each",
-                "C) 40° each",
-                "D) 148° each"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) 37° each",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -136,14 +84,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to bisect a given angle ∠AOB.",
-              "marking_scheme_answer": "1) Draw an arc from vertex O intersecting arms OA and OB at P and Q. 2) From P and Q, draw equal arcs intersecting at C. 3) Ray OC is the angle bisector.",
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "If ray OC bisects ∠AOB and ∠AOC = 28°, find the measure of ∠AOB.",
-              "marking_scheme_answer": "∠AOB = 2 × ∠AOC = 2 × 28° = 56°.",
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
               "marks": 2
             }
           ]
@@ -153,8 +101,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a line parallel to line 'l' passing through an external point P using alternate interior angles.",
-              "marking_scheme_answer": "1) Pick point A on line 'l' and draw transversal AP. 2) ∠PAL is formed. 3) At vertex P, copy ∠PAL on alternate side of transversal AP using SSS angle copy method to form ∠APM = ∠PAL. 4) Extend ray PM to form line 'm' parallel to 'l'.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -164,8 +112,84 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A carpenter wants to cut two wood panels at identical angles ∠ABC = 52°. He copies ∠ABC onto a second panel ray XY forming ∠XYZ. (a) What criterion guarantees ∠XYZ = ∠ABC? (b) If he bisects ∠XYZ with ray YW, find ∠XYW.",
-              "marking_scheme_answer": "(a) SSS criterion (by copying equal arc lengths and chord distances). (b) ∠XYW = 52° / 2 = 26°.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
+              "marks": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": 2,
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
+      "total_marks": 25,
+      "time_allowed_minutes": 45,
+      "sections": [
+        {
+          "section_name": "Section A (MCQs)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
+              "options": [
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
+              ],
+              "correct_answer": "C) RHS",
+              "marks": 1
+            },
+            {
+              "question_number": 2,
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
+              "options": [
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
+              ],
+              "correct_answer": "D) AAA",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "section_name": "Section B (Short Answer Questions)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
+              "marks": 2
+            },
+            {
+              "question_number": 2,
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "section_name": "Section C (Long Answer Questions)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
+              "marks": 5
+            }
+          ]
+        },
+        {
+          "section_name": "Section D (Case-Study Question)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -174,7 +198,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 6 Practice Paper (Angle Derivations: 60°, 30°, 90°, 45°)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -183,7 +207,19 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Drawing an arc on a line and intersecting it with the same compass radius from the intersection point constructs an angle of:",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
+              "options": [
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
+              ],
+              "correct_answer": "B) 70°",
+              "marks": 1
+            },
+            {
+              "question_number": 2,
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
                 "A) 45°",
                 "B) 60°",
@@ -192,18 +228,6 @@
               ],
               "correct_answer": "B) 60°",
               "marks": 1
-            },
-            {
-              "question_number": 2,
-              "question_text": "How is a 45° angle systematically derived using constructions?",
-              "options": [
-                "A) Bisecting a 60° angle",
-                "B) Bisecting a 90° angle",
-                "C) Trisecting 180°",
-                "D) Adding 30° to 30°"
-              ],
-              "correct_answer": "B) Bisecting a 90° angle",
-              "marks": 1
             }
           ]
         },
@@ -212,14 +236,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why the first arc intersection step constructs an angle of exactly 60°.",
-              "marking_scheme_answer": "Keeping the compass radius unchanged creates an equilateral triangle with 3 equal side lengths, and every interior angle of an equilateral triangle measures 60°.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Outline the construction steps to obtain a 30° angle and a 15° angle.",
-              "marking_scheme_answer": "1) Construct a 60° angle using equilateral arc. 2) Bisect 60° angle to get 30°. 3) Bisect 30° angle to get 15°.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -229,8 +253,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a 90° perpendicular angle at a given point P on line 'l' using compass and ruler.",
-              "marking_scheme_answer": "1) With center P, draw a semicircle intersecting line 'l' at A and B. 2) From A and B, draw arcs with radius > AP intersecting at C above P. 3) Draw line PC. Line PC is perpendicular to line 'l' at P (∠CPA = 90°).",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -240,8 +264,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A solar panel installation requires mounting brackets at angles of 60°, 30°, and 45°. (a) Which basic angle is constructed first for 30°? (b) How is 45° obtained? (c) Find angle between 30° and 45° brackets.",
-              "marking_scheme_answer": "(a) 60° angle is constructed first. (b) 45° is obtained by constructing 90° and bisecting it. (c) Difference = 45° - 30° = 15°.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -250,7 +274,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 6 Practice Paper (Regular Hexagon & Architectural Patterns)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -259,26 +283,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "How many equilateral triangles form a regular hexagon from its center point?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) 4",
-                "B) 5",
-                "C) 6",
-                "D) 8"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "C) 6",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the measure of each interior angle of a regular hexagon?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) 60°",
-                "B) 90°",
-                "C) 120°",
-                "D) 108°"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "C) 120°",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -288,14 +312,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why stepping off the radius 6 times around a circle's circumference forms a regular hexagon.",
-              "marking_scheme_answer": "Stepping off radius 'r' creates 6 adjacent chord segments of length 'r'. Each central triangle has 3 sides equal to 'r' (equilateral), subtending 6 × 60° = 360° at center.",
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "What is a pointed arch in architecture and how is it constructed geometrically?",
-              "marking_scheme_answer": "A pointed arch consists of two circular arcs meeting at a central point at the top, constructed from center points on the base support line.",
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
               "marks": 2
             }
           ]
@@ -305,8 +329,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a regular hexagon ABCDEF of side length 4 cm using ruler and compass.",
-              "marking_scheme_answer": "1) Draw circle of radius r = 4 cm with center O. 2) Mark point A on circumference. 3) With compass set at 4 cm, draw arc from A to mark B on circle. 4) Move to B and mark C; continue stepping off points D, E, F. 5) Join AB, BC, CD, DE, EF, FA.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -316,8 +340,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "An Islamic tile pattern uses a 6-pointed star rosette constructed inside a regular hexagon. (a) Find central angle of each of the 6 constituent equilateral triangles. (b) Find interior angle of hexagon. (c) Total sum of interior angles.",
-              "marking_scheme_answer": "(a) Central angle = 360° / 6 = 60°. (b) Interior angle = 2 × 60° = 120°. (c) Total sum = 6 × 120° = 720°.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -326,7 +350,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 6 Practice Paper (Tilings & Tangram Puzzles)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -335,26 +359,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What two strict requirements define a valid plane tiling (tessellation)?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Zero gaps and zero overlaps",
-                "B) Equal side lengths only",
-                "C) 90° angles only",
-                "D) Curved boundaries"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "A) Zero gaps and zero overlaps",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "How many total pieces comprise a traditional Chinese Tangram puzzle?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 5",
-                "B) 6",
-                "C) 7",
-                "D) 8"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "C) 7",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -364,14 +388,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "List the individual shapes and quantities of the 7 Tangram pieces.",
-              "marking_scheme_answer": "5 isosceles right triangles (2 large, 1 medium, 2 small), 1 square, and 1 parallelogram.",
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Can regular pentagons tile a 2D plane completely without gaps? Explain.",
-              "marking_scheme_answer": "No. Interior angle of regular pentagon is 108°. Since 360° is not divisible by 108° (3 × 108° = 324°), gaps remain at vertices.",
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
               "marks": 2
             }
           ]
@@ -381,8 +405,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain which regular polygons can tile a plane by themselves (monohedral tessellation) and prove why using vertex angle sum.",
-              "marking_scheme_answer": "Regular polygons tile if interior angle divides 360° completely: 1) Equilateral Triangle (60°): 6 × 60° = 360°. 2) Square (90°): 4 × 90° = 360°. 3) Regular Hexagon (120°): 3 × 120° = 360°. Only triangles, squares, and hexagons form monohedral regular tilings.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -392,8 +416,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A floor designer uses a square layout divided into a 7-piece Tangram set. (a) If area of square is 64 sq cm, find area of 7 pieces combined. (b) What fraction of area is formed by 2 large triangles? (c) Name all 4-sided shapes in Tangram.",
-              "marking_scheme_answer": "(a) Total area = 64 sq cm (tessellation preserves total area). (b) Two large triangles form 1/2 of total area = 32 sq cm. (c) The square and the parallelogram (two 4-sided shapes).",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -402,7 +426,7 @@
     },
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 6 Practice Paper (Perpendicular Bisector & Equidistance)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -411,83 +435,7 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What compass radius setting is required when constructing the perpendicular bisector of segment XY?",
-              "options": [
-                "A) Exactly equal to XY",
-                "B) Strictly greater than half of XY (>0.5 XY)",
-                "C) Less than half of XY",
-                "D) Any radius"
-              ],
-              "correct_answer": "B) Strictly greater than half of XY (>0.5 XY)",
-              "marks": 1
-            },
-            {
-              "question_number": 2,
-              "question_text": "Any point located on the perpendicular bisector of segment AB is:",
-              "options": [
-                "A) Equidistant from endpoints A and B",
-                "B) Closer to A than B",
-                "C) At right angles to midpoint only",
-                "D) 10 cm from AB"
-              ],
-              "correct_answer": "A) Equidistant from endpoints A and B",
-              "marks": 1
-            }
-          ]
-        },
-        {
-          "section_name": "Section B (Short Answer Questions)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Which two classical instruments are exclusively permitted in geometric constructions?",
-              "marking_scheme_answer": "An unmarked straightedge (ruler) and a pair of compasses.",
-              "marks": 2
-            },
-            {
-              "question_number": 2,
-              "question_text": "Is it necessary to use the same compass radius for arcs above and below segment XY when constructing its perpendicular bisector? Explain.",
-              "marking_scheme_answer": "No. Radius for top arcs can differ from bottom arcs, provided top arcs from X and Y are equal to each other (>0.5 XY) and bottom arcs from X and Y are equal to each other.",
-              "marks": 3
-            }
-          ]
-        },
-        {
-          "section_name": "Section C (Long Answer Questions)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Draw segment XY = 8 cm. Describe step-by-step how to construct its perpendicular bisector line AB using ruler and compass. Prove why AX = AY.",
-              "marking_scheme_answer": "Steps: 1) Draw XY = 8 cm. 2) Set compass radius > 4 cm. Draw arcs above and below XY from X and Y meeting at A and B. 3) Join AB meeting XY at M. Proof: In ΔAMX and ΔAMY, MX = MY, ∠AMX = ∠AMY = 90°, AM = AM. By SAS, ΔAMX ≅ ΔAMY, so AX = AY by CPCT.",
-              "marks": 5
-            }
-          ]
-        },
-        {
-          "section_name": "Section D (Case-Study Question)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "An artist constructs a symmetrical human eye outline. The upper and lower eyelid arcs meet at corners P and Q (PQ = 6 cm). (a) What line contains the center points for both arcs? (b) Prove that any center point C on this line satisfies CP = CQ.",
-              "marking_scheme_answer": "(a) The center points lie on the perpendicular bisector of segment PQ. (b) By SAS triangle congruence (ΔCMP ≅ ΔCMQ where M is midpoint of PQ), CP = CQ.",
-              "marks": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 6 Practice Paper (Angle Bisector & Copying Angles)",
-      "total_marks": 25,
-      "time_allowed_minutes": 45,
-      "sections": [
-        {
-          "section_name": "Section A (MCQs)",
-          "questions": [
-            {
-              "question_number": 1,
-              "question_text": "Which triangle congruence criterion is applied when copying an angle using ruler and compass?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
                 "A) SSS Criterion",
                 "B) SAS Criterion",
@@ -499,14 +447,14 @@
             },
             {
               "question_number": 2,
-              "question_text": "An angle bisector divides an angle of 74° into two angles measuring:",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 30° each",
-                "B) 37° each",
-                "C) 40° each",
-                "D) 148° each"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) 37° each",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -516,14 +464,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to bisect a given angle ∠AOB.",
-              "marking_scheme_answer": "1) Draw an arc from vertex O intersecting arms OA and OB at P and Q. 2) From P and Q, draw equal arcs intersecting at C. 3) Ray OC is the angle bisector.",
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "If ray OC bisects ∠AOB and ∠AOC = 28°, find the measure of ∠AOB.",
-              "marking_scheme_answer": "∠AOB = 2 × ∠AOC = 2 × 28° = 56°.",
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
               "marks": 2
             }
           ]
@@ -533,8 +481,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a line parallel to line 'l' passing through an external point P using alternate interior angles.",
-              "marking_scheme_answer": "1) Pick point A on line 'l' and draw transversal AP. 2) ∠PAL is formed. 3) At vertex P, copy ∠PAL on alternate side of transversal AP using SSS angle copy method to form ∠APM = ∠PAL. 4) Extend ray PM to form line 'm' parallel to 'l'.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -544,8 +492,84 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A carpenter wants to cut two wood panels at identical angles ∠ABC = 52°. He copies ∠ABC onto a second panel ray XY forming ∠XYZ. (a) What criterion guarantees ∠XYZ = ∠ABC? (b) If he bisects ∠XYZ with ray YW, find ∠XYW.",
-              "marking_scheme_answer": "(a) SSS criterion (by copying equal arc lengths and chord distances). (b) ∠XYW = 52° / 2 = 26°.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
+              "marks": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": 2,
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
+      "total_marks": 25,
+      "time_allowed_minutes": 45,
+      "sections": [
+        {
+          "section_name": "Section A (MCQs)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
+              "options": [
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
+              ],
+              "correct_answer": "C) RHS",
+              "marks": 1
+            },
+            {
+              "question_number": 2,
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
+              "options": [
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
+              ],
+              "correct_answer": "D) AAA",
+              "marks": 1
+            }
+          ]
+        },
+        {
+          "section_name": "Section B (Short Answer Questions)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
+              "marks": 2
+            },
+            {
+              "question_number": 2,
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
+              "marks": 3
+            }
+          ]
+        },
+        {
+          "section_name": "Section C (Long Answer Questions)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
+              "marks": 5
+            }
+          ]
+        },
+        {
+          "section_name": "Section D (Case-Study Question)",
+          "questions": [
+            {
+              "question_number": 1,
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -554,7 +578,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 6 Practice Paper (Angle Derivations: 60°, 30°, 90°, 45°)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -563,7 +587,19 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Drawing an arc on a line and intersecting it with the same compass radius from the intersection point constructs an angle of:",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
+              "options": [
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
+              ],
+              "correct_answer": "B) 70°",
+              "marks": 1
+            },
+            {
+              "question_number": 2,
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
                 "A) 45°",
                 "B) 60°",
@@ -572,18 +608,6 @@
               ],
               "correct_answer": "B) 60°",
               "marks": 1
-            },
-            {
-              "question_number": 2,
-              "question_text": "How is a 45° angle systematically derived using constructions?",
-              "options": [
-                "A) Bisecting a 60° angle",
-                "B) Bisecting a 90° angle",
-                "C) Trisecting 180°",
-                "D) Adding 30° to 30°"
-              ],
-              "correct_answer": "B) Bisecting a 90° angle",
-              "marks": 1
             }
           ]
         },
@@ -592,14 +616,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why the first arc intersection step constructs an angle of exactly 60°.",
-              "marking_scheme_answer": "Keeping the compass radius unchanged creates an equilateral triangle with 3 equal side lengths, and every interior angle of an equilateral triangle measures 60°.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Outline the construction steps to obtain a 30° angle and a 15° angle.",
-              "marking_scheme_answer": "1) Construct a 60° angle using equilateral arc. 2) Bisect 60° angle to get 30°. 3) Bisect 30° angle to get 15°.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -609,8 +633,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a 90° perpendicular angle at a given point P on line 'l' using compass and ruler.",
-              "marking_scheme_answer": "1) With center P, draw a semicircle intersecting line 'l' at A and B. 2) From A and B, draw arcs with radius > AP intersecting at C above P. 3) Draw line PC. Line PC is perpendicular to line 'l' at P (∠CPA = 90°).",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -620,8 +644,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A solar panel installation requires mounting brackets at angles of 60°, 30°, and 45°. (a) Which basic angle is constructed first for 30°? (b) How is 45° obtained? (c) Find angle between 30° and 45° brackets.",
-              "marking_scheme_answer": "(a) 60° angle is constructed first. (b) 45° is obtained by constructing 90° and bisecting it. (c) Difference = 45° - 30° = 15°.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -630,7 +654,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 6 Practice Paper (Regular Hexagon & Architectural Patterns)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -639,26 +663,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "How many equilateral triangles form a regular hexagon from its center point?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) 4",
-                "B) 5",
-                "C) 6",
-                "D) 8"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "C) 6",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the measure of each interior angle of a regular hexagon?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) 60°",
-                "B) 90°",
-                "C) 120°",
-                "D) 108°"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "C) 120°",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -668,14 +692,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why stepping off the radius 6 times around a circle's circumference forms a regular hexagon.",
-              "marking_scheme_answer": "Stepping off radius 'r' creates 6 adjacent chord segments of length 'r'. Each central triangle has 3 sides equal to 'r' (equilateral), subtending 6 × 60° = 360° at center.",
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "What is a pointed arch in architecture and how is it constructed geometrically?",
-              "marking_scheme_answer": "A pointed arch consists of two circular arcs meeting at a central point at the top, constructed from center points on the base support line.",
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
               "marks": 2
             }
           ]
@@ -685,8 +709,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how to construct a regular hexagon ABCDEF of side length 4 cm using ruler and compass.",
-              "marking_scheme_answer": "1) Draw circle of radius r = 4 cm with center O. 2) Mark point A on circumference. 3) With compass set at 4 cm, draw arc from A to mark B on circle. 4) Move to B and mark C; continue stepping off points D, E, F. 5) Join AB, BC, CD, DE, EF, FA.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -696,8 +720,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "An Islamic tile pattern uses a 6-pointed star rosette constructed inside a regular hexagon. (a) Find central angle of each of the 6 constituent equilateral triangles. (b) Find interior angle of hexagon. (c) Total sum of interior angles.",
-              "marking_scheme_answer": "(a) Central angle = 360° / 6 = 60°. (b) Interior angle = 2 × 60° = 120°. (c) Total sum = 6 × 120° = 720°.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -706,7 +730,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 6 Practice Paper (Tilings & Tangram Puzzles)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -715,26 +739,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What two strict requirements define a valid plane tiling (tessellation)?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Zero gaps and zero overlaps",
-                "B) Equal side lengths only",
-                "C) 90° angles only",
-                "D) Curved boundaries"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "A) Zero gaps and zero overlaps",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "How many total pieces comprise a traditional Chinese Tangram puzzle?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 5",
-                "B) 6",
-                "C) 7",
-                "D) 8"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "C) 7",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -744,14 +768,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "List the individual shapes and quantities of the 7 Tangram pieces.",
-              "marking_scheme_answer": "5 isosceles right triangles (2 large, 1 medium, 2 small), 1 square, and 1 parallelogram.",
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
               "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Can regular pentagons tile a 2D plane completely without gaps? Explain.",
-              "marking_scheme_answer": "No. Interior angle of regular pentagon is 108°. Since 360° is not divisible by 108° (3 × 108° = 324°), gaps remain at vertices.",
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
               "marks": 2
             }
           ]
@@ -761,8 +785,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain which regular polygons can tile a plane by themselves (monohedral tessellation) and prove why using vertex angle sum.",
-              "marking_scheme_answer": "Regular polygons tile if interior angle divides 360° completely: 1) Equilateral Triangle (60°): 6 × 60° = 360°. 2) Square (90°): 4 × 90° = 360°. 3) Regular Hexagon (120°): 3 × 120° = 360°. Only triangles, squares, and hexagons form monohedral regular tilings.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -772,8 +796,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A floor designer uses a square layout divided into a 7-piece Tangram set. (a) If area of square is 64 sq cm, find area of 7 pieces combined. (b) What fraction of area is formed by 2 large triangles? (c) Name all 4-sided shapes in Tangram.",
-              "marking_scheme_answer": "(a) Total area = 64 sq cm (tessellation preserves total area). (b) Two large triangles form 1/2 of total area = 32 sq cm. (c) The square and the parallelogram (two 4-sided shapes).",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -783,5 +807,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C06"
+  "chapter_id": "G7-MAT-U05-C06",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

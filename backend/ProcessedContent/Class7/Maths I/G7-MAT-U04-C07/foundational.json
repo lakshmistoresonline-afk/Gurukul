@@ -1,6 +1,6 @@
 {
   "chapter_number": 7,
-  "chapter_title": "A Tale of Three Intersecting Lines",
+  "chapter_title": "Large Numbers Around Us",
   "gamified_drills": {
     "combo_multipliers": [
       1.0,
@@ -9,109 +9,113 @@
       3.0
     ],
     "drills_list": [
-      "Test triangle sides 5, 10, 12",
-      "Test triangle sides 3, 3, 7",
-      "Find third side range for 6 and 10",
-      "Classify equilateral triangle"
+      "Multiply 116 by 5",
+      "Multiply 824 by 25",
+      "Convert 2 Crores to Lakhs",
+      "Find 100th digit position"
     ]
   },
   "scrambled_tile_sets": [
     {
       "tiles": [
-        "a + b",
-        ">",
-        "c",
-        "Triangle Inequality"
+        "10^5",
+        "Lakh",
+        "1,00,000",
+        "=",
+        "100 Thousand"
       ],
       "correct_sequence": [
-        "Triangle Inequality",
-        ":",
-        "a + b",
-        ">",
-        "c"
+        "1 Lakh",
+        "=",
+        "1,00,000",
+        "=",
+        "10^5"
       ],
-      "hint": "Sum of two smaller sides must strictly exceed the third"
+      "hint": "Match Indian Lakh to digits and exponential notation"
     }
   ],
   "sorting_matrices": [
     {
       "bins": [
-        "Valid Triangle",
-        "Invalid Triangle"
+        "Indian System",
+        "International System"
       ],
       "items": [
-        "Sides 5, 10, 12",
-        "Sides 3, 3, 7",
-        "Sides 24, 26, 28",
-        "Sides 1, 2, 3"
+        "1 Lakh",
+        "1 Million",
+        "1 Crore",
+        "1 Billion"
       ],
       "correct_mapping": {
-        "Sides 5, 10, 12": "Valid Triangle",
-        "Sides 24, 26, 28": "Valid Triangle",
-        "Sides 3, 3, 7": "Invalid Triangle",
-        "Sides 1, 2, 3": "Invalid Triangle"
+        "1 Lakh": "Indian System",
+        "1 Crore": "Indian System",
+        "1 Million": "International System",
+        "1 Billion": "International System"
       }
     }
   ],
   "editing_checkers": [
     {
-      "buggy_expression": "Sides 3, 3, 7 form an isosceles triangle",
-      "error_type": "Triangle Inequality Violation",
-      "corrected_expression": "Sides 3, 3, 7 CANNOT form a triangle because 3 + 3 = 6 < 7",
-      "explanation": "Sum of two smaller sides must strictly exceed the third side."
+      "buggy_expression": "116 * 5 = 116 / 5 = 23.2",
+      "error_type": "Incorrect Shortcut Application",
+      "corrected_expression": "116 * 5 = (116 / 2) * 10 = 580",
+      "explanation": "To multiply by 5, divide by 2 and multiply by 10, do not divide by 5."
     }
   ],
   "image_asset": {
-    "asset_id": "ch7_triangle_inequality_detour",
-    "chapter_number": 7,
-    "chapter_title": "A Tale of Three Intersecting Lines",
-    "title": "Direct Path vs Detour & Triangle Inequality Diagram",
-    "file_name": "ch7_triangle_inequality_detour.png",
-    "local_url": "/assets/images/ch7_triangle_inequality_detour.png",
+    "asset_id": "ch1_place_value_shortcuts",
+    "chapter_number": 1,
+    "chapter_title": "Large Numbers Around Us",
+    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "file_name": "ch1_place_value_shortcuts.png",
+    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Direct path vs detour geometry, triangle inequality theorem, side classification, and compass arc feasibility.",
+    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
     "hotspots": [
       {
-        "hotspot_id": "hs_7_1",
-        "title": "Direct Path vs Detour",
+        "hotspot_id": "hs_1_1",
+        "title": "Indian Place Value System",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Direct straight path c is strictly shorter than detour path a + b (c < a + b => a + b > c)."
+        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
       },
       {
-        "hotspot_id": "hs_7_2",
-        "title": "Triangle Inequality Theorem",
+        "hotspot_id": "hs_1_2",
+        "title": "International Place Value System",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Sum of any 2 sides > 3rd side (a+b>c, b+c>a, c+a>b). Test: Smallest two sum > longest side."
+        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
       },
       {
-        "hotspot_id": "hs_7_3",
-        "title": "Side-Based Classification",
+        "hotspot_id": "hs_1_3",
+        "title": "Factor Shortcuts (x5 and x25)",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Equilateral (a=b=c, always valid for s>0), Isosceles (a=b!=c), Scalene (a!=b!=c)."
+        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
       },
       {
-        "hotspot_id": "hs_7_4",
-        "title": "Compass Arc Construction",
+        "hotspot_id": "hs_1_4",
+        "title": "Sequential Digit Position Analytics",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Compass arcs of radii a and b intersect to locate 3rd vertex iff a + b > c. Arcs fail if a + b <= c."
+        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U01-C07"
+  "chapter_id": "G7-MAT-U04-C07",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

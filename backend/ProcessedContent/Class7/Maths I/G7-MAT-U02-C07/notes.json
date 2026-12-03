@@ -1,195 +1,184 @@
 {
   "chapter_number": 7,
-  "chapter_title": "A Tale of Three Intersecting Lines",
+  "chapter_title": "Large Numbers Around Us",
   "detailed_sections": [
     {
-      "section": "7.1 Triangle Formation and Intersecting Lines",
-      "full_notes": "When three lines intersect pairwise in a plane at three distinct points, they form a triangle. The three points of intersection are vertices, and the line segments connecting them are sides.",
+      "section": "1.1 Representing Large Numbers",
+      "full_notes": "Large numbers are used to express large quantities such as populations, distances in astronomy, and financial budgets. In the Indian numbering system, values are grouped as Thousands (1,000), Lakhs (1,00,000 = 10^5), and Crores (1,00,00,000 = 10^7). In the International system, grouping is done in thousands, Millions (1,000,000 = 10^6), and Billions (1,000,000,000 = 10^9). Conversion relation: 1 Million = 10 Lakhs, 1 Crore = 10 Millions.",
       "margin_notes": [
         {
           "type": "Did You Know?",
-          "title": "Direct vs Roundabout Path",
-          "content": "The direct straight path between two points is always shorter than any roundabout path passing through a third point."
+          "title": "Population Comparisons",
+          "content": "To compare populations of cities like Patna and Mumbai, we express them in lakhs/crores and find the scaling factor by division."
         }
       ]
     },
     {
-      "section": "7.2 Triangle Inequality Theorem",
-      "full_notes": "Triangle Inequality Theorem: A triangle can exist if and only if the sum of the lengths of ANY two sides is strictly GREATER than the length of the third side.\nMathematical conditions for side lengths a, b, c:\n1. a + b > c\n2. b + c > a\n3. c + a > b\nShortcut test: The sum of the two smaller side lengths must be strictly greater than the largest side length.",
+      "section": "1.2 Patterns in Products & Multiplication Shortcuts",
+      "full_notes": "Shortcut techniques accelerate multiplication: To multiply a number by 5, divide the number by 2 and multiply by 10 (e.g., 116 * 5 = (116 / 2) * 10 = 58 * 10 = 580). To multiply by 25, divide the number by 4 and multiply by 100 (e.g., 824 * 25 = (824 / 4) * 100 = 206 * 100 = 20,600).",
       "margin_notes": [
         {
           "type": "Try These",
-          "title": "Quick Existence Check",
-          "content": "Can sides be 3 cm, 3 cm, 7 cm? No, because 3 + 3 = 6 < 7."
+          "title": "Shortcut Practice",
+          "content": "Evaluate 464 * 5 and 312 * 25 using division shortcuts."
         }
       ]
     },
     {
-      "section": "7.3 Classification of Triangles by Sides",
-      "full_notes": "1. Equilateral Triangle: All three sides equal (a = b = c). An equilateral triangle of any positive side length always exists because a + a = 2a > a.\n2. Isosceles Triangle: Two sides equal.\n3. Scalene Triangle: All three sides unequal.",
+      "section": "1.3 Digit Sequences and Positions",
+      "full_notes": "When integers are written sequentially (1, 2, 3, 4, ..., 9, 10, 11, ...), single-digit numbers occupy 9 positions. Two-digit numbers (10-99, 90 numbers) occupy 180 positions. Three-digit numbers (100-999, 900 numbers) occupy 2700 positions. Determining the n-th written digit requires calculating cumulative digit counts.",
       "margin_notes": [
         {
-          "type": "Key Fact",
-          "title": "Equilateral Always Exists",
-          "content": "For any side length s > 0, s + s = 2s > s is always true."
+          "type": "Think About It",
+          "title": "1000th Digit Position",
+          "content": "The first 9 digits come from 1-9. Digits 10 to 189 come from 10-99. The remaining digits come from 3-digit numbers starting at 100."
         }
       ]
     }
   ],
   "comparison_tables": [
     {
-      "title": "Triangle Existence Testing Table",
+      "title": "System Conversion Table",
       "headers": [
-        "Side Set (a, b, c)",
-        "Smallest Two Sum (a + b)",
-        "Longest Side (c)",
-        "Comparison",
-        "Triangle Exists?"
+        "Indian System",
+        "Value in Digits",
+        "International Equivalent"
       ],
       "rows": [
         [
-          "10, 10, 25",
-          "10 + 10 = 20",
-          "25",
-          "20 < 25",
-          "No"
+          "1 Lakh",
+          "1,00,000",
+          "100 Thousand"
         ],
         [
-          "3, 6, 9",
-          "3 + 6 = 9",
-          "9",
-          "9 = 9",
-          "No"
+          "10 Lakhs",
+          "10,00,000",
+          "1 Million"
         ],
         [
-          "5, 10, 12",
-          "5 + 10 = 15",
-          "12",
-          "15 > 12",
-          "Yes"
+          "1 Crore",
+          "1,00,00,000",
+          "10 Million"
         ],
         [
-          "24, 26, 28",
-          "24 + 26 = 50",
-          "28",
-          "50 > 28",
-          "Yes"
+          "10 Crores",
+          "10,00,00,000",
+          "100 Million"
         ]
       ]
     }
   ],
   "scripted_dialogues": [
     {
-      "speaker": "Surveyor",
-      "role": "Professional",
-      "speech_text": "Road distances are AB = 12 km, BC = 20 km, AC = 40 km. Can towns A, B, C form a triangle?"
+      "speaker": "Aftab",
+      "role": "Student",
+      "speech_text": "How can Patna's population of 25 Lakhs be compared to Mumbai's 2 Crores?"
     },
     {
-      "speaker": "Cartographer",
+      "speaker": "Shabnam",
       "role": "Peer",
-      "speech_text": "No! AB + BC = 12 + 20 = 32 km < 40 km. It fails the Triangle Inequality Theorem!"
+      "speech_text": "Convert 2 Crores to 200 Lakhs! Then 200 / 25 = 8 times larger."
     },
     {
       "speaker": "Teacher",
       "role": "Mentor",
-      "speech_text": "The sum of the two smaller sides must strictly exceed the longest side."
+      "speech_text": "Correct! Standardizing place value units makes magnitude comparison effortless."
     }
   ],
   "stem_lab_drawers": [
     {
-      "drawer_id": "lab_ch7",
-      "title": "Ruler & Compass Triangle Feasibility Tester",
-      "concept": "Testing Triangle Inequality Theorem a + b > c",
+      "drawer_id": "lab_ch1",
+      "title": "Place Value Special Calculator",
+      "concept": "Decomposing numbers using restricted operational buttons (+10, +100, +10000)",
       "interactive_controls": [
-        "Radius Slider a",
-        "Radius Slider b",
-        "Base Length Slider c"
+        "+10000 Button",
+        "+100 Button"
       ],
       "procedure_steps": [
-        "Set base c = 7",
-        "Set radius a = 3, b = 3",
-        "Attempt drawing intersecting arcs"
+        "Form 50,300 starting from 0",
+        "Press +10000 five times",
+        "Press +100 three times"
       ],
-      "expected_outcome": "Arcs fail to intersect (3+3=6 < 7), visually proving no triangle can exist."
+      "expected_outcome": "50,300 formed in minimal 8 button clicks."
     }
   ],
   "formula_rule_engines": [
     {
-      "engine_id": "eng_ch7",
-      "rule_name": "Triangle Inequality Validation Engine",
-      "formula": "a + b > c AND b + c > a AND c + a > b",
+      "engine_id": "eng_ch1",
+      "rule_name": "Multiplication Shortcuts Engine",
+      "formula": "N * 5 = (N/2)*10; N * 25 = (N/4)*100",
       "input_variables": [
-        "a",
-        "b",
-        "c"
+        "N"
       ],
-      "computed_expression": "Boolean check if sum of smallest two sides > longest side",
-      "example_demonstration": "Input 5, 10, 12 => 5+10=15 > 12 => True (Valid Triangle)"
+      "computed_expression": "Halve or quarter input N and append trailing zeros",
+      "example_demonstration": "Input N=824 => 824/4 = 206 => 20,600"
     },
     {
-      "engine_id": "eng_ch7_side_diff",
-      "rule_name": "Triangle Side Difference Inequality Engine",
-      "formula": "|a - b| < c < a + b",
+      "engine_id": "eng_ch1_odd",
+      "rule_name": "Odd Number Multiplication Shortcut Engine",
+      "formula": "N * 5 = ((N-1)/2)*10 + 5; N * 25 = ((N-R)/4)*100 + R*25",
       "input_variables": [
-        "a",
-        "b",
-        "c"
+        "N",
+        "R (remainder N % 4)"
       ],
-      "computed_expression": "Third side c must lie strictly between difference and sum of other two sides",
-      "example_demonstration": "For sides 6 cm and 10 cm: |10 - 6| < c < 10 + 6  =>  4 cm < c < 16 cm"
+      "computed_expression": "Halve or quarter even part and add remainder scaled value",
+      "example_demonstration": "117 * 5 = (116/2)*10 + 5 = 585; 313 * 25 = (312/4)*100 + 1*25 = 7825"
     }
   ],
   "image_asset": {
-    "asset_id": "ch7_triangle_inequality_detour",
-    "chapter_number": 7,
-    "chapter_title": "A Tale of Three Intersecting Lines",
-    "title": "Direct Path vs Detour & Triangle Inequality Diagram",
-    "file_name": "ch7_triangle_inequality_detour.png",
-    "local_url": "/assets/images/ch7_triangle_inequality_detour.png",
+    "asset_id": "ch1_place_value_shortcuts",
+    "chapter_number": 1,
+    "chapter_title": "Large Numbers Around Us",
+    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "file_name": "ch1_place_value_shortcuts.png",
+    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Direct path vs detour geometry, triangle inequality theorem, side classification, and compass arc feasibility.",
+    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
     "hotspots": [
       {
-        "hotspot_id": "hs_7_1",
-        "title": "Direct Path vs Detour",
+        "hotspot_id": "hs_1_1",
+        "title": "Indian Place Value System",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Direct straight path c is strictly shorter than detour path a + b (c < a + b => a + b > c)."
+        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
       },
       {
-        "hotspot_id": "hs_7_2",
-        "title": "Triangle Inequality Theorem",
+        "hotspot_id": "hs_1_2",
+        "title": "International Place Value System",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Sum of any 2 sides > 3rd side (a+b>c, b+c>a, c+a>b). Test: Smallest two sum > longest side."
+        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
       },
       {
-        "hotspot_id": "hs_7_3",
-        "title": "Side-Based Classification",
+        "hotspot_id": "hs_1_3",
+        "title": "Factor Shortcuts (x5 and x25)",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Equilateral (a=b=c, always valid for s>0), Isosceles (a=b!=c), Scalene (a!=b!=c)."
+        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
       },
       {
-        "hotspot_id": "hs_7_4",
-        "title": "Compass Arc Construction",
+        "hotspot_id": "hs_1_4",
+        "title": "Sequential Digit Position Analytics",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Compass arcs of radii a and b intersect to locate 3rd vertex iff a + b > c. Arcs fail if a + b <= c."
+        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U01-C07"
+  "chapter_id": "G7-MAT-U02-C07",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

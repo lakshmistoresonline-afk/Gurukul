@@ -1,28 +1,28 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Pair of Linear Equations in Two Variables",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Covers systems of two linear equations in two variables, graphical representation (intersecting, parallel, coincident lines), algebraic solutions (substitution, elimination), and consistency conditions based on coefficient ratios.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "3.1 Pair of Linear Equations & Consistency",
-        "full_explanation": "a1 x + b1 y + c1 = 0 and a2 x + b2 y + c2 = 0. Intersecting (a1/a2 != b1/b2 -> unique solution), Coincident (a1/a2 = b1/b2 = c1/c2 -> infinite solutions), Parallel (a1/a2 = b1/b2 != c1/c2 -> no solution).",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Summary Box",
-            "title": "Ratio Conditions",
-            "content": "Unique: a1/a2 != b1/b2; Infinite: a1/a2 = b1/b2 = c1/c2; No solution: a1/a2 = b1/b2 != c1/c2"
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "3.2 Algebraic Solution Methods",
-        "full_explanation": "Substitution: isolate one variable and substitute. Elimination: equalize coefficients of one variable by multiplication and add/subtract.",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Tip",
-            "title": "Elimination Choice",
-            "full_content": "Choose variable with simpler coefficients to minimize arithmetic errors."
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,61 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-301",
-      "aim_or_objective": "Solve system 9x - 4y = 2000 and 7x - 3y = 2000 via Elimination.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Elimination method"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "Multiply Eq 1 by 3: 27x - 12y = 6000",
-        "Multiply Eq 2 by 4: 28x - 12y = 8000",
-        "Subtract: x = 2000",
-        "Substitute x = 2000: 9(2000) - 4y = 2000 => y = 4000"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "x = 2000, y = 4000.",
-      "conclusion_or_principle": "Unique point of intersection (2000, 4000)."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 3.1 Linear System Lines",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Intersecting Lines",
-          "Parallel Lines",
-          "Coincident Lines"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Plot both linear equations on Cartesian coordinate plane.",
-        "structural_or_conceptual_explanation": "Geometrical proof of consistent vs inconsistent systems."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "System Consistency Matrix",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Ratios Comparison",
-          "Graphical Form",
-          "Algebraic Solutions",
-          "System Nature"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "a1/a2 != b1/b2",
-            "Intersecting lines",
-            "Exactly 1 solution",
-            "Consistent"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "a1/a2 = b1/b2 = c1/c2",
-            "Coincident lines",
-            "Infinitely many",
-            "Dependent Consistent"
-          ],
-          [
-            "a1/a2 = b1/b2 != c1/c2",
-            "Parallel lines",
-            "No solution",
-            "Inconsistent"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -92,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Consistency Condition",
-      "definition_or_meaning": "Ratio tests to check system solvability.",
-      "si_unit_or_notation": "a1/a2 vs b1/b2 vs c1/c2",
-      "example_or_application": "2x+3y=9 and 4x+6y=18 -> 2/4 = 3/6 = 9/18 -> Infinite"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 3.2 Q2(i)",
-        "question": "Check if 5x - 4y + 8 = 0 and 7x + 6y - 9 = 0 intersect, are parallel, or coincident.",
-        "answer": "a1/a2 = 5/7, b1/b2 = -4/6 = -2/3. Since 5/7 != -2/3, lines intersect at a unique point."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "If 3x + 2ky = 2 and 2x + 5y + 1 = 0 are parallel, k equals:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 15/4",
-          "B) 9/5",
-          "C) 15/2",
-          "D) 4/15"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
         "answer": "A",
-        "explanation": "3/2 = 2k/5 => 4k = 15 => k = 15/4."
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Solve x + y = 14 and x - y = 4 by substitution.",
-        "answer": "x = 14 - y. (14-y) - y = 4 => 14 - 2y = 4 => 2y = 10 => y = 5, x = 9."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Sum of digits of a two-digit number is 9. Nine times this number is twice the number obtained by reversing digits. Find the number.",
-        "answer": "Number = 10x + y. x + y = 9. 9(10x + y) = 2(10y + x) => 90x + 9y = 20y + 2x => 88x = 11y => y = 8x. x + 8x = 9 => x = 1, y = 8. Number is 18."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Solve graphically: 2x + y = 6 and 2x - y = 2. Find vertices of triangle formed by these lines and x-axis.",
-        "answer": "2x + y = 6 passes through (0,6), (3,0). 2x - y = 2 passes through (0,-2), (1,0). Intersection point is (2,2). Triangle vertices on x-axis are (1,0), (3,0), and (2,2)."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Test scoring: 3 marks for right answer, 1 deducted for wrong. Score = 40.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Form linear equation if x = right and y = wrong answers.",
-            "answer": "3x - y = 40."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Comparing ratios without arranging constants on the same side of equal sign.",
-        "correct_fact_or_method": "Always rewrite equations as ax + by + c = 0 before extracting c1 and c2."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C03"
+  "chapter_id": "G10-MAT-U05-C03",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

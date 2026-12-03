@@ -1,28 +1,28 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Motion: Describing Position and Movement",
+  "chapter_title": "Exploration: Entering the World of Secondary Science",
   "zero_omission_notes": {
-    "summary": "This chapter introduces kinematics: describing motion using reference frames, scalars vs vectors (distance vs displacement, speed vs velocity), uniform vs non-uniform motion, graphical representation (distance-time and velocity-time graphs), kinematic equations for uniform acceleration (v = u + at, s = ut + 0.5at², v² - u² = 2as), and uniform circular motion.",
+    "summary": "This foundational chapter establishes secondary science as an active process of inquiry, modeling, measurement, and interdisciplinary investigation. It details how complex natural phenomena are investigated through simplified physical/conceptual models, standardized SI base and derived units, order-of-magnitude estimation, and systematic error analysis.",
     "detailed_sections": [
       {
-        "section_number_and_title": "4.1 Position, Distance, and Displacement",
-        "full_notes": "Motion is relative to a chosen origin/reference point. Distance is the total scalar path length traveled. Displacement is the vector quantity representing the shortest straight-line distance from initial to final position along with direction. Displacement can be zero even if distance traveled is positive.",
+        "section_number_and_title": "1.1 The Nature of Scientific Inquiry and Modeling",
+        "full_notes": "Science is an active, iterative process of modeling reality. A scientific model simplifies complex real-world phenomena by isolating core variables while ignoring non-essential complications. Models allow scientists to test hypotheses, predict system behaviors, and refine theories based on empirical data.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Physics Definition",
-            "title": "Scalar vs Vector",
-            "content": "Scalar quantities have magnitude only (e.g., distance, speed). Vector quantities have both magnitude and direction (e.g., displacement, velocity, acceleration)."
+            "type": "Historical Spotlight",
+            "title": "Meghnad Saha and Thermal Ionization",
+            "content": "Indian astrophysicist Meghnad Saha developed the thermal ionization equation by applying simplified atomic models to stellar atmospheres, demonstrating how core physical laws explain cosmic spectra."
           }
         ]
       },
       {
-        "section_number_and_title": "4.2 Uniform and Non-Uniform Motion, Velocity, Acceleration",
-        "full_notes": "In uniform motion, an object covers equal distances in equal intervals of time. In non-uniform motion, unequal distances are covered in equal time intervals. Average speed = total distance / total time. Average velocity = displacement / total time. Acceleration (a) is the rate of change of velocity over time: a = (v - u) / t.",
+        "section_number_and_title": "1.2 Measurement, SI Units, and Scientific Communication",
+        "full_notes": "Quantitative scientific communication relies on the International System of Units (SI), which defines 7 fundamental base quantities: length (meter, m), mass (kilogram, kg), time (second, s), electric current (ampere, A), thermodynamic temperature (kelvin, K), amount of substance (mole, mol), and luminous intensity (candela, cd). Derived units (such as Newton, Joule, Watt) are combinations of base units.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Graphical Rule",
-            "title": "Slope and Area Interpretation",
-            "content": "Slope of a Position-Time graph equals Velocity. Slope of a Velocity-Time graph equals Acceleration. Area under a Velocity-Time graph equals Displacement."
+            "type": "Think as a Scientist",
+            "title": "Order of Magnitude Estimation",
+            "content": "Estimating quantities to the nearest power of 10 allows scientists to quickly test the physical plausibility of hypotheses and calculations before conducting detailed experiments."
           }
         ]
       }
@@ -30,63 +30,84 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 4.1",
-      "aim_or_objective": "To measure average speed of a toy car rolling down an inclined plane.",
+      "activity_or_method_id": "Activity 1.1",
+      "aim_or_objective": "To measure the volume of an irregular solid using water displacement.",
       "materials_or_prerequisites": [
-        "Smooth inclined wooden track",
-        "Toy car",
-        "Stopwatch",
-        "Measuring tape"
+        "Graduated cylinder",
+        "Water",
+        "Small stone/pebble",
+        "Fine thread"
       ],
       "procedure_or_steps": [
-        "Set up an inclined plane and mark distances d1 = 1 m, d2 = 2 m, d3 = 3 m from start line.",
-        "Release the toy car from rest at origin and time its arrival at each distance mark using a stopwatch.",
-        "Repeat three trials per distance mark and calculate mean time t.",
-        "Compute speed v = d / t for each section."
+        "Fill a graduated measuring cylinder partially with water and record initial volume V1.",
+        "Tie the pebble securely with thread and submerge it completely in water without creating bubbles or touching walls.",
+        "Record the new water level V2.",
+        "Calculate pebble volume V = V2 - V1."
       ],
-      "observations_or_results": "The car covers successive 1 m intervals in progressively shorter times, showing increasing speed.",
-      "conclusion_or_principle": "An object rolling down an incline undergoes accelerated (non-uniform) motion due to gravity."
+      "observations_or_results": "The water level rises by an amount exactly equal to the volume occupied by the submerged pebble.",
+      "conclusion_or_principle": "An insoluble object displaces a fluid volume equal to its own physical volume."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 4.1: Velocity-Time Graph for Uniformly Accelerated Motion",
+        "figure_id_and_title": "Fig 1.1: SI Base Units Architecture",
         "labels_and_components": [
-          "Time (x-axis)",
-          "Velocity (y-axis)",
-          "Initial Velocity u",
-          "Final Velocity v",
-          "Slope = Acceleration",
-          "Shaped Area = Displacement s"
+          "Meter (m)",
+          "Kilogram (kg)",
+          "Second (s)",
+          "Kelvin (K)",
+          "Ampere (A)",
+          "Mole (mol)",
+          "Candela (cd)"
         ],
-        "drawing_or_reading_instructions": "Plot velocity on vertical axis and time on horizontal axis. Draw a straight line starting from (0, u) sloping upward to (t, v).",
-        "structural_or_conceptual_explanation": "Shows how kinematic equations s = ut + 0.5at² derive from trapezoidal area under the line."
+        "drawing_or_reading_instructions": "Draw a central node labeled 'International System of Units (SI)' with seven radiating branches for base units.",
+        "structural_or_conceptual_explanation": "Illustrates how all physical measurements reduce to seven fundamental base standards."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Equations of Uniformly Accelerated Motion",
+        "table_title": "SI Base Quantities and Units",
         "headers": [
-          "Equation Number",
-          "Kinematic Formula",
-          "Variables Included"
+          "Base Quantity",
+          "SI Unit Name",
+          "Symbol"
         ],
         "rows": [
           [
-            "First Equation",
-            "v = u + a*t",
-            "Velocity, Initial Velocity, Acceleration, Time"
+            "Length",
+            "meter",
+            "m"
           ],
           [
-            "Second Equation",
-            "s = u*t + 0.5*a*t^2",
-            "Displacement, Initial Velocity, Time, Acceleration"
+            "Mass",
+            "kilogram",
+            "kg"
           ],
           [
-            "Third Equation",
-            "v^2 - u^2 = 2*a*s",
-            "Final Velocity, Initial Velocity, Acceleration, Displacement"
+            "Time",
+            "second",
+            "s"
+          ],
+          [
+            "Electric Current",
+            "ampere",
+            "A"
+          ],
+          [
+            "Thermodynamic Temperature",
+            "kelvin",
+            "K"
+          ],
+          [
+            "Amount of Substance",
+            "mole",
+            "mol"
+          ],
+          [
+            "Luminous Intensity",
+            "candela",
+            "cd"
           ]
         ]
       }
@@ -94,80 +115,83 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Acceleration",
-      "definition_or_meaning": "The rate of change of velocity per unit time.",
-      "si_unit_or_notation": "m/s^2 (meters per second squared)",
-      "example_or_application": "Car speeding up from 0 to 20 m/s in 5 s (a = 4 m/s²)."
+      "term_or_concept": "Scientific Model",
+      "definition_or_meaning": "A simplified representation of a natural system used to explain and predict physical behaviors.",
+      "si_unit_or_notation": "N/A",
+      "example_or_application": "Point-mass idealization in gravity calculations."
     },
     {
-      "term_or_concept": "Uniform Circular Motion",
-      "definition_or_meaning": "Motion of an object moving at constant speed along a circular path of radius r, accelerated due to continuous direction change.",
-      "si_unit_or_notation": "v = (2*pi*r) / T [m/s]",
-      "example_or_application": "Satellite orbiting Earth in circular orbit."
+      "term_or_concept": "SI Base Unit",
+      "definition_or_meaning": "Standard fundamental unit defined independently by international scientific agreement.",
+      "si_unit_or_notation": "m, kg, s, K, A, mol, cd",
+      "example_or_application": "Measuring distance in meters (m)."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "An athlete completes one round of a circular track of diameter 200 m in 40 s. What will be the distance covered and displacement at the end of 2 minutes 20 seconds?",
-        "answer": "Time = 140 s. Number of rounds = 140 / 40 = 3.5. Distance = 3.5 * pi * d = 3.5 * 3.1416 * 200 = 2200 m. Displacement = diameter = 200 m (opposite point of track)."
+        "question": "Why is model simplification essential in scientific research?",
+        "answer": "Real-world systems are too complex with infinite variables; simplification isolates primary forces and relationships so they can be modeled mathematically."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What does the slope of a distance-time graph represent?",
+        "question": "Which of the following is a fundamental SI base unit?",
         "options": [
-          "A) Acceleration",
-          "B) Velocity/Speed",
-          "C) Displacement",
-          "D) Force"
+          "A) Newton",
+          "B) Joule",
+          "C) Kelvin",
+          "D) Watt"
         ],
-        "answer": "B) Velocity/Speed",
-        "explanation": "Slope = delta(y)/delta(x) = distance/time = speed."
+        "answer": "C) Kelvin",
+        "explanation": "Kelvin is the SI base unit for thermodynamic temperature; Newton, Joule, and Watt are derived units."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Can an object have zero velocity and non-zero acceleration simultaneously? Give an example.",
-        "answer": "Yes. At the peak height of a vertically thrown ball, its instantaneous velocity is zero, but it experiences non-zero acceleration due to gravity (9.8 m/s² downward)."
+        "question": "Differentiate between fundamental SI units and derived units with examples.",
+        "answer": "Fundamental units (e.g., meter, kilogram, second) are defined independently. Derived units (e.g., m/s for speed, N = kg·m/s² for force) are formed by algebraic combinations of fundamental units."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Derive graphically the second equation of motion s = ut + 0.5at².",
-        "answer": "Area under v-t graph = Area of Rectangle + Area of Triangle. Area = (u * t) + 0.5 * t * (v - u). Since (v - u) = at, Area s = ut + 0.5a t²."
+        "question": "Explain how order-of-magnitude estimates aid in evaluating physical claims.",
+        "answer": "Order-of-magnitude estimations convert numbers to nearest powers of ten. This allows rapid checks on whether experimental results or proposed models fall within physically reasonable limits without getting bogged down in precision decimals."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "A train starting from rest attains a velocity of 72 km/h in 5 minutes. Assuming uniform acceleration, calculate 1) acceleration and 2) distance traveled.",
-        "answer": "u = 0 m/s; v = 72 km/h = 72 * (5/18) = 20 m/s; t = 5 min = 300 s.\n1) Acceleration a = (v - u) / t = (20 - 0) / 300 = 1/15 m/s² = 0.067 m/s².\n2) Distance s = ut + 0.5 a t² = 0 + 0.5 * (1/15) * (300)² = 0.5 * (1/15) * 90000 = 3000 m = 3 km."
+        "question": "Describe the main steps of scientific inquiry and explain why scientific models are subject to continuous refinement.",
+        "answer": "Scientific inquiry involves: 1) Observation, 2) Hypothesis formulation, 3) Controlled experimentation, 4) Data collection and quantitative measurement, and 5) Model development. Models are continuously refined because new experimental technologies provide higher precision or reveal edge-case anomalies that earlier simplified models failed to account for."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A car odometer reads 2000 km at start of trip and 2400 km at end of trip taking 8 hours.",
+        "case_scenario": "A research team measures a lab sample mass as 0.0052 kg and expresses it as 5.2 x 10^-3 kg.",
         "qa": [
           {
-            "question": "Calculate average speed in km/h and m/s.",
-            "answer": "Total distance = 2400 - 2000 = 400 km. Time = 8 h. Average speed = 400/8 = 50 km/h. In m/s = 50 * (5/18) = 13.89 m/s."
+            "question": "What is the benefit of using scientific notation here?",
+            "answer": "Scientific notation removes ambiguity regarding significant figures and makes very large or small numbers easier to read and compute."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Assuming constant speed in circular motion means zero acceleration.",
-        "correct_fact_or_method": "Because velocity direction changes continuously along a circle, circular motion is always accelerated."
+        "common_error_or_misconception": "Believing scientific theories/models are absolute and unchangeable truths.",
+        "correct_fact_or_method": "Scientific models are provisional explanations that evolve when new empirical evidence contradicts earlier predictions."
       }
     ]
   },
   "grade": "9",
   "subject": "Science",
-  "chapter_id": "G9-SCI-U01-C04"
+  "chapter_id": "G9-SCI-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

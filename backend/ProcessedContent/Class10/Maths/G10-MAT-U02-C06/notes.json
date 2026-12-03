@@ -1,29 +1,29 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Triangles",
-  "unit_or_theme": "Geometry",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Covers geometric similarity of triangles, the Basic Proportionality Theorem (Thales Theorem) and its converse, and criteria for similarity (AAA, SAS, SSS).",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "6.1 Similar Figures & Basic Proportionality Theorem",
-        "full_explanation": "Two figures are similar if they have the same shape but not necessarily the same size. BPT: If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
             "box_type": "Theorem",
-            "box_title": "Basic Proportionality Theorem (Thales)",
-            "full_content": "In ΔABC, if DE || BC, then AD/DB = AE/EC."
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "6.2 Criteria for Similarity of Triangles",
-        "full_explanation": "AAA (Angle-Angle-Angle), SSS (Side-Side-Side), and SAS (Side-Angle-Side) criteria establish similarity between two triangles.",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Rule",
-            "box_title": "AA Criterion",
-            "full_content": "If two angles of one triangle are respectively equal to two angles of another triangle, the triangles are similar."
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,80 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Similar Triangles",
-        "definition": "Triangles whose corresponding angles are equal and corresponding sides are in the same ratio (proportional).",
-        "contextual_example_or_usage": "ΔABC ~ ΔDEF",
-        "associated_units_or_parts_of_speech": "Adjective"
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
+        "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Basic Proportionality Theorem",
-        "definition": "A line parallel to one side of a triangle divides the other two sides proportionally.",
-        "contextual_example_or_usage": "AD/DB = AE/EC",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Similarity Ratio Property",
-        "statement_or_expression": "If ΔABC ~ ΔDEF, then AB/DE = BC/EF = AC/DF and ∠A=∠D, ∠B=∠E, ∠C=∠F.",
-        "variable_definitions": "Corresponding vertices match in sequence",
-        "model_application_example": "If AB=2, DE=4, then scale factor is 1/2."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Verifying Basic Proportionality Theorem Experimentally",
-      "objective_or_aim": "Demonstrate AD/DB = AE/EC when DE || BC.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "Graph paper, ruler, protractor"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "Draw arbitrary triangle ABC.",
-        "Draw DE parallel to BC using set squares.",
-        "Measure lengths AD, DB, AE, EC.",
-        "Calculate ratios AD/DB and AE/EC."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "Both ratios evaluate to identical numerical values.",
-      "scientific_or_logical_conclusion": "Confirms Thales Theorem."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Basic Proportionality Theorem Construction",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "ΔABC",
-          "Parallel line DE",
-          "Divided segments AD, DB, AE, EC"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw ΔABC with horizontal base BC and parallel segment DE across AB and AC.",
-        "key_structural_details": "DE must be strictly parallel to BC."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Similarity Criteria Summary",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Criterion",
-          "Condition",
-          "Illustration"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "AAA / AA",
-            "Corresponding angles equal",
-            "Two angles matched"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "SSS",
-            "All corresponding sides proportional",
-            "Side ratios equal"
-          ],
-          [
-            "SAS",
-            "Two side ratios equal and included angle equal",
-            "Side ratio + included angle"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -114,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 6.2",
-        "question_number": "Q1(i)",
-        "question_text": "In ΔABC, DE || BC. AD = 1.5 cm, DB = 3 cm, AE = 1 cm. Find EC.",
-        "complete_step_by_step_solution": "By BPT, AD/DB = AE/EC => 1.5 / 3 = 1 / EC => 1/2 = 1/EC => EC = 2 cm."
+        "exercise_section": "Exercise 1.1",
+        "question_number": "Q1",
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "All congruent figures are similar, but similar figures need not be congruent...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "Are all equilateral triangles similar?",
-            "answer": "Yes, because all corresponding angles are 60° and sides are proportional."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -137,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "In ΔABC, DE || BC such that AD/DB = 3/5. If AC = 5.6 cm, AE is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "2.1 cm",
-          "3.1 cm",
-          "2.8 cm",
-          "2.5 cm"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "2.1 cm",
-        "brief_explanation": "AE/AC = AD/AB = 3/8 => AE = (3/8) * 5.6 = 2.1 cm."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "State and prove Basic Proportionality Theorem statement.",
-        "model_answer": "Statement: If a line is drawn parallel to one side of a triangle intersecting other two sides, it divides them in the same ratio. Proof involves area of ΔADE / area of ΔBDE.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Correct statement",
-          "Given/To prove details",
-          "Area method proof steps"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Diagonals of a trapezium ABCD with AB || DC intersect at O. Show that AO/BO = CO/DO.",
-        "model_answer": "In ΔAOB and ΔCOD: ∠OAB = ∠OCD (alternate interior), ∠OBA = ∠ODC (alternate interior), ∠AOB = ∠COD (vertically opposite). Thus ΔAOB ~ ΔCOD (AAA). Therefore AO/CO = BO/DO => AO/BO = CO/DO."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A girl of height 90 cm is walking away from the base of a lamp-post at a speed of 1.2 m/s. Lamp is 3.6 m above ground.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Find length of her shadow after 4 seconds.",
-            "answer": "Distance walked = 1.2 * 4 = 4.8 m. By similar triangles x / (x + 4.8) = 0.9 / 3.6 = 1/4 => 4x = x + 4.8 => 3x = 4.8 => x = 1.6 m."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -179,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Matching incorrect vertices when writing similarity statements (e.g., writing ΔABC ~ ΔFED instead of ΔDEF).",
-      "root_cause": "Ignoring strict vertex correspondence.",
-      "correct_approach": "Always write similarity statements with corresponding vertices in matching sequential order."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 6: Triangles. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -200,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 6 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -212,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 6",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -223,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C06"
+  "chapter_id": "G10-MAT-U02-C06",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

@@ -1,79 +1,91 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Number Play",
+  "chapter_title": "A Square and A Cube",
   "d3_config": {
     "node_color": "#38bdf8",
     "expanded_radius": 12,
     "collapsed_radius": 8
   },
   "tree_data": {
-    "id": "mm_node_ch5_root",
-    "name": "Number Play",
+    "id": "mm_node_ch1_root",
+    "name": "A Square and A Cube",
     "node_color": "#0ea5e9",
     "icon": "folder_root",
     "tooltip_popover": {
-      "title": "Number Play",
-      "content": "Master topic for Chapter 5",
+      "title": "A Square and A Cube",
+      "content": "Master topic for Chapter 1",
       "example": "Central node of learning map"
     },
     "children": [
       {
-        "id": "mm_node_ch5_b0",
-        "name": "5.1 Parity and Sums of Numbers",
+        "id": "mm_node_ch1_b0",
+        "name": "1.1 Perfect Squares and Square Roots",
         "node_color": "#38bdf8",
         "icon": "branch_theme",
         "tooltip_popover": {
-          "title": "5.1 Parity and Sums of Numbers",
-          "content": "Theme section under Number Play",
+          "title": "1.1 Perfect Squares and Square Roots",
+          "content": "Theme section under A Square and A Cube",
           "example": "Main section overview"
         },
         "children": [
           {
-            "id": "mm_node_ch5_b0_sb0",
-            "name": "Parity Algebra and Operations",
+            "id": "mm_node_ch1_b0_sb0",
+            "name": "Definition and Geometric Representation of Perfect Squares",
             "node_color": "#818cf8",
             "icon": "sub_concept",
             "tooltip_popover": {
-              "title": "Parity Algebra and Operations",
-              "content": "Parity defines whether an integer is even (2k) or odd (2k + 1). Addition Rules: Even + Even = Even, Odd + Odd = Even, Even + Odd = Odd. Multiplication Rules: Even * Even = Even, Odd * Odd = Odd, Even * Odd = Even.",
-              "example": "Proof of sum of two odds: (2m + 1) + (2n + 1) = 2(m + n + 1), which is even."
+              "title": "Definition and Geometric Representation of Perfect Squares",
+              "content": "A perfect square is formed by multiplying a natural number by itself: n * n = n^2. The area of a square with side length x units is x^2 square units. Perfect squares always possess an odd count of total factors.",
+              "example": "Queen Ratnamanjuri's Will Puzzle: Lockers remain open if and only if their locker numbers are perfect squares because they have an odd number of factors."
+            },
+            "children": []
+          },
+          {
+            "id": "mm_node_ch1_b0_sb1",
+            "name": "Ending Digits and Odd Sum Patterns of Squares",
+            "node_color": "#818cf8",
+            "icon": "sub_concept",
+            "tooltip_popover": {
+              "title": "Ending Digits and Odd Sum Patterns of Squares",
+              "content": "The unit digits of all perfect squares can only be 0, 1, 4, 5, 6, or 9. Numbers ending in 2, 3, 7, or 8 can never be perfect squares. The sum of the first n consecutive odd natural numbers starting from 1 is equal to n^2.",
+              "example": "1 + 3 + 5 + 7 + 9 = 25 = 5^2"
             },
             "children": []
           }
         ]
       },
       {
-        "id": "mm_node_ch5_b1",
-        "name": "5.2 Generalised Form and Divisibility Proofs",
+        "id": "mm_node_ch1_b1",
+        "name": "1.2 Cubic Numbers and Cube Roots",
         "node_color": "#38bdf8",
         "icon": "branch_theme",
         "tooltip_popover": {
-          "title": "5.2 Generalised Form and Divisibility Proofs",
-          "content": "Theme section under Number Play",
+          "title": "1.2 Cubic Numbers and Cube Roots",
+          "content": "Theme section under A Square and A Cube",
           "example": "Main section overview"
         },
         "children": [
           {
-            "id": "mm_node_ch5_b1_sb0",
-            "name": "Expanded Place Value Algebraic Notation",
+            "id": "mm_node_ch1_b1_sb0",
+            "name": "Definition and Volume Scale of Perfect Cubes",
             "node_color": "#818cf8",
             "icon": "sub_concept",
             "tooltip_popover": {
-              "title": "Expanded Place Value Algebraic Notation",
-              "content": "A 2-digit number 'ab' is expressed as 10a + b. A 3-digit number 'abc' is expressed as 100a + 10b + c. Reversing digits: (10a + b) - (10b + a) = 9(a - b), proving differences are always multiples of 9. 3-digit reversal difference: (100a + 10b + c) - (100c + 10b + a) = 99(a - c), always divisible by 99.",
-              "example": "Reversing Digits Puzzle ACT-5.1: Proving algebraic divisibility by 9."
+              "title": "Definition and Volume Scale of Perfect Cubes",
+              "content": "A cubic number or perfect cube is obtained by multiplying a natural number by itself three times: n * n * n = n^3. A 3D cube of side 1 cm forms larger unit-cube assemblies of side 2 cm (8 cubes), side 3 cm (27 cubes), etc.",
+              "example": "Unit Cubes Assembly: 3x3x3 block composed of 27 unit cubes."
             },
             "children": []
           },
           {
-            "id": "mm_node_ch5_b1_sb1",
-            "name": "Proofs for Standard Divisibility Rules",
+            "id": "mm_node_ch1_b1_sb1",
+            "name": "Prime Factorisation Method for Square Roots and Cube Roots",
             "node_color": "#818cf8",
             "icon": "sub_concept",
             "tooltip_popover": {
-              "title": "Proofs for Standard Divisibility Rules",
-              "content": "Divisibility by 2: 10a + b = 2(5a) + b -> depends solely on unit digit b being even. Divisibility by 4: 100a + (10b + c) = 4(25a) + (10b + c) -> depends on last two digits (10b + c). Divisibility by 3/9: 100a + 10b + c = 99a + 9b + (a + b + c) -> depends on digit sum (a + b + c). Divisibility by 11: Alternating sum difference of odd-place and even-place digits is 0 or multiple of 11.",
-              "example": "214365 digit sum = 21 (not divisible by 9, so number is not divisible by 9)."
+              "title": "Prime Factorisation Method for Square Roots and Cube Roots",
+              "content": "Square roots require grouping prime factors into pairs of identical primes. Cube roots require grouping prime factors into triplets of identical primes. To convert a non-cube into a perfect cube, multiply or divide by missing factor powers.",
+              "example": "Activity ACT-1.1: Finding cube root of 27000 via prime factorisation -> 27000 = (2*2*2)*(3*3*3)*(5*5*5) -> Cube Root = 2*3*5 = 30."
             },
             "children": []
           }
@@ -83,5 +95,8 @@
   },
   "grade": "8",
   "subject": "Maths I",
-  "chapter_id": "G8-MAT-U01-C05"
+  "chapter_id": "G8-MAT-U03-C05",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

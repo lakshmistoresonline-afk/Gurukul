@@ -1,100 +1,166 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Data Handling and Presentation",
+  "chapter_title": "Patterns in Mathematics",
   "mind_map": {
-    "root_topic": "Chapter 4: Data Handling and Presentation",
+    "root_topic": "Chapter 1: Patterns in Mathematics",
     "branches": [
       {
-        "theme": "4.1 Data Collection & Frequency Distribution",
+        "theme": "1.1 Patterns All Around Us & What is Mathematics?",
         "sub_branches": [
           {
-            "concept_or_rule": "Raw Data vs Organized Frequency Tables",
+            "concept_or_rule": "Nature & Daily Life Patterns",
             "step_by_step_procedure": [
-              "Raw Data: Unorganized initial list of facts or observations.",
-              "Organize raw data into categories.",
-              "Count occurrences per category to determine frequency."
+              "Observe regularities in daily events (calendar cycles, financial transactions, architectural tilings, leaf arrangements).",
+              "Identify repeating units or structural rules governing the arrangement."
             ],
             "formulas_and_identities": [
-              "Frequency = Integer count of observations in a category"
+              "Pattern Rule: Sequence term T_n = f(n)"
             ],
-            "example_problem": "Unorganized marks: 5, 8, 5, 7, 8, 5. Frequency of '5' = 3."
+            "example_problem": "Identify rule in daily calendar days: Sunday, Monday... Repeats every 7 days (Mod 7 cycle)."
           },
           {
-            "concept_or_rule": "Tally Mark Grouping & 5-Stroke Bundling",
+            "concept_or_rule": "Mathematics as the Search for Patterns",
             "step_by_step_procedure": [
-              "Record observations using vertical strokes '|'.",
-              "Draw 4 vertical strokes for first 4 counts ('||||').",
-              "Cross diagonally with 5th stroke to complete bundle ('||||/').",
-              "Sum bundles (5s) and individual strokes."
+              "Combine artistic creativity with scientific rigor to explore structural connections.",
+              "Formulate hypotheses about why patterns occur.",
+              "Prove generalizations logically to establish universal mathematical laws."
             ],
             "formulas_and_identities": [
-              "1 Bundle ('||||/') = 5 units"
+              "Pattern Discovery -> Generalization -> Mathematical Proof"
             ],
-            "example_problem": "Convert '||||/ ||||/ |||' to frequency: 5 + 5 + 3 = 13."
+            "example_problem": "Why do consecutive odd sums form square numbers? Proved visually via L-shaped gnomons."
           }
         ]
       },
       {
-        "theme": "4.2 Pictographs & Unit Scale Keys",
+        "theme": "1.2 Natural Number Sequences & Term Rules",
         "sub_branches": [
           {
-            "concept_or_rule": "Visual Display using Picture Symbols",
+            "concept_or_rule": "Fundamental Sequences (Counting, Even, Odd)",
             "step_by_step_procedure": [
-              "Select a simple, clear picture icon.",
-              "Declare a key scale defining how many units 1 icon represents.",
-              "Calculate icon count per category = Category Frequency / Scale Key."
+              "Counting numbers: Start at 1, add 1 sequentially (1, 2, 3, 4...).",
+              "Even numbers: Start at 2, add 2 sequentially (2, 4, 6, 8...).",
+              "Odd numbers: Start at 1, add 2 sequentially (1, 3, 5, 7...)."
             ],
             "formulas_and_identities": [
-              "Icon Count = Category Frequency / Key Scale Unit"
+              "Counting Numbers: T_n = n",
+              "Even Numbers: T_n = 2n",
+              "Odd Numbers: T_n = 2n - 1"
             ],
-            "example_problem": "Scale: 1 bicycle icon = 6 bikes. For 42 bikes: 42 / 6 = 7 icons."
-          }
-        ]
-      },
-      {
-        "theme": "4.3 Bar Graphs & Construction Standards",
-        "sub_branches": [
-          {
-            "concept_or_rule": "Bar Graph Architectural Rules",
-            "step_by_step_procedure": [
-              "Draw horizontal axis (X-axis for categories) and vertical axis (Y-axis for frequencies).",
-              "Vertical axis scale MUST start at 0.",
-              "Draw rectangular bars of uniform width.",
-              "Maintain equal spacing gaps between adjacent bars."
-            ],
-            "formulas_and_identities": [
-              "Bar Height (cm) = Frequency / Quantity represented per cm"
-            ],
-            "example_problem": "Frequency = Rs 3200, Scale: 1 cm = Rs 400. Bar Height = 3200 / 400 = 8 cm."
-          }
-        ]
-      },
-      {
-        "theme": "4.4 Data Interpretation & Critical Evaluation",
-        "sub_branches": [
-          {
-            "concept_or_rule": "Extracting Inferences & Ratios",
-            "step_by_step_procedure": [
-              "Compare bar heights to identify highest/lowest categories.",
-              "Calculate category sum totals and percentage proportions.",
-              "Formulate comparative ratios."
-            ],
-            "formulas_and_identities": [
-              "Category Percentage = (Category Frequency / Total Frequency) x 100"
-            ],
-            "example_problem": "Bikes = 40, Total = 90. Bike Fraction = 40/90 = 4/9."
+            "example_problem": "Find the 15th odd number: T_15 = 2(15) - 1 = 29."
           },
           {
-            "concept_or_rule": "Detecting Misleading Graphs (Truncated Axes)",
+            "concept_or_rule": "Exponential & Recurrence Sequences (Powers & Virahānka)",
             "step_by_step_procedure": [
-              "Inspect vertical axis starting point.",
-              "If axis starts above 0 (truncated axis), bar height ratios distort real proportions.",
-              "Re-plot with 0-baseline to ensure visual accuracy."
+              "Powers of 2: Start at 1, multiply by 2 successively (1, 2, 4, 8, 16...).",
+              "Powers of 3: Start at 1, multiply by 3 successively (1, 3, 9, 27, 81...).",
+              "Virahānka (Fibonacci) sequence: Set V_1 = 1, V_2 = 2; add preceding two terms (1, 2, 3, 5, 8, 13, 21...)."
             ],
             "formulas_and_identities": [
-              "True Proportionality requires 0-baseline axis"
+              "Powers of 2: P_n = 2^(n-1)",
+              "Powers of 3: P_n = 3^(n-1)",
+              "Virahānka Recurrence: V_n = V_{n-1} + V_{n-2} (V_1 = 1, V_2 = 2)"
             ],
-            "example_problem": "Bar heights of 100 and 110 look 10x taller if axis starts at 99. Fixed by starting at 0."
+            "example_problem": "Find 7th Virahānka number: 1, 2, 3, 5, 8, 13, 21. Answer: 21."
+          }
+        ]
+      },
+      {
+        "theme": "1.3 Visualising Number Sequences through Geometric Arrays",
+        "sub_branches": [
+          {
+            "concept_or_rule": "2D Dot Arrays (Triangular, Square, Hexagonal)",
+            "step_by_step_procedure": [
+              "Triangular numbers: Arrange dots in equilateral triangles (1, 3, 6, 10, 15...).",
+              "Square numbers: Arrange dots in square grids (1, 4, 9, 16, 25...).",
+              "Hexagonal numbers: Arrange dots in concentric regular hexagonal rings (1, 7, 19, 37...)."
+            ],
+            "formulas_and_identities": [
+              "Triangular Number Formula: T_n = n(n + 1) / 2",
+              "Square Number Formula: S_n = n^2",
+              "Hexagonal Ring Formula: H_n = 1 + 3n(n - 1)"
+            ],
+            "example_problem": "Calculate the 5th triangular number T_5: 5(6)/2 = 15."
+          },
+          {
+            "concept_or_rule": "3D Spatial Arrays (Cube Numbers)",
+            "step_by_step_procedure": [
+              "Stack 2D square dot layers into 3D cubic prisms.",
+              "An n x n x n cube array contains n^3 dots."
+            ],
+            "formulas_and_identities": [
+              "Cube Number Formula: C_n = n^3"
+            ],
+            "example_problem": "Find 4th cube number C_4: 4^3 = 64."
+          }
+        ]
+      },
+      {
+        "theme": "1.4 Mathematical Identities & Inter-sequence Relationships",
+        "sub_branches": [
+          {
+            "concept_or_rule": "L-Shaped Gnomon Decompositions & Sum of Odd Numbers",
+            "step_by_step_procedure": [
+              "Start with a single dot (1x1 square).",
+              "Enlarge to a 2x2 square by adding an L-shaped gnomon layer of 3 dots.",
+              "Enlarge to a 3x3 square by adding a gnomon of 5 dots.",
+              "Conclude that summing the first n odd numbers equals n^2."
+            ],
+            "formulas_and_identities": [
+              "1 + 3 + 5 + ... + (2n - 1) = n^2"
+            ],
+            "example_problem": "Sum of first 12 odd numbers: 12^2 = 144."
+          },
+          {
+            "concept_or_rule": "Symmetrical Up-and-Down Counting Sequences",
+            "step_by_step_procedure": [
+              "Identify the central peak integer n in series 1 + 2 + ... + n + ... + 2 + 1.",
+              "Note that combining two triangles T_{n-1} and T_n with peak n forms n^2."
+            ],
+            "formulas_and_identities": [
+              "1 + 2 + ... + n + ... + 2 + 1 = n^2"
+            ],
+            "example_problem": "Evaluate 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1. Peak n = 7 => 7^2 = 49."
+          },
+          {
+            "concept_or_rule": "Triangular to Square Number Connection",
+            "step_by_step_procedure": [
+              "Take two adjacent triangular dot arrays T_{n-1} and T_n.",
+              "Align them along their diagonal boundary.",
+              "Observe that they form a complete n x n square dot grid."
+            ],
+            "formulas_and_identities": [
+              "T_n + T_{n-1} = n^2"
+            ],
+            "example_problem": "Add T_3 (6) and T_4 (10): 6 + 10 = 16 = 4^2."
+          }
+        ]
+      },
+      {
+        "theme": "1.5 Geometric Shape Patterns & Network Connections",
+        "sub_branches": [
+          {
+            "concept_or_rule": "Polygon Diagonals & Complete Graph Handshakes",
+            "step_by_step_procedure": [
+              "Connect n points where every pair is joined by a segment (Complete Graph).",
+              "Count total connections: equals the (n-1)-th triangular number T_{n-1}."
+            ],
+            "formulas_and_identities": [
+              "Handshake / Connection Formula = n(n - 1) / 2 = T_{n-1}"
+            ],
+            "example_problem": "6 people meet and everyone shakes hands once: T_5 = 5(6)/2 = 15 handshakes."
+          },
+          {
+            "concept_or_rule": "Fractal Iterations (Koch Snowflake)",
+            "step_by_step_procedure": [
+              "Start with an equilateral triangle (Iteration 0).",
+              "Replace middle third of each side with an outward equilateral triangular point.",
+              "Repeat process infinitely to generate expanding perimeter with finite area."
+            ],
+            "formulas_and_identities": [
+              "Number of sides at iteration k: N_k = 3 x 4^k"
+            ],
+            "example_problem": "Find side count at 2nd iteration: 3 x 4^2 = 48 sides."
           }
         ]
       }
@@ -102,5 +168,8 @@
   },
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C04"
+  "chapter_id": "G6-MAT-U04-C04",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

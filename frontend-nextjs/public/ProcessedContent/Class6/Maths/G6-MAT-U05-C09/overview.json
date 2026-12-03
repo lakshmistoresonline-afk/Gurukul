@@ -1,104 +1,104 @@
 {
   "chapter_number": 9,
-  "chapter_title": "Symmetry",
-  "core_summary": "This chapter explores geometric symmetry across nature, art, architecture, and mathematics, distinguishing between Reflectional (Line) Symmetry and Rotational Symmetry. Students investigate line symmetry using fold tests and mirror halves, proving that a regular n-gon has exactly n lines of symmetry. Rotational symmetry is analyzed by turning shapes around a fixed center of rotation, identifying rotational order n and smallest rotation angle 360° / n. The chapter evaluates cultural artifacts like the Ashoka Chakra (24 spokes => 15°), snowflakes, windmill blades, traffic signs, and proves why non-square rectangle diagonals are NOT lines of reflection symmetry.",
+  "chapter_title": "Patterns in Mathematics",
+  "core_summary": "This foundational chapter establishes mathematics as the creative search for patterns, structural regularities, and the logical reasons behind why relationships occur, aligning with NEP 2020 pedagogical principles and the vision of Fields Medalist Prof. Manjul Bhargava. It introduces students to natural number sequences—including counting numbers (1, 2, 3, ...), even numbers (2, 4, 6, ...), odd numbers (1, 3, 5, ...), square numbers (1, 4, 9, ...), cube numbers (1, 8, 27, ...), powers of 2 (1, 2, 4, 8, 16, ...) and powers of 3 (1, 3, 9, 27, 81, ...), as well as the historic Virahānka (Fibonacci) numbers (1, 2, 3, 5, 8, 13, 21, ...). Beyond pure arithmetic, the chapter emphasizes visual representation using dot arrays (triangular, square, 3D cubic, and hexagonal arrays) to visually prove algebraic identities. Key identities include: (1) The sum of the first n consecutive odd numbers starting from 1 equals n^2, demonstrated geometrically through concentric L-shaped gnomon partitions; (2) Symmetrical up-and-down counting sums (1 + 2 + ... + n + ... + 2 + 1) equal n^2; and (3) Summing consecutive triangular numbers yields square numbers (T_n + T_{n-1} = n^2). The chapter further explores geometric shape patterns—such as regular polygon line counts, complete graph handshake connections, stacked shape arrays, and Koch snowflake fractal iterations—connecting mathematics to prosody (Pingala's matra counting), Indian classical music rhythms, nature's leaf arrangements, and architectural tilings. Students progress from concrete pattern observation to abstract algebraic formulation, establishing key prerequisite skills for middle school algebra and geometry.",
   "key_concepts": [
-    "Reflectional (Line) Symmetry: A shape possesses reflectional line symmetry if a line divides it into two mirror-image halves that coincide perfectly under folding.",
-    "Line of Symmetry Definition: An axis dividing a figure into two congruent halves that map onto each other under reflection.",
-    "Regular Polygon Reflection Symmetry Rule: Any regular polygon with n equal sides possesses exactly n distinct lines of reflection symmetry (e.g., equilateral triangle = 3, square = 4, regular pentagon = 5, regular hexagon = 6).",
-    "Non-Square Rectangle Symmetry Paradox: A non-square rectangle has exactly 2 lines of symmetry (midsegments). Its diagonals divide it into congruent triangles, but folding along a diagonal causes corners to overhang rather than align, so diagonals are NOT lines of symmetry.",
-    "Rotational Symmetry Definition: A shape possesses rotational symmetry if it maps onto its original appearance after rotation by an angle strictly less than 360° around a fixed center point.",
-    "Center of Rotation: The fixed point around which a geometric figure turns during rotational movement.",
-    "Order of Rotational Symmetry: The total number of distinct rotational orientations within a 360° full turn where a shape looks identical to its starting position.",
-    "Smallest Angle of Rotational Symmetry Formula: Smallest Angle = 360° / Order of Rotational Symmetry (n).",
-    "Rotational Symmetry in Regular Polygons: A regular n-gon has rotational symmetry of order n, with smallest rotational angle = 360° / n.",
-    "Ashoka Chakra Symmetry: The Ashoka Chakra features 24-fold symmetry, possessing 24 lines of reflection symmetry, order 24 rotational symmetry, and smallest rotation angle = 360° / 24 = 15°.",
-    "Validity Condition for Rotational Angles: A degree angle θ can be the smallest angle of rotational symmetry if and only if 360° is an exact integer multiple of θ (e.g., 17° is IMPOSSIBLE because 360/17 is not an integer).",
-    "Applications in Design, Architecture, and Nature: Symmetry underpins architectural stability, floor tilings, brand logo design, snowflake crystallization, and flower petal geometry."
+    "Mathematical Sequences and Term Rules: A sequence is an ordered list of numbers governed by a specific term-to-term or position-to-term rule. For counting numbers T_n = n; for even numbers T_n = 2n; for odd numbers T_n = 2n - 1; for powers of 2 P_n = 2^(n-1); and for powers of 3 P_n = 3^(n-1). Recognizing these functional rules allows students to predict distant terms without exhaustive manual generation.",
+    "Virahānka (Fibonacci) Recurrence Relation: Named after the ancient Indian linguist and mathematician Virahānka (c. 600 CE), this sequence begins with V_1 = 1 and V_2 = 2 (or 1, 1), where every subsequent term is the sum of the preceding two terms: V_n = V_{n-1} + V_{n-2} for n >= 3. It models poetic meters (short and long syllables), spiraling growth in sunflower seeds, and pinecone scale geometries.",
+    "Triangular Numbers and Formula: Triangular numbers (1, 3, 6, 10, 15, 21, ...) represent dots arranged in equilateral triangle arrays. The n-th triangular number T_n equals the sum of the first n natural numbers: T_n = 1 + 2 + 3 + ... + n = n(n + 1) / 2. They model complete graph connections and handshakes among n+1 individuals.",
+    "Square Numbers and L-Shaped Gnomon Decomposition: Square numbers (1, 4, 9, 16, 25, ...) represent n x n square dot grids. Adding an L-shaped boundary layer (gnomon) containing (2n - 1) dots to an (n-1) x (n-1) grid enlarges it to an n x n grid, providing a visual proof that 1 + 3 + 5 + ... + (2n - 1) = n^2.",
+    "Symmetrical Up-and-Down Sum Identity: Any symmetrical counting sequence that ascends from 1 to a central peak integer n and descends back to 1 (1 + 2 + ... + n + ... + 2 + 1) sums directly to n^2. Visually, two staircases of dots fit together around a central column to form a perfect n x n square array.",
+    "Sum of Consecutive Triangular Numbers: Combining any two adjacent triangular numbers T_n and T_{n-1} forms the square number n^2. Graphically, placing an upside-down triangular dot array of size T_{n-1} along the diagonal of a T_n triangular array creates an n x n square.",
+    "Hexagonal Numbers and Concentric Rings: Hexagonal numbers (1, 7, 19, 37, 61, ...) represent nested regular hexagonal dot rings. The number of dots added in the n-th ring is 6(n - 1), demonstrating how radial geometric expansion links to arithmetic progressions.",
+    "3D Cube Numbers and Spatial Arrays: Cube numbers (1, 8, 27, 64, 125, ...) represent three-dimensional n x n x n cubic arrays of spheres or blocks. The growth rate of 3D cubic structures foundationally links volume measurement to algebraic exponentiation.",
+    "Complete Graphs and Handshake Problems: In a complete graph of n vertices where every vertex is connected to every other vertex, the total number of connecting edges (or handshakes among n people) equals the (n-1)-th triangular number T_{n-1} = n(n - 1) / 2.",
+    "Fractal Iterations and Koch Snowflake: Iterative geometric transformations—such as replacing the middle third of each line segment with an equilateral triangle point—generate fractal patterns like the Koch Snowflake, where perimeter increases infinitely while area remains bounded.",
+    "Pattern Discovery as Art and Science: Mathematics integrates aesthetic symmetry with logical rigor. Discovering sequence rules allows mathematicians to formulate conjectures, test general hypotheses, and construct rigorous proofs.",
+    "Cross-Disciplinary Connections in Prosody and Music: Ancient Sanskrit prosodists (Pingala, Virahānka, Hemachandra) analyzed combinations of short (1 beat) and long (2 beats) syllables, discovering that the number of distinct rhythmic structures of duration n beats follows the Virahānka sequence."
   ],
   "key_terms": [
     {
-      "term": "Symmetry",
-      "definition": "A structural balance where a geometric figure remains invariant under reflection or rotation."
+      "term": "Pattern",
+      "definition": "A discernible regularity, structural repetition, or logical arrangement in numbers, spatial shapes, or events governed by a consistent rule."
     },
     {
-      "term": "Line of Symmetry",
-      "definition": "A straight folding axis dividing a shape into two mirror-image halves that overlap perfectly."
+      "term": "Sequence",
+      "definition": "An ordered list of numbers generated sequentially according to a defined mathematical rule or function."
     },
     {
-      "term": "Reflectional Symmetry",
-      "definition": "Symmetry where one half of a figure is a mirror reflection of the other half across an axis."
+      "term": "Virahānka (Fibonacci) Sequence",
+      "definition": "A famous number sequence starting 1, 2, 3, 5, 8, 13, 21... where each term after the first two is the sum of the preceding two terms."
     },
     {
-      "term": "Rotational Symmetry",
-      "definition": "Symmetry where a figure matches its original orientation after turning less than 360° around a central point."
+      "term": "Triangular Number",
+      "definition": "A number that can be arranged as an equilateral triangular pattern of dots, calculated as T_n = n(n + 1) / 2."
     },
     {
-      "term": "Center of Rotation",
-      "definition": "The fixed pivot point around which a shape rotates."
+      "term": "Square Number",
+      "definition": "An integer formed by multiplying an integer by itself (n^2), representable as a square grid array of dots."
     },
     {
-      "term": "Order of Rotational Symmetry",
-      "definition": "The number of matching positions a shape assumes during a complete 360° turn."
+      "term": "Cube Number",
+      "definition": "A number formed by multiplying an integer by itself twice (n^3), representable as a 3D cubic array of blocks or dots."
     },
     {
-      "term": "Mirror Halves",
-      "definition": "Two identical halves of a figure that map onto each other when reflected across a line of symmetry."
+      "term": "Gnomon",
+      "definition": "An L-shaped geometric layer added to a square grid array to enlarge it to the next larger square size."
     },
     {
-      "term": "Regular Polygon",
-      "definition": "A 2D shape with equal sides and angles, possessing n lines of symmetry and rotational order n."
+      "term": "Symmetrical Counting Sum",
+      "definition": "A sequence of numbers increasing from 1 up to a peak integer n and decreasing back to 1, whose total sum equals n^2."
     },
     {
-      "term": "Ashoka Chakra",
-      "definition": "A 24-spoked wheel symbol exhibiting 24-fold reflectional and rotational symmetry (15° rotation angle)."
+      "term": "Hexagonal Number",
+      "definition": "A number representing dots arranged in concentric regular hexagonal rings, following the sequence 1, 7, 19, 37, 61..."
     },
     {
-      "term": "Congruent",
-      "definition": "Geometric figures having identical shape and size."
+      "term": "Complete Graph",
+      "definition": "A geometric network of n vertices where every pair of distinct vertices is connected by a unique edge, containing n(n-1)/2 total edges."
     },
     {
-      "term": "Axis of Reflection",
-      "definition": "The straight line acting as a virtual mirror in reflectional symmetry."
+      "term": "Fractal",
+      "definition": "A complex geometric shape exhibiting self-similarity across different scales generated through repeating iterative rules."
     },
     {
-      "term": "Invariance",
-      "definition": "The property of remaining unchanged after undergoing a geometric transformation."
+      "term": "Term-to-Term Rule",
+      "definition": "A mathematical rule that explains how to calculate the next term in a sequence from the current term."
     }
   ],
   "key_takeaways": [
-    "Reflectional symmetry divides a shape into two overlapping mirror halves across a line of symmetry.",
-    "A regular n-gon has exactly n lines of reflection symmetry and rotational symmetry of order n.",
-    "Rotational symmetry occurs when a shape matches its start position after turning < 360° around its center.",
-    "Smallest Angle of Rotational Symmetry = 360° / Order (n).",
-    "Non-square rectangle diagonals are NOT lines of symmetry because folding causes corner overhangs.",
-    "The 24 spokes of the Ashoka Chakra provide order 24 rotational symmetry with a 15° smallest rotation angle.",
-    "An angle θ can be a rotational angle if and only if 360° is an exact integer multiple of θ.",
-    "Square (n=4): 4 lines of symmetry, order 4, smallest angle 90°.",
-    "Equilateral triangle (n=3): 3 lines of symmetry, order 3, smallest angle 120°.",
-    "Symmetry connects geometry to artistic tilings, architectural balance, and biological structures."
+    "Mathematics is foundationally the systematic study of patterns and the investigation of their underlying logical proofs.",
+    "The sum of the first n consecutive odd numbers starting from 1 is always equal to n^2 (e.g., 1 + 3 + 5 + 7 + 9 = 5^2 = 25).",
+    "Symmetrical up-and-down counting sums peaking at n (1 + 2 + ... + n + ... + 2 + 1) equal n^2.",
+    "Summing two adjacent triangular numbers T_n and T_{n-1} always yields the square number n^2.",
+    "The n-th triangular number formula T_n = n(n + 1) / 2 counts total handshakes among n + 1 people.",
+    "The Virahānka sequence (1, 2, 3, 5, 8, 13...) originates from poetic meter analysis and describes natural spiral growth patterns.",
+    "Geometric dot arrays provide visual intuition and tangible proofs for algebraic expressions.",
+    "Recognizing sequence rules empowers students to solve complex numerical problems mentally without manual counting.",
+    "Cross-disciplinary connections link mathematical sequences to classical Indian music, poetry, art, architecture, and biology.",
+    "Decomposing square arrays into L-shaped gnomons demonstrates how geometric structure reflects arithmetic summation."
   ],
   "image_asset": {
-    "title": "Symmetry Concept Diagram",
-    "asset_url": "/assets/images/17-ch09_division_matrix.png",
-    "url": "/assets/images/17-ch09_division_matrix.png",
-    "filename": "17-ch09_division_matrix.png",
+    "title": "Patterns in Mathematics Concept Diagram",
+    "asset_url": "/assets/images/23-ch1_matribhumi_map.png",
+    "url": "/assets/images/23-ch1_matribhumi_map.png",
+    "filename": "23-ch1_matribhumi_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_9_1",
+        "id": "hs_1_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Symmetry."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Patterns in Mathematics."
       },
       {
-        "id": "hs_9_2",
+        "id": "hs_1_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Symmetry."
+        "tooltip_explanation": "Real-world application and exam synthesis for Patterns in Mathematics."
       }
     ]
   },
   "storyboard": {
-    "scene_1": "Introduction to Symmetry through real-world observation.",
+    "scene_1": "Introduction to Patterns in Mathematics through real-world observation.",
     "scene_2": "Interactive exploration of mathematical patterns and definitions.",
     "scene_3": "Hands-on problem solving and pattern verification.",
     "scene_4": "Synthesis of key takeaways and real-world applications."
@@ -106,9 +106,9 @@
   "grade": "6",
   "subject": "Maths",
   "chapter_id": "G6-MAT-U05-C09",
-  "title": "Symmetry - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v6mat09",
-  "video_title": "Symmetry Interactive Video Studio",
+  "title": "Patterns in Mathematics - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "unit": "U05",
   "unit_number": 5,
   "unit_title": "Unit 5"

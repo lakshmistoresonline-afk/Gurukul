@@ -1,28 +1,28 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Statistics",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Covers measures of central tendency for grouped data: Mean (Direct, Assumed Mean, Step-Deviation methods), Mode, Median, and empirical relation 3 Median = Mode + 2 Mean.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "13.1 Mean of Grouped Data",
-        "full_explanation": "Direct: x̄ = Σfi xi / Σfi. Assumed Mean: x̄ = a + (Σfi di / Σfi). Step-Deviation: x̄ = a + [Σfi ui / Σfi] * h where ui = (xi - a)/h.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Formula Box",
-            "title": "Step-Deviation Mean",
-            "content": "x̄ = a + h * (Σfi ui / Σfi)"
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "13.2 Mode and Median of Grouped Data",
-        "full_explanation": "Mode = l + [(f1 - f0)/(2f1 - f0 - f2)] * h. Median = l + [(n/2 - cf)/f] * h. Empirical formula: 3 Median = Mode + 2 Mean.",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Empirical Rule",
-            "title": "3 Median Rule",
-            "content": "3 Median = Mode + 2 Mean"
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,56 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-1301",
-      "aim_or_objective": "Calculate Mode of grouped frequency distribution.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Mode formula"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "Identify modal class with maximum frequency f1",
-        "Extract lower limit l, f0 (preceding), f2 (succeeding), and class width h",
-        "Substitute into Mode = l + [(f1-f0)/(2f1-f0-f2)]*h"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Yields exact modal value.",
-      "conclusion_or_principle": "Modal value lies strictly inside modal class interval."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 13.1 Grouped Frequency Histogram",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Class Intervals",
-          "Frequencies",
-          "Modal Peak"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw histogram bars proportional to class frequencies.",
-        "structural_or_conceptual_explanation": "Histogram peak identifies modal class."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Statistics Master Formulas",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
           "Measure",
-          "Formula"
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "Mean (Step-Dev)",
-            "a + h * (Σfi ui / Σfi)"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "Mode",
-            "l + [(f1-f0)/(2f1-f0-f2)] * h"
-          ],
-          [
-            "Median",
-            "l + [(n/2 - cf)/f] * h"
-          ],
-          [
-            "Empirical Relation",
-            "3 Median = Mode + 2 Mean"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -87,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Class Mark (xi)",
-      "definition_or_meaning": "Midpoint of class interval.",
-      "si_unit_or_notation": "xi = (Upper Limit + Lower Limit) / 2",
-      "example_or_application": "For 10-20, xi = 15"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 13.1 Q1",
-        "question": "Find mean plants per house: 0-2 (1), 2-4 (2), 4-6 (1), 6-8 (5), 8-10 (6), 10-12 (2), 12-14 (3).",
-        "answer": "Σfi = 20. Σfi xi = 162. Mean = 162 / 20 = 8.1 plants."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "If Mode = 12 and Mean = 15, Median is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 14",
-          "B) 13",
-          "C) 15",
-          "D) 16"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
         "answer": "A",
-        "explanation": "3 Median = 12 + 2(15) = 42 => Median = 14."
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Find class mark of 15-35 and class size.",
-        "answer": "Class mark = (15+35)/2 = 25. Class size = 35 - 15 = 20."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "If mean of 5 observations x, x+2, x+4, x+6, x+8 is 11, find mean of first 3 observations.",
-        "answer": "Sum = 5x + 20 = 55 => 5x = 35 => x = 7. First 3 observations: 7, 9, 11. Mean = (7+9+11)/3 = 9."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "The median of data is 525. Find values of x and y if total frequency is 100.",
-        "answer": "Median class 500-600. l=500, h=100, f=20, cf=36+x. Median = 500 + [(50 - (36+x))/20]*100 => 525 = 500 + (14-x)*5 => 25 = 70 - 5x => x = 9. Sum frequencies = 100 => x + y = 24 => y = 15."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Height survey of 51 girls: <140 (4), <145 (11), <150 (29), <155 (40), <160 (46), <165 (51).",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find median height.",
-            "answer": "Median class 145-150. Median = 145 + [(25.5 - 11)/18]*5 = 145 + 4.03 = 149.03 cm."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Using cf of median class instead of preceding class in median formula.",
-        "correct_fact_or_method": "cf in median formula ALWAYS comes from the class preceding the median class."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C13"
+  "chapter_id": "G10-MAT-U03-C13",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

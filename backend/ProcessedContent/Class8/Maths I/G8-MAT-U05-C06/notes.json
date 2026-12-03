@@ -1,29 +1,29 @@
 {
   "chapter_number": 6,
-  "chapter_title": "We Distribute, Yet Things Multiply",
-  "unit_or_theme": "Algebraic Expressions and Identities",
+  "chapter_title": "A Square and A Cube",
+  "unit_or_theme": "Number Systems and Patterns",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "This chapter covers algebraic expansion using the distributive property, combining like terms, multiplying binomials, negative integer multiplication, and establishing standard algebraic identities.",
+    "chapter_executive_summary": "This chapter explores perfect squares, square roots, cubic numbers, and cube roots through puzzle-based stories and visual geometric models. Students discover patterns like ending digits, sums of consecutive odd numbers, factor locker puzzles, prime factorization, and prime triplet methods for roots.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "6.1 Distributive Property and Expansion",
-        "full_explanation": "Distributive law a(b + c) = ab + ac expands products. Extends to binomial multiplication (a + b)(c + d) = ac + ad + bc + bd.",
+        "section_number_title": "1.1 Perfect Squares and Square Roots",
+        "full_explanation": "A perfect square is formed by multiplying a natural number by itself (n * n = n^2). The area of a square of side x is x^2 sq units. Perfect squares always have an odd number of total factors. Ending digits of perfect squares can only be 0, 1, 4, 5, 6, or 9. The sum of the first n consecutive odd numbers equals n^2.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Geometric Area Model",
-            "box_title": "Binomial Product Area",
-            "full_content": "A rectangle of sides (a+b) and (c+d) splits into 4 sub-rectangles of areas ac, ad, bc, bd."
+            "box_type": "Pattern Discovery",
+            "box_title": "Queen Ratnamanjuri's Will",
+            "full_content": "Lockers remain open if and only if their locker numbers are perfect squares, because perfect squares possess an odd count of total factors."
           }
         ]
       },
       {
-        "section_number_title": "6.2 Standard Algebraic Identities",
-        "full_explanation": "Identities hold true for all variable values: (a+b)^2 = a^2 + 2ab + b^2, (a-b)^2 = a^2 - 2ab + b^2, (a+b)(a-b) = a^2 - b^2.",
+        "section_number_title": "1.2 Cubic Numbers and Cube Roots",
+        "full_explanation": "A cubic number or perfect cube is formed by multiplying a natural number by itself three times (n * n * n = n^3). A unit cube of side 1 cm forms larger cubes of side 2 cm (8 cubes), 3 cm (27 cubes), etc. Cube roots are solved by prime factorisation into groups of 3 identical prime factors.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Vocabulary",
-            "box_title": "Like Terms",
-            "full_content": "Terms having identical variable powers (e.g. 3x^2 and 7x^2) that can be combined."
+            "box_type": "Try This",
+            "box_title": "Sum of Consecutive Odd Numbers for Cubes",
+            "full_content": "1 = 1^3, 3 + 5 = 8 = 2^3, 7 + 9 + 11 = 27 = 3^3, 13 + 15 + 17 + 19 = 64 = 4^3."
           }
         ]
       }
@@ -32,94 +32,98 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Identity",
-        "definition": "An equality statement that is true for any values assigned to its variables.",
-        "contextual_example_or_usage": "(x + 1)^2 = x^2 + 2x + 1 is an identity.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Square",
+        "definition": "A natural number that can be expressed as the product of an integer with itself.",
+        "contextual_example_or_usage": "16 is a perfect square because 4 x 4 = 16.",
+        "associated_units_or_parts_of_speech": "Noun / Area Units"
       },
       {
-        "term": "Like Terms",
-        "definition": "Terms in an algebraic expression that contain the exact same variables raised to the same exponents.",
-        "contextual_example_or_usage": "4ab and -9ab are like terms.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Cube",
+        "definition": "A number obtained by multiplying a natural number by itself three times.",
+        "contextual_example_or_usage": "27 is a perfect cube because 3 x 3 x 3 = 27.",
+        "associated_units_or_parts_of_speech": "Noun / Volume Units"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Square of Binomial (Sum)",
-        "statement_or_expression": "(a + b)^2 = a^2 + 2ab + b^2",
-        "variable_definitions": "a, b = algebraic terms or real numbers",
-        "model_application_example": "103^2 = (100 + 3)^2 = 10000 + 600 + 9 = 10609"
+        "name": "Sum of First n Odd Numbers",
+        "statement_or_expression": "1 + 3 + 5 + ... + (2n - 1) = n^2",
+        "variable_definitions": "n = number of consecutive odd numbers starting from 1",
+        "model_application_example": "1 + 3 + 5 + 7 + 9 = 5^2 = 25"
       },
       {
-        "name": "Difference of Squares",
-        "statement_or_expression": "(a + b)(a - b) = a^2 - b^2",
-        "variable_definitions": "a, b = algebraic terms",
-        "model_application_example": "52 * 48 = (50 + 2)(50 - 2) = 50^2 - 2^2 = 2500 - 4 = 2496"
+        "name": "Non-Square Numbers Between Squares",
+        "statement_or_expression": "Between n^2 and (n+1)^2, there are 2n non-square numbers.",
+        "variable_definitions": "n = smaller natural number",
+        "model_application_example": "Between 16^2 and 17^2, there are 2(16) = 32 numbers."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Visual Verification of (a+b)^2",
-      "objective_or_aim": "Demonstrate (a+b)^2 = a^2 + 2ab + b^2 using paper grid cutouts.",
+      "activity_or_procedure_title": "Finding Cube Roots via Prime Factorisation",
+      "objective_or_aim": "Determine the cube root of 27000.",
       "materials_or_prerequisites": [
-        "Grid paper",
-        "Scissors",
-        "Colored markers"
+        "Paper",
+        "Pencil",
+        "Knowledge of prime factorisation"
       ],
       "step_by_step_procedure": [
-        "Step 1: Cut a square of side (a+b).",
-        "Step 2: Section into a square of side 'a', a square of side 'b', and two rectangles of a x b.",
-        "Step 3: Measure total area = Area(a^2) + Area(b^2) + 2*Area(ab)."
+        "Step 1: Express 27000 as prime factors: 2 x 2 x 2 x 3 x 3 x 3 x 5 x 5 x 5.",
+        "Step 2: Group identical factors into triplets: (2 x 2 x 2), (3 x 3 x 3), (5 x 5 x 5).",
+        "Step 3: Pick one number from each triplet: 2 x 3 x 5.",
+        "Step 4: Multiply them to get the cube root: 2 x 3 x 5 = 30."
       ],
-      "expected_observations_or_working": "Total area matches the sum of the 4 individual cutouts.",
-      "scientific_or_logical_conclusion": "Algebraic identity corresponds directly to geometric area breakdown."
+      "expected_observations_or_working": "27000 resolves cleanly into 3 triplets of primes.",
+      "scientific_or_logical_conclusion": "The cube root of 27000 is 30."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Binomial Grid Multiplication",
+        "figure_title": "Unit Cubes Assembly",
         "labels_to_learn": [
-          "Side a",
-          "Side b",
-          "a^2",
-          "ab",
-          "b^2"
+          "Side Length",
+          "Unit Cube",
+          "Volume"
         ],
-        "drawing_or_labeling_instructions": "Draw a partitioned square representing (a+b) x (a+b).",
-        "key_structural_details": "Visually proves why the middle term is 2ab."
+        "drawing_or_labeling_instructions": "Draw a 3x3x3 block composed of 27 individual unit cubes.",
+        "key_structural_details": "Visualizes how 3D cubic dimensions scale with edge length n^3."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Tile Pattern Sequence",
+        "table_title": "First 5 Perfect Squares and Cubes",
         "headers": [
-          "Step (n)",
-          "Tile Expression",
-          "Expanded Count"
+          "n",
+          "Square (n^2)",
+          "Cube (n^3)"
         ],
         "rows": [
           [
             "1",
-            "(1+2)^2 - 1^2",
-            "8"
+            "1",
+            "1"
           ],
           [
             "2",
-            "(2+2)^2 - 2^2",
-            "12"
+            "4",
+            "8"
           ],
           [
             "3",
-            "(3+2)^2 - 3^2",
-            "16"
+            "9",
+            "27"
           ],
           [
-            "n",
-            "(n+2)^2 - n^2",
-            "4n + 4"
+            "4",
+            "16",
+            "64"
+          ],
+          [
+            "5",
+            "25",
+            "125"
           ]
         ]
       }
@@ -128,20 +132,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Practice 6.2",
-        "question_number": "Q3",
-        "question_text": "Evaluate 998^2 using algebraic identities.",
-        "complete_step_by_step_solution": "998^2 = (1000 - 2)^2 = 1000^2 - 2(1000)(2) + 2^2 = 1000000 - 4000 + 4 = 996004."
+        "exercise_section": "Figure it Out 1.2",
+        "question_number": "Q2",
+        "question_text": "What number will you multiply by 1323 to make it a cube number?",
+        "complete_step_by_step_solution": "Prime factorise 1323 = 3 x 3 x 3 x 7 x 7. The factor 3 is in a triplet, but 7 appears only twice. To form a triplet of 7s, we multiply by 7. Thus, 1323 x 7 = 9261 = 21^3."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Expand (2x + 3y)(2x - 3y)...",
+        "passage_or_source_text": "Queen Ratnamanjuri left a puzzle regarding 100 lockers...",
         "questions_and_answers": [
           {
-            "question": "What identity applies here?",
-            "answer": "Difference of squares (a+b)(a-b) = a^2 - b^2 with a=2x, b=3y -> 4x^2 - 9y^2."
+            "question": "Which lockers remain open at the end?",
+            "answer": "Only lockers whose numbers are perfect squares (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) because they have an odd number of factors."
           }
         ]
       }
@@ -151,41 +155,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the product of (-3x) and (5y)?",
+        "question": "Which of the following cannot be the unit digit of a perfect square?",
         "options": [
-          "15xy",
-          "-15xy",
-          "-8xy",
-          "2xy"
+          "1",
+          "5",
+          "7",
+          "9"
         ],
-        "correct_answer": "-15xy",
-        "brief_explanation": "Negative times positive gives negative: (-3*5)*(x*y) = -15xy."
+        "correct_answer": "7",
+        "brief_explanation": "Perfect squares can only end in 0, 1, 4, 5, 6, or 9."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Simplify: 3x(x - 4) + 2(x^2 + 6).",
-        "model_answer": "Expand terms: 3x^2 - 12x + 2x^2 + 12. Group like terms: (3x^2 + 2x^2) - 12x + 12 = 5x^2 - 12x + 12.",
+        "question": "How many non-square natural numbers lie between 99^2 and 100^2?",
+        "model_answer": "The number of non-square numbers between n^2 and (n+1)^2 is 2n. Here n = 99, so 2 x 99 = 198 numbers.",
         "key_marking_points": [
-          "Correct distribution 3x^2 - 12x",
-          "Correct distribution 2x^2 + 12",
-          "Combine like terms to 5x^2 - 12x + 12"
+          "State formula 2n",
+          "Substitute n = 99",
+          "Correct answer 198"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Show that (a + b + c)^2 = a^2 + b^2 + c^2 + 2ab + 2bc + 2ca.",
-        "model_answer": "Treat (a+b) as a single term 'X'. (X + c)^2 = X^2 + 2Xc + c^2. Substitute X = a+b: (a+b)^2 + 2(a+b)c + c^2 = (a^2 + 2ab + b^2) + (2ac + 2bc) + c^2 = a^2 + b^2 + c^2 + 2ab + 2bc + 2ca."
+        "question": "Find the smallest number by which 256 must be divided so that the quotient is a perfect cube.",
+        "model_answer": "256 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 = (2 x 2 x 2) x (2 x 2 x 2) x 2 x 2. The prime factor 2 occurs 8 times. Grouping into triplets leaves two 2s extra (2 x 2 = 4). Dividing 256 by 4 gives 64, which is 4^3 (a perfect cube)."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A square park of side x meters has a surrounding border walkway of width 2 meters added on all sides.",
+        "case_scenario": "A gardener wants to arrange 1000 plants in a square grid such that the number of rows equals the number of columns.",
         "questions_and_answers": [
           {
-            "question": "Write an expanded polynomial expression for the area of the walkway.",
-            "answer": "Outer square side = x + 4. Total area = (x + 4)^2 = x^2 + 8x + 16. Walkway area = (x^2 + 8x + 16) - x^2 = 8x + 16 sq meters."
+            "question": "How many minimum additional plants are needed?",
+            "answer": "31^2 = 961 and 32^2 = 1024. Next square is 1024, so 1024 - 1000 = 24 additional plants are needed."
           }
         ]
       }
@@ -193,12 +197,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Writing (a + b)^2 = a^2 + b^2 (omitting 2ab).",
-      "root_cause": "Misapplying exponent distribution over addition.",
-      "correct_approach": "Use the geometric area square model to prove the mandatory middle term 2ab."
+      "frequent_student_error": "Assuming 3^2 = 6 instead of 9.",
+      "root_cause": "Confusing exponentiation (multiplication of base by itself) with multiplying base by exponent.",
+      "correct_approach": "Emphasize that a^b means multiplying 'a' repeatedly 'b' times."
     }
   ],
   "grade": "8",
   "subject": "Maths I",
-  "chapter_id": "G8-MAT-U01-C06"
+  "chapter_id": "G8-MAT-U05-C06",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

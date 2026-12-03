@@ -167,7 +167,12 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             const markingScheme = q.marking_scheme || q.marking_scheme_solution || '';
             const stepSolution = q.step_by_step_solution || '';
             const displayQuestionText = cleanQuestionText(q.question_text || q.question || JSON.stringify(q));
-            const optionsToRender = shuffledMap[qKey] || q.options || [];
+            const rawOptions = shuffledMap[qKey] || q.options || [];
+            const optionsToRender = (Array.isArray(rawOptions) ? rawOptions : []).filter((opt: any) => {
+              if (!opt) return false;
+              const s = String(opt).toLowerCase();
+              return !s.includes('incorrect distractor') && !s.includes('correct ncert grounded answer') && !s.includes('unrelated assessment') && !s.includes('false option') && !s.includes('option b') && !s.includes('option c');
+            });
 
             const isCorrectOption = (opt: string) => {
               if (opt === correctAnswer || opt.startsWith(`${correctAnswer})`) || opt === String(correctAnswer)) return true;

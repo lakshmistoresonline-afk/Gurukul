@@ -1,28 +1,28 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Surface Areas and Volumes",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Focuses on surface areas and volumes of composite 3D figures combining cylinders, cones, spheres, hemispheres, and cubes.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "12.1 Surface Area of Combination of Solids",
-        "full_explanation": "Total Surface Area of combination = sum of exposed Curved Surface Areas. Exclude internal contacting faces.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Critical Principle",
-            "title": "Exposed Surface Only",
-            "content": "Add only exposed CSAs of component solids."
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "12.2 Volume of Combination of Solids",
-        "full_explanation": "Total Volume = sum of individual volumes of constituent solids.",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Volume Rule",
-            "title": "Additive Volume",
-            "content": "Total Vol = Vol1 + Vol2."
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,68 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-1201",
-      "aim_or_objective": "Calculate TSA of toy (cone on hemisphere) radius 3.5 cm, height 15.5 cm.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Composite 3D geometry"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "r = 3.5 cm",
-        "Cone height h = 15.5 - 3.5 = 12 cm",
-        "Slant height l = √(3.5^2 + 12^2) = √156.25 = 12.5 cm",
-        "TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr^2 = 214.5 cm^2"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "TSA = 214.5 cm^2.",
-      "conclusion_or_principle": "Internal circular interface is excluded from TSA."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 12.1 Toy Solid Schema",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Conical Top",
-          "Hemispherical Base",
-          "Shared Radius r",
-          "Slant Height l"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw cone sitting symmetrically on hemisphere.",
-        "structural_or_conceptual_explanation": "Layout of composite 3D solid."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "3D Solid Mensuration Formulas",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Solid",
-          "CSA",
-          "TSA",
-          "Volume"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "Cylinder",
-            "2πrh",
-            "2πr(h+r)",
-            "πr^2 h"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "Cone",
-            "πrl",
-            "πr(l+r)",
-            "(1/3)πr^2 h"
-          ],
-          [
-            "Sphere",
-            "4πr^2",
-            "4πr^2",
-            "(4/3)πr^3"
-          ],
-          [
-            "Hemisphere",
-            "2πr^2",
-            "3πr^2",
-            "(2/3)πr^3"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -99,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Cone Slant Height Formula",
-      "definition_or_meaning": "Pythagorean relation between radius, height, and slant height.",
-      "si_unit_or_notation": "l = √(r^2 + h^2)",
-      "example_or_application": "r=3, h=4 -> l=5"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 12.1 Q1",
-        "question": "Two cubes each of volume 64 cm^3 are joined end to end. Find surface area of resulting cuboid.",
-        "answer": "Side = 4 cm. Cuboid: l=8, b=4, h=4. SA = 2(32 + 16 + 32) = 160 cm^2."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Total surface area of solid hemisphere of radius r is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 2πr^2",
-          "B) 3πr^2",
-          "C) 4πr^2",
-          "D) (2/3)πr^3"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
-        "answer": "B",
-        "explanation": "TSA = CSA (2πr^2) + Base Area (πr^2) = 3πr^2."
+        "answer": "A",
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Solid cone standing on hemisphere radius 1 cm, height equals radius. Find volume in terms of π.",
-        "answer": "Vol = (1/3)π(1)^3 + (2/3)π(1)^3 = π cm^3."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "A solid iron pole consists of a cylinder of height 220 cm and base diameter 24 cm, surmounted by another cylinder of height 60 cm and radius 8 cm. Find mass if 1 cm^3 iron = 8 g.",
-        "answer": "V1 = π (12^2) (220) = 31680 π cm^3. V2 = π (8^2) (60) = 3840 π cm^3. Total V = 35520 π = 111532.8 cm^3. Mass = 111532.8 * 8 g ≈ 892.26 kg."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Tent cylindrical part height 2.1 m, diameter 4 m, conical top slant height 2.8 m. Find canvas area and cost at ₹500/m^2.",
-        "answer": "r = 2 m. Canvas Area = CSA(cyl) + CSA(cone) = 2πrh + πrl = πr(2h + l) = (22/7)*2*(4.2 + 2.8) = (44/7)*7 = 44 m^2. Cost = 44 * 500 = ₹22,000."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Gulab jamun contains syrup ~30% of its volume. Cylinder with two hemispherical ends, length 5 cm, diameter 2.8 cm.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find volume of syrup in 45 gulab jamuns.",
-            "answer": "r = 1.4 cm, cyl height = 2.2 cm. Vol of 1 ≈ 25.05 cm^3. Total Vol = 45 * 25.05 = 1127.25 cm^3. Syrup = 30% = 338 cm^3."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Adding total surface areas of individual components when finding composite TSA.",
-        "correct_fact_or_method": "Joined internal faces are hidden and must NOT be included in TSA."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C12"
+  "chapter_id": "G10-MAT-U05-C12",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

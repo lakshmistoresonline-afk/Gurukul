@@ -1,130 +1,159 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadratic Equations",
+  "chapter_title": "Real Numbers",
   "mind_map": {
-    "root_topic": "Quadratic Equations",
+    "root_topic": "Real Numbers",
     "branches": [
       {
-        "theme": "Standard Form and Solution by Factorization",
+        "theme": "The Fundamental Theorem of Arithmetic",
         "sub_branches": [
           {
-            "concept": "Definition and Splitting Middle Term",
+            "concept": "Unique Prime Factorisation",
             "details": [
-              "Standard form: ax^2 + bx + c = 0 where a != 0.",
-              "Factorization involves splitting bx into two terms whose coefficients product equals a * c."
+              "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+              "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
             ],
             "evidence_or_examples": [
-              "2x^2 - 5x + 3 = 0 => 2x^2 - 2x - 3x + 3 = 0 => (2x - 3)(x - 1) = 0 => x = 3/2 or x = 1."
+              "140 = 2^2 * 5 * 7",
+              "96 = 2^5 * 3 and 404 = 2^2 * 101"
             ],
             "key_terms": [
-              "Standard Form",
-              "Factorization",
-              "Middle-term Splitting"
+              "Composite Number",
+              "Prime Factor",
+              "Factor Tree",
+              "Uniqueness Theorem"
+            ]
+          },
+          {
+            "concept": "HCF and LCM Relationships",
+            "details": [
+              "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+              "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+              "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
+            ],
+            "evidence_or_examples": [
+              "For 96 and 404: HCF = 2^2 = 4, LCM = (96 * 404) / 4 = 9696.",
+              "Relation HCF * LCM = a * b holds ONLY for two positive integers, not three."
+            ],
+            "key_terms": [
+              "HCF",
+              "LCM",
+              "Product Formula"
             ]
           }
         ]
       },
       {
-        "theme": "Quadratic Formula and Nature of Roots",
+        "theme": "Revisiting Irrational Numbers & Divisibility Properties",
         "sub_branches": [
           {
-            "concept": "Discriminant Analysis",
+            "concept": "Theorem on Prime Divisibility",
             "details": [
-              "Discriminant D = b^2 - 4ac.",
-              "D > 0: Two distinct real roots: x = (-b ± √D) / (2a).",
-              "D = 0: Two equal real roots: x = -b / (2a).",
-              "D < 0: No real roots."
+              "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
             ],
             "evidence_or_examples": [
-              "2x^2 + kx + 3 = 0 has equal roots when D = k^2 - 24 = 0 => k = ±2√6.",
-              "2x^2 - 3x + 5 = 0 has D = -31 < 0 => No real roots."
+              "If 2 divides a^2, then 2 divides a; used as key lemma in irrationality proofs."
             ],
             "key_terms": [
-              "Discriminant D",
-              "Quadratic Formula",
-              "Real Roots",
-              "Equal Roots"
+              "Theorem 1.2",
+              "Divisibility Lemma"
             ]
           },
           {
-            "concept": "Word Problems and Applied Modeling",
+            "concept": "Proof of Irrationality by Contradiction",
             "details": [
-              "Translate physical constraints (speed, distance, time, area) into quadratic equations."
+              "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+              "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
             ],
             "evidence_or_examples": [
-              "Motorboat upstream/downstream: 24/(18-x) - 24/(18+x) = 1 => x^2 + 48x - 324 = 0 => stream speed x = 6 km/h."
+              "Proof that √2 is irrational",
+              "Proof that √3, √5, and 3 + 2√5 are irrational"
             ],
             "key_terms": [
-              "Upstream/Downstream Speed",
-              "Mathematical Modeling"
+              "Proof by Contradiction",
+              "Coprime Integers",
+              "Irrational Number"
             ]
           }
         ]
       }
     ],
     "d3_react_flow_tree": {
-      "id": "node_4_root",
-      "label": "Quadratic Equations",
+      "id": "node_1_root",
+      "label": "Real Numbers",
       "node_color": "#0284c7",
       "icon": "book-open",
       "children": [
         {
-          "id": "node_4_b1",
-          "label": "Standard Form and Solution by Factorization",
+          "id": "node_1_b1",
+          "label": "The Fundamental Theorem of Arithmetic",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Standard Form and Solution by Factorization",
+          "hover_popover": "Main Theme: The Fundamental Theorem of Arithmetic",
           "children": [
             {
-              "id": "node_4_c2",
-              "label": "Definition and Splitting Middle Term",
+              "id": "node_1_c2",
+              "label": "Unique Prime Factorisation",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Definition and Splitting Middle Term",
+              "hover_popover": "Concept: Unique Prime Factorisation",
               "details": [
-                "Standard form: ax^2 + bx + c = 0 where a != 0.",
-                "Factorization involves splitting bx into two terms whose coefficients product equals a * c."
+                "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+                "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
+              ]
+            },
+            {
+              "id": "node_1_c3",
+              "label": "HCF and LCM Relationships",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: HCF and LCM Relationships",
+              "details": [
+                "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+                "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+                "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
               ]
             }
           ]
         },
         {
-          "id": "node_4_b3",
-          "label": "Quadratic Formula and Nature of Roots",
+          "id": "node_1_b4",
+          "label": "Revisiting Irrational Numbers & Divisibility Properties",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Quadratic Formula and Nature of Roots",
+          "hover_popover": "Main Theme: Revisiting Irrational Numbers & Divisibility Properties",
           "children": [
             {
-              "id": "node_4_c4",
-              "label": "Discriminant Analysis",
+              "id": "node_1_c5",
+              "label": "Theorem on Prime Divisibility",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Discriminant Analysis",
+              "hover_popover": "Concept: Theorem on Prime Divisibility",
               "details": [
-                "Discriminant D = b^2 - 4ac.",
-                "D > 0: Two distinct real roots: x = (-b ± √D) / (2a).",
-                "D = 0: Two equal real roots: x = -b / (2a).",
-                "D < 0: No real roots."
+                "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
               ]
             },
             {
-              "id": "node_4_c5",
-              "label": "Word Problems and Applied Modeling",
+              "id": "node_1_c6",
+              "label": "Proof of Irrationality by Contradiction",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Word Problems and Applied Modeling",
+              "hover_popover": "Concept: Proof of Irrationality by Contradiction",
               "details": [
-                "Translate physical constraints (speed, distance, time, area) into quadratic equations."
+                "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+                "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
               ]
             }
           ]
         }
       ]
     },
-    "mermaid_syntax": "graph TD\n  Root[Quadratic Equations]\n  Root --> B_2[Standard Form and Solution by Factorization]\n  B_2 --> C_3[Definition and Splitting Middle Term]\n  Root --> B_4[Quadratic Formula and Nature of Roots]\n  B_4 --> C_5[Discriminant Analysis]\n  B_5 --> C_6[Word Problems and Applied Modeling]"
+    "mermaid_syntax": "graph TD\n  Root[Real Numbers]\n  Root --> B_2[The Fundamental Theorem of Arithmetic]\n  B_2 --> C_3[Unique Prime Factorisation]\n  B_3 --> C_4[HCF and LCM Relationships]\n  Root --> B_5[Revisiting Irrational Numbers & Divisibility Properties]\n  B_5 --> C_6[Theorem on Prime Divisibility]\n  B_6 --> C_7[Proof of Irrationality by Contradiction]"
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C04"
+  "chapter_id": "G10-MAT-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

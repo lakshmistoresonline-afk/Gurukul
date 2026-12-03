@@ -1,109 +1,112 @@
 {
   "chapter_number": 10,
-  "chapter_title": "The Other Side of Zero",
+  "chapter_title": "Patterns in Mathematics",
   "quizzes": [
     {
       "question_id": 1,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "What is the additive inverse of -15?",
+      "question_text": "What is the sum of the first 15 consecutive odd numbers starting from 1?",
       "options": [
-        "A. -15",
-        "B. 0",
-        "C. +15",
-        "D. 1/15"
+        "A. 150",
+        "B. 225",
+        "C. 300",
+        "D. 215"
       ],
-      "correct_answer": "C. +15",
-      "step_by_step_solution": "The additive inverse of an integer 'a' is '-a', satisfying a + (-a) = 0. Inverse of -15 is +15 because (-15) + (+15) = 0."
+      "correct_answer": "B. 225",
+      "step_by_step_solution": "The sum of the first n consecutive odd numbers starting from 1 is given by the formula S = n^2. Here, n = 15, so S = 15^2 = 15 x 15 = 225."
     },
     {
       "question_id": 2,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "According to Brahmagupta's zero laws, 0 - (-A) = ____.",
+      "question_text": "The sum of two adjacent triangular numbers T_n and T_{n-1} always equals a ____ number.",
       "options": [],
-      "correct_answer": "A",
-      "step_by_step_solution": "Subtracting a negative quantity is equivalent to adding its positive opposite: 0 - (-A) = 0 + A = A."
+      "correct_answer": "Square",
+      "step_by_step_solution": "By geometric dot representation, combining two adjacent triangular dot arrays forms a square array. Mathematically, T_n + T_{n-1} = n(n+1)/2 + (n-1)n/2 = n^2, which is a square number."
     },
     {
       "question_id": 3,
       "level": "Medium (Level 2)",
       "question_type": "Operational",
-      "question_text": "Evaluate (-8) - (-13).",
+      "question_text": "Evaluate the symmetrical counting sum mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
       "options": [],
-      "correct_answer": "+5",
-      "step_by_step_solution": "Apply subtraction rule a - (-b) = a + b: (-8) - (-13) = -8 + 13 = +5."
+      "correct_answer": "64",
+      "step_by_step_solution": "For a symmetrical up-and-down counting sequence 1 + 2 + ... + n + ... + 2 + 1, the total sum is given by n^2, where n is the central peak number. Here, peak n = 8, so Sum = 8^2 = 64."
     },
     {
       "question_id": 4,
       "level": "Medium (Level 2)",
       "question_type": "Word Problem",
-      "question_text": "A submarine is at 250 m below sea level (-250 m). It ascends 80 m. Find its new position.",
+      "question_text": "Find the 7th term of the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13...).",
       "options": [],
-      "correct_answer": "-170 m (170 m below sea level)",
-      "step_by_step_solution": "Position = -250 + (+80) = -170 m."
+      "correct_answer": "21",
+      "step_by_step_solution": "The Virahānka sequence rule is V_n = V_{n-1} + V_{n-2} for n >= 3, with V_1 = 1, V_2 = 2. Terms: V_1=1, V_2=2, V_3=3, V_4=5, V_5=8, V_6=13, V_7 = 8 + 13 = 21."
     },
     {
       "question_id": 5,
       "level": "Hard (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "Historical Timeline: Alexander the Great was born in 356 BCE and died in 323 BCE. (a) How old was Alexander when he died? (b) How many years after 680 BCE was the year 360 BCE?",
+      "question_text": "A school hall floor is decorated with square tiles arranged in concentric square rings around a central tile. Layer 1 has 1 tile, Layer 2 has 3 tiles, Layer 3 has 5 tiles, and so on. (a) How many tiles are in the 12th outer layer? (b) How many total tiles are required for all 12 layers?",
       "options": [],
-      "correct_answer": "(a) 33 years old, (b) 320 years",
-      "step_by_step_solution": "(a) Age = Birth Year - Death Year = 356 - 323 = 33 years old. (b) Years elapsed = 680 - 360 = 320 years."
+      "correct_answer": "(a) 23 tiles, (b) 144 total tiles",
+      "step_by_step_solution": "(a) The layer tile counts form the odd number sequence T_n = 2n - 1. For the 12th layer (n=12), count = 2(12) - 1 = 23 tiles. (b) The total sum of tiles across 12 layers is the sum of the first 12 odd numbers = n^2 = 12^2 = 144 tiles."
     },
     {
       "question_id": 6,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "Which of the following inequality statements comparing negative integers is TRUE?",
+      "question_text": "What is the 5th term in the sequence of powers of 2 starting at 1 (1, 2, 4, 8, ...)?",
       "options": [
-        "A. -10 > -3",
-        "B. -10 < -3",
-        "C. -10 = -3",
-        "D. -3 < -10"
+        "A. 10",
+        "B. 12",
+        "C. 16",
+        "D. 32"
       ],
-      "correct_answer": "B. -10 < -3",
-      "step_by_step_solution": "On a horizontal number line, values decrease moving to the left. Since -10 lies further to the left than -3, -10 < -3."
+      "correct_answer": "C. 16",
+      "step_by_step_solution": "The sequence of powers of 2 starts as 2^0 = 1, 2^1 = 2, 2^2 = 4, 2^3 = 8, 2^4 = 16. The 5th term is 2^4 = 16."
     },
     {
       "question_id": 7,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "Adding a green (+1) token and a red (-1) token creates a ____ pair that equals 0.",
+      "question_text": "The algebraic formula for the n-th triangular number T_n is ____.",
       "options": [],
-      "correct_answer": "Zero",
-      "step_by_step_solution": "In integer token models, pairing (+1) and (-1) cancels out to 0, forming a Zero-Pair."
+      "correct_answer": "n(n + 1) / 2",
+      "step_by_step_solution": "The n-th triangular number is the sum of the first n natural numbers: 1 + 2 + 3 + ... + n = n(n + 1) / 2."
     },
     {
       "question_id": 8,
       "level": "Medium (Level 2)",
       "question_type": "Short Practice Drill",
-      "question_text": "Evaluate integer calculations: (1) 8 + (-13), (2) (-12) - (-20).",
+      "question_text": "Match the term position n to its triangular number T_n value: (1) n=3, (2) n=4, (3) n=5.",
       "options": [],
-      "correct_answer": "(1) -5, (2) +8",
-      "step_by_step_solution": "(1) 8 + (-13) = -5. (2) (-12) - (-20) = -12 + 20 = +8."
+      "correct_answer": "(1) T_3 = 6, (2) T_4 = 10, (3) T_5 = 15",
+      "step_by_step_solution": "Using T_n = n(n+1)/2: T_3 = 3(4)/2 = 6; T_4 = 4(5)/2 = 10; T_5 = 5(6)/2 = 15."
     },
     {
       "question_id": 9,
       "level": "HOTS (Level 3)",
       "question_type": "Word Problem",
-      "question_text": "Bank Account Overdraft: An account balance is Rs 2500. A deposit of Rs 1200 is made, followed by a withdrawal of Rs 1800. (a) What is the balance after these transactions? (b) A second withdrawal of Rs 2200 is made. Does the account go into overdraft, and by how much?",
+      "question_text": "At a conference of 8 mathematicians, every person shakes hands with every other person exactly once. How many total handshakes occur?",
       "options": [],
-      "correct_answer": "(a) Rs 1900, (b) Yes, overdraft of -Rs 300",
-      "step_by_step_solution": "(a) Balance = 2500 + 1200 - 1800 = Rs 1900. (b) After 2200 withdrawal = 1900 - 2200 = -300. Yes, the account is in overdraft by Rs 300 (-Rs 300)."
+      "correct_answer": "28 handshakes",
+      "step_by_step_solution": "For n people, the total number of handshakes is given by the (n-1)-th triangular number T_{n-1} = (n-1)n / 2. For n = 8 people: T_7 = (7 x 8) / 2 = 28 handshakes."
     },
     {
       "question_id": 10,
       "level": "HOTS (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "Desert Temperature Fluctuation: Daytime temperature in a desert reaches +42°C. At night, it drops to -5°C. (a) Calculate the total temperature drop. (b) The next day, the temperature rises by 38°C from the night temperature. What is the new daytime temperature?",
+      "question_text": "Koch Snowflake Fractal: An initial equilateral triangle has 3 sides. In the 1st iteration, an equilateral triangle is added to the middle third of each side, turning 1 segment into 4 segments. (a) How many total segments does the shape have after 1 iteration? (b) After 2 iterations?",
       "options": [],
-      "correct_answer": "(a) 47°C drop, (b) +33°C",
-      "step_by_step_solution": "(a) Drop = 42 - (-5) = 42 + 5 = 47°C. (b) New temp = -5 + 38 = +33°C."
+      "correct_answer": "(a) 12 segments, (b) 48 segments",
+      "step_by_step_solution": "(a) Initial sides = 3. Each side becomes 4 segments: 3 x 4 = 12 segments. (b) After 2nd iteration, each of the 12 segments becomes 4 segments: 12 x 4 = 48 segments."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C10"
+  "chapter_id": "G6-MAT-U05-C10",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

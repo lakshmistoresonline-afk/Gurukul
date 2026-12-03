@@ -1,116 +1,145 @@
 {
   "chapter_number": 4,
-  "chapter_title": "We the Travellers — II",
+  "chapter_title": "Travelling, Now and Then",
   "mind_map": {
-    "root_node": "We the Travellers — II (Large Number Arithmetic, Patterns & Palindromes)",
+    "root_node": "Travelling, Now and Then (5-Digit Numbers, Indian Place Value & Travel Logistics)",
     "main_branches": [
       {
-        "branch_title": "1. Large Number Column Addition & Subtraction",
+        "branch_title": "1. Historical Transport & Large Number Context",
         "sub_branches": [
           {
-            "sub_title": "Column Alignment & Regrouping Mechanics",
+            "sub_title": "Transport Evolution & Scale",
             "key_nodes": [
-              "Column Alignment Rule: Align numbers strictly by place value columns (TTh, Th, H, T, O)",
-              "Regrouping in Addition (Carrying): Sum >= 10 in any column carries 1 group to left column",
-              "Regrouping in Subtraction (Borrowing): Borrowing 1 from adjacent left column adds 10 to current place value",
-              "Cascading Borrowing Across Zeroes: Borrowing through consecutive zero place values (e.g., 50,000 - 1)"
+              "Historical Modes: Walking, animal-driven carts, hand-paddled log boats (limited distance range)",
+              "Modern High-Speed Modes: Motor boats, diesel/electric trains, highway buses, aviation",
+              "Numerical Scale Shift: Scaling daily travel range from single-digit km to 5-digit km magnitudes (up to 99,999 km)"
             ],
-            "misconception_alert": "Subtracting smaller digit from larger digit regardless of top/bottom position during borrowing.",
-            "formula_or_rule": "Column Arithmetic Rule: Always compute from rightmost Ones place to leftmost place.",
-            "real_world_application": "Calculating multi-leg travel route distances and transport budget balances."
+            "misconception_alert": "Believing larger physical vehicle size automatically implies higher speed or longer distance travel.",
+            "formula_or_rule": "Range Expansion Rule: Transport technological progress increases travel distance capability exponentially.",
+            "real_world_application": "Comparing historical trade routes with modern national highway networks."
           },
           {
-            "sub_title": "Inverse Operations & Self-Checking",
+            "sub_title": "5-Digit Place Value Structure",
             "key_nodes": [
-              "Additive & Subtractive Inverse: Subtraction is inverse of addition (if A + B = C, then C - B = A)",
-              "Verification Protocol: Difference + Subtrahend = Minuend",
-              "Missing Digit Recovery: Solving column puzzles using inverse operational relationships"
+              "Positional Columns (Right to Left): Ones (O), Tens (T), Hundreds (H), Thousands (Th), Ten Thousands (TTh)",
+              "Baseline Magnitude: 10 Thousand = 10,000 (First 5-digit number, 4 zeroes)",
+              "Maximum 5-Digit Value: 99,999 (9 Ten Thousands + 9 Thousands + 9 Hundreds + 9 Tens + 9 Ones)",
+              "Ten Thousands Period: Grouping (TTh, Th) into thousands period separated by Indian system comma (e.g., 58,042)"
             ],
-            "misconception_alert": "Adding minuend and difference to check subtraction instead of adding subtrahend and difference.",
-            "formula_or_rule": "Inverse Verification: Minuend - Subtrahend = Difference <-> Difference + Subtrahend = Minuend.",
-            "real_world_application": "Auditing financial travel logs and verifying highway toll receipts."
+            "misconception_alert": "Confusing a digit's face value with its positional place value (e.g., in 74,520, face value is 7 but place value is 70,000).",
+            "formula_or_rule": "Place Value = Digit x Column Weight (e.g., 7 x 10,000 = 70,000).",
+            "real_world_application": "Reading 5-digit population statistics and highway milestone markings."
           }
         ]
       },
       {
-        "branch_title": "2. Numerical Patterns & Palindromic Sequences",
+        "branch_title": "2. Number Operations, Ordering & Formations",
         "sub_branches": [
           {
-            "sub_title": "Palindromic Numbers & Generation",
+            "sub_title": "Expanded Form & Decompositions",
             "key_nodes": [
-              "Palindromic Number Definition: Number that reads identically forwards and backwards (e.g., 121, 4,554, 10,001)",
-              "Reverse-and-Add Algorithm: Take a number -> Reverse digits -> Add to original -> Repeat until palindrome emerges",
-              "1-Step Palindromes: e.g., 23 + 32 = 55",
-              "Multi-Step Palindromes: e.g., 57 + 75 = 132 -> 132 + 231 = 363"
+              "Additive Decomposition: Expressing numbers as sum of place values (e.g., 67,543 = 60,000 + 7,000 + 500 + 40 + 3)",
+              "Predecessor & Successor: Predecessor = Number - 1; Successor = Number + 1",
+              "Transition Points: 9,999 + 1 = 10,000 (4-digit to 5-digit boundary)"
             ],
-            "misconception_alert": "Assuming all numbers become palindromes in exactly one reverse-and-add step.",
-            "formula_or_rule": "Palindromic Rule: N = Reverse(N) defines palindromic numerical symmetry.",
-            "real_world_application": "Vehicle odometer special symmetry readings and cryptographic code puzzles."
+            "misconception_alert": "Omitting zero terms in expanded form notation (e.g., writing 50,402 as 50,000 + 400 + 2 instead of accounting for 0 Thousands).",
+            "formula_or_rule": "Expanded Form = Sum of (Digit x Place Value Weight) for all non-zero digits.",
+            "real_world_application": "Breaking down bank cheque amounts and financial receipts."
           },
           {
-            "sub_title": "Consecutive Number Sum Patterns",
+            "sub_title": "Digit Permutations & Comparative Analysis",
             "key_nodes": [
-              "Consecutive Natural Sums: Sum of 1+2+3+...+n = n(n+1)/2",
-              "Pairing Strategy (Gauss Trick): Summing outer pairs (e.g., 1+10=11, 2+9=11 -> 5 pairs of 11 = 55)",
-              "Sequential Series Increments: Observing constant differences in arithmetic sequences"
+              "Column-by-Column Comparison: Compare digits from leftmost place (Ten Thousands) to rightmost (Ones)",
+              "Greatest Number Formation: Arrange given digits in strict descending order (e.g., digits 3,0,8,5,2 -> 85,320)",
+              "Smallest Number Formation: Arrange digits in ascending order, ensuring leading digit is non-zero (e.g., digits 3,0,8,5,2 -> 20,358)"
             ],
-            "misconception_alert": "Missing middle terms when calculating sums of long consecutive number series.",
-            "formula_or_rule": "Gauss Series Sum Formula: Sum = (Number of Terms / 2) x (First Term + Last Term).",
-            "real_world_application": "Counting stacked freight boxes and calculating staircase steps."
+            "misconception_alert": "Placing zero as the leading digit when forming smallest n-digit numbers (e.g., 02,358 is a 4-digit value, not 5-digit).",
+            "formula_or_rule": "Comparative Rule: A number with a larger digit in the highest place value column is strictly greater.",
+            "real_world_application": "Sorting vehicle license plate numbers and highway registration codes."
           }
         ]
       },
       {
-        "branch_title": "3. Travel Logistics & Fuel Budgeting Math",
+        "branch_title": "3. Rounding Off, Estimation & Speed Calculations",
         "sub_branches": [
           {
-            "sub_title": "Trip Distance & Fuel Costing",
+            "sub_title": "Rounding Off Benchmarks",
             "key_nodes": [
-              "Multi-City Route Sums: Summing leg distances across state highways",
-              "Round-Trip Calculation: Round-Trip Distance = 2 x Single-Leg Distance",
-              "Fuel Expense Computation: Total Cost = (Total Distance / Vehicle Mileage) x Fuel Price per Litre"
+              "Nearest Tens Rule: Inspect ones digit; if >= 5, round tens up, else round down",
+              "Nearest Hundreds Rule: Inspect tens digit; if >= 5, round hundreds up",
+              "Nearest Thousands Rule: Inspect hundreds digit; if >= 5, round thousands up",
+              "Logistical Utility: Enables rapid mental estimation for fuel budgets and total travel times"
             ],
-            "misconception_alert": "Calculating one-way mileage for round-trip travel budgets.",
-            "formula_or_rule": "Fuel Expense = (Net Distance / Km per Litre) x Price per Litre.",
-            "real_world_application": "Fleet management budgets, vacation trip planning, and commercial logistics."
+            "misconception_alert": "Rounding down when the decision digit is exactly 5 (5 requires rounding up to higher benchmark).",
+            "formula_or_rule": "Benchmark Rule: Decision digit >= 5 -> Target place incremented by 1; trailing digits set to 0.",
+            "real_world_application": "Estimating total road trip expenses, fuel volume required, and hotel stays."
+          },
+          {
+            "sub_title": "Odometer Deltas & Speed-Distance-Time Math",
+            "key_nodes": [
+              "Odometer Tracking: Final Odometer Reading - Initial Odometer Reading = Net Distance Covered",
+              "Speed Formula: Speed = Distance / Time (e.g., 200 km in 4 hours = 50 km/h)",
+              "Distance Formula: Distance = Speed x Time (e.g., 60 km/h for 3.5 hours = 210 km)",
+              "Time Formula: Time = Distance / Speed"
+            ],
+            "misconception_alert": "Adding initial and final odometer readings instead of subtracting them to find distance.",
+            "formula_or_rule": "Distance Delta = Reading_final - Reading_initial; Distance = Speed x Time.",
+            "real_world_application": "Monitoring commercial bus transit logs, train arrival schedules, and vehicle fuel efficiency."
           }
         ]
       }
     ]
   },
   "image_asset": {
-    "chapter_number": 4,
-    "image_id": "ch04_column_regrouping",
-    "file_name": "ch04_column_regrouping.png",
-    "local_url": "/assets/images/ch04_column_regrouping.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "5-Digit Column Regrouping & Palindrome Cascade",
-    "description": "Column addition/subtraction with regrouping across zero and 4-step reverse-and-add palindrome generation.",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Ten Thousands Borrow Column",
-        "x_percent": 20.0,
-        "y_percent": 30.0,
-        "w_percent": 12.0,
-        "h_percent": 40.0
-      },
-      {
-        "label": "Thousands Column",
-        "x_percent": 34.0,
-        "y_percent": 30.0,
-        "w_percent": 12.0,
-        "h_percent": 40.0
-      },
-      {
-        "label": "Palindrome Reverse Step",
-        "x_percent": 70.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
         "y_percent": 45.0,
-        "w_percent": 20.0,
-        "h_percent": 25.0
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
+        "x_percent": 50.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       }
     ]
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C04"
+  "chapter_id": "G5-MAT-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

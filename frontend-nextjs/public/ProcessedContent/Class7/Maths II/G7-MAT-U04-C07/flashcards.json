@@ -1,28 +1,44 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Finding the Unknown",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch7",
-    "chapter_number": 7,
-    "title": "Algebraic Balance Scale",
-    "url": "/assets/images/ch7_weighing_scale_balance.png",
-    "caption": "Balanced scale illustrating 2e + 2 = 8 kg solved systematically via inverse operations.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 5,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "LHS Pan",
-        "popover_text": "LHS: 2 unknown egg weights 'e' + 2 kg weight."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 65,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "RHS Pan",
-        "popover_text": "RHS: 8 kg fixed weight."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -30,9 +46,9 @@
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "phonetic_guide": "[Phonetic Guide: What is an algebraic...]",
-      "front_question": "What is an algebraic equation and what does a variable represent?",
-      "back_answer": "An equation is a mathematical statement asserting that two expressions are equal (LHS = RHS). A variable is a symbol/letter (like x, y, k) representing an unknown value.",
+      "phonetic_guide": "[Phonetic Guide: What is the mathemat...]",
+      "front_question": "What is the mathematical definition of geometric congruence between two plane figures?",
+      "back_answer": "Two plane figures are congruent if they have the exact same shape and the exact same size, so that one can be superimposed onto the other to fit perfectly without gaps or overlaps.",
       "graphic_description": "Visual diagram representing key concept for card 1",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -44,9 +60,9 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: Explain the weighing...]",
-      "front_question": "Explain the weighing scale metaphor for maintaining equality in an equation.",
-      "back_answer": "An equation behaves like a balanced scale. Performing the exact same mathematical operation (adding, subtracting, multiplying, or dividing equal non-zero amounts) on both sides maintains balance/equality.",
+      "phonetic_guide": "[Phonetic Guide: Why does the order o...]",
+      "front_question": "Why does the order of vertices matter when writing a triangle congruence statement like ΔABC ≅ ΔXYZ?",
+      "back_answer": "The vertex order strictly specifies correspondence between matching vertices (A↔X, B↔Y, C↔Z), matching sides (AB=XY, BC=YZ, AC=XZ), and matching angles (∠A=∠X, ∠B=∠Y, ∠C=∠Z).",
       "graphic_description": "Visual diagram representing key concept for card 2",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -58,9 +74,9 @@
     {
       "card_id": 3,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: What are systematic ...]",
-      "front_question": "What are systematic inverse operations and how are they paired?",
-      "back_answer": "Inverse operations undo each other to isolate the variable: Addition is inverted by Subtraction (+a ↔ -a); Multiplication is inverted by Division (×a ↔ ÷a).",
+      "phonetic_guide": "[Phonetic Guide: State the SSS (Side-...]",
+      "front_question": "State the SSS (Side-Side-Side) congruence criterion for triangles.",
+      "back_answer": "If three sides of one triangle are respectively equal to three sides of another triangle, then the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 3",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -71,10 +87,10 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental / Observational Insights",
-      "phonetic_guide": "[Phonetic Guide: How does a function ...]",
-      "front_question": "How does a function machine work forward and backward to solve for an unknown input?",
-      "back_answer": "Forward: Input 'x' undergoes sequential operations to produce output. Backward: Starting from the output, perform inverse operations in REVERSE sequence to retrieve the original input 'x'.",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: What is the key requ...]",
+      "front_question": "What is the key requirement regarding the angle position in the SAS congruence criterion?",
+      "back_answer": "The angle must be the INCLUDED angle—strictly located between the two known equal sides. Side-Side-Angle (SSA) does not guarantee congruence.",
       "graphic_description": "Visual diagram representing key concept for card 4",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -85,10 +101,10 @@
     },
     {
       "card_id": 5,
-      "level": "Basic Recall",
-      "phonetic_guide": "[Phonetic Guide: What is the historic...]",
-      "front_question": "What is the historical meaning and significance of 'Bījagaṇita' in ancient Indian mathematics?",
-      "back_answer": "'Bījagaṇita' is the ancient Indian term for algebra. 'Bīja' means seed; solving an equation was viewed as nurturing the seed step-by-step to reveal the hidden tree (unknown answer).",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: State the RHS (Right...]",
+      "front_question": "State the RHS (Right-Hypotenuse-Side) congruence criterion.",
+      "back_answer": "If in two right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of the other triangle, the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 5",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -100,9 +116,9 @@
     {
       "card_id": 6,
       "level": "Scientific Reasoning & Application",
-      "phonetic_guide": "[Phonetic Guide: Solve the linear equ...]",
-      "front_question": "Solve the linear equation 5x + 2 = 3x - 4 step-by-step using inverse operations.",
-      "back_answer": "1. Subtract 3x from both sides: 2x + 2 = -4.\n2. Subtract 2 from both sides: 2x = -6.\n3. Divide both sides by 2: x = -3.\nVerification: LHS = 5(-3)+2 = -13; RHS = 3(-3)-4 = -13.",
+      "phonetic_guide": "[Phonetic Guide: Why does the AAA (An...]",
+      "front_question": "Why does the AAA (Angle-Angle-Angle) condition fail to establish congruence between two triangles?",
+      "back_answer": "AAA guarantees that two triangles have the same shape (similarity), but it does not guarantee that they have the same size (e.g., an equilateral triangle with 1 cm sides and another with 10 cm sides both have 60° angles but are not congruent).",
       "graphic_description": "Visual diagram representing key concept for card 6",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -113,11 +129,25 @@
     },
     {
       "card_id": 7,
-      "level": "Scientific Reasoning & Application",
-      "phonetic_guide": "[Phonetic Guide: Identify and correct...]",
-      "front_question": "Identify and correct the common mistake in expanding 3(x + 2) = 3x + 2.",
-      "back_answer": "Common mistake: Distributing the factor 3 to only the first term. Correct approach: Multiply 3 across ALL terms inside parentheses using the distributive law: 3(x + 2) = 3x + 6.",
+      "level": "Experimental / Observational Insights",
+      "phonetic_guide": "[Phonetic Guide: In a paper cut-out s...]",
+      "front_question": "In a paper cut-out superimposition test, what rigid motions are permitted to align two figures?",
+      "back_answer": "Translation (sliding), Rotation (turning), and Reflection (flipping) are permitted because rigid motions preserve distance and angle measures without altering size or shape.",
       "graphic_description": "Visual diagram representing key concept for card 7",
+      "mnemonic": "Key Rule Memory Anchor",
+      "sm2_ratings": {
+        "easy": "Repeat in 4 days",
+        "medium": "Repeat in 2 days",
+        "hard": "Repeat today"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Scientific Reasoning & Application",
+      "phonetic_guide": "[Phonetic Guide: In ΔABC, if side AB ...]",
+      "front_question": "In ΔABC, if side AB = AC and ∠A = 50°, calculate the measure of ∠B and ∠C.",
+      "back_answer": "Since AB = AC, angles opposite to equal sides are equal (∠B = ∠C). Angle sum = 180° ⇒ 50° + 2(∠B) = 180° ⇒ 2(∠B) = 130° ⇒ ∠B = 65° and ∠C = 65°.",
+      "graphic_description": "Visual diagram representing key concept for card 8",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
         "easy": "Repeat in 4 days",
@@ -128,5 +158,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C07"
+  "chapter_id": "G7-MAT-U04-C07",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

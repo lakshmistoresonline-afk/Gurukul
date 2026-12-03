@@ -1,17 +1,28 @@
 {
   "chapter_number": 9,
-  "chapter_title": "Some Applications of Trigonometry",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Applies trigonometric ratios to measure real-world heights and distances using line of sight, angle of elevation, and angle of depression.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "9.1 Line of Sight & Angles of Elevation / Depression",
-        "full_explanation": "Line of sight connects observer's eye to target. Angle of elevation is angle above horizontal line; angle of depression is angle below horizontal line.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Key Property",
-            "title": "Alternate Angles",
-            "content": "Angle of depression from top equals angle of elevation from ground."
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -19,57 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-901",
-      "aim_or_objective": "Determine height of tower using Clinometer.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Clinometer, tape measure"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "Measure distance d from tower base",
-        "Read angle of elevation θ",
-        "Calculate h = d * tan θ"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Height obtained without physical climbing.",
-      "conclusion_or_principle": "Indirect height measurement via trigonometry."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 9.1 Elevation and Depression Schema",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Observer Eye",
-          "Horizontal Baseline",
-          "Angle of Elevation",
-          "Angle of Depression"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw observer looking up at top and down at base relative to horizontal line.",
-        "structural_or_conceptual_explanation": "Standard layout for height and distance problems."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Common Height Calculations",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Angle θ",
-          "tan θ Value",
-          "Height Multiplier"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "30°",
-            "1/√3",
-            "h = d / √3"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "45°",
-            "1",
-            "h = d"
-          ],
-          [
-            "60°",
-            "√3",
-            "h = d * √3"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -77,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Height-Distance Formula",
-      "definition_or_meaning": "Relates object height h and distance d via tangent ratio.",
-      "si_unit_or_notation": "tan θ = Opposite / Adjacent",
-      "example_or_application": "If d = 10m, θ = 45° -> h = 10m"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 9.1 Q1",
-        "question": "Circus artist climbs 20 m rope tied from top of pole to ground at 30°. Find height of pole.",
-        "answer": "sin 30° = AB / 20 => 1/2 = AB / 20 => AB = 10 m."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "A pole 6 m high casts shadow 2√3 m long. Sun's elevation is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 60°",
-          "B) 45°",
-          "C) 30°",
-          "D) 90°"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
         "answer": "A",
-        "explanation": "tan θ = 6 / (2√3) = √3 => θ = 60°."
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Ladder against wall makes 60° with ground. Foot is 2.5 m from wall. Find ladder length.",
-        "answer": "cos 60° = 2.5 / L => 1/2 = 2.5 / L => L = 5 m."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Angle of elevation of top of tower from two points at distances a and b from base are complementary. Prove height is √(ab).",
-        "answer": "tan θ = h/a and tan(90-θ) = cot θ = h/b. tan θ * cot θ = (h/a)*(h/b) = 1 => h^2/(ab) = 1 => h = √(ab)."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "As observed from top of 75 m lighthouse, angles of depression of two ships are 30° and 45°. Find distance between ships.",
-        "answer": "Ship 1 at 45°: tan 45° = 75/x => x = 75 m. Ship 2 at 30°: tan 30° = 75/y => y = 75√3 m. Distance = y - x = 75(√3 - 1) m ≈ 54.9 m."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Statue 1.6 m tall on top of pedestal. Angles of elevation of top of statue and top of pedestal are 60° and 45°.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find pedestal height.",
-            "answer": "tan 45° = h/d => d = h. tan 60° = (h+1.6)/h => √3 h = h + 1.6 => h(√3 - 1) = 1.6 => h = 0.8(√3 + 1) m."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Measuring angle of depression from vertical axis instead of horizontal baseline.",
-        "correct_fact_or_method": "Always measure angle of depression downward from the horizontal baseline."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C09"
+  "chapter_id": "G10-MAT-U03-C09",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

@@ -1,12 +1,12 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Statistics",
+  "chapter_title": "Real Numbers",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "State the formula for Class Mark (xi) of a class interval.",
-      "back_answer": "Class Mark xi = (Upper Class Limit + Lower Class Limit) / 2.",
+      "front_question": "State the Fundamental Theorem of Arithmetic.",
+      "back_answer": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -28,8 +28,8 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "front_question": "State the Step-Deviation formula for calculating the Mean x̄ of grouped data.",
-      "back_answer": "x̄ = a + h × (Σfi ui / Σfi), where ui = (xi - a) / h, a is assumed mean, and h is class size.",
+      "front_question": "What is the mathematical relationship between the HCF, LCM, and product of two positive integers a and b?",
+      "back_answer": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -50,9 +50,9 @@
     },
     {
       "card_id": 3,
-      "level": "Conceptual Understanding",
-      "front_question": "State the formula for Mode of grouped data and define each term.",
-      "back_answer": "Mode = l + [(f1 - f0) / (2f1 - f0 - f2)] × h, where l = lower limit of modal class, f1 = modal class frequency, f0 = preceding class frequency, f2 = succeeding class frequency, h = class size.",
+      "level": "Experimental / Observational Insights",
+      "front_question": "If p is a prime number and p divides a^2 (where a is a positive integer), what can be concluded about p and a?",
+      "back_answer": "By Theorem 1.2, if a prime p divides a^2, then p must also divide a.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -73,9 +73,9 @@
     },
     {
       "card_id": 4,
-      "level": "Conceptual Understanding",
-      "front_question": "State the formula for Median of grouped data.",
-      "back_answer": "Median = l + [(n/2 - cf) / f] × h, where l = lower limit of median class, n = total frequency, cf = cumulative frequency of class preceding median class, f = median class frequency, h = class size.",
+      "level": "Scientific Reasoning & Application",
+      "front_question": "Explain why 6^n cannot end with the digit 0 for any natural number n.",
+      "back_answer": "For a number to end in digit 0, its prime factorisation must contain the prime factor 5. Since 6^n = (2 × 3)^n = 2^n × 3^n, its prime factors are only 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 cannot be a factor, so 6^n never ends in 0.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -96,9 +96,9 @@
     },
     {
       "card_id": 5,
-      "level": "Basic Recall",
-      "front_question": "State the Empirical Relationship between Mean, Median, and Mode.",
-      "back_answer": "3 Median = Mode + 2 Mean.",
+      "level": "Scientific Reasoning & Application",
+      "front_question": "Outline the proof by contradiction strategy used to prove √2 is irrational.",
+      "back_answer": "Assume √2 is rational, i.e., √2 = a/b where a and b are coprime integers. Squaring gives a^2 = 2b^2, meaning 2 divides a^2 and thus 2 divides a. Writing a = 2c gives 4c^2 = 2b^2 => b^2 = 2c^2, so 2 divides b. This contradicts that a and b are coprime, proving √2 is irrational.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -119,9 +119,9 @@
     },
     {
       "card_id": 6,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If Mode = 12 and Mean = 15 for a distribution, calculate Median using empirical formula.",
-      "back_answer": "3 Median = Mode + 2 Mean => 3 Median = 12 + 2(15) = 42 => Median = 42 / 3 = 14.",
+      "level": "Conceptual Understanding",
+      "front_question": "Find the HCF and LCM of 96 and 404 using the prime factorisation method.",
+      "back_answer": "Prime factorisations: 96 = 2^5 × 3, 404 = 2^2 × 101. HCF is the product of smallest powers of common factors: HCF = 2^2 = 4. LCM = (96 × 404) / 4 = 9696.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -143,5 +143,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C13"
+  "chapter_id": "G10-MAT-U04-C13",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

@@ -1,36 +1,44 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Operations with Integers",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch2",
-    "chapter_number": 2,
-    "title": "Integer Token Bag & Zero Pair Model",
-    "url": "/assets/images/ch2_integer_token_model.png",
-    "caption": "Token bag representation of positive (+1) green tokens, negative (-1) red tokens, and zero pairs.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 8,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Positive Bag",
-        "popover_text": "Bag A contains +4 green tokens (+1 each)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 38,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Zero Pairs",
-        "popover_text": "Green (+1) and Red (-1) tokens combine to form net 0 value."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
       },
       {
-        "x_percent": 68,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Negative Multiplication",
-        "popover_text": "(-4) × (-2) = +8: Removing 8 red tokens leaves +8 positive green tokens."
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -38,7 +46,7 @@
   "question_papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 2 Practice Paper (Token Model & Additive Inverses)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -47,26 +55,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In the token model, what is the net value of one green token (+1) and one red token (-1)?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) +2",
-                "B) -2",
-                "C) 0",
-                "D) +1"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "C) 0",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the additive inverse of -25?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) -25",
-                "B) +25",
-                "C) 0",
-                "D) 1/25"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) +25",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -76,15 +84,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Define a 'Zero Pair' in the token model and write its mathematical equation.",
-              "marking_scheme_answer": "A Zero Pair consists of one positive (+1) token and one negative (-1) token combined together, having a net value of 0: (+1) + (-1) = 0.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) (-12) + (+18), (b) (-15) - (-20).",
-              "marking_scheme_answer": "(a) (-12) + 18 = +6. (b) (-15) - (-20) = -15 + 20 = +5.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -93,8 +101,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain how subtracting an integer is equivalent to adding its additive inverse. Illustrate with (-7) - (+4) and (-7) - (-4).",
-              "marking_scheme_answer": "Rule: a - b = a + (-b). 1) (-7) - (+4) = (-7) + (-4) = -11. 2) (-7) - (-4) = (-7) + (+4) = -3.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -104,8 +112,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A bank account shows a balance of ₹500. Over 4 days, transactions are: Deposit ₹200, Withdraw ₹350, Withdraw ₹150, Deposit ₹100. (a) Express each transaction as an integer. (b) Find final balance.",
-              "marking_scheme_answer": "(a) +200, -350, -150, +100. (b) Final balance = 500 + 200 - 350 - 150 + 100 = ₹300.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -114,7 +122,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 2 Practice Paper (Integer Multiplication Sign Rules)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -123,26 +131,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the product of (-14) × (-5)?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) -70",
-                "B) +70",
-                "C) -19",
-                "D) +19"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "B) +70",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the sign of the product when five negative integers are multiplied together?",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) Positive",
-                "B) Negative",
-                "C) Zero",
-                "D) Depends on values"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) Negative",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -152,14 +160,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "State the general sign rules for multiplying two integers.",
-              "marking_scheme_answer": "1) Like signs produce a positive product: (+)×(+) = +, (-)×(-) = +. 2) Unlike signs produce a negative product: (+)×(-) = -, (-)×(+) = -.",
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) 12 × (-6), (b) (-8) × (-9) × (-2).",
-              "marking_scheme_answer": "(a) 12 × (-6) = -72. (b) (-8) × (-9) × (-2) = (+72) × (-2) = -144.",
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
               "marks": 3
             }
           ]
@@ -169,8 +177,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how the token model explains (-3) × (-4) = +12 starting with an empty bag.",
-              "marking_scheme_answer": "1) Multiplier -3 means removing 4 negative (red) tokens 3 times. 2) Insert 12 zero pairs (12 green + 12 red) into empty bag. 3) Remove 12 red tokens. 4) Remaining tokens in bag are 12 green (+1) tokens, proving (-3) × (-4) = +12.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -180,8 +188,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A cold storage facility drops temperature at 3°C per hour from an initial temperature of 15°C. (a) Write the temperature change rate as an integer. (b) Calculate temperature after 8 hours.",
-              "marking_scheme_answer": "(a) Rate = -3°C per hour. (b) Change in 8 hours = 8 × (-3) = -24°C. Final temp = 15 + (-24) = -9°C.",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -190,7 +198,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 2 Practice Paper (Integer Division)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -199,26 +207,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is 36 ÷ (-18)?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) 2",
-                "B) -2",
-                "C) 18",
-                "D) -18"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "B) -2",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is (-46) ÷ (-23)?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) -2",
-                "B) +2",
-                "C) -69",
-                "D) +69"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "B) +2",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -228,14 +236,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why division of integers is the inverse operation of multiplication.",
-              "marking_scheme_answer": "If a × b = c, then c ÷ b = a and c ÷ a = b. For example, since (-4) × (-5) = 20, then 20 ÷ (-5) = -4.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) (-81) ÷ 9, (b) (-100) ÷ (-25), (c) 0 ÷ (-15).",
-              "marking_scheme_answer": "(a) -9, (b) +4, (c) 0.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -245,8 +253,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In a test, (+4) marks are given for every correct answer and (-2) marks for every incorrect answer. (a) Radhika scored 20 marks with 8 correct answers. How many incorrect answers did she give? (b) Jay scored -6 marks with 3 correct answers. How many incorrect answers did he give?",
-              "marking_scheme_answer": "(a) Correct score = 8 × 4 = 32. Incorrect score = 20 - 32 = -12. Incorrect count = (-12) ÷ (-2) = 6. (b) Correct score = 3 × 4 = 12. Incorrect score = -6 - 12 = -18. Incorrect count = (-18) ÷ (-2) = 9.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -256,8 +264,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A elevator in a mine shaft descends at a speed of 6 meters per minute starting from 10 meters above ground level (+10 m). (a) Write its position formula. (b) Find its position after 20 minutes. (c) How long will it take to reach -110 m?",
-              "marking_scheme_answer": "(a) Position = 10 - 6t. (b) After 20 min = 10 - 6(20) = 10 - 120 = -110 m. (c) Time = (Distance to descend 120 m) / 6 = 20 minutes.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -266,7 +274,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 2 Practice Paper (Distributive Property)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -275,26 +283,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which expression illustrates the Distributive Property of Multiplication over Addition?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) a + b = b + a",
-                "B) a × (b + c) = (a × b) + (a × c)",
-                "C) (a × b) × c = a × (b × c)",
-                "D) a + 0 = a"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) a × (b + c) = (a × b) + (a × c)",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate 18 × (-99) using the distributive property.",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) -1782",
-                "B) -1800",
-                "C) -1718",
-                "D) +1782"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "A) -1782",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -304,15 +312,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Use distributive property to evaluate: (-25) × 102.",
-              "marking_scheme_answer": "(-25) × (100 + 2) = [(-25) × 100] + [(-25) × 2] = -2500 + (-50) = -2550.",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Verify distributive property for a = -3, b = 4, c = -2.",
-              "marking_scheme_answer": "LHS = (-3) × [4 + (-2)] = (-3) × 2 = -6. RHS = [(-3)×4] + [(-3)×(-2)] = -12 + 6 = -6. LHS = RHS verified.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -321,8 +329,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A cement company earns profit ₹8 per white bag sold and loss ₹5 per grey bag sold. (a) If it sells 3000 white bags and 5000 grey bags, find net profit/loss. (b) How many white bags must it sell to have zero profit/loss if 6400 grey bags are sold?",
-              "marking_scheme_answer": "(a) Profit = 3000 × 8 = ₹24000. Loss = 5000 × (-5) = -₹25000. Net = 24000 - 25000 = -₹1000 (Loss of ₹1000). (b) Total loss = 6400 × 5 = ₹32000. White bags needed = 32000 / 8 = 4000 bags.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -332,8 +340,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A submarine at sea level (0 m) descends at 5 m/min. Simultaneously, a drone at +30 m descends at 2 m/min. (a) Write submarine position after 10 min. (b) Write drone position after 10 min. (c) Find vertical distance between them at t = 10 min.",
-              "marking_scheme_answer": "(a) Submarine = 10 × (-5) = -50 m. (b) Drone = 30 - (10 × 2) = +10 m. (c) Distance = 10 - (-50) = 60 meters.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -342,7 +350,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 2 Practice Paper (Comprehensive Integer Word Problems)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -351,26 +359,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find three consecutive integers whose product is -24.",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) -2, -3, -4",
-                "B) -1, -2, -3",
-                "C) -4, -3, -2",
-                "D) -2, -1, 0"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "C) -4, -3, -2",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which expression equals zero?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) (-5) × 0",
-                "B) (-5) ÷ 1",
-                "C) 5 ÷ (-5)",
-                "D) (-5) + (-5)"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "A) (-5) × 0",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -380,15 +388,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find a pair of integers whose sum is -7 and product is 12.",
-              "marking_scheme_answer": "The integers are -3 and -4 because (-3) + (-4) = -7 and (-3) × (-4) = +12.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: [(-36) ÷ 12] ÷ 3 vs (-36) ÷ [12 ÷ 3]. Is division associative?",
-              "marking_scheme_answer": "1) [(-36) ÷ 12] ÷ 3 = (-3) ÷ 3 = -1. 2) (-36) ÷ [12 ÷ 3] = (-36) ÷ 4 = -9. Since -1 ≠ -9, division is NOT associative.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -397,8 +405,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A shopkeeper earns ₹1 profit on selling a pen and incurs a loss of 40 paise (₹0.40) per pencil. (a) In one month he incurs a loss of ₹5 after selling 45 pens. How many pencils did he sell? (b) Next month he earns no profit/loss; if he sells 70 pens, how many pencils were sold?",
-              "marking_scheme_answer": "(a) Profit on pens = 45 × 1 = ₹45. Total loss = -₹5. Loss on pencils = -5 - 45 = -₹50 = -5000 paise. Pencils sold = 5000 / 40 = 125 pencils. (b) Profit on pens = ₹70. Loss on pencils needed = ₹70 = 7000 paise. Pencils sold = 7000 / 40 = 175 pencils.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -408,8 +416,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A mountain climber starts at +1200 m above sea level. He climbs up 350 m, then descends 600 m due to bad weather, and finally climbs up 250 m. (a) Represent each movement as an integer. (b) Calculate his final altitude.",
-              "marking_scheme_answer": "(a) +350, -600, +250. (b) Final altitude = 1200 + 350 - 600 + 250 = 1200 m above sea level.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -418,7 +426,7 @@
     },
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 2 Practice Paper (Token Model & Additive Inverses)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -427,26 +435,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In the token model, what is the net value of one green token (+1) and one red token (-1)?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) +2",
-                "B) -2",
-                "C) 0",
-                "D) +1"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "C) 0",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the additive inverse of -25?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) -25",
-                "B) +25",
-                "C) 0",
-                "D) 1/25"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) +25",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -456,15 +464,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Define a 'Zero Pair' in the token model and write its mathematical equation.",
-              "marking_scheme_answer": "A Zero Pair consists of one positive (+1) token and one negative (-1) token combined together, having a net value of 0: (+1) + (-1) = 0.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) (-12) + (+18), (b) (-15) - (-20).",
-              "marking_scheme_answer": "(a) (-12) + 18 = +6. (b) (-15) - (-20) = -15 + 20 = +5.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -473,8 +481,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain how subtracting an integer is equivalent to adding its additive inverse. Illustrate with (-7) - (+4) and (-7) - (-4).",
-              "marking_scheme_answer": "Rule: a - b = a + (-b). 1) (-7) - (+4) = (-7) + (-4) = -11. 2) (-7) - (-4) = (-7) + (+4) = -3.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -484,8 +492,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A bank account shows a balance of ₹500. Over 4 days, transactions are: Deposit ₹200, Withdraw ₹350, Withdraw ₹150, Deposit ₹100. (a) Express each transaction as an integer. (b) Find final balance.",
-              "marking_scheme_answer": "(a) +200, -350, -150, +100. (b) Final balance = 500 + 200 - 350 - 150 + 100 = ₹300.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -494,7 +502,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 2 Practice Paper (Integer Multiplication Sign Rules)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -503,26 +511,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the product of (-14) × (-5)?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) -70",
-                "B) +70",
-                "C) -19",
-                "D) +19"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "B) +70",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the sign of the product when five negative integers are multiplied together?",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) Positive",
-                "B) Negative",
-                "C) Zero",
-                "D) Depends on values"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) Negative",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -532,14 +540,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "State the general sign rules for multiplying two integers.",
-              "marking_scheme_answer": "1) Like signs produce a positive product: (+)×(+) = +, (-)×(-) = +. 2) Unlike signs produce a negative product: (+)×(-) = -, (-)×(+) = -.",
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) 12 × (-6), (b) (-8) × (-9) × (-2).",
-              "marking_scheme_answer": "(a) 12 × (-6) = -72. (b) (-8) × (-9) × (-2) = (+72) × (-2) = -144.",
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
               "marks": 3
             }
           ]
@@ -549,8 +557,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe step-by-step how the token model explains (-3) × (-4) = +12 starting with an empty bag.",
-              "marking_scheme_answer": "1) Multiplier -3 means removing 4 negative (red) tokens 3 times. 2) Insert 12 zero pairs (12 green + 12 red) into empty bag. 3) Remove 12 red tokens. 4) Remaining tokens in bag are 12 green (+1) tokens, proving (-3) × (-4) = +12.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -560,8 +568,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A cold storage facility drops temperature at 3°C per hour from an initial temperature of 15°C. (a) Write the temperature change rate as an integer. (b) Calculate temperature after 8 hours.",
-              "marking_scheme_answer": "(a) Rate = -3°C per hour. (b) Change in 8 hours = 8 × (-3) = -24°C. Final temp = 15 + (-24) = -9°C.",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -570,7 +578,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 2 Practice Paper (Integer Division)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -579,26 +587,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is 36 ÷ (-18)?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) 2",
-                "B) -2",
-                "C) 18",
-                "D) -18"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "B) -2",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is (-46) ÷ (-23)?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) -2",
-                "B) +2",
-                "C) -69",
-                "D) +69"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "B) +2",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -608,14 +616,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why division of integers is the inverse operation of multiplication.",
-              "marking_scheme_answer": "If a × b = c, then c ÷ b = a and c ÷ a = b. For example, since (-4) × (-5) = 20, then 20 ÷ (-5) = -4.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: (a) (-81) ÷ 9, (b) (-100) ÷ (-25), (c) 0 ÷ (-15).",
-              "marking_scheme_answer": "(a) -9, (b) +4, (c) 0.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -625,8 +633,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In a test, (+4) marks are given for every correct answer and (-2) marks for every incorrect answer. (a) Radhika scored 20 marks with 8 correct answers. How many incorrect answers did she give? (b) Jay scored -6 marks with 3 correct answers. How many incorrect answers did he give?",
-              "marking_scheme_answer": "(a) Correct score = 8 × 4 = 32. Incorrect score = 20 - 32 = -12. Incorrect count = (-12) ÷ (-2) = 6. (b) Correct score = 3 × 4 = 12. Incorrect score = -6 - 12 = -18. Incorrect count = (-18) ÷ (-2) = 9.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -636,8 +644,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A elevator in a mine shaft descends at a speed of 6 meters per minute starting from 10 meters above ground level (+10 m). (a) Write its position formula. (b) Find its position after 20 minutes. (c) How long will it take to reach -110 m?",
-              "marking_scheme_answer": "(a) Position = 10 - 6t. (b) After 20 min = 10 - 6(20) = 10 - 120 = -110 m. (c) Time = (Distance to descend 120 m) / 6 = 20 minutes.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -646,7 +654,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 2 Practice Paper (Distributive Property)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -655,26 +663,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which expression illustrates the Distributive Property of Multiplication over Addition?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) a + b = b + a",
-                "B) a × (b + c) = (a × b) + (a × c)",
-                "C) (a × b) × c = a × (b × c)",
-                "D) a + 0 = a"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) a × (b + c) = (a × b) + (a × c)",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate 18 × (-99) using the distributive property.",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) -1782",
-                "B) -1800",
-                "C) -1718",
-                "D) +1782"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "A) -1782",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -684,15 +692,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Use distributive property to evaluate: (-25) × 102.",
-              "marking_scheme_answer": "(-25) × (100 + 2) = [(-25) × 100] + [(-25) × 2] = -2500 + (-50) = -2550.",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Verify distributive property for a = -3, b = 4, c = -2.",
-              "marking_scheme_answer": "LHS = (-3) × [4 + (-2)] = (-3) × 2 = -6. RHS = [(-3)×4] + [(-3)×(-2)] = -12 + 6 = -6. LHS = RHS verified.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -701,8 +709,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A cement company earns profit ₹8 per white bag sold and loss ₹5 per grey bag sold. (a) If it sells 3000 white bags and 5000 grey bags, find net profit/loss. (b) How many white bags must it sell to have zero profit/loss if 6400 grey bags are sold?",
-              "marking_scheme_answer": "(a) Profit = 3000 × 8 = ₹24000. Loss = 5000 × (-5) = -₹25000. Net = 24000 - 25000 = -₹1000 (Loss of ₹1000). (b) Total loss = 6400 × 5 = ₹32000. White bags needed = 32000 / 8 = 4000 bags.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -712,8 +720,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A submarine at sea level (0 m) descends at 5 m/min. Simultaneously, a drone at +30 m descends at 2 m/min. (a) Write submarine position after 10 min. (b) Write drone position after 10 min. (c) Find vertical distance between them at t = 10 min.",
-              "marking_scheme_answer": "(a) Submarine = 10 × (-5) = -50 m. (b) Drone = 30 - (10 × 2) = +10 m. (c) Distance = 10 - (-50) = 60 meters.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -722,7 +730,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 2 Practice Paper (Comprehensive Integer Word Problems)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -731,26 +739,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find three consecutive integers whose product is -24.",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) -2, -3, -4",
-                "B) -1, -2, -3",
-                "C) -4, -3, -2",
-                "D) -2, -1, 0"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "C) -4, -3, -2",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which expression equals zero?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) (-5) × 0",
-                "B) (-5) ÷ 1",
-                "C) 5 ÷ (-5)",
-                "D) (-5) + (-5)"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "A) (-5) × 0",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -760,15 +768,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find a pair of integers whose sum is -7 and product is 12.",
-              "marking_scheme_answer": "The integers are -3 and -4 because (-3) + (-4) = -7 and (-3) × (-4) = +12.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Evaluate: [(-36) ÷ 12] ÷ 3 vs (-36) ÷ [12 ÷ 3]. Is division associative?",
-              "marking_scheme_answer": "1) [(-36) ÷ 12] ÷ 3 = (-3) ÷ 3 = -1. 2) (-36) ÷ [12 ÷ 3] = (-36) ÷ 4 = -9. Since -1 ≠ -9, division is NOT associative.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -777,8 +785,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A shopkeeper earns ₹1 profit on selling a pen and incurs a loss of 40 paise (₹0.40) per pencil. (a) In one month he incurs a loss of ₹5 after selling 45 pens. How many pencils did he sell? (b) Next month he earns no profit/loss; if he sells 70 pens, how many pencils were sold?",
-              "marking_scheme_answer": "(a) Profit on pens = 45 × 1 = ₹45. Total loss = -₹5. Loss on pencils = -5 - 45 = -₹50 = -5000 paise. Pencils sold = 5000 / 40 = 125 pencils. (b) Profit on pens = ₹70. Loss on pencils needed = ₹70 = 7000 paise. Pencils sold = 7000 / 40 = 175 pencils.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -788,8 +796,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A mountain climber starts at +1200 m above sea level. He climbs up 350 m, then descends 600 m due to bad weather, and finally climbs up 250 m. (a) Represent each movement as an integer. (b) Calculate his final altitude.",
-              "marking_scheme_answer": "(a) +350, -600, +250. (b) Final altitude = 1200 + 350 - 600 + 250 = 1200 m above sea level.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -799,5 +807,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C02"
+  "chapter_id": "G7-MAT-U05-C02",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

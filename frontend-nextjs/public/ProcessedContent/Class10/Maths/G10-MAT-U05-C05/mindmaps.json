@@ -1,107 +1,159 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Arithmetic Progressions",
+  "chapter_title": "Real Numbers",
   "mind_map": {
-    "root_topic": "Arithmetic Progressions",
+    "root_topic": "Real Numbers",
     "branches": [
       {
-        "theme": "General Term of an AP",
+        "theme": "The Fundamental Theorem of Arithmetic",
         "sub_branches": [
           {
-            "concept": "Definition and nth Term Formula",
+            "concept": "Unique Prime Factorisation",
             "details": [
-              "Sequence a, a+d, a+2d, ... where d is the constant common difference d = a_(k+1) - a_k.",
-              "nth term formula: an = a + (n - 1)d."
+              "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+              "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
             ],
             "evidence_or_examples": [
-              "In AP 3, 8, 13, 18..., a = 3, d = 5. To find which term is 78: 3 + (n-1)5 = 78 => n = 16.",
-              "11th term of -3, -1/2, 2... is a11 = -3 + 10(5/2) = 22."
+              "140 = 2^2 * 5 * 7",
+              "96 = 2^5 * 3 and 404 = 2^2 * 101"
             ],
             "key_terms": [
-              "First Term (a)",
-              "Common Difference (d)",
-              "nth Term (an)"
+              "Composite Number",
+              "Prime Factor",
+              "Factor Tree",
+              "Uniqueness Theorem"
+            ]
+          },
+          {
+            "concept": "HCF and LCM Relationships",
+            "details": [
+              "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+              "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+              "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
+            ],
+            "evidence_or_examples": [
+              "For 96 and 404: HCF = 2^2 = 4, LCM = (96 * 404) / 4 = 9696.",
+              "Relation HCF * LCM = a * b holds ONLY for two positive integers, not three."
+            ],
+            "key_terms": [
+              "HCF",
+              "LCM",
+              "Product Formula"
             ]
           }
         ]
       },
       {
-        "theme": "Sum of First n Terms of an AP",
+        "theme": "Revisiting Irrational Numbers & Divisibility Properties",
         "sub_branches": [
           {
-            "concept": "Sum Formulas and Properties",
+            "concept": "Theorem on Prime Divisibility",
             "details": [
-              "Primary sum formula: Sn = (n/2) * [2a + (n - 1)d]",
-              "Alternative sum formula using last term l: Sn = (n/2) * [a + l]",
-              "Sum of first n positive integers: Sn = n(n + 1) / 2",
-              "Relation between an and Sn: an = Sn - S_(n-1)"
+              "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
             ],
             "evidence_or_examples": [
-              "For AP 8, 3, -2..., sum of first 22 terms S22 = 11[16 + 21(-5)] = -979.",
-              "Production problem: 600 TVs in year 3, 700 in year 7 => d = 25, a = 550 => S7 = 4375."
+              "If 2 divides a^2, then 2 divides a; used as key lemma in irrationality proofs."
             ],
             "key_terms": [
-              "Sum Formula (Sn)",
-              "Last Term (l)",
-              "Gauss Sum"
+              "Theorem 1.2",
+              "Divisibility Lemma"
+            ]
+          },
+          {
+            "concept": "Proof of Irrationality by Contradiction",
+            "details": [
+              "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+              "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
+            ],
+            "evidence_or_examples": [
+              "Proof that √2 is irrational",
+              "Proof that √3, √5, and 3 + 2√5 are irrational"
+            ],
+            "key_terms": [
+              "Proof by Contradiction",
+              "Coprime Integers",
+              "Irrational Number"
             ]
           }
         ]
       }
     ],
     "d3_react_flow_tree": {
-      "id": "node_5_root",
-      "label": "Arithmetic Progressions",
+      "id": "node_1_root",
+      "label": "Real Numbers",
       "node_color": "#0284c7",
       "icon": "book-open",
       "children": [
         {
-          "id": "node_5_b1",
-          "label": "General Term of an AP",
+          "id": "node_1_b1",
+          "label": "The Fundamental Theorem of Arithmetic",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: General Term of an AP",
+          "hover_popover": "Main Theme: The Fundamental Theorem of Arithmetic",
           "children": [
             {
-              "id": "node_5_c2",
-              "label": "Definition and nth Term Formula",
+              "id": "node_1_c2",
+              "label": "Unique Prime Factorisation",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Definition and nth Term Formula",
+              "hover_popover": "Concept: Unique Prime Factorisation",
               "details": [
-                "Sequence a, a+d, a+2d, ... where d is the constant common difference d = a_(k+1) - a_k.",
-                "nth term formula: an = a + (n - 1)d."
+                "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+                "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
+              ]
+            },
+            {
+              "id": "node_1_c3",
+              "label": "HCF and LCM Relationships",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: HCF and LCM Relationships",
+              "details": [
+                "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+                "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+                "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
               ]
             }
           ]
         },
         {
-          "id": "node_5_b3",
-          "label": "Sum of First n Terms of an AP",
+          "id": "node_1_b4",
+          "label": "Revisiting Irrational Numbers & Divisibility Properties",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Sum of First n Terms of an AP",
+          "hover_popover": "Main Theme: Revisiting Irrational Numbers & Divisibility Properties",
           "children": [
             {
-              "id": "node_5_c4",
-              "label": "Sum Formulas and Properties",
+              "id": "node_1_c5",
+              "label": "Theorem on Prime Divisibility",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Sum Formulas and Properties",
+              "hover_popover": "Concept: Theorem on Prime Divisibility",
               "details": [
-                "Primary sum formula: Sn = (n/2) * [2a + (n - 1)d]",
-                "Alternative sum formula using last term l: Sn = (n/2) * [a + l]",
-                "Sum of first n positive integers: Sn = n(n + 1) / 2",
-                "Relation between an and Sn: an = Sn - S_(n-1)"
+                "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
+              ]
+            },
+            {
+              "id": "node_1_c6",
+              "label": "Proof of Irrationality by Contradiction",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: Proof of Irrationality by Contradiction",
+              "details": [
+                "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+                "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
               ]
             }
           ]
         }
       ]
     },
-    "mermaid_syntax": "graph TD\n  Root[Arithmetic Progressions]\n  Root --> B_2[General Term of an AP]\n  B_2 --> C_3[Definition and nth Term Formula]\n  Root --> B_4[Sum of First n Terms of an AP]\n  B_4 --> C_5[Sum Formulas and Properties]"
+    "mermaid_syntax": "graph TD\n  Root[Real Numbers]\n  Root --> B_2[The Fundamental Theorem of Arithmetic]\n  B_2 --> C_3[Unique Prime Factorisation]\n  B_3 --> C_4[HCF and LCM Relationships]\n  Root --> B_5[Revisiting Irrational Numbers & Divisibility Properties]\n  B_5 --> C_6[Theorem on Prime Divisibility]\n  B_6 --> C_7[Proof of Irrationality by Contradiction]"
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C05"
+  "chapter_id": "G10-MAT-U05-C05",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

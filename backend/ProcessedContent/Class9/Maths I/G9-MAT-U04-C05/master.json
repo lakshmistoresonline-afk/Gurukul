@@ -1,39 +1,39 @@
 {
   "chapter_number": 5,
-  "chapter_title": "I’m Up and Down, and Round and Round",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "zero_omission_notes": {
-    "summary": "This chapter provides a rigorous axiomatic study of circular geometry. Topics include locus definition of circle, radius, chord, diameter, arc, sector, segment, circumcircle construction around 3 non-collinear points (circumcentre), equal chord theorems, perpendicular bisector of chord passing through centre, inscribed angle theorem, angle subtended by arc at centre vs circumference, angle in a semicircle, concyclicity, and cyclic quadrilaterals.",
+    "summary": "This chapter introduces two-dimensional Cartesian coordinate geometry as an indispensable system to describe spatial positions using numerical ordered pairs (x, y). It traces historical origins from the grid layouts of the Sindhu-Sarasvatī Civilisation and Baudhāyana's Śhulbasūtras (c. 800 BCE) to René Descartes' Cartesian plane. Key concepts include perpendicular axes intersecting at origin O(0,0), four quadrants, plotting points, determining perpendicular distances from axes, transformations (reflections across axes), distance calculations using the Baudhāyana-Pythagoras theorem, midpoint evaluation, and segment trisection.",
     "detailed_sections": [
       {
-        "section_number_and_title": "5.1 Circle Fundamentals & Chords",
-        "full_notes": "A circle is the set of all points in a plane equidistant from a fixed centre point O. The perpendicular from centre O to a chord bisects the chord. Equal chords are equidistant from the centre.",
+        "section_number_and_title": "1.1 Historical Context & Grid Systems",
+        "full_notes": "Ancient urban architectures, such as Harappa and Mohenjo-daro in the Sindhu-Sarasvatī Civilisation, utilized town planning on orthogonal grid patterns. Baudhāyana's Śhulbasūtras detailed geometric altar constructions (Vedis) using perpendicular reference lines called Prāchī (east-west axis) and Tiryak (north-south axis), anticipating modern coordinate positioning.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Theorem",
-            "title": "Uniqueness of Circumcircle",
-            "content": "There is one and only one circle passing through three given non-collinear points."
+            "type": "Historical Note",
+            "title": "Śhulbasūtras and Coordinate Geometry",
+            "content": "Baudhāyana used reference lines called Prāchī (east-west axis) and Tiryak (north-south axis) to construct sacrificial altars with exact spatial alignment."
           }
         ]
       },
       {
-        "section_number_and_title": "5.2 Arc Subtended Angles & Inscribed Angle Theorem",
-        "full_notes": "The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle: angle AOB = 2 * angle ACB.",
+        "section_number_and_title": "1.2 The Cartesian Plane and Quadrants",
+        "full_notes": "Two mutually perpendicular lines—the horizontal x-axis and vertical y-axis—intersect at origin O(0,0). They divide the plane into 4 quadrants: QI (+,+), QII (-,+), QIII (-,-), and QIV (+,-). Every point P is uniquely defined by an ordered pair (x,y), where x is the abscissa (perpendicular distance from y-axis) and y is the ordinate (perpendicular distance from x-axis).",
         "margin_notes_and_sidebars": [
           {
-            "type": "Corollaries",
-            "title": "Angles in Segments",
-            "content": "1. Angles in the same segment of a circle are equal. 2. Angle subtended in a semicircle is a right angle (90 degrees)."
+            "type": "Concept Check",
+            "title": "Points on Axes",
+            "content": "Any point lying on the x-axis has ordinate y = 0, expressed as (x, 0). Any point on the y-axis has abscissa x = 0, expressed as (0, y)."
           }
         ]
       },
       {
-        "section_number_and_title": "5.3 Cyclic Quadrilaterals & Concyclicity",
-        "full_notes": "A quadrilateral is cyclic if all four vertices lie on a circle. The sum of either pair of opposite angles of a cyclic quadrilateral is 180 degrees (supplementary).",
+        "section_number_and_title": "1.3 Distance Formula & Midpoint Properties",
+        "full_notes": "The distance between P1(x1, y1) and P2(x2, y2) is derived from the Baudhāyana-Pythagoras theorem on the right triangle formed by horizontal |x2 - x1| and vertical |y2 - y1| lengths: d = sqrt((x2 - x1)^2 + (y2 - y1)^2). The midpoint M is M = ((x1+x2)/2, (y1+y2)/2).",
         "margin_notes_and_sidebars": [
           {
-            "type": "Converse Theorem",
-            "title": "Concyclicity Condition",
-            "content": "If the sum of a pair of opposite angles of a quadrilateral is 180 degrees, the quadrilateral is cyclic."
+            "type": "Formula Summary",
+            "title": "Distance from Origin",
+            "content": "The distance of any point P(x, y) from the origin O(0,0) is given by d = sqrt(x^2 + y^2)."
           }
         ]
       }
@@ -41,68 +41,75 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-5.1",
-      "aim_or_objective": "Finding Centre of a Given Circle / Circular Arc",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verification of Right-Angled Triangle on Coordinate Grid",
       "materials_or_prerequisites": [
-        "Paper",
-        "Circular coin/bangle",
-        "Compass",
-        "Straightedge"
+        "Graph paper",
+        "Ruler",
+        "Pencil",
+        "Calculator"
       ],
       "procedure_or_steps": [
-        "Trace boundary of coin on paper to get circle.",
-        "Draw two non-parallel chords AB and CD on the circle.",
-        "Construct perpendicular bisector of chord AB using compass.",
-        "Construct perpendicular bisector of chord CD.",
-        "Mark point of intersection of perpendicular bisectors as centre O."
+        "Plot points A(0,0), B(4,0), and C(0,3) on grid paper.",
+        "Calculate side length AB using distance formula: AB = 4.",
+        "Calculate side length AC using distance formula: AC = 3.",
+        "Calculate hypotenuse BC: BC = sqrt((4-0)^2 + (0-3)^2) = sqrt(16 + 9) = 5.",
+        "Verify AB^2 + AC^2 = 4^2 + 3^2 = 16 + 9 = 25 = BC^2."
       ],
-      "observations_or_results": "Perpendicular bisectors of any two chords meet at a single point.",
-      "conclusion_or_principle": "The perpendicular bisector of every chord passes through the centre."
+      "observations_or_results": "The squared length of the longest side equals the sum of squares of the other two sides.",
+      "conclusion_or_principle": "Points A, B, and C form a right-angled triangle at A, confirming the converse of Baudhāyana-Pythagoras theorem."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 5.1: Inscribed Angle Theorem Representation",
+        "figure_id_and_title": "Fig 1.1: The Four Quadrants of the Cartesian Plane",
         "labels_and_components": [
-          "Centre O",
-          "Arc AB",
-          "Central Angle AOB",
-          "Inscribed Angle ACB",
-          "Circumference"
+          "x-axis",
+          "y-axis",
+          "Origin O(0,0)",
+          "Quadrant I",
+          "Quadrant II",
+          "Quadrant III",
+          "Quadrant IV"
         ],
-        "drawing_or_reading_instructions": "Draw circle with centre O. Mark arc AB at bottom. Connect A and B to O and to C on top circumference.",
-        "structural_or_conceptual_explanation": "angle AOB = 2 * angle ACB."
+        "drawing_or_reading_instructions": "Draw horizontal x-axis and vertical y-axis. Mark O(0,0). Label Quadrants I through IV in counter-clockwise order starting top-right.",
+        "structural_or_conceptual_explanation": "QI: x>0, y>0; QII: x<0, y>0; QIII: x<0, y<0; QIV: x>0, y<0."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Circle Theorems and Geometric Implications",
+        "table_title": "Signs of Coordinates in Quadrants",
         "headers": [
-          "Theorem Statement",
-          "Geometric Condition",
-          "Resulting Equality"
+          "Quadrant",
+          "Abscissa (x)",
+          "Ordinate (y)",
+          "Example Point"
         ],
         "rows": [
           [
-            "Perpendicular from Centre to Chord",
-            "OM perpendicular to AB",
-            "AM = MB"
+            "Quadrant I",
+            "Positive (+)",
+            "Positive (+)",
+            "(3, 5)"
           ],
           [
-            "Equal Chords Distance",
-            "Chord AB = Chord CD",
-            "Distance OM = Distance ON"
+            "Quadrant II",
+            "Negative (-)",
+            "Positive (+)",
+            "(-2, 4)"
           ],
           [
-            "Angle in Semicircle",
-            "AB is Diameter",
-            "angle ACB = 90 degrees"
+            "Quadrant III",
+            "Negative (-)",
+            "Negative (-)",
+            "(-4, -1)"
           ],
           [
-            "Cyclic Quadrilateral Angles",
-            "ABCD concyclic",
-            "angle A + angle C = 180 degrees"
+            "Quadrant IV",
+            "Positive (+)",
+            "Negative (-)",
+            "(5, -3)"
           ]
         ]
       }
@@ -110,80 +117,87 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Circumcentre",
-      "definition_or_meaning": "Point of intersection of perpendicular bisectors of sides of a triangle, serving as center of circumcircle.",
-      "si_unit_or_notation": "Point O",
-      "example_or_application": "Constructing circumcircle of triangle ABC."
+      "term_or_concept": "Cartesian Plane",
+      "definition_or_meaning": "A 2D plane defined by two mutually perpendicular reference lines (axes) intersecting at origin O(0,0).",
+      "si_unit_or_notation": "xy-plane / R^2",
+      "example_or_application": "Plotting point P(3, -4) in Quadrant IV."
     },
     {
-      "term_or_concept": "Cyclic Quadrilateral",
-      "definition_or_meaning": "A quadrilateral whose four vertices lie on the circumference of a single circle.",
-      "si_unit_or_notation": "ABCD concyclic",
-      "example_or_application": "In cyclic ABCD, angle A + angle C = 180 degrees."
+      "term_or_concept": "Distance Formula",
+      "definition_or_meaning": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2)",
+      "si_unit_or_notation": "Linear units",
+      "example_or_application": "Distance between (1,2) and (4,6) is 5 units."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 5.3 Q2",
-        "question": "In a cyclic quadrilateral ABCD, if angle A = 75 degrees and angle B = 100 degrees, find angles C and D.",
-        "answer": "angle A + angle C = 180 => angle C = 105 degrees. angle B + angle D = 180 => angle D = 80 degrees."
+        "q_no": "Ex 1.1 Q3",
+        "question": "Find the distance between the points A(-2, 5) and B(4, -3).",
+        "answer": "d = sqrt((4 - (-2))^2 + (-3 - 5)^2) = sqrt(6^2 + (-8)^2) = sqrt(36 + 64) = sqrt(100) = 10 units."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the measure of an angle subtended in a semicircle?",
+        "question": "The point (-4, 0) lies on which of the following?",
         "options": [
-          "A) 45 degrees",
-          "B) 60 degrees",
-          "C) 90 degrees",
-          "D) 180 degrees"
+          "A) Quadrant II",
+          "B) Quadrant III",
+          "C) x-axis",
+          "D) y-axis"
         ],
         "answer": "C",
-        "explanation": "A semicircle arc subtends 180 degrees at centre, so inscribed angle is 180/2 = 90 degrees."
+        "explanation": "Any point with ordinate y = 0 lies directly on the x-axis."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "A chord of length 16 cm is at a distance of 6 cm from centre of circle. Find radius.",
-        "answer": "Half chord = 8 cm. r^2 = 6^2 + 8^2 = 36 + 64 = 100 => r = 10 cm."
+        "question": "Find the midpoint of segment joining P(-3, 8) and Q(5, -2).",
+        "answer": "Midpoint M = ((x1+x2)/2, (y1+y2)/2) = ((-3+5)/2, (8+(-2))/2) = (1, 3)."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "An arc subtends 140 degrees at centre. Calculate angle subtended by it on major arc.",
-        "answer": "Inscribed angle = 1/2 * Central angle = 1/2 * 140 = 70 degrees."
+        "question": "Show that the points (0,0), (3,0), and (0,4) form a right-angled triangle.",
+        "answer": "Side lengths: a = sqrt((3-0)^2 + 0^2) = 3; b = sqrt(0^2 + (4-0)^2) = 4; c = sqrt((3-0)^2 + (0-4)^2) = 5. Since 3^2 + 4^2 = 9 + 16 = 25 = 5^2, it satisfies Pythagoras theorem."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Prove that the sum of opposite angles of a cyclic quadrilateral is 180 degrees.",
-        "answer": "1. Let ABCD be cyclic quadrilateral with centre O.\n2. Join OA and OC.\n3. Reflex angle AOC = 2 * angle ADC (Inscribed Angle Theorem).\n4. Acute angle AOC = 2 * angle ABC.\n5. Reflex angle AOC + Acute angle AOC = 360 degrees.\n6. 2 * angle ADC + 2 * angle ABC = 360 => angle ADC + angle ABC = 180 degrees."
+        "question": "Prove algebraically using distance formula that the points A(1, 1), B(4, 5), and C(1, 5) form a right triangle, and find its area.",
+        "answer": "1. AB = sqrt((4-1)^2 + (5-1)^2) = sqrt(9 + 16) = sqrt(25) = 5.\n2. BC = sqrt((1-4)^2 + (5-5)^2) = sqrt(9 + 0) = 3.\n3. AC = sqrt((1-1)^2 + (5-1)^2) = sqrt(0 + 16) = 4.\n4. Check Pythagoras: AC^2 + BC^2 = 4^2 + 3^2 = 16 + 9 = 25 = AB^2. Hence right angled at C.\n5. Area = 1/2 * base * height = 1/2 * 3 * 4 = 6 sq units."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Three satellite tracking stations A, B, C are located on a circular radar display boundary around central server O.",
+        "case_scenario": "A delivery drone operates on a 2D grid covering a city. Base station is at O(0,0). Drone delivers to house A(3, 4) and then house B(9, 12).",
         "qa": [
           {
-            "question": "If station angle ABC is measured as 50 degrees, what is angle AOC on server monitor?",
-            "answer": "Central angle AOC = 2 * angle ABC = 2 * 50 = 100 degrees."
+            "question": "What is the direct distance from base station to House A?",
+            "answer": "d = sqrt(3^2 + 4^2) = sqrt(25) = 5 km."
+          },
+          {
+            "question": "What is the distance between House A and House B?",
+            "answer": "d = sqrt((9-3)^2 + (12-4)^2) = sqrt(6^2 + 8^2) = sqrt(100) = 10 km."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Assuming any quadrilateral drawn inside a circle is cyclic.",
-        "correct_fact_or_method": "A quadrilateral is cyclic ONLY if all four vertices lie strictly on the circle boundary."
+        "common_error_or_misconception": "Swapping abscissa and ordinate, writing (y, x) instead of (x, y).",
+        "correct_fact_or_method": "Always write horizontal x first, then vertical y in alphabetical order (x, y)."
       }
     ]
   },
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C05"
+  "chapter_id": "G9-MAT-U04-C05",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

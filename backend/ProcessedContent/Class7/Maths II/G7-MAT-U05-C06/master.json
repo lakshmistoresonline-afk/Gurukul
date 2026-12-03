@@ -1,58 +1,82 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Constructions and Tilings",
+  "chapter_title": "Geometric Twins",
   "mastery_score_percent": 100,
   "status": "Mastered",
   "image_asset": {
-    "asset_id": "img_ch6",
-    "chapter_number": 6,
-    "title": "Regular Hexagon Construction",
-    "url": "/assets/images/ch6_regular_hexagon_construction.png",
-    "caption": "Construction of regular hexagon using straightedge and compass showing 6 central 60° equilateral triangles.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 25,
-        "y_percent": 25,
-        "w_percent": 50,
-        "h_percent": 50,
-        "label": "Central Equilateral Triangles",
-        "popover_text": "6 equilateral triangles meet at center O with 60° angles."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "zero_omission_notes": {
-    "summary": "This chapter teaches classical practical geometry using strictly an unmarked ruler and compass. Key constructions include: perpendicular bisector of a line segment, 90° angle at a point on a line, angle bisector, copying an angle (SSS application), parallel lines via equal corresponding angles, 60°/120° angles via equilateral triangle construction, 30°/15° angles via angle bisection, pointed arches, and regular hexagons (decomposed into 6 equilateral triangles around 360° center point). The second part explores Tiling (tessellations) and Tangram 7-piece puzzles.",
+    "summary": "This chapter introduces the concept of geometric congruence in plane figures, focusing specifically on triangles. Figures are defined as congruent if they have identical shape and size, meaning one can be superimposed onto another through translation, rotation, or reflection to fit exactly. The chapter systematically builds criteria for triangle congruence: SSS (Side-Side-Side), SAS (Side-Angle-Side), ASA (Angle-Side-Angle) / AAS (Angle-Angle-Side), and RHS (Right-Hypotenuse-Side) for right-angled triangles. It emphasizes vertex correspondence (order of vertices in congruence notation like ΔABC ≅ ΔXYZ) and explores properties such as equal angles opposite to equal sides in isosceles triangles and 60° angles in equilateral triangles.",
     "detailed_sections": [
       {
-        "section_number_and_title": "6.1 Perpendicular Bisector and Angle Constructions",
-        "full_notes": "1. Perpendicular Bisector: To bisect segment XY, center at X and Y with radius > 0.5 XY, draw intersecting arcs above and below XY at A and B. Line AB is perpendicular bisector.\n2. Proof: ΔAXB ≅ ΔAYB by SSS, ensuring perpendicularity and equal bisected segments.\n3. Angle Bisector: Draw arc meeting angle arms at P, Q. From P, Q draw equal arcs meeting at C. Ray OC bisects angle.\n4. Copying an Angle: Construct Δ on original angle with compass radius, copy same Δ onto new ray using SSS.",
+        "section_number_and_title": "1.1 Concept of Congruence and Superimposition",
+        "full_notes": "Two geometric figures are congruent if they possess both the same shape and the same size. Testing for congruence involves superimposition—placing one figure over another. During superimposition, figures can be moved, rotated, or flipped (reflected). If two figures fit perfectly without gaps or overhangs, they are congruent, denoted by the symbol '≅'.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Property",
-            "title": "Equidistance Property",
-            "content": "Any point on the perpendicular bisector of XY is equidistant from endpoints X and Y."
+            "type": "Did You Know?",
+            "title": "Rigid Motions",
+            "content": "Translations, rotations, and reflections are called rigid motions because they preserve distance and angle measures, leaving the size and shape unchanged."
           }
         ]
       },
       {
-        "section_number_and_title": "6.2 Regular Hexagon and 60° Angle Construction",
-        "full_notes": "1. 60° Angle: Draw arc from vertex A on ray AX meeting at B. With same radius, draw arc from B intersecting first arc at C. ∠CAX = 60° (forms equilateral ΔABC).\n2. Regular Hexagon: A regular hexagon consists of 6 congruent equilateral triangles meeting at a central point (6 × 60° = 360°). Can be constructed by stepping off radius 'r' 6 times along a circle's circumference.",
+        "section_number_and_title": "1.2 Vertex Correspondence and Congruence Notation",
+        "full_notes": "When expressing congruence between two triangles, vertex order matters strictly. Writing ΔABC ≅ ΔXYZ implies that vertex A corresponds to X, B to Y, and C to Z. Corresponding sides (AB = XY, BC = YZ, AC = XZ) and corresponding angles (∠A = ∠X, ∠B = ∠Y, ∠C = ∠Z) are inherently equal.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Geometric Fact",
-            "title": "Hexagon Angles",
-            "content": "Interior angle of regular hexagon = 120°. Central angle per equilateral Δ = 60°."
+            "type": "Try These",
+            "title": "Expressing Congruence Correctly",
+            "content": "If ΔHEN ≅ ΔBIG, list all other valid statements of congruence: ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
           }
         ]
       },
       {
-        "section_number_and_title": "6.3 Tiling and Tangrams",
-        "full_notes": "Tiling (tessellation) is covering a 2D plane with geometric shapes without gaps or overlaps. Tangrams are ancient Chinese 7-piece puzzles formed by dividing a square into 5 triangles (2 large, 1 medium, 2 small), 1 square, and 1 parallelogram. These pieces tile to create shapes like arrows, animals, or geometric patterns.",
+        "section_number_and_title": "1.3 Minimal Conditions for Triangle Congruence",
+        "full_notes": "To prove two triangles congruent, it is not necessary to measure all three sides and all three angles. Minimal sufficient conditions are:\n1. SSS (Side-Side-Side): Three sides of one triangle are equal to three sides of another.\n2. SAS (Side-Angle-Side): Two sides and the included angle of one triangle are equal to two sides and the included angle of another.\n3. ASA (Angle-Side-Angle) & AAS (Angle-Angle-Side): Two angles and one side (included or non-included) are equal.\n4. RHS (Right-Hypotenuse-Side): In right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of another.\nNote: SSA (Side-Side-Angle) does NOT guarantee congruence in general.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Definition",
-            "title": "Tessellation",
-            "content": "Covering a plane region with repeating tile units leaving zero gaps and zero overlaps."
+            "type": "Caution",
+            "title": "Non-Congruence Conditions",
+            "content": "AAA (Angle-Angle-Angle) guarantees same shape (similarity) but NOT same size. SSA (Side-Side-Angle) can result in two non-congruent triangles."
           }
         ]
       }
@@ -60,72 +84,75 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-6.1",
-      "aim_or_objective": "Construct a regular hexagon using ruler and compass.",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verify whether two plane figures are congruent.",
       "materials_or_prerequisites": [
-        "Unmarked ruler",
-        "Compass",
-        "Pencil",
-        "Paper"
+        "Tracing paper",
+        "Scissors",
+        "Ruler",
+        "Protractor"
       ],
       "procedure_or_steps": [
-        "1. Draw a circle of radius r = 4 cm with center O.",
-        "2. Mark a point A anywhere on the circumference.",
-        "3. With same radius 4 cm, set compass at A and draw an arc to intersect circle at B.",
-        "4. Move compass to B, mark C; continue stepping off points D, E, F around circle.",
-        "5. Join AB, BC, CD, DE, EF, FA."
+        "1. Trace the given figure onto tracing paper.",
+        "2. Cut out the traced figure.",
+        "3. Place the cutout over the target figure.",
+        "4. Rotate or flip the cutout if necessary to test complete coverage."
       ],
-      "observations_or_results": "ABCDEF forms a regular hexagon with all side lengths 4 cm and interior angles 120°.",
-      "conclusion_or_principle": "Proven Principle: Construction of Regular Hexagon of Side 4 cm holds true."
+      "observations_or_results": "If the cutout overlaps the target figure exactly along all boundaries, the two figures are congruent.",
+      "conclusion_or_principle": "Proven Principle: Paper Cut-out Superimposition Test holds true."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 6.1 - Perpendicular Bisector Construction",
+        "figure_id_and_title": "Fig 1.1 - Right Triangle Congruence (RHS)",
         "labels_and_components": [
-          "Segment XY",
-          "Top Arc Intersection A",
-          "Bottom Arc Intersection B",
-          "Midpoint M"
+          "Hypotenuse (5 cm)",
+          "Base (4 cm)",
+          "Right Angle (90°)"
         ],
-        "drawing_or_reading_instructions": "Draw segment XY. Draw top/bottom intersecting arcs from X and Y. Join AB crossing XY at M.",
-        "structural_or_conceptual_explanation": "AB is perpendicular to XY and XM = MY."
+        "drawing_or_reading_instructions": "Draw ΔABC with ∠B = 90°, BC = 4 cm, AC = 5 cm. Draw ΔXYZ with ∠Y = 90°, YZ = 4 cm, XZ = 5 cm.",
+        "structural_or_conceptual_explanation": "Demonstrates RHS criterion where equal hypotenuse and one leg guarantee congruence."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Constructible Angles Summary",
+        "table_title": "Triangle Congruence Criteria Summary",
         "headers": [
-          "Angle",
-          "Primary Construction Method",
-          "Secondary Bisection Step"
+          "Criterion",
+          "Required Equal Parts",
+          "Guarantees Congruence?"
         ],
         "rows": [
           [
-            "60°",
-            "Equilateral Triangle Arc",
-            "None"
+            "SSS",
+            "3 Sides",
+            "Yes"
           ],
           [
-            "120°",
-            "180° - 60° or 2 × 60° steps",
-            "None"
+            "SAS",
+            "2 Sides + Included Angle",
+            "Yes"
           ],
           [
-            "90°",
-            "Perpendicular Bisector / 60°+120° bisector",
-            "Bisect 60°-120° arc"
+            "ASA / AAS",
+            "2 Angles + 1 Side",
+            "Yes"
           ],
           [
-            "30°",
-            "Construct 60°",
-            "Bisect 60°"
+            "RHS",
+            "Right Angle + Hypotenuse + 1 Leg",
+            "Yes"
           ],
           [
-            "15°",
-            "Construct 30°",
-            "Bisect 30°"
+            "SSA",
+            "2 Sides + Non-included Angle",
+            "No (General case)"
+          ],
+          [
+            "AAA",
+            "3 Angles",
+            "No (Guarantees similarity only)"
           ]
         ]
       }
@@ -133,104 +160,125 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Bisection",
-      "definition_or_meaning": "Dividing a geometric quantity (segment, angle) into two identical equal parts.",
+      "term_or_concept": "Congruence (≅)",
+      "definition_or_meaning": "Relation between two figures having the exact same shape and exact same size.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "Perpendicular bisector divides segment into two equal halves at 90°."
+      "example_or_application": "Two identical 5-rupee coins placed on top of each other."
     },
     {
-      "term_or_concept": "Regular Hexagon Interior Angle",
-      "definition_or_meaning": "Each interior angle = 120°; composed of 6 equilateral triangles.",
+      "term_or_concept": "SSS Criterion",
+      "definition_or_meaning": "If three sides of one triangle equal three sides of another, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "6 × 60° central angles = 360°."
+      "example_or_application": "Triangles with side lengths 3 cm, 4 cm, 5 cm."
     },
     {
-      "term_or_concept": "Tangram",
-      "definition_or_meaning": "7-piece dissection puzzle originating in China consisting of 5 triangles, 1 square, 1 parallelogram.",
+      "term_or_concept": "SAS Criterion",
+      "definition_or_meaning": "If two sides and the included angle equal two sides and the included angle, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "Forming an arrow or animal silhouette using all 7 pieces."
+      "example_or_application": "Sides 5 cm, 7 cm with included angle 47°."
+    },
+    {
+      "term_or_concept": "ASA / AAS Criterion",
+      "definition_or_meaning": "If two angles and one side equal two angles and the corresponding side, Δ1 ≅ Δ2.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "Angles 50°, 60° with a side of 6 cm."
+    },
+    {
+      "term_or_concept": "RHS Criterion",
+      "definition_or_meaning": "In right triangles, if Hypotenuse and one Leg are equal, Δ1 ≅ Δ2.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "Right triangles with hypotenuse 5 cm and leg 4 cm."
+    },
+    {
+      "term_or_concept": "Isosceles Triangle Angle Rule",
+      "definition_or_meaning": "In a triangle, angles opposite to equal sides are equal.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "If AB = AC in ΔABC, then ∠B = ∠C."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Is it necessary to have the same radius for arcs above and below segment XY when constructing perpendicular bisector?",
-        "answer": "No. The radius for the top arcs can be different from the radius for the bottom arcs, as long as top arcs use equal radii from X and Y, and bottom arcs use equal radii from X and Y (> 0.5 XY). Any two points equidistant from X and Y define the perpendicular bisector line."
+        "question": "Suppose ΔHEN is congruent to ΔBIG. List all the other correct ways of expressing this congruence.",
+        "answer": "The corresponding vertices are H↔B, E↔I, N↔G. The 6 valid permutations maintaining correspondence are: ΔHEN ≅ ΔBIG, ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
       },
       {
         "q_no": "Q2",
-        "question": "How do you construct a 30° angle using ruler and compass?",
-        "answer": "1. Construct a 60° angle ∠CAX using equilateral triangle method.\n2. Construct the angle bisector of ∠CAX.\n3. The resulting half-angle is 30°."
+        "question": "In a figure with AB = AD and CB = CD, identify congruent triangles and check if AC bisects ∠BAD and ∠BCD.",
+        "answer": "In ΔABC and ΔADC: AB = AD (Given), CB = CD (Given), AC = AC (Common side). By SSS criterion, ΔABC ≅ ΔADC. Since corresponding angles are equal (CPCT), ∠BAC = ∠DAC and ∠BCA = ∠DCA. Therefore, AC bisects both ∠BAD and ∠BCD."
       },
       {
         "q_no": "Extract-Q",
-        "question": "Based on extract 'Covering a region using a set of shapes, without gaps or overlaps, is called tiling.': What two strict conditions must be satisfied for a valid tiling?",
-        "answer": "1. Zero gaps between shapes. 2. Zero overlapping of shapes."
+        "question": "Based on extract 'When two triangles have the same sidelengths, we say that the SSS condition is satisfied. The SSS condition guarantees congruence.': What does SSS stand for and what does it ensure?",
+        "answer": "SSS stands for Side-Side-Side condition. It ensures that two triangles with identical side lengths are completely congruent."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "How many equilateral triangles make up a regular hexagon from its central point? (a) 4 (b) 5 (c) 6 (d) 8",
+        "question": "Which of the following is NOT a sufficient condition for triangle congruence? (a) SSS (b) SAS (c) AAA (d) RHS",
         "options": [
           "(a) Option A",
           "(b) Option B",
           "(c) Option C",
           "(d) Option D"
         ],
-        "answer": "(c) 6. Reason: 6 equilateral triangles each with 60° central angle total 360°.",
-        "explanation": "Step-by-step verification: (c) 6. Reason: 6 equilateral triangles each with 60° central angle total 360°."
+        "answer": "(c) AAA. Reason: AAA ensures equal shape but not equal size.",
+        "explanation": "Step-by-step verification: (c) AAA. Reason: AAA ensures equal shape but not equal size."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Can you construct a 45° angle using only ruler and compass? Explain steps.",
-        "answer": "Yes. 1. Construct a 90° angle using perpendicular line construction. 2. Construct the angle bisector of the 90° angle. Half of 90° is 45°."
+        "question": "Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Analytical Application: Can you construct a 45° angle using only ruler and compass? Explain steps.",
-        "answer": "Yes. 1. Construct a 90° angle using perpendicular line construction. 2. Construct the angle bisector of the 90° angle. Half of 90° is 45°."
+        "question": "Analytical Application: Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Describe step-by-step how to construct a line parallel to a given line 'l' passing through an external point P.",
-        "answer": "1. Mark point A on line 'l'. Draw line segment AP.\n2. At point A, ∠PAL is formed with line 'l'.\n3. Copy angle ∠PAL at point P on line AP on alternate side using compass SSS angle copy method to construct alternate interior angle ∠APM = ∠PAL.\n4. Draw line 'm' through P along the copied ray. Line 'm' is parallel to 'l' by equal alternate interior angles."
+        "question": "In right-angled ΔABC (∠B = 90°) and ΔPQR (∠Q = 90°), AC = 10 cm, BC = 6 cm, PR = 10 cm, QR = 6 cm. Prove ΔABC ≅ ΔPQR and find AB if PQ = 8 cm.",
+        "answer": "In right ΔABC and ΔPQR: ∠B = ∠Q = 90°, Hypotenuse AC = PR = 10 cm, Side BC = QR = 6 cm. By RHS criterion, ΔABC ≅ ΔPQR. By CPCT, corresponding side AB = PQ = 8 cm."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "An Islamic architectural design requires creating a pointed arch (Fig 6.11) and a 6-pointed star rosette on a mosque wall.",
+        "case_scenario": "An architect is designing a symmetrical bridge truss containing two triangular support frames ΔPQS and ΔRQS on opposite sides of a central beam QS. Given PQ = RQ and ∠PQS = ∠RQS.",
         "qa": [
           {
-            "question": "What geometric construction forms the basis of a pointed arch?",
-            "answer": "Intersecting circular arcs drawn from the midpoints/endpoints of two base support segments."
+            "question": "Prove that the two triangular frames ΔPQS and ΔRQS are congruent.",
+            "answer": "In ΔPQS and ΔRQS: PQ = RQ (Given), ∠PQS = ∠RQS (Given), QS = QS (Common side). By SAS criterion, ΔPQS ≅ ΔRQS."
           },
           {
-            "question": "How is a 6-pointed star constructed geometrically?",
-            "answer": "By constructing a regular hexagon and extending equilateral triangles outward on all 6 sides, or overlapping two inverted congruent equilateral triangles."
+            "question": "If PS = 12 m, what is the length of RS?",
+            "answer": "Since ΔPQS ≅ ΔRQS, by CPCT, RS = PS = 12 m."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Changing the compass radius between drawing the first and second intersecting arcs when constructing 60° angle.",
-        "correct_fact_or_method": "The compass radius MUST remain strictly unchanged between step 1 (base arc) and step 2 (intersecting arc) to form an equilateral triangle."
+        "common_error_or_misconception": "Assuming SSA (Side-Side-Angle) guarantees congruence in non-right triangles.",
+        "correct_fact_or_method": "Remember that the angle must be strictly INCLUDED between the two sides for SAS. SSA only guarantees congruence in right triangles (RHS)."
       },
       {
-        "common_error_or_misconception": "Setting compass radius less than half the length of line segment when attempting perpendicular bisector.",
-        "correct_fact_or_method": "Always set compass radius strictly GREATER than half the line segment length (> 0.5 XY), otherwise the arcs will not intersect."
+        "common_error_or_misconception": "Writing congruence statements without respecting vertex order (e.g. writing ΔABC ≅ ΔZYX when A matches X).",
+        "correct_fact_or_method": "Always align corresponding vertices in the exact order: if A↔X, B↔Y, C↔Z, write ΔABC ≅ ΔXYZ."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C06"
+  "chapter_id": "G7-MAT-U05-C06",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

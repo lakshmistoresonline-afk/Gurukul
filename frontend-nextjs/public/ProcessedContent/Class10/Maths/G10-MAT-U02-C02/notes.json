@@ -1,29 +1,29 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Polynomials",
-  "unit_or_theme": "Algebra",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Focuses on the geometric representation of polynomials, the relationship between zeroes and coefficients of quadratic and cubic polynomials, and the division algorithm for polynomials.",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "2.1 Geometrical Meaning of the Zeroes of a Polynomial",
-        "full_explanation": "The zeroes of a polynomial p(x) correspond to the x-coordinates of the points where the graph of y = p(x) intersects the x-axis.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Key Insight",
-            "box_title": "Parabola Direction",
-            "full_content": "For y = ax^2 + bx + c, the parabola opens upwards if a > 0 and downwards if a < 0."
+            "box_type": "Theorem",
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "2.2 Relationship between Zeroes and Coefficients",
-        "full_explanation": "For quadratic polynomial ax^2 + bx + c with zeroes α and β: Sum of zeroes α + β = -b/a, Product of zeroes α*β = c/a.",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Formula",
-            "box_title": "Quadratic Zeroes",
-            "full_content": "α + β = -b/a, αβ = c/a"
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,85 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Zero of a Polynomial",
-        "definition": "A real number k such that p(k) = 0.",
-        "contextual_example_or_usage": "For p(x) = x - 2, zero is 2.",
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Degree of Polynomial",
-        "definition": "The highest power of the variable x in p(x).",
-        "contextual_example_or_usage": "Degree of 3x^3 + 2x^2 - 1 is 3.",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Quadratic Polynomial Formation",
-        "statement_or_expression": "k[x^2 - (α + β)x + αβ]",
-        "variable_definitions": "α, β = zeroes, k = non-zero constant",
-        "model_application_example": "If α+β=4 and αβ=1, polynomial is x^2 - 4x + 1."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Finding Zeroes of ax^2 + bx + c by Splitting the Middle Term",
-      "objective_or_aim": "Find zeroes of x^2 + 7x + 10.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "Algebraic factoring"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "Find two numbers with sum 7 and product 10: 2 and 5.",
-        "x^2 + 2x + 5x + 10 = 0",
-        "x(x+2) + 5(x+2) = 0",
-        "(x+2)(x+5) = 0",
-        "Zeroes are -2 and -5."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "Verify sum: -2 + (-5) = -7 = -b/a; product: (-2)*(-5) = 10 = c/a.",
-      "scientific_or_logical_conclusion": "Zeroes match coefficient relationships."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Parabola Intersections with x-axis",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "Two intersections",
-          "One touching point",
-          "No intersection"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw three parabolas demonstrating 2, 1, and 0 real zeroes.",
-        "key_structural_details": "Number of x-axis intersections equals number of real zeroes."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Polynomial Types by Degree",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Type",
-          "Degree",
-          "General Form",
-          "Max Zeroes"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "Linear",
-            "1",
-            "ax + b",
-            "1"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "Quadratic",
-            "2",
-            "ax^2 + bx + c",
-            "2"
-          ],
-          [
-            "Cubic",
-            "3",
-            "ax^3 + bx^2 + cx + d",
-            "3"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -119,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 2.2",
-        "question_number": "Q1(i)",
-        "question_text": "Find zeroes of x^2 - 2x - 8 and verify relationship with coefficients.",
-        "complete_step_by_step_solution": "x^2 - 4x + 2x - 8 = (x-4)(x+2) => zeroes 4, -2. Sum = 2 = -(-2)/1; Product = -8 = -8/1. Verified."
+        "exercise_section": "Exercise 1.1",
+        "question_number": "Q1",
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "A polynomial of degree n can have at most n real zeroes...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "Can a quadratic polynomial have 3 zeroes?",
-            "answer": "No, a polynomial of degree 2 can have at most 2 zeroes."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -142,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Number of zeroes of y = p(x) intersecting x-axis at 3 points is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "1",
-          "2",
-          "3",
-          "0"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "3",
-        "brief_explanation": "Each x-axis intersection corresponds to one real zero."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Find quadratic polynomial whose sum and product of zeroes are -3 and 2.",
-        "model_answer": "p(x) = x^2 - (sum)x + product = x^2 - (-3)x + 2 = x^2 + 3x + 2.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Formula usage",
-          "Substitution",
-          "Final expression"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "If α and β are zeroes of 2x^2 - 4x + 5, find value of α^2 + β^2.",
-        "model_answer": "α + β = -(-4)/2 = 2; αβ = 5/2. α^2 + β^2 = (α+β)^2 - 2αβ = (2)^2 - 2(5/2) = 4 - 5 = -1."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A highway overpass is shaped like a parabola represented by p(x) = -x^2 + 2x + 8.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Find zeroes of the overpass shape.",
-            "answer": "-x^2 + 2x + 8 = 0 => x^2 - 2x - 8 = 0 => (x-4)(x+2)=0 => zeroes at x = 4 and x = -2."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -184,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Forgetting the minus sign in sum of zeroes: α+β = b/a instead of -b/a.",
-      "root_cause": "Sign confusion in formula.",
-      "correct_approach": "Always remember α+β = -coefficient of x / coefficient of x^2."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 2: Polynomials. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -205,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 2 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -217,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 2",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -228,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C02"
+  "chapter_id": "G10-MAT-U02-C02",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

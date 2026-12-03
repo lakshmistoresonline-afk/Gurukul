@@ -1,28 +1,28 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Arithmetic Progressions",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Introduces numerical sequences with constant common difference d, deriving general term formula an = a + (n-1)d and sum formula Sn = n/2 [2a + (n-1)d] or Sn = n/2 [a + l].",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "5.1 Definition & General Term of an AP",
-        "full_explanation": "An AP is a sequence a, a+d, a+2d, ... where d is common difference (d = a_(k+1) - a_k). The nth term an = a + (n-1)d.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Formula Box",
-            "title": "nth Term",
-            "content": "an = a + (n - 1)d"
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "5.2 Sum of First n Terms of an AP",
-        "full_explanation": "Sn = n/2 [2a + (n-1)d] or Sn = n/2 [a + l] where l is the last term.",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Historical Note",
-            "title": "Gauss Method",
-            "content": "Sum of first n natural numbers = n(n+1)/2."
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,55 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-501",
-      "aim_or_objective": "Find sum of first 20 terms of AP: 2, 7, 12...",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "AP sum formula"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "a = 2, d = 5, n = 20",
-        "S20 = 20/2 [2(2) + (20-1)5]",
-        "S20 = 10 [4 + 95] = 10 * 99 = 990"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Sum of 20 terms is 990.",
-      "conclusion_or_principle": "Sn formula aggregates linear arithmetic sequence quickly."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 5.1 Step Staircase of AP",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "First step a",
-          "Step height increment d"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw steps with equal height differences.",
-        "structural_or_conceptual_explanation": "Visualizing constant common difference."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "AP Master Formulas",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Target Quantity",
-          "Formula",
-          "Inputs Needed"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "nth Term (an)",
-            "a + (n-1)d",
-            "a, n, d"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "Sum of n terms (Sn)",
-            "n/2 [2a + (n-1)d]",
-            "a, n, d"
-          ],
-          [
-            "Sum using Last Term",
-            "n/2 [a + l]",
-            "a, n, l"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -86,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Common Difference (d)",
-      "definition_or_meaning": "Constant difference between consecutive terms.",
-      "si_unit_or_notation": "d = a_(n) - a_(n-1)",
-      "example_or_application": "For 5, 8, 11..., d = 3"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 5.2 Q4",
-        "question": "Which term of AP 3, 8, 13, 18... is 78?",
-        "answer": "a=3, d=5. 3 + (n-1)5 = 78 => 5(n-1) = 75 => n-1 = 15 => n = 16. 16th term."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "11th term of AP -3, -1/2, 2... is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 28",
-          "B) 22",
-          "C) -38",
-          "D) -46.5"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
-        "answer": "B",
-        "explanation": "a = -3, d = 5/2. a11 = -3 + 10(5/2) = 22."
+        "answer": "A",
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Find sum of first 22 terms of AP 8, 3, -2...",
-        "answer": "a=8, d=-5, n=22. S22 = 11 [16 + 21(-5)] = 11 [16 - 105] = 11(-89) = -979."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "If sum of first 7 terms of AP is 49 and that of 17 terms is 289, find sum of first n terms.",
-        "answer": "S7 = 49 => a+3d = 7. S17 = 289 => a+8d = 17. 5d = 10 => d = 2, a = 1. Sn = n/2 [2 + (n-1)2] = n^2."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "A manufacturer produced 600 TVs in 3rd year and 700 in 7th year. Assuming uniform growth, find total production in first 7 years.",
-        "answer": "a3 = a+2d = 600, a7 = a+6d = 700 => 4d = 100 => d = 25. a = 550. S7 = 7/2 [2(550) + 6(25)] = 7/2 [1100 + 150] = 7/2 [1250] = 4375 TVs."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A ladder has rungs 25 cm apart. Rungs decrease uniformly in length from 45 cm at bottom to 25 cm at top. Total length of ladder = 2.5 m.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find total length of wood required for rungs.",
-            "answer": "Number of rungs n = (250 / 25) + 1 = 11. a = 45, l = 25. S11 = 11/2 [45 + 25] = 11/2 [70] = 385 cm."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Confusing an (value of nth term) with n (position index).",
-        "correct_fact_or_method": "n is always a positive integer representing position; an is the term value."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C05"
+  "chapter_id": "G10-MAT-U02-C05",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

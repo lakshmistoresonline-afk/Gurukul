@@ -1,29 +1,29 @@
 {
   "chapter_number": 11,
-  "chapter_title": "The World of Algorithms",
-  "unit_or_theme": "Algorithmic Logic & Computational Efficiency",
+  "chapter_title": "Propositions and their Converses",
+  "unit_or_theme": "Mathematical Logic & Formal Reasoning",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "This chapter introduces algorithmic reasoning, modulo arithmetic, and list data structures. It traces Greatest Common Divisor (GCD) algorithms from Euclidean iterative subtraction (O(N)) to Āryabhaṭa's division-by-remainder method (O(log N)).",
+    "chapter_executive_summary": "This chapter introduces formal mathematical logic, focusing on declarative statements (propositions), conditional implications ('If P then Q'), converses ('If Q then P'), contrapositives ('If not Q then not P'), and disproof via counterexamples.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "11.1 Concept of an Algorithm and Lists",
-        "full_explanation": "An algorithm is a finite, ordered, unambiguous step-by-step procedure for solving a problem. Sequential lists store intermediate results during execution.",
+        "section_number_title": "9.1 Propositions and Converses",
+        "full_explanation": "A proposition is a declarative statement that is definitively either true or false. A conditional proposition 'If P then Q' links premise P with consequence Q. Its converse 'If Q then P' swaps premise and conclusion. A proposition and its converse are logically independent; one being true does not imply the other is true.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Historical Note",
-            "box_title": "Etymology",
-            "full_content": "The word 'algorithm' derives from 9th-century Persian scholar Muhammad ibn Musa al-Khwarizmi."
+            "box_type": "Pedagogical Note",
+            "box_title": "Phrasings of Implication",
+            "full_content": "'If P then Q' is equivalent to 'P implies Q', 'Q when P', or 'P is sufficient for Q'."
           }
         ]
       },
       {
-        "section_number_title": "11.2 Euclidean Subtraction vs Aryabhata Remainder Method",
-        "full_explanation": "Euclidean subtraction uses gcd(m, n) = gcd(n, m - n). Aryabhata's division algorithm uses remainder reduction gcd(m, n) = gcd(n, m mod n), dramatically reducing execution steps.",
+        "section_number_title": "9.2 Counterexamples and Proofs",
+        "full_explanation": "A counterexample is a specific case that contradicts a universal proposition ('For all x, P(x)'), conclusively disproving it. Disproving a claim requires only one valid counterexample.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Efficiency Note",
-            "box_title": "Step Complexity",
-            "full_content": "gcd(99, 2) takes 49 steps in subtraction, but only 2 steps in remainder division."
+            "box_type": "Historical Note",
+            "box_title": "Euler Disproves Fermat",
+            "full_content": "Euler disproved Fermat's conjecture that 2^(2^n)+1 is always prime by discovering n=5 yields composite number 4,294,967,297 = 641 x 6,700,417."
           }
         ]
       }
@@ -32,80 +32,83 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Algorithm",
-        "definition": "A finite, ordered, unambiguous sequence of instructions to solve a problem.",
-        "contextual_example_or_usage": "Aryabhata's long division algorithm for finding GCD.",
+        "term": "Proposition",
+        "definition": "A declarative statement that is unambiguously either true or false.",
+        "contextual_example_or_usage": "'Every square is a rectangle' is a true proposition.",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Modulo Operator (m mod n)",
-        "definition": "An operation that returns the integer remainder when m is divided by n.",
-        "contextual_example_or_usage": "17 mod 5 = 2 because 17 = 3 * 5 + 2.",
-        "associated_units_or_parts_of_speech": "Symbol / Operation"
+        "term": "Converse",
+        "definition": "A conditional statement formed by swapping the hypothesis and conclusion of an implication.",
+        "contextual_example_or_usage": "The converse of 'If P then Q' is 'If Q then P'.",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "Counterexample",
+        "definition": "A specific instance that refutes a universal statement.",
+        "contextual_example_or_usage": "The rectangle (not square) is a counterexample to 'If all angles are 90 deg, it is a square'.",
+        "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Aryabhata Remainder GCD Rule",
-        "statement_or_expression": "gcd(m, n) = gcd(n, m mod n)",
-        "variable_definitions": "m, n: positive integers with m >= n",
-        "model_application_example": "gcd(35, 10) -> 35 mod 10 = 5 -> gcd(10, 5) -> 10 mod 5 = 0 -> GCD = 5."
+        "name": "Baudhāyana-Pythagoras Equivalence Law",
+        "statement_or_expression": "Triangle is right-angled at C <==> a^2 + b^2 = c^2",
+        "variable_definitions": "a, b: leg lengths; c: hypotenuse length",
+        "model_application_example": "Sides 3, 4, 5 satisfy 3^2 + 4^2 = 5^2, so angle opposite side 5 is 90 degrees."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Tracing Aryabhata GCD for (375, 825)",
-      "objective_or_aim": "Compute gcd(825, 375) step-by-step using remainder division.",
+      "activity_or_procedure_title": "Investigating Diagonal Stick Quadrilaterals",
+      "objective_or_aim": "Determine necessary vs sufficient conditions for equal diagonals forming a rectangle.",
       "materials_or_prerequisites": [
+        "Two equal thin sticks",
+        "Pivot pin",
         "Paper and pencil"
       ],
       "step_by_step_procedure": [
-        "Set m = 825, n = 375.",
-        "Compute 825 mod 375: 825 = 2 * 375 + 75 -> remainder = 75.",
-        "Set m = 375, n = 75.",
-        "Compute 375 mod 75: 375 = 5 * 75 + 0 -> remainder = 0.",
-        "Since n = 0, output m = 75 as GCD."
+        "Join two equal sticks at midpoints with a pin.",
+        "Join endpoints to form quadrilateral Q.",
+        "Test whether changing intersection angle preserves rectangle properties."
       ],
-      "expected_observations_or_working": "Algorithm terminates in 2 steps.",
-      "scientific_or_logical_conclusion": "Remainder reduction minimizes step count logarithmically."
+      "expected_observations_or_working": "Equal diagonals bisecting each other always form a rectangle regardless of angle.",
+      "scientific_or_logical_conclusion": "Equal diagonals are necessary for a rectangle; bisection is required for sufficiency."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Fig 11.1: Geometric Tile Model of GCD Subtraction",
+        "figure_title": "Fig 9.1: Truth Value Flowchart of Implications",
         "labels_to_learn": [
-          "Segment m",
-          "Segment n",
-          "Difference (m - n)",
-          "Tile d"
+          "Premise P",
+          "Consequence Q",
+          "Converse (Q -> P)",
+          "Counterexample Node"
         ],
-        "drawing_or_labeling_instructions": "Draw line segment m and n, showing tile d divides both m and difference m - n.",
-        "key_structural_details": "Visualizes why common divisor divides difference."
+        "drawing_or_labeling_instructions": "Draw conditional arrow from P to Q, show converse arrow Q to P, show counterexample branch.",
+        "key_structural_details": "Visualizes logical independence of converse statement."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Step Count Comparison: Subtraction vs Remainder GCD",
+        "table_title": "Logical Truth Comparison Table",
         "headers": [
-          "Method",
-          "Step Rule",
-          "Steps for gcd(99, 2)",
-          "Complexity"
+          "Proposition (P -> Q)",
+          "Converse (Q -> P)",
+          "Truth Relationship"
         ],
         "rows": [
           [
-            "Euclidean Subtraction",
-            "gcd(m, n) -> gcd(n, m - n)",
-            "49 steps",
-            "Linear O(N)"
+            "Multiples of 6 are multiples of 3 (True)",
+            "Multiples of 3 are multiples of 6 (False)",
+            "Prop True, Converse False"
           ],
           [
-            "Aryabhata Remainder",
-            "gcd(m, n) -> gcd(n, m mod n)",
-            "2 steps",
-            "Logarithmic O(log N)"
+            "Perfect square -> Odd factors (True)",
+            "Odd factors -> Perfect square (True)",
+            "Both True (Equivalence)"
           ]
         ]
       }
@@ -114,20 +117,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 11.3",
+        "exercise_section": "Exercise 9.1",
         "question_number": "Q2",
-        "question_text": "What happens when searching for common divisors starting from min(m, n) backwards to 1?",
-        "complete_step_by_step_solution": "The first number k that divides both m and n cleanly is guaranteed to be the Greatest Common Divisor, allowing immediate algorithm termination."
+        "question_text": "Frame the converse of: 'If a quadrilateral is a square, then all its angles are equal.' Is the converse true?",
+        "complete_step_by_step_solution": "Converse: 'If all angles of a quadrilateral are equal, then it is a square.' Truth value: False. Counterexample: A rectangle with unequal adjacent sides (e.g. 4 cm by 6 cm) has four equal 90-degree angles but is not a square."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Aryabhata's Aryabhatiya (499 CE) introduced long division using Indian place value numerals.",
+        "passage_or_source_text": "Pierre de Fermat conjectured that 2^(2^n)+1 is prime for all n. Euler disproved this by showing n=5 yields 4,294,967,297 = 641 x 6,700,417.",
         "questions_and_answers": [
           {
-            "question": "Why was place value notation critical?",
-            "answer": "Place value notation enabled rapid digit-by-digit division and remainder extraction."
+            "question": "What logical role did Euler's calculation play?",
+            "answer": "It provided a single counterexample that conclusively refuted Fermat's universal conjecture."
           }
         ]
       }
@@ -137,40 +140,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is 33 mod 7?",
+        "question": "Which statement pair represents a proposition and a true converse?",
         "options": [
-          "A) 4",
-          "B) 5",
-          "C) 2",
-          "D) 1"
+          "A) Multiples of 6 -> Multiples of 3",
+          "B) Perfect square -> Odd number of factors",
+          "C) Congruent triangles -> Equal area",
+          "D) Rhombus -> Perpendicular diagonals"
         ],
         "correct_answer": "B",
-        "brief_explanation": "33 = 4 * 7 + 5, so the remainder is 5."
+        "brief_explanation": "Being a perfect square and having an odd number of factors mutually imply each other."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Prove that if d divides m and n, then d divides (m - n).",
-        "model_answer": "Let m = k1*d and n = k2*d. Then m - n = (k1 - k2)*d. Since (k1 - k2) is an integer, d divides (m - n).",
+        "question": "Define a counterexample and provide a geometric counterexample for: 'If two triangles have equal perimeters, they are congruent.'",
+        "model_answer": "A counterexample is a specific case disproving a universal claim. Counterexample: Triangle A (3,4,5) and Triangle B (4,4,4) both have perimeter 12 cm, but one is right-angled and the other equilateral, so they are not congruent.",
         "key_marking_points": [
-          "Expressing m and n as multiples of d (1 mark)",
-          "Factoring d out of (m - n) (1 mark)"
+          "Correct definition of counterexample (1 mark)",
+          "Valid non-congruent triangles with equal perimeters (1 mark)"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Trace Aryabhata's remainder algorithm step-by-step for gcd(540, 192). Compare step count with subtraction.",
-        "model_answer": "Step 1: 540 mod 192 = 156. Step 2: 192 mod 156 = 36. Step 3: 156 mod 36 = 12. Step 4: 36 mod 12 = 0. GCD = 12. Takes 4 remainder steps vs over 25 subtraction steps."
+        "question": "State the Baudhāyana-Pythagoras theorem and its converse. Prove whether the converse is true and explain its practical application.",
+        "model_answer": "Theorem: Right-angled triangle with hypotenuse c satisfies a^2 + b^2 = c^2. Converse: If a^2 + b^2 = c^2, the angle opposite side c is 90 degrees. The converse is TRUE. Masons use 3-4-5 rope loops to construct perfect 90-degree corners."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A program needs to calculate LCM(m, n) without integer overflow.",
+        "case_scenario": "A student claims that if a geometry theorem 'If P then Q' is true, its converse 'If Q then P' is automatically true.",
         "questions_and_answers": [
           {
-            "question": "How can GCD be used to compute LCM safely?",
-            "answer": "Compute g = gcd(m, n), then compute safe LCM as (m // g) * n."
+            "question": "Evaluate this claim using parallel lines and interior angles.",
+            "answer": "The student's claim is false in general, though for parallel lines both hold: lines parallel <==> alternate interior angles equal."
           }
         ]
       }
@@ -178,12 +181,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Confusing quotient with remainder when evaluating m mod n.",
-      "root_cause": "Failing to distinguish integer quotient from leftover remainder.",
-      "correct_approach": "Remember m mod n extracts strictly the integer remainder."
+      "frequent_student_error": "Assuming the converse of a true proposition is automatically true.",
+      "root_cause": "Confusing implication (P -> Q) with bi-directional equivalence (P <-> Q).",
+      "correct_approach": "Test the converse independently with potential counterexamples before assuming its truth."
     }
   ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U01-C11"
+  "chapter_id": "G9-MAT-U04-C11",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

@@ -1,81 +1,90 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Measuring Space: Perimeter and Area",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "summary": "",
   "key_takeaways": [
-    "Area formulas for polygons (parallelograms, triangles, trapezia) are derived by geometric dissection into equivalent rectangles.",
-    "Heron's formula computes triangle area directly from three side lengths without requiring height measurements.",
-    "Brahmagupta's formula computes cyclic quadrilateral areas; setting side d=0 yields Heron's formula.",
-    "Baudhāyana's construction ('Squaring a rectangle') geometrically implements the algebraic identity ((a+b)/2)^2 - ((a-b)/2)^2 = ab.",
-    "Circle area A = pi*r^2 and arc sectors/segments allow calculating complex curved regions and real-world mechanisms (wipers, tracks).",
-    "Among all rectangles with a fixed perimeter, the square encloses the maximum area."
+    "A point's position in 2D space requires two perpendicular reference lines, defined relative to origin (0,0).",
+    "Points on the x-axis have coordinates (x, 0), while points on the y-axis have coordinates (0, y).",
+    "Order matters in coordinates: (x, y) != (y, x) unless x = y.",
+    "Geometrical distance between any two points (x1, y1) and (x2, y2) is derived directly from the Baudhāyana-Pythagoras theorem as sqrt((x2 - x1)^2 + (y2 - y1)^2).",
+    "Reflection of point (x, y) across y-axis yields (-x, y), and across x-axis yields (x, -y), preserving lengths and shapes.",
+    "Algebraic representations allow pinpoint accurate geometric proofs and real-world spatial planning (such as architectural layout analysis)."
   ],
   "essential_terms": [],
   "image_asset": {
-    "title": "Measuring Space: Perimeter and Area Concept Diagram",
-    "asset_url": "/assets/images/ch06_concept_map.png",
-    "url": "/assets/images/ch06_concept_map.png",
-    "filename": "ch06_concept_map.png",
+    "title": "Orienting Yourself: The Use of Coordinates Concept Diagram",
+    "asset_url": "/assets/images/ch01_concept_map.png",
+    "url": "/assets/images/ch01_concept_map.png",
+    "filename": "ch01_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_6_1",
+        "id": "hs_1_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Measuring Space: Perimeter and Area."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Orienting Yourself: The Use of Coordinates."
       },
       {
-        "id": "hs_6_2",
+        "id": "hs_1_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Measuring Space: Perimeter and Area."
+        "tooltip_explanation": "Real-world application and exam synthesis for Orienting Yourself: The Use of Coordinates."
       }
     ]
   },
   "hotspot_overlays": [
     {
-      "id": "hs_sector",
-      "label": "Circular Sector",
-      "x_percent": 25.0,
-      "y_percent": 40.0,
-      "w_percent": 20.0,
-      "h_percent": 20.0,
-      "tooltip": "Region bounded by two radii and central arc theta."
+      "id": "hs_origin",
+      "label": "Origin O(0,0)",
+      "x_percent": 50.0,
+      "y_percent": 50.0,
+      "w_percent": 6.0,
+      "h_percent": 6.0,
+      "tooltip": "Point of perpendicular intersection of x and y axes."
     },
     {
-      "id": "hs_track",
-      "label": "Running Track Ring",
+      "id": "hs_q1",
+      "label": "Quadrant I (+,+)",
       "x_percent": 75.0,
-      "y_percent": 50.0,
+      "y_percent": 25.0,
       "w_percent": 20.0,
       "h_percent": 20.0,
-      "tooltip": "Area between outer radius R and inner radius r: pi*(R^2 - r^2)."
+      "tooltip": "Region where both abscissa x > 0 and ordinate y > 0."
+    },
+    {
+      "id": "hs_q3",
+      "label": "Quadrant III (-,-)",
+      "x_percent": 25.0,
+      "y_percent": 75.0,
+      "w_percent": 20.0,
+      "h_percent": 20.0,
+      "tooltip": "Region where both abscissa x < 0 and ordinate y < 0."
     }
   ],
   "storyboard_panels": [
     {
       "step_number": 1,
-      "title": "Introduction to Measuring Space: Perimeter and Area",
-      "narrative": "Exploring foundational concepts and practical context of Measuring Space: Perimeter and Area.",
-      "visual_prompt": "Initial conceptual breakdown for Chapter 6"
+      "title": "Introduction to Orienting Yourself: The Use of Coordinates",
+      "narrative": "Exploring foundational concepts and practical context of Orienting Yourself: The Use of Coordinates.",
+      "visual_prompt": "Initial conceptual breakdown for Chapter 1"
     },
     {
       "step_number": 2,
       "title": "Core Formulae & Proofs",
       "narrative": "Detailed rigorous mathematical formulation and geometric modeling.",
-      "visual_prompt": "Mathematical equations and visual proofs for Chapter 6"
+      "visual_prompt": "Mathematical equations and visual proofs for Chapter 1"
     },
     {
       "step_number": 3,
       "title": "Real-World Application & Problem Solving",
       "narrative": "Applying mathematical principles to practical real-world scenarios.",
-      "visual_prompt": "Application scenario and problem grid for Chapter 6"
+      "visual_prompt": "Application scenario and problem grid for Chapter 1"
     }
   ],
   "grade": "9",
   "subject": "Maths I",
   "chapter_id": "G9-MAT-U03-C06",
-  "title": "Measuring Space: Perimeter and Area - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v9mat06",
-  "video_title": "Measuring Space: Perimeter and Area Interactive Video Studio",
+  "title": "Orienting Yourself: The Use of Coordinates - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "unit": "U03",
   "unit_number": 3,
   "unit_title": "Unit 3"

@@ -1,84 +1,88 @@
 {
   "chapter_number": 14,
-  "chapter_title": "Math of Space: Surface Area and Volume",
-  "core_summary": "Derives 3D mensuration formulas and geometric properties for cuboids, cubes, cylinders, right circular cones, pyramids, spheres, and hemispheres. Explains surface area and volume concepts through 2D unfolded nets, spatial cross-sections, and stacking principles. Covers packaging optimization, Archimedes' cylinder-sphere-cone volume ratio (1:2:3), composite packing problems, water displacement, and Fermi estimation using scaling powers.",
+  "chapter_title": "Propositions and their Converses",
+  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
   "key_concepts": [
-    "Surface Area vs. Volume (2D boundary area vs. 3D internal storage space)",
-    "Cuboid and Cube Surface Area and Volume (TSA = 2(lw + wh + lh), V = lwh; cube TSA = 6a^2, V = a^3)",
-    "Right Circular Cylinder Mensuration (CSA = 2*pi*r*h, TSA = 2*pi*r(r + h), V = pi*r^2*h)",
-    "Cone and Pyramid Mensuration (slant height l = sqrt(r^2 + h^2), CSA = pi*r*l, V = 1/3*pi*r^2*h; pyramid V = 1/3 * Base Area * h)",
-    "Sphere and Hemisphere Geometry (Sphere SA = 4*pi*r^2, V = 4/3*pi*r^3; Hemisphere CSA = 2*pi*r^2, TSA = 3*pi*r^2, V = 2/3*pi*r^3)",
-    "Archimedes Volume Ratio Theorem (V_cone : V_sphere : V_cylinder = 1 : 2 : 3 for height h = 2r)",
-    "Surface Area Optimization (cube minimizes surface area for a given volume compared to elongated cuboids)",
-    "Composite Solid Recasting and Packing (conservation of total volume when melting or packing solids)",
-    "Scaling Ratios and Fermi Estimation (scaling length by k scales area by k^2 and volume by k^3)"
+    "Declarative Nature of Propositions (must be unambiguously true or false)",
+    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
+    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
+    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
+    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
+    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
+    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
+    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
+    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
   ],
   "key_terms": [
     {
-      "term": "Curved Surface Area (CSA)",
-      "definition": "The area of only the sloped or rounded sides of a 3D solid, excluding flat bases."
+      "term": "Proposition",
+      "definition": "A declarative statement that is definitively true or false."
     },
     {
-      "term": "Total Surface Area (TSA)",
-      "definition": "The complete surface area of a 3D solid, including curved sides and flat top/bottom bases."
+      "term": "Converse",
+      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
     },
     {
-      "term": "Volume",
-      "definition": "The 3D capacity or quantity of space occupied by a solid object."
+      "term": "Counterexample",
+      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
     },
     {
-      "term": "Slant Height (l)",
-      "definition": "The distance from the apex of a cone along its curved side to the base circle."
+      "term": "Implication",
+      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
     },
     {
-      "term": "Right Circular Cone",
-      "definition": "A 3D solid with a circular base and an apex directly above the base center."
+      "term": "Premise / Hypothesis",
+      "definition": "The initial condition or assumption P in a conditional statement."
     },
     {
-      "term": "Sphere",
-      "definition": "A perfectly symmetrical 3D round object where every surface point is equidistant from the center."
+      "term": "Conclusion / Consequence",
+      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
     },
     {
-      "term": "Hemisphere",
-      "definition": "Exactly half of a sphere cut through a central plane."
+      "term": "Equivalence",
+      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
     },
     {
-      "term": "Unfolded Net",
-      "definition": "A 2D flat shape that can be folded to form a 3D polyhedron."
+      "term": "Necessary Condition",
+      "definition": "A requirement that must be satisfied for a statement to hold."
     },
     {
-      "term": "Fermi Estimation",
-      "definition": "A method of estimating complex physical quantities using order-of-magnitude spatial calculations."
+      "term": "Sufficient Condition",
+      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
+    },
+    {
+      "term": "Fermat Prime Conjecture",
+      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
     }
   ],
   "key_takeaways": [
-    "Cone volume is exactly one-third of cylinder volume with the same radius and height: V_cone = 1/3 * V_cylinder.",
-    "Archimedes proved that a cone, sphere, and cylinder of radius r and height h = 2r have volumes in the ratio 1 : 2 : 3.",
-    "Recasting a solid material preserves total volume.",
-    "Increasing radius by factor k increases surface area by k^2 and volume by k^3."
+    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
+    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
+    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
+    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
   ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U05-C14",
-  "title": "Math of Space: Surface Area and Volume - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v9mat14",
-  "video_title": "Math of Space: Surface Area and Volume Interactive Video Studio",
+  "title": "Propositions and their Converses - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "Math of Space: Surface Area and Volume Concept Diagram",
-    "asset_url": "/assets/images/ch14_concept_map.png",
-    "url": "/assets/images/ch14_concept_map.png",
-    "filename": "ch14_concept_map.png",
+    "title": "Propositions and their Converses Concept Diagram",
+    "asset_url": "/assets/images/ch09_concept_map.png",
+    "url": "/assets/images/ch09_concept_map.png",
+    "filename": "ch09_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_14_1",
+        "id": "hs_9_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Math of Space: Surface Area and Volume."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
       },
       {
-        "id": "hs_14_2",
+        "id": "hs_9_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Math of Space: Surface Area and Volume."
+        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
       }
     ]
   },

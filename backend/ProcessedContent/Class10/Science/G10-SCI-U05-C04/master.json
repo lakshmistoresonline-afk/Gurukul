@@ -1,17 +1,28 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Carbon and its Compounds",
+  "chapter_title": "Chemical Reactions and Equations",
   "zero_omission_notes": {
-    "summary": "Examines carbon's covalent bonding, tetravalency, and catenation capabilities. Covers homologous series, functional groups, organic reactions (combustion, oxidation, addition, substitution, esterification), and soap micelle mechanics.",
+    "summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_sections": [
       {
-        "section_number_and_title": "4.1 Covalent Bonding in Carbon",
-        "full_notes": "Carbon cannot gain 4 e- (C4- unstable due to 6 protons holding 10 e-) nor lose 4 e- (C4+ requires huge ionization energy). Hence, it shares electrons forming strong covalent bonds.",
+        "section_number_and_title": "1.1 Chemical Equations",
+        "full_notes": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Allotrope Note",
-            "title": "Diamond vs Graphite",
-            "content": "In diamond, each C bonds to 4 others tetrahedrally (hardest). In graphite, each C bonds to 3 in hexagonal layers with free electrons (conducts electricity)."
+            "type": "Important Note",
+            "title": "State Symbols",
+            "content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Types of Chemical Reactions",
+        "full_notes": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Daily Life Note",
+            "title": "Respiration as Exothermic",
+            "content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -19,64 +30,67 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 4.8: Preparation of Ester",
-      "aim_or_objective": "To synthesize an ester from ethanoic acid and ethanol.",
+      "activity_or_method_id": "Activity 1.1: Burning of Magnesium Ribbon",
+      "aim_or_objective": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "1 mL Ethanol",
-        "1 mL Glacial ethanoic acid",
-        "Conc. H2SO4",
-        "Water bath",
-        "Beaker"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "procedure_or_steps": [
-        "Mix ethanol, ethanoic acid, and drops of H2SO4 in test tube.",
-        "Warm in water bath for 5 minutes.",
-        "Pour into water and smell."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "observations_or_results": "A pleasant, sweet, fruity aroma is produced.",
-      "conclusion_or_principle": "Acid-catalysed reaction between carboxylic acid and alcohol produces ester."
+      "observations_or_results": "Magnesium burns with dazzling white flame producing white powder.",
+      "conclusion_or_principle": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 4.12 Micelle Formation",
+        "figure_id_and_title": "Fig 1.6 Electrolysis of Water",
         "labels_and_components": [
-          "Hydrophobic tail (hydrocarbon chain)",
-          "Hydrophilic head (ionic end -COONa)"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_reading_instructions": "Draw radial array of soap molecules around central oil droplet with ionic heads outward in water.",
-        "structural_or_conceptual_explanation": "Hydrophobic tail interacts with grease/oil; hydrophilic ionic head interacts with water."
+        "drawing_or_reading_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "structural_or_conceptual_explanation": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Functional Groups Table",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Class",
-          "Functional Group Formula",
-          "Prefix/Suffix"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Alcohol",
-            "-OH",
-            "suffix -ol"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Aldehyde",
-            "-CHO",
-            "suffix -al"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "Ketone",
-            ">C=O",
-            "suffix -one"
+            "S",
+            "1",
+            "1"
           ],
           [
-            "Carboxylic Acid",
-            "-COOH",
-            "suffix -oic acid"
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -84,80 +98,89 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Homologous Series",
-      "definition_or_meaning": "A series of organic compounds having the same functional group, similar chemical properties, and differing adjacent members by a -CH2- unit (14 u mass difference).",
+      "term_or_concept": "Combination Reaction",
+      "definition_or_meaning": "A chemical reaction in which two or more substances combine to form a single product.",
       "si_unit_or_notation": "Noun",
-      "example_or_application": "Alkanes: CH4, C2H6, C3H8."
+      "example_or_application": "CaO(s) + H2O(l) -> Ca(OH)2(aq)"
     },
     {
-      "term_or_concept": "Esterification Reaction",
-      "definition_or_meaning": "CH3COOH + C2H5OH --(Acid)--> CH3COOC2H5 + H2O",
-      "si_unit_or_notation": "Ethanoic acid + Ethanol -> Ethyl ethanoate (sweet smelling ester) + Water",
-      "example_or_application": "Used in synthetic flavors and perfumes."
+      "term_or_concept": "Redox Reaction",
+      "definition_or_meaning": "A reaction where oxidation and reduction occur simultaneously.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CuO + H2 -> Cu + H2O"
+    },
+    {
+      "term_or_concept": "Law of Conservation of Mass",
+      "definition_or_meaning": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+      "si_unit_or_notation": "Sum of mass of reactants = Sum of mass of products",
+      "example_or_application": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Ethane, with the molecular formula C2H6 has how many covalent bonds?",
-        "answer": "Ethane has 1 C-C single bond and 6 C-H single bonds, giving a total of 7 covalent bonds. Option (b) is correct."
+        "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "answer": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Butanone is a four-carbon compound with which functional group?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Carboxylic acid",
-          "Aldehyde",
-          "Ketone",
-          "Alcohol"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "answer": "Ketone",
-        "explanation": "Suffix -one indicates ketone group (>C=O)."
+        "answer": "Displacement",
+        "explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Explain structural isomerism with isomers of butane.",
-        "answer": "Structural isomers are compounds with identical molecular formula but different structural arrangements. Butane (C4H10) has 2 isomers: n-butane (CH3-CH2-CH2-CH3) and isobutane / 2-methylpropane (CH3-CH(CH3)-CH3)."
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "What type of reaction is hydrogenation and why is it industrially important?",
-        "answer": "Addition reaction. It converts unsaturated fatty acid oils into saturated fats (vanaspati ghee)."
+        "question": "Write the balanced chemical equation for this reaction.",
+        "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Explain the chemical mechanism of cleansing action of soaps and why soaps fail in hard water.",
-        "answer": "Soap molecules have hydrophilic heads (-COONa) and hydrophobic tails (hydrocarbon). Tails dissolve in oily dirt while heads stay in water, forming spherical micelles. On rinsing, dirt trapped in micelles washes away. In hard water (Ca2+/Mg2+ ions), soap forms insoluble white precipitate (scum), wasting soap. Synthetic detergents do not form scum."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Compound X reacts with Na metal producing hydrogen gas. X oxidises with alkaline KMnO4 to compound Y, which turns blue litmus red.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "qa": [
           {
-            "question": "Identify X and Y and write the oxidation equation.",
-            "answer": "X is Ethanol (C2H5OH). Y is Ethanoic acid (CH3COOH). Equation: C2H5OH --(Alk. KMnO4 + Heat)--> CH3COOH."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Confusing structural formula of aldehydes (-CHO) with alcohols (-OH).",
-        "correct_fact_or_method": "Ensure double bonded oxygen on terminal carbon is drawn for aldehydes (-CH=O)."
+        "common_error_or_misconception": "Confusing oxidation of a compound with oxidation of its element.",
+        "correct_fact_or_method": "Identify oxidation/reduction strictly based on the reactants."
       }
     ]
   },
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C04"
+  "chapter_id": "G10-SCI-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

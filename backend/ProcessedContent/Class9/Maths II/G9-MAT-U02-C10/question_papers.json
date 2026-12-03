@@ -1,10 +1,10 @@
 {
   "chapter_number": 10,
-  "chapter_title": "How Quantities Combine: Understanding Data",
+  "chapter_title": "Propositions and their Converses",
   "papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 10 Practice Paper (Weighted Averages)",
+      "paper_title": "Set 1 - Chapter 9 Practice Paper (Logic & Implications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -13,26 +13,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the weighted arithmetic mean formula for groups x_i with weights w_i?",
+              "question_text": "Which of the following declarative sentences qualifies as a mathematical proposition?",
               "options": [
-                "A) sum(x_i)/n",
-                "B) sum(w_i * x_i)/sum(w_i)",
-                "C) sum(w_i + x_i)/n",
-                "D) max(x_i) - min(x_i)"
+                "A) How many sides does a rhombus have?",
+                "B) Every square is a rectangle.",
+                "C) Please draw a right-angled triangle.",
+                "D) x + 7 = 10"
               ],
-              "correct_answer": "B) sum(w_i * x_i)/sum(w_i)",
+              "correct_answer": "B) Every square is a rectangle.",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Group A (30 students, avg 80%) & Group B (10 students, avg 60%). The combined weighted average is:",
+              "question_text": "What is the converse of the implication 'If a number is divisible by 6, then it is divisible by 3'?",
               "options": [
-                "A) 70%",
-                "B) 72.5%",
-                "C) 75%",
-                "D) 77.5%"
+                "A) If a number is not divisible by 6, it is not divisible by 3.",
+                "B) If a number is divisible by 3, then it is divisible by 6.",
+                "C) If a number is divisible by 6, it is divisible by 2.",
+                "D) A number is divisible by 6 if and only if it is divisible by 3."
               ],
-              "correct_answer": "C) 75%",
+              "correct_answer": "B) If a number is divisible by 3, then it is divisible by 6.",
               "marks": 1
             }
           ]
@@ -42,14 +42,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Why does taking a simple unweighted average of two group means give an incorrect result when group sizes differ?",
-              "marking_scheme_answer": "A simple average treats all groups as having equal weight. Larger groups contribute more total scores, so their average must carry proportionally higher weight.",
+              "question_text": "Write the converse of: 'If a triangle is isosceles, then the angles opposite to the equal sides are equal.' State whether the converse is true.",
+              "marking_scheme_answer": "Converse: 'If two angles of a triangle are equal, then the sides opposite to them are equal.' Truth value: True. (Converse of Isosceles Triangle Theorem).",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "A student scores 80% in assignments (weight 30%), 70% in midterm (weight 20%), and 90% in finals (weight 50%). Calculate the weighted grade.",
-              "marking_scheme_answer": "Weighted Score = (0.30*80) + (0.20*70) + (0.50*90) = 24 + 14 + 45 = 83%.",
+              "question_text": "Define a counterexample and provide a geometric counterexample to refute: 'If all four angles of a quadrilateral are 90 degrees, then it is a square.'",
+              "marking_scheme_answer": "A counterexample is a specific case that disproves a universal claim. Counterexample: A rectangle with side lengths 4 cm and 6 cm has four 90-degree angles but is not a square because adjacent sides are unequal.",
               "marks": 3
             }
           ]
@@ -59,14 +59,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Alloy Blending Problem: 200 kg of 70% brass alloy (Batch A) is mixed with 120 kg of 50% brass alloy (Batch B) and y kg of 45% brass alloy (Batch C) to obtain a 55% brass mixture. Find y.",
-              "marking_scheme_answer": "Mass conservation equation: 0.70(200) + 0.50(120) + 0.45(y) = 0.55(200 + 120 + y) => 140 + 60 + 0.45y = 0.55(320 + y) => 200 + 0.45y = 176 + 0.55y => 0.10y = 24 => y = 240 kg.",
+              "question_text": "Explain the difference between a converse and a contrapositive statement for 'If P then Q'. Prove why a proposition and its contrapositive are logically equivalent, while a proposition and its converse are logically independent.",
+              "marking_scheme_answer": "1. Converse swaps hypothesis and conclusion (If Q then P). Contrapositive negates and swaps both (If not Q then not P). 2. Equivalence: P -> Q and ~Q -> ~P share identical truth tables in all truth interpretations. 3. Independence: Truth of P -> Q does not guarantee truth of Q -> P (e.g. multiples of 6 vs 3).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Stacked Bar Charts. Family A spends Rs 1940 housing, 1700 food, 1280 edu, 1770 health. Family B spends Rs 1750 housing, 1546 food, 1500 edu, 1210 health. (a) Calculate total expenditure for each family. (b) Convert Family A's expenses to percentages for a 100% stacked bar chart.",
-              "marking_scheme_answer": "(a) Family A Total = 1940 + 1700 + 1280 + 1770 = Rs 6690. Family B Total = 1750 + 1546 + 1500 + 1210 = Rs 6006. (b) Family A Percentages: Housing = 1940/6690 = 29.0%, Food = 1700/6690 = 25.4%, Education = 1280/6690 = 19.1%, Health = 1770/6690 = 26.5%. Sum = 100%.",
+              "question_text": "Case Study: Baudhāyana-Pythagoras Equivalence. A mason uses a 12-knot rope loop with knot spaces in ratio 3:4:5 to lay out a wall foundation corner. (a) State the Baudhāyana-Pythagoras Theorem and its converse. (b) Explain which of the two mathematical statements justifies the mason's method.",
+              "marking_scheme_answer": "(a) Theorem: In a right triangle with hypotenuse c, a^2 + b^2 = c^2. Converse: If triangle sides satisfy a^2 + b^2 = c^2, the angle opposite side c is 90 degrees. (b) The mason uses the CONVERSE theorem because they know side lengths 3, 4, 5 satisfy 3^2 + 4^2 = 5^2, allowing them to conclude the corner angle is exactly 90 degrees.",
               "marks": 5
             }
           ]
@@ -75,7 +75,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 10 Practice Paper (Data Visualization & 100% Bar Charts)",
+      "paper_title": "Set 2 - Chapter 9 Practice Paper (Disproofs & Counterexamples)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -84,26 +84,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In a 100% stacked bar chart, all bars are drawn to an identical height representing:",
+              "question_text": "How many counterexamples are required to disprove a universal mathematical assertion 'For all x, P(x)'?",
               "options": [
-                "A) 50%",
-                "B) 100%",
-                "C) Absolute total value",
-                "D) Maximum category value"
+                "A) Zero",
+                "B) Exactly one",
+                "C) At least three",
+                "D) Infinitely many"
               ],
-              "correct_answer": "B) 100%",
+              "correct_answer": "B) Exactly one",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which chart type is best for comparing category percentage proportions across groups of different total sizes?",
+              "question_text": "Which mathematician disproved Fermat's conjecture that F_n = 2^(2^n) + 1 is always prime?",
               "options": [
-                "A) Cluster-column chart",
-                "B) Line chart",
-                "C) 100% stacked bar chart",
-                "D) Histogram"
+                "A) Euclid",
+                "B) Baudhāyana",
+                "C) Leonhard Euler",
+                "D) Carl Friedrich Gauss"
               ],
-              "correct_answer": "C) 100% stacked bar chart",
+              "correct_answer": "C) Leonhard Euler",
               "marks": 1
             }
           ]
@@ -113,14 +113,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Compare cluster-column charts and 100% stacked bar charts regarding their suitability for displaying expenditure data.",
-              "marking_scheme_answer": "Cluster-column charts display absolute values side-by-side, making raw rupee comparisons easy. 100% stacked bar charts scale total height to 100%, isolating relative budget allocation percentages independent of total family income.",
+              "question_text": "Refute the following claim by constructing a clear counterexample: 'If two triangles have equal perimeters, then they must be congruent.'",
+              "marking_scheme_answer": "Counterexample: Triangle A with sides (3 cm, 4 cm, 5 cm) has perimeter 12 cm. Triangle B with sides (4 cm, 4 cm, 4 cm) has perimeter 12 cm. Both have perimeter 12 cm, but Triangle A is right-angled while Triangle B is equilateral; hence they are not congruent.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Two sections of Class 9 have 25 and 35 students. Their math mean scores are 72 and 84. Calculate the combined mean.",
-              "marking_scheme_answer": "Combined Mean = (25*72 + 35*84) / (25 + 35) = (1800 + 2940) / 60 = 4740 / 60 = 79%.",
+              "question_text": "Formulate the converse of: 'If two lines are parallel, then their alternate interior angles are equal.' Is the converse true?",
+              "marking_scheme_answer": "Converse: 'If alternate interior angles formed by a transversal cutting two lines are equal, then the two lines are parallel.' Truth value: True (Converse of Alternate Interior Angles Theorem).",
               "marks": 3
             }
           ]
@@ -130,14 +130,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "A motorist drives 100 km at 40 km/h and returns 100 km at 60 km/h. (a) Show why simple average speed (50 km/h) is wrong. (b) Calculate the correct average speed using weighted harmonic mean.",
-              "marking_scheme_answer": "(a) Simple average fails because more time is spent driving at 40 km/h than at 60 km/h. (b) Time outward = 100/40 = 2.5 h. Time return = 100/60 = 1.667 h. Total time = 4.167 h. Total distance = 200 km. Average Speed = 200 / 4.167 = 48.0 km/h (Harmonic mean formula: 2/(1/40 + 1/60) = 48 km/h).",
+              "question_text": "Euler showed that F_5 = 2^(2^5) + 1 = 4,294,967,297 is composite (641 x 6,700,417). Explain how Euler discovered this counterexample and what it demonstrates about inductive reasoning in mathematics.",
+              "marking_scheme_answer": "Fermat tested n=0,1,2,3,4 (yielding 3, 5, 17, 257, 65537 - all prime) and inductively claimed all F_n are prime. Euler checked n=5, found 641 divides F_5, providing a counterexample. This proves inductive pattern checking across limited samples cannot substitute for formal mathematical proof.",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Simpson's Paradox. Company X has two divisions. Division 1: Men pass rate 80% (100 applicants), Women 85% (20 applicants). Division 2: Men pass rate 30% (20 applicants), Women 35% (100 applicants). (a) Calculate overall pass rates for men and women. (b) Explain why women have higher rates in both divisions but lower overall rate.",
-              "marking_scheme_answer": "(a) Men passed = 0.80(100) + 0.30(20) = 80 + 6 = 86 out of 120 (71.7%). Women passed = 0.85(20) + 0.35(100) = 17 + 35 = 52 out of 120 (43.3%). (b) Simpson's paradox: Most women applied to Division 2 which had a much lower passing rate overall, heavily weighting their aggregate average downwards.",
+              "question_text": "Case Study: Diagonals Experiment. Students pin two equal-length thin sticks together at their midpoints and connect their endpoints to form a quadrilateral. (a) What quadrilateral is always formed? (b) What additional condition turns it into a square?",
+              "marking_scheme_answer": "(a) A rectangle is always formed because equal diagonals bisecting each other guarantee a rectangle. (b) To form a square, the sticks must be pinned so they intersect at a 90-degree right angle (perpendicular bisecting diagonals).",
               "marks": 5
             }
           ]
@@ -146,7 +146,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 10 Practice Paper (Mixtures & Group Aggregations)",
+      "paper_title": "Set 3 - Chapter 9 Practice Paper (Truth Trees & Bi-conditionals)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -155,26 +155,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "If two groups of sizes N1 and N2 have equal mean values M1 = M2 = M, their combined weighted mean is:",
+              "question_text": "When both a proposition 'If P then Q' and its converse 'If Q then P' are true, we write:",
               "options": [
-                "A) M/2",
-                "B) M",
-                "C) 2M",
-                "D) M * (N1 + N2)"
+                "A) P implies Q",
+                "B) P if and only if Q (P <==> Q)",
+                "C) P or Q",
+                "D) P is not Q"
               ],
-              "correct_answer": "B) M",
+              "correct_answer": "B) P if and only if Q (P <==> Q)",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Gold alloy of 18 karat (75% gold) is mixed with 24 karat (100% gold) in ratio 2:1 by mass. Final purity is:",
+              "question_text": "Which pair of statements represents a proposition and a true converse?",
               "options": [
-                "A) 80%",
-                "B) 83.33%",
-                "C) 87.5%",
-                "D) 90%"
+                "A) Multiples of 4 -> Multiples of 2",
+                "B) Rhombus -> Equal diagonals",
+                "C) Perfect square -> Odd number of distinct factors",
+                "D) Equilateral triangle -> Right angle"
               ],
-              "correct_answer": "B) 83.33%",
+              "correct_answer": "C) Perfect square -> Odd number of distinct factors",
               "marks": 1
             }
           ]
@@ -184,14 +184,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Show calculation for 2:1 mass mixture of 18 karat and 24 karat gold purity.",
-              "marking_scheme_answer": "Purity = (2*75% + 1*100%) / (2 + 1) = (150 + 100) / 3 = 250 / 3 = 83.33% (or 20 Karat).",
+              "question_text": "Frame the converse of: 'If a number is prime and greater than 2, then it is odd.' Determine whether the converse is true.",
+              "marking_scheme_answer": "Converse: 'If an odd number is greater than 2, then it is prime.' Truth value: False. Counterexample: 9, 15, or 21 are odd numbers greater than 2, but none are prime.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Three classes A (20 students, mean 60), B (30 students, mean 70), C (50 students, mean 80) take a test. Calculate combined mean.",
-              "marking_scheme_answer": "Combined Mean = (20*60 + 30*70 + 50*80) / (20 + 30 + 50) = (1200 + 2100 + 4000) / 100 = 7300 / 100 = 73%.",
+              "question_text": "Explain why 'If a polygon is a regular hexagon, then its interior angles sum to 720 degrees' has a false converse.",
+              "marking_scheme_answer": "Converse: 'If the interior angles of a polygon sum to 720 degrees, then it is a regular hexagon.' This is false because any irregular 6-gon also has an interior angle sum of 720 degrees without having equal sides or angles.",
               "marks": 3
             }
           ]
@@ -201,14 +201,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Milk solution A (4 liters, 20% water) is mixed with solution B (6 liters, 30% water) and solution C (5 liters, pure water). Find the final percentage of water in the 15-liter mixture.",
-              "marking_scheme_answer": "Water in A = 0.20 * 4 = 0.8 L. Water in B = 0.30 * 6 = 1.8 L. Water in C = 1.00 * 5 = 5.0 L. Total water = 0.8 + 1.8 + 5.0 = 7.6 L. Total volume = 15 L. Water % = (7.6 / 15) * 100 = 50.67%.",
+              "question_text": "Construct a truth evaluation table for the following implications: (1) 'n is even -> n^2 is even', (2) 'n^2 is even -> n is even'. Deduce whether 'n is even' and 'n^2 is even' are logically equivalent.",
+              "marking_scheme_answer": "1. If n = 2k, n^2 = 4k^2 = 2(2k^2) (Even) -> True. 2. If n^2 is even, n cannot be odd (since odd^2 = 2(2k^2+2k)+1 = odd) -> True. Since both implication and converse hold, 'n is even' <==> 'n^2 is even' (Logically Equivalent).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Daily Activity Budgeting. A worker logs daily hours: Sleep 8h, Work 8h, Recreation 4h, Chores 4h. (a) Is a 24-hour daily activity stacked bar chart visually identical to a 100% stacked bar chart? Explain. (b) Convert the hours to percentages.",
-              "marking_scheme_answer": "(a) Yes, because the total sum for every individual is constant at 24 hours (100% of a day). Scaling to 100% preserves exact bar proportions. (b) Sleep = 8/24 = 33.33%, Work = 8/24 = 33.33%, Recreation = 4/24 = 16.67%, Chores = 4/24 = 16.67%. Sum = 100%.",
+              "question_text": "Case Study: Steiner-Lehmus Theorem. (a) State the theorem regarding angle bisectors of a triangle. (b) Explain why proving equal angle bisectors implies an isosceles triangle was historically considered challenging compared to its converse.",
+              "marking_scheme_answer": "(a) Steiner-Lehmus Theorem: If two angle bisectors of a triangle are equal in length, then the triangle is isosceles. (b) The original theorem ('Isosceles -> Equal bisectors') is easily proved by SAS triangle congruence. Its converse ('Equal bisectors -> Isosceles') requires non-trivial indirect proof or trigonometric inequalities because direct congruence steps cannot be applied backwards.",
               "marks": 5
             }
           ]
@@ -217,7 +217,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 10 Practice Paper (Advanced Data Synthesis)",
+      "paper_title": "Set 4 - Chapter 9 Practice Paper (Necessary vs Sufficient Conditions)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -226,26 +226,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Combining item quantities with different prices requires calculating a:",
+              "question_text": "In the conditional statement 'If P then Q', P is described as a _____ condition for Q.",
               "options": [
-                "A) Weighted price index",
-                "B) Median price",
-                "C) Mode price",
-                "D) Simple average price"
+                "A) Necessary",
+                "B) Sufficient",
+                "C) Bi-conditional",
+                "D) Equivalent"
               ],
-              "correct_answer": "A) Weighted price index",
+              "correct_answer": "B) Sufficient",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "In a dataset with 4 categories, if the 100% stacked bar chart segments are 25%, 35%, 15%, the 4th segment is:",
+              "question_text": "In the statement 'If P then Q', Q is described as a _____ condition for P.",
               "options": [
-                "A) 20%",
-                "B) 25%",
-                "C) 30%",
-                "D) 15%"
+                "A) Necessary",
+                "B) Sufficient",
+                "C) Arbitrary",
+                "D) Negative"
               ],
-              "correct_answer": "B) 25%",
+              "correct_answer": "A) Necessary",
               "marks": 1
             }
           ]
@@ -255,14 +255,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Calculate the missing 4th segment percentage and verify that total sum equals 100%.",
-              "marking_scheme_answer": "100% - (25% + 35% + 15%) = 100% - 75% = 25%. Sum = 25 + 35 + 15 + 25 = 100%.",
+              "question_text": "Distinguish between 'necessary condition' and 'sufficient condition' using the example of a square and a rectangle.",
+              "marking_scheme_answer": "Being a rectangle (all angles 90 deg) is a NECESSARY condition for a shape to be a square. Having equal adjacent sides in addition to 90 deg angles is a SUFFICIENT condition for a rectangle to be a square.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "A shop sells 50 units at Rs 100, 30 units at Rs 150, and 20 units at Rs 200. Calculate average revenue per unit sold.",
-              "marking_scheme_answer": "Average Revenue = (50*100 + 30*150 + 20*200) / (50 + 30 + 20) = (5000 + 4500 + 4000) / 100 = 13500 / 100 = Rs 135.",
+              "question_text": "Frame the converse of: 'If a quadrilateral is a parallelogram, its opposite sides are equal.' Is it true?",
+              "marking_scheme_answer": "Converse: 'If opposite sides of a quadrilateral are equal, then it is a parallelogram.' Truth value: True (Standard Parallelogram Converse Theorem).",
               "marks": 3
             }
           ]
@@ -272,14 +272,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "The overall mean score of 100 students is 75. The mean score of male students (count M) is 70, and female students (count F) is 80. Find the number of male and female students.",
-              "marking_scheme_answer": "M + F = 100. Weighted mean equation: (70M + 80F) / 100 = 75 => 70M + 80F = 7500. Substitute M = 100 - F: 70(100 - F) + 80F = 7500 => 7000 + 10F = 7500 => 10F = 500 => F = 50, M = 50.",
+              "question_text": "Prove that 'If two triangles are congruent, then their areas are equal' has a false converse. State a sufficient condition to make equal area triangles congruent.",
+              "marking_scheme_answer": "Converse: 'If two triangles have equal areas, they are congruent.' False. Counterexample: Triangle A (base 4, height 3, area 6) and Triangle B (base 6, height 2, area 6) have equal areas but different side lengths. Sufficient condition: Equal areas AND two corresponding equal sides (or equal base and corresponding height with equal included angle).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Industrial Wage Analysis. Factory A employs 200 workers at mean daily wage Rs 500. Factory B employs 300 workers at mean daily wage Rs 600. (a) Find combined mean wage. (b) If wages increase by 10% in Factory A and 20% in Factory B, find the new combined mean wage.",
-              "marking_scheme_answer": "(a) Initial Mean = (200*500 + 300*600) / 500 = (100000 + 180000) / 500 = 280000 / 500 = Rs 560. (b) New Wage A = 550, New Wage B = 720. New Combined Mean = (200*550 + 300*720) / 500 = (110000 + 216000) / 500 = 326000 / 500 = Rs 652.",
+              "question_text": "Case Study: Circle Geometry. (a) State the theorem connecting chords and distance from center. (b) Frame its converse and verify its validity.",
+              "marking_scheme_answer": "(a) Theorem: Equal chords of a circle are equidistant from the center. (b) Converse: Chords equidistant from the center of a circle are equal in length. Truth value: True. Proof uses RHS congruence on triangles formed by perpendiculars from center to chord midpoints.",
               "marks": 5
             }
           ]
@@ -288,7 +288,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 10 Practice Paper (Exhaustive Unit Test)",
+      "paper_title": "Set 5 - Chapter 9 Practice Paper (Exhaustive Unit Test)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -297,26 +297,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which condition causes simple average of group means to equal the weighted average?",
+              "question_text": "Which of the following is the contrapositive of 'If x = 2, then x^2 = 4'?",
               "options": [
-                "A) Group means are zero",
-                "B) All group sample sizes/weights are equal",
-                "C) Group sizes are prime",
-                "D) Never equal"
+                "A) If x^2 = 4, then x = 2",
+                "B) If x != 2, then x^2 != 4",
+                "C) If x^2 != 4, then x != 2",
+                "D) If x = -2, then x^2 = 4"
               ],
-              "correct_answer": "B) All group sample sizes/weights are equal",
+              "correct_answer": "C) If x^2 != 4, then x != 2",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "In a 100% stacked bar chart, if a component slice doubles in rupee value while all other components also double, its slice percentage:",
+              "question_text": "A statement 'For all natural numbers n, n^2 + n + 41 is prime' is disproved by testing n = :",
               "options": [
-                "A) Doubles",
-                "B) Halves",
-                "C) Remains unchanged",
-                "D) Increases by 10%"
+                "A) 1",
+                "B) 10",
+                "C) 40",
+                "D) 41"
               ],
-              "correct_answer": "C) Remains unchanged",
+              "correct_answer": "D) 41",
               "marks": 1
             }
           ]
@@ -326,14 +326,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Explain why proportional scaling preserves slice percentages in a 100% stacked bar chart.",
-              "marking_scheme_answer": "If all component values are multiplied by factor k, both component value and total sum increase by k. The ratio (k * component) / (k * total) cancels k, keeping percentage unchanged.",
+              "question_text": "Verify why n = 41 acts as a counterexample for n^2 + n + 41 being prime.",
+              "marking_scheme_answer": "For n = 41: 41^2 + 41 + 41 = 41(41 + 1 + 1) = 41 x 43 = 1763, which is divisible by 41 and 43, hence composite.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "A student scores 70 in Test 1 (weight 1), 80 in Test 2 (weight 2), and x in Test 3 (weight 3). If weighted mean is 85, find x.",
-              "marking_scheme_answer": "(1*70 + 2*80 + 3*x) / (1 + 2 + 3) = 85 => (70 + 160 + 3x) / 6 = 85 => 230 + 3x = 510 => 3x = 280 => x = 93.33.",
+              "question_text": "Give a real-life non-mathematical implication and its converse to illustrate logical independence.",
+              "marking_scheme_answer": "Implication: 'If it is raining, then the ground is wet' (True). Converse: 'If the ground is wet, then it is raining' (False - ground could be wet from a sprinkler or water hose).",
               "marks": 3
             }
           ]
@@ -343,14 +343,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "A car travels 30 km at 30 km/h, 40 km at 40 km/h, and 50 km at 50 km/h. Calculate total time taken and average speed across the 120 km journey.",
-              "marking_scheme_answer": "Time t1 = 30/30 = 1 h. t2 = 40/40 = 1 h. t3 = 50/50 = 1 h. Total time = 3 hours. Total distance = 120 km. Average Speed = 120 / 3 = 40 km/h.",
+              "question_text": "Prove by contrapositive: 'If 3n + 2 is an odd integer, then n is an odd integer.'",
+              "marking_scheme_answer": "Contrapositive: 'If n is even, then 3n + 2 is even.' Proof: Let n = 2k (even). Then 3n + 2 = 3(2k) + 2 = 6k + 2 = 2(3k + 1), which is an even integer. Since contrapositive is true, the original statement is true.",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Environmental Pollution Aggregation. Region 1 (area 100 sq km) has air pollutant concentration 40 ppm. Region 2 (area 300 sq km) has 80 ppm. Region 3 (area 100 sq km) has 100 ppm. (a) Calculate area-weighted mean pollution concentration. (b) Explain why simple average (73.33 ppm) misleads environmental policymakers.",
-              "marking_scheme_answer": "(a) Weighted Mean = (100*40 + 300*80 + 100*100) / (100 + 300 + 100) = (4000 + 24000 + 10000) / 500 = 38000 / 500 = 76.0 ppm. (b) Simple average underestimates total exposure because the largest land area (Region 2, 300 sq km) has high pollution (80 ppm) and carries 60% of total geographic weight.",
+              "question_text": "Case Study: Logical Analysis of Geometry Axioms. Evaluate: 'If two lines intersect, vertically opposite angles are equal.' (a) Write the converse. (b) Provide a counterexample showing why the converse fails when line pairs are not straight continuous lines.",
+              "marking_scheme_answer": "(a) Converse: 'If two angles are equal and share a vertex, they are formed by two intersecting lines.' (b) Counterexample: Two 45-degree angles sharing a vertex inside a polygon or adjacent angles formed by three rays (not two continuous straight lines) can be equal without forming vertically opposite line pairs.",
               "marks": 5
             }
           ]
@@ -360,5 +360,8 @@
   ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U01-C10"
+  "chapter_id": "G9-MAT-U02-C10",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

@@ -1,138 +1,213 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Grandmother’s Quilt",
+  "chapter_title": "Travelling, Now and Then",
   "core_concepts": [
-    "Perimeter: boundary path length = sum of all outer side lengths",
-    "Area: surface region enclosed measured in square units (cm², m²)",
-    "Area formula for rectangle = length x breadth; Square = side x side",
-    "Perimeter formula for rectangle = 2 x (length + breadth); Square = 4 x side",
-    "Area optimization: shapes with same area can have different perimeters"
+    "Indian Place Value System up to Ten Thousands (TTh, Th, H, T, O)",
+    "Reading, writing, and expanded form of 5-digit numbers",
+    "Comparing and ordering 5-digit numbers using place value",
+    "Rounding off numbers to nearest tens, hundreds, and thousands"
   ],
   "key_competencies": [
-    "Calculating area and perimeter of composite grid figures and irregular shapes",
-    "Differentiating between linear boundary distance (m) and planar coverage (m²)",
-    "Solving real-world carpeting, fencing, and quilting problems"
+    "Reading odometer values and calculating travel distances",
+    "Decomposing large numbers into standard, word, and expanded forms",
+    "Ordering quantities in ascending and descending order"
   ],
   "common_misconceptions": [
-    "Confusing perimeter with area units (e.g., writing area in cm instead of cm²)",
-    "Assuming shapes with equal perimeter must have equal area"
+    "Confusing face value with place value in 5-digit numbers",
+    "Comparing multi-digit numbers from right to left instead of starting from the highest place value column"
   ],
   "question_bank": {
     "section_a_knowledge": [
       {
-        "id": "Ch11_Q1",
+        "id": "Ch1_Q1",
         "type": "MCQ",
-        "question": "What is the perimeter of a square quilt patch with side 15 cm?",
+        "question": "In the odometer reading 58,492 km, what is the place value of digit 8?",
         "options": [
-          "30 cm",
-          "60 cm",
-          "225 cm²",
-          "60 cm²"
+          "80",
+          "800",
+          "8,000",
+          "80,000"
         ],
-        "correct_answer": "60 cm",
-        "explanation": "Perimeter of square = 4 x side = 4 x 15 cm = 60 cm."
+        "correct_answer": "8,000",
+        "explanation": "Digit 8 is in the Thousands (Th) position, so its place value is 8 x 1,000 = 8,000."
       },
       {
-        "id": "Ch11_Q2",
+        "id": "Ch1_Q2",
+        "type": "MCQ",
+        "question": "Which of the following represents 40,000 + 6,000 + 500 + 30 + 7 in standard form?",
+        "options": [
+          "46,537",
+          "40,6537",
+          "4,6537",
+          "465,37"
+        ],
+        "correct_answer": "46,537",
+        "explanation": "Combining the expanded values: 40,000 + 6,000 + 500 + 30 + 7 = 46,537."
+      },
+      {
+        "id": "Ch1_Q3",
         "type": "Fill in the Blanks",
-        "question": "The area of a rectangular carpet of length 8 m and breadth 5 m is _____ m².",
-        "correct_answer": "40",
-        "explanation": "Area = length x breadth = 8 x 5 = 40 m²."
+        "question": "The predecessor of the smallest 5-digit number is _____.",
+        "correct_answer": "9,999",
+        "explanation": "The smallest 5-digit number is 10,000. Its predecessor is 10,000 - 1 = 9,999."
+      },
+      {
+        "id": "Ch1_Q4",
+        "type": "MCQ",
+        "question": "When rounded off to the nearest thousand, 64,820 becomes:",
+        "options": [
+          "64,000",
+          "65,000",
+          "64,800",
+          "60,000"
+        ],
+        "correct_answer": "65,000",
+        "explanation": "The digit in the hundreds place is 8 (>= 5), so 64,820 rounds up to 65,000."
+      },
+      {
+        "id": "Ch1_Q5",
+        "type": "Fill in the Blanks",
+        "question": "In the number 73,095, the face value of digit 3 is _____.",
+        "correct_answer": "3",
+        "explanation": "Face value of a digit is always the digit itself, regardless of its position."
       }
     ],
     "section_b_understanding": [
       {
-        "id": "Ch11_Q3",
+        "id": "Ch1_Q6",
         "type": "Short Answer / Spatial",
-        "question": "Two rectangles both have an area of 36 cm². Rectangle A is 6 cm x 6 cm. Rectangle B is 9 cm x 4 cm. Which rectangle has a larger perimeter?",
-        "correct_answer": "Rectangle B (Perimeter = 26 cm vs Rectangle A = 24 cm)",
-        "explanation": "Perimeter A = 4 x 6 = 24 cm. Perimeter B = 2 x (9 + 4) = 26 cm."
+        "question": "Arrange the following vehicle distance readings in ascending order: 34,510 km; 34,150 km; 34,501 km; 34,051 km.",
+        "correct_answer": "34,051 km < 34,150 km < 34,501 km < 34,510 km",
+        "explanation": "Comparing digits from left to right: all start with 34 thousands. Comparing hundreds: 0 hundreds (34,051) < 1 hundred (34,150) < 5 hundreds (34,501 and 34,510). Between 34,501 and 34,510, 1 ten > 0 tens."
+      },
+      {
+        "id": "Ch1_Q7",
+        "type": "Short Answer / Spatial",
+        "question": "Form the greatest and smallest 5-digit numbers using digits 9, 0, 4, 1, 7 without repeating any digit.",
+        "correct_answer": "Greatest: 97,410; Smallest: 10,479",
+        "explanation": "For greatest: arrange in descending order (9,7,4,1,0 -> 97,410). For smallest: arrange in ascending order, placing non-zero digit 1 first (1,0,4,7,9 -> 10,479)."
       }
     ],
     "section_c_compute": [
       {
-        "id": "Ch11_Q4",
+        "id": "Ch1_Q8",
         "type": "Procedural Calculation",
-        "question": "A quilt measuring 2 m 50 cm by 2 m requires lace along its outer boundary. Find: (a) Total length of lace needed in meters, (b) Total cloth surface area of the quilt in m².",
+        "question": "A tourist bus odometer read 23,450 km before a trip from Delhi to Leh. After the trip, it read 25,180 km. How many kilometers did the bus travel?",
         "steps": [
-          "Length = 2.5 m, Breadth = 2.0 m",
-          "(a) Perimeter = 2 x (2.5 + 2.0) = 2 x 4.5 = 9.0 meters of lace",
-          "(b) Area = 2.5 x 2.0 = 5.0 square meters of cloth"
+          "Identify initial reading = 23,450 km",
+          "Identify final reading = 25,180 km",
+          "Subtract initial from final reading: 25,180 - 23,450",
+          "25,180 - 23,450 = 1,730 km"
         ],
-        "final_answer": "Lace needed = 9 m; Area = 5 m²"
+        "final_answer": "1,730 km"
+      },
+      {
+        "id": "Ch1_Q9",
+        "type": "Procedural Calculation",
+        "question": "Find the difference between the place value and face value of digit 6 in 86,415.",
+        "steps": [
+          "Place value of 6 in 86,415 = 6,000",
+          "Face value of 6 = 6",
+          "Subtract: 6,000 - 6 = 5,994"
+        ],
+        "final_answer": "5,994"
       }
     ],
     "section_d_case_study": [
       {
-        "id": "Ch11_Q5",
+        "id": "Ch1_Q10",
         "type": "Competency Case Study",
-        "context_scenario": "A square garden of side 12 m has a rectangular flowerbed of 5 m x 3 m built in its center. The remaining area is covered with grass lawn.",
+        "context_scenario": "Anish and his family are analyzing travel data recorded during their summer road trip across four cities: City A (12,340 km from base), City B (14,890 km), City C (18,200 km), and City D (21,450 km).",
         "sub_questions": [
           {
-            "sub_id": "5a",
-            "question": "What is the total area of the square garden?",
-            "answer": "144 m² (12 x 12)"
+            "sub_id": "10a",
+            "question": "What is the expanded form of the distance to City D (21,450 km)?",
+            "answer": "20,000 + 1,000 + 400 + 50"
           },
           {
-            "sub_id": "5b",
-            "question": "Find the area covered by the grass lawn.",
-            "answer": "129 m² (144 - 15 = 129 m²)"
+            "sub_id": "10b",
+            "question": "Round the distances of City B and City C to the nearest thousand and find their estimated sum.",
+            "answer": "City B (15,000 km) + City C (18,000 km) = 33,000 km"
           }
         ]
       }
     ]
   },
   "self_evaluation_criteria": {
-    "listening_comprehension": "Listens attentively to spoken word problems and peer mathematical explanations in Chapter 11 (Grandmother’s Quilt).",
-    "speaking_presentation": "Explains solution steps, terminology, and visual models clearly for Chapter 11 concepts.",
-    "reading_comprehension": "Interprets text problems, tables, diagrams, and rules accurately in Chapter 11.",
-    "writing_problem_solving": "Executes multi-step calculations, documents clean work, and includes correct units for Chapter 11 problems."
+    "listening_comprehension": "Listens attentively to spoken word problems and peer mathematical explanations in Chapter 1 (Travelling, Now and Then).",
+    "speaking_presentation": "Explains solution steps, terminology, and visual models clearly for Chapter 1 concepts.",
+    "reading_comprehension": "Interprets text problems, tables, diagrams, and rules accurately in Chapter 1.",
+    "writing_problem_solving": "Executes multi-step calculations, documents clean work, and includes correct units for Chapter 1 problems."
   },
   "portfolio_log_template": {
-    "project_title": "Quilt Patchwork Designer & Area Optimization Grid",
-    "activity_summary": "Calculated ribbon perimeter and cloth patch area for quilt designs, counted full/half grid squares, and optimized rectangular floor plans.",
+    "project_title": "Odometer Travel Log & 5-Digit Number Discovery",
+    "activity_summary": "Recorded odometer readings across a family road trip, composed expanded forms, rounded distances to nearest hundred, and calculated trip fuel budgets.",
     "self_rating_stars": 5,
-    "reflective_takeaway": "Perimeter is 1D boundary length, while Area is 2D surface coverage; shapes with the same perimeter can have completely different areas!",
+    "reflective_takeaway": "I learned that digit position determines value; a 7 in the Ten Thousands place (70,000) is 100 times larger than a 7 in the Hundreds place (700)!",
     "artifact_showcase_type": "Student Project Worksheet / Photo / Diagram Grid"
   },
   "chapter_badge_milestone": {
-    "badge_id": "BADGE_11",
-    "badge_name": "Quilt Patchwork Architect",
+    "badge_id": "BADGE_01",
+    "badge_name": "Place Value Pioneer",
     "earning_status": "Mastered / Badge Unlocked",
-    "milestone_criteria": "Distinguish 1D perimeter boundary length from 2D enclosed surface area and optimize quilt area in Chapter 11."
+    "milestone_criteria": "Successfully master 5-digit place value (TTh), expanded form, and odometer delta distance calculations across Chapter 1."
   },
   "learning_outcome_checklist": [
-    "Master core concepts: Perimeter: boundary path length = sum of all outer side lengths, Area: surface region enclosed measured in square units (cm², m²)",
-    "Demonstrate key competencies: Calculating area and perimeter of composite grid figures and irregular shapes, Differentiating between linear boundary distance (m) and planar coverage (m²)",
-    "Identify and avoid common misconceptions: Confusing perimeter with area units (e.g., writing area in cm instead of cm²), Assuming shapes with equal perimeter must have equal area",
-    "Complete all Section A-D Question Bank assessments for Chapter 11."
+    "Master core concepts: Indian Place Value System up to Ten Thousands (TTh, Th, H, T, O), Reading, writing, and expanded form of 5-digit numbers",
+    "Demonstrate key competencies: Reading odometer values and calculating travel distances, Decomposing large numbers into standard, word, and expanded forms",
+    "Identify and avoid common misconceptions: Confusing face value with place value in 5-digit numbers, Comparing multi-digit numbers from right to left instead of starting from the highest place value column",
+    "Complete all Section A-D Question Bank assessments for Chapter 1."
   ],
   "image_asset": {
-    "chapter_number": 11,
-    "image_id": "ch11_perimeter_area",
-    "file_name": "ch11_perimeter_area.png",
-    "local_url": "/assets/images/ch11_perimeter_area.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "1D Perimeter Boundary vs 2D Enclosed Surface Area",
-    "description": "Comparison of 1D outer boundary perimeter (16 cm) and 2D enclosed grid surface area (15 sq cm).",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "1D Boundary Perimeter Line",
-        "x_percent": 30.0,
-        "y_percent": 15.0,
-        "w_percent": 40.0,
-        "h_percent": 8.0
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       },
       {
-        "label": "2D Grid Surface Area Tiles",
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
         "x_percent": 50.0,
-        "y_percent": 50.0,
-        "w_percent": 35.0,
-        "h_percent": 30.0
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       }
     ]
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C11"
+  "chapter_id": "G5-MAT-U03-C11",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

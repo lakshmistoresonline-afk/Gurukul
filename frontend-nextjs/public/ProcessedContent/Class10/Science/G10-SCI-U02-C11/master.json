@@ -1,17 +1,28 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Electricity",
+  "chapter_title": "Chemical Reactions and Equations",
   "zero_omission_notes": {
-    "summary": "Defines electric current (I=Q/t), potential difference (V=W/Q), Ohm's law (V=IR), factors affecting resistance (length, area, resistivity rho), series (Rs=sum R) and parallel (1/Rp=sum 1/R) combinations, Joule's heating (H=I^2Rt), electric power (P=VI), and commercial unit kWh.",
+    "summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_sections": [
       {
-        "section_number_and_title": "11.1 Electric Current & Potential",
-        "full_notes": "Current is rate of flow of electric charge (I = Q/t, unit Ampere A). Potential difference V between two points is work done in moving unit charge (V = W/Q, unit Volt V).",
+        "section_number_and_title": "1.1 Chemical Equations",
+        "full_notes": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Instrument Note",
-            "title": "Ammeter vs Voltmeter",
-            "content": "Ammeter measures current and is connected in series (low resistance). Voltmeter measures potential difference and is connected in parallel (high resistance)."
+            "type": "Important Note",
+            "title": "State Symbols",
+            "content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Types of Chemical Reactions",
+        "full_notes": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Daily Life Note",
+            "title": "Respiration as Exothermic",
+            "content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -19,66 +30,67 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 11.1: Verification of Ohm's Law",
-      "aim_or_objective": "To plot V-I graph and determine resistance of a nichrome wire.",
+      "activity_or_method_id": "Activity 1.1: Burning of Magnesium Ribbon",
+      "aim_or_objective": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Nichrome wire",
-        "Ammeter",
-        "Voltmeter",
-        "4 dry cells",
-        "Plug key"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "procedure_or_steps": [
-        "Connect circuit with 1 cell; record V and I.",
-        "Repeat by increasing cell count to 2, 3, and 4 cells.",
-        "Plot V vs I graph."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "observations_or_results": "V-I graph is a straight line passing through origin; ratio V/I remains constant.",
-      "conclusion_or_principle": "Current I is directly proportional to potential difference V (Ohm's Law)."
+      "observations_or_results": "Magnesium burns with dazzling white flame producing white powder.",
+      "conclusion_or_principle": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 11.6 Resistors in Series vs Parallel",
+        "figure_id_and_title": "Fig 1.6 Electrolysis of Water",
         "labels_and_components": [
-          "Series circuit (single pathway)",
-          "Parallel circuit (multiple branches)",
-          "Equivalent Rs = R1+R2+R3",
-          "Equivalent 1/Rp = 1/R1+1/R2+1/R3"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_reading_instructions": "Draw 3 resistors connected end-to-end for series, and connected across common nodes for parallel.",
-        "structural_or_conceptual_explanation": "In series, current is same across all resistors; in parallel, voltage is same across all branches."
+        "drawing_or_reading_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "structural_or_conceptual_explanation": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Resistivity of Materials at 20 deg C",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Category",
-          "Material",
-          "Resistivity (ohm-m)"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Conductor",
-            "Silver",
-            "1.60 x 10^-8"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Conductor",
-            "Copper",
-            "1.62 x 10^-8"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "Alloy",
-            "Nichrome",
-            "100 x 10^-6"
+            "S",
+            "1",
+            "1"
           ],
           [
-            "Insulator",
-            "Glass",
-            "10^10 to 10^14"
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -86,80 +98,89 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Resistivity (rho)",
-      "definition_or_meaning": "The intrinsic electrical resistance of a conductor of unit length and unit cross-sectional area; SI unit Ohm-meter (ohm-m).",
-      "si_unit_or_notation": "Ohm-meter (ohm-m)",
-      "example_or_application": "Metals have low resistivity (10^-8 ohm-m); insulators have high (10^12 ohm-m)."
+      "term_or_concept": "Combination Reaction",
+      "definition_or_meaning": "A chemical reaction in which two or more substances combine to form a single product.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CaO(s) + H2O(l) -> Ca(OH)2(aq)"
     },
     {
-      "term_or_concept": "Ohm's Law & Joule's Law",
-      "definition_or_meaning": "V = I x R  ;  H = I^2 x R x t",
-      "si_unit_or_notation": "V = potential difference, I = current, R = resistance, H = heat energy, t = time.",
-      "example_or_application": "Calculates circuit parameters and thermal dissipation in heaters/fuses."
+      "term_or_concept": "Redox Reaction",
+      "definition_or_meaning": "A reaction where oxidation and reduction occur simultaneously.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CuO + H2 -> Cu + H2O"
+    },
+    {
+      "term_or_concept": "Law of Conservation of Mass",
+      "definition_or_meaning": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+      "si_unit_or_notation": "Sum of mass of reactants = Sum of mass of products",
+      "example_or_application": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "A piece of wire of resistance R is cut into 5 equal parts. These parts are then connected in parallel. Ratio R / R' is?",
-        "answer": "Each part has resistance r = R/5. In parallel, 1/R' = 5 x (1 / (R/5)) = 25/R => R' = R/25. Ratio R / R' = 25. Option (d) 25 is correct."
+        "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "answer": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the unit of electric power?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Volt",
-          "Joule",
-          "Watt",
-          "Ohm"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "answer": "Watt",
-        "explanation": "1 Watt = 1 Joule / second = 1 Volt x 1 Ampere."
+        "answer": "Displacement",
+        "explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Why are copper and aluminium wires usually employed for electricity transmission?",
-        "answer": "Copper and aluminium have extremely low electrical resistivities (~10^-8 ohm-m), ensuring minimal heating losses (I^2Rt) during long distance current transmission."
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Convert 1 kWh into Joules.",
-        "answer": "1 kWh = 1 kW x 1 h = 1000 W x 3600 s = 3.6 x 10^6 Joules."
+        "question": "Write the balanced chemical equation for this reaction.",
+        "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Derive equivalent resistance formula for three resistors R1, R2, R3 connected in parallel and list two advantages of parallel domestic wiring.",
-        "answer": "Derivation: In parallel, total current I = I1 + I2 + I3. By Ohm's law, I = V/Rp, I1=V/R1, I2=V/R2, I3=V/R3. Substituting: V/Rp = V/R1 + V/R2 + V/R3 => 1/Rp = 1/R1 + 1/R2 + 1/R3. Advantages: 1. Each appliance gets full mains voltage (220V). 2. Independent switches; failure of one appliance does not break other circuits."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "An electric heater rated 2kW, 220V is operated 5 hours daily for 30 days.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "qa": [
           {
-            "question": "Calculate total energy consumption in kWh and bill cost at Rs 6 per unit.",
-            "answer": "Energy E = Power x Time = 2 kW x (5 h x 30) = 300 kWh (units). Cost = 300 x Rs 6 = Rs 1800."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Adding parallel resistances directly like series.",
-        "correct_fact_or_method": "Always compute reciprocals 1/R1 + 1/R2 and invert the final sum to get Rp."
+        "common_error_or_misconception": "Confusing oxidation of a compound with oxidation of its element.",
+        "correct_fact_or_method": "Identify oxidation/reduction strictly based on the reactants."
       }
     ]
   },
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C11"
+  "chapter_id": "G10-SCI-U02-C11",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

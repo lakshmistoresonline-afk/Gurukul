@@ -1,28 +1,28 @@
 {
   "chapter_number": 10,
-  "chapter_title": "Circles",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Explores tangents to a circle, proving radius is perpendicular to tangent at point of contact (Theorem 10.1), and lengths of tangents drawn from an external point are equal (Theorem 10.2).",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "10.1 Tangent & Radius Perpendicularity",
-        "full_explanation": "Theorem 10.1: The tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Theorem 10.1",
-            "title": "Radius-Tangent Perpendicularity",
-            "content": "OP ⊥ XY at point of contact P."
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "10.2 Tangents from an External Point",
-        "full_explanation": "Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal (PQ = PR).",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Theorem 10.2",
-            "title": "Equal Tangents",
-            "content": "Tangents PQ and PR from external point P are equal."
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,55 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-1001",
-      "aim_or_objective": "Prove lengths of tangents from external point are equal.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "RHS Congruence"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "Join OP, OQ, OR",
-        "In ΔOQP and ΔORP: ∠OQP = ∠ORP = 90°",
-        "OP = OP (common hypotenuse)",
-        "OQ = OR (radii)",
-        "ΔOQP ≅ ΔORP (RHS) => PQ = PR (CPCT)"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Tangents PQ and PR are equal.",
-      "conclusion_or_principle": "Tangents drawn from external point are equal."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 10.1 External Tangents",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Center O",
-          "External point P",
-          "Tangents PQ, PR",
-          "Radii OQ, OR"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw circle with center O and rays PQ, PR touching circle.",
-        "structural_or_conceptual_explanation": "Geometrical layout of circle tangents."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Line-Circle Positions",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Line Type",
-          "Points of Contact"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "Non-intersecting line",
-            "0"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "Secant",
-            "2"
-          ],
-          [
-            "Tangent",
-            "1"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -86,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Equal Tangent Lengths",
-      "definition_or_meaning": "Tangents from external point to circle are equal.",
-      "si_unit_or_notation": "PQ = PR",
-      "example_or_application": "If PQ = 10 cm, then PR = 10 cm."
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 10.2 Q1",
-        "question": "From point Q, length of tangent to circle is 24 cm and distance from center is 25 cm. Find radius.",
-        "answer": "r = √(25^2 - 24^2) = √(625 - 576) = √49 = 7 cm."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "If TP and TQ are tangents to circle with center O so that ∠POQ = 110°, then ∠PTQ is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 60°",
-          "B) 70°",
-          "C) 80°",
-          "D) 90°"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
-        "answer": "B",
-        "explanation": "Quadrilateral OPTQ has right angles at P and Q => ∠PTQ = 180° - 110° = 70°."
+        "answer": "A",
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Prove that in two concentric circles, chord of larger circle touching smaller circle is bisected at point of contact.",
-        "answer": "OP ⊥ AB (radius ⊥ tangent). Perpendicular from center to chord bisects chord => AP = PB."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
-        "answer": "Radius ⊥ Tangent => ∠1 = 90° and ∠2 = 90°. Since alternate interior angles are equal (∠1 = ∠2 = 90°), the tangent lines must be parallel."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Prove that the parallelogram circumscribing a circle is a rhombus.",
-        "answer": "AB + CD = AD + BC (equal tangent sums). In parallelogram, AB = CD and AD = BC => 2AB = 2AD => AB = AD. Parallelogram with adjacent sides equal is a rhombus."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Triangle ABC circumscribes circle of radius 4 cm; segments BD and DC are 8 cm and 6 cm.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find sides AB and AC.",
-            "answer": "Using equal tangents and area equality: AB = 15 cm, AC = 13 cm."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Thinking a secant and tangent are identical.",
-        "correct_fact_or_method": "Secant cuts circle at 2 points; tangent touches circle at exactly 1 point."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C10"
+  "chapter_id": "G10-MAT-U05-C10",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

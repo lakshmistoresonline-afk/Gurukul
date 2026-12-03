@@ -1,74 +1,77 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Electricity",
+  "chapter_title": "Chemical Reactions and Equations",
   "questions": [
     {
-      "question_id": "CH11_L1_Q01",
+      "question_id": "CH01_L1_Q01",
       "level": "Level 1 (Easy)",
       "category": "Foundational Recall & Identification",
       "type": "MCQ",
-      "question": "The commercial unit of electrical energy (1 kWh) is equal to how many Joules?",
+      "question": "Which of the following represents a combination reaction?",
       "options": [
-        "3.6 x 10^5 J",
-        "3.6 x 10^6 J",
-        "1.6 x 10^-19 J",
-        "1000 J"
+        "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+        "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g)",
+        "Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s)",
+        "Na2SO4(aq) + BaCl2(aq) -> BaSO4(s) + 2NaCl(aq)"
       ],
-      "correct_answer": "3.6 x 10^6 J",
-      "explanation": "1 kWh = 1000 W x 3600 seconds = 3,600,000 Joules = 3.6 x 10^6 J."
+      "correct_answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+      "explanation": "In a combination reaction, two or more substances combine to form a single product. Calcium oxide reacts vigorously with water to form calcium hydroxide."
     },
     {
-      "question_id": "CH11_L1_Q02",
+      "question_id": "CH01_L1_Q02",
       "level": "Level 1 (Easy)",
       "category": "Foundational Recall & Identification",
       "type": "Fill-in-the-Blank",
-      "question": "According to Ohm's Law, at constant temperature, electric current I is directly proportional to _______.",
+      "question": "Chemical equations must be balanced to satisfy the Law of Conservation of _______.",
       "options": [],
-      "correct_answer": "Potential Difference (V)",
-      "explanation": "V = I x R. Potential difference across a conductor ends is directly proportional to current flowing through it."
+      "correct_answer": "Mass",
+      "explanation": "The Law of Conservation of Mass states that mass can neither be created nor destroyed in a chemical reaction, requiring equal atom counts of each element on both sides of the equation."
     },
     {
-      "question_id": "CH11_L1_Q03",
+      "question_id": "CH01_L1_Q03",
       "level": "Level 1 (Easy)",
       "category": "Foundational Recall & Identification",
       "type": "True/False with Justification",
-      "question": "True or False: Connecting resistors in parallel increases the total effective circuit resistance.",
+      "question": "True or False: Respiration is an endothermic process.",
       "options": [],
       "correct_answer": "False",
-      "explanation": "Parallel connection provides multiple current pathways, reducing total equivalent resistance below the smallest individual branch resistance (1/Rp = sum 1/Ri)."
+      "explanation": "Respiration is an exothermic process because glucose combines with oxygen in cells to release energy for body processes."
     },
     {
-      "question_id": "CH11_L2_Q01",
+      "question_id": "CH01_L2_Q01",
       "level": "Level 2 (Medium)",
       "category": "Conceptual Understanding & Application",
       "type": "Short Answer",
-      "question": "How does electrical resistance of a metallic wire change when its length is doubled and radius is halved?",
+      "question": "Why does the blue color of copper sulphate solution fade when an iron nail is immersed in it?",
       "options": [],
-      "correct_answer": "Resistance increases to 8 times its original value.",
-      "explanation": "R = rho x L / A = rho x L / (pi x r^2). Doubling length (2L) and halving radius (r/2) gives R' = rho x 2L / (pi x (r/2)^2) = 8 x (rho x L / (pi x r^2)) = 8R."
+      "correct_answer": "Iron is more reactive than copper and displaces copper from CuSO4 solution to form pale green ferrous sulphate (FeSO4).",
+      "explanation": "The displacement reaction Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s) replaces blue Cu2+ ions with pale green Fe2+ ions while reddish-brown copper deposits on the iron nail."
     },
     {
-      "question_id": "CH11_L2_Q02",
+      "question_id": "CH01_L2_Q02",
       "level": "Level 2 (Medium)",
       "category": "Conceptual Understanding & Application",
-      "type": "Structural Analysis",
-      "question": "Derive equivalent resistance formula for three resistors R1, R2, R3 connected in parallel.",
+      "type": "Diagram/Flowchart Analysis",
+      "question": "In the electrolysis of water experiment, why is the volume of gas collected at one electrode double the volume collected at the other?",
       "options": [],
-      "correct_answer": "Total current I = I1 + I2 + I3. By Ohm's law: I = V/Rp, I1=V/R1, I2=V/R2, I3=V/R3. Substituting: V/Rp = V/R1 + V/R2 + V/R3 => 1/Rp = 1/R1 + 1/R2 + 1/R3.",
-      "explanation": "In parallel, potential difference V across each resistor remains identical while total current divides among branches."
+      "correct_answer": "Water (H2O) consists of hydrogen and oxygen in a 2:1 atomic ratio. Electrolysis produces 2 volumes of Hydrogen gas at the cathode for every 1 volume of Oxygen gas at the anode.",
+      "explanation": "The balanced chemical decomposition equation 2H2O(l) -> 2H2(g) + O2(g) explicitly shows a 2:1 molar and volumetric ratio between hydrogen gas at the cathode (-) and oxygen gas at the anode (+)."
     },
     {
-      "question_id": "CH11_L3_Q01",
+      "question_id": "CH01_L3_Q01",
       "level": "Level 3 (Hard)",
       "category": "Advanced Analysis & Competency",
       "type": "Case-Study Scenario",
-      "question": "An electric oven rated 2 kW, 220 V operates 5 hours daily for 30 days. Calculate monthly electrical energy consumption in kWh and total bill cost at Rs 6.00 per unit.",
+      "question": "A shiny brown element 'X' on heating in air turns black, forming compound 'Y'. When hydrogen gas is passed over heated 'Y', element 'X' is regenerated. Identify X and Y and write balanced equations for both steps.",
       "options": [],
-      "correct_answer": "Energy E = 300 kWh (units); Total Bill = Rs 1,800.00.",
-      "explanation": "Daily energy = 2 kW x 5 h = 10 kWh. Monthly energy (30 days) = 10 x 30 = 300 kWh. Total cost = 300 units x Rs 6.00 = Rs 1,800.00."
+      "correct_answer": "Element X is Copper (Cu); Compound Y is Copper(II) Oxide (CuO). Step 1: 2Cu + O2 -> 2CuO (Oxidation). Step 2: CuO + H2 -> Cu + H2O (Reduction).",
+      "explanation": "Copper oxidises in air upon heating to form black copper oxide (CuO). Passing H2 gas over heated CuO reduces it back to brown copper metal, demonstrating a reversible redox mechanism."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C11"
+  "chapter_id": "G10-SCI-U04-C11",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

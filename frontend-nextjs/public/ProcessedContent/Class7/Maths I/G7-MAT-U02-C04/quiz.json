@@ -1,6 +1,6 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Expressions using Letter-Numbers",
+  "chapter_title": "Large Numbers Around Us",
   "quiz_config": {
     "timer_seconds": 600,
     "total_questions": 4,
@@ -11,115 +11,118 @@
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "What is the algebraic expression for the perimeter of a regular pentagon with side length 's'?",
+      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
       "options": [
-        "A) 3s",
-        "B) 4s",
-        "C) 5s",
-        "D) 6s"
+        "A) 1 Lakh",
+        "B) 10 Lakhs",
+        "C) 100 Lakhs",
+        "D) 1000 Lakhs"
       ],
-      "correct_answer": "C) 5s",
-      "hint_modal": "Recall core principles from Chapter 4: A regular pentagon has 5 equal sides of length s. Perimeter ...",
+      "correct_answer": "B) 10 Lakhs",
+      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "A regular pentagon has 5 equal sides of length s. Perimeter = s + s + s + s + s = 5s."
+        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Short Answer",
-      "question": "Simplify the expression by combining like terms: 5y + x + x + 5y - 6 + 2.",
+      "question_type": "Fill-in-the-Blank",
+      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
       "options": [],
-      "correct_answer": "10y + 2x - 4",
-      "hint_modal": "Recall core principles from Chapter 4: Group like terms: (5y + 5y) + (x + x) + (-6 + 2) = 10y + 2x ...",
+      "correct_answer": "10^7",
+      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Group like terms: (5y + 5y) + (x + x) + (-6 + 2) = 10y + 2x - 4."
+        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Pattern Analysis",
-      "question": "Write the general formula for the number of matchsticks required to construct 'w' connected squares.",
+      "question_type": "Short Answer / Calculation",
+      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
       "options": [],
-      "correct_answer": "3w + 1",
-      "hint_modal": "Recall core principles from Chapter 4: 1 square requires 4 matchsticks (3*1 + 1). Each additional c...",
+      "correct_answer": "20,600",
+      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 square requires 4 matchsticks (3*1 + 1). Each additional connected square shares an edge and requires 3 extra matchsticks. Thus, w connected squares require 3w + 1 matchsticks."
+        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
       }
     },
     {
       "question_id": 4,
       "level": "Level 3 (Hard)",
-      "question_type": "Matrix Coordinate Synthesis",
-      "question": "In an endless 4-column grid where numbers are filled sequentially by row, determine the exact row 'r' and column 'c' where the number 143 appears.",
+      "question_type": "Critical Thinking & Reasoning",
+      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
       "options": [],
-      "correct_answer": "Row 36, Column 3",
-      "hint_modal": "Recall core principles from Chapter 4: The formula for number N in row r, column c is N = 4(r - 1) ...",
+      "correct_answer": "5",
+      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "The formula for number N in row r, column c is N = 4(r - 1) + c. Divide 143 by 4: 143 = 4 * 35 + 3. Remainder = 3, so Column c = 3. Substituting into row equation: 4(r - 1) + 3 = 143 => 4(r - 1) = 140 => r - 1 = 35 => Row r = 36."
+        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch4_variables_matchstick_grid",
-    "chapter_number": 4,
-    "chapter_title": "Expressions using Letter-Numbers",
-    "title": "Variables, Matchstick Patterns & Matrix Coordinates Diagram",
-    "file_name": "ch4_variables_matchstick_grid.png",
-    "local_url": "/assets/images/ch4_variables_matchstick_grid.png",
+    "asset_id": "ch1_place_value_shortcuts",
+    "chapter_number": 1,
+    "chapter_title": "Large Numbers Around Us",
+    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "file_name": "ch1_place_value_shortcuts.png",
+    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Polygon perimeters, matchstick square pattern rule 3w+1, 4-column matrix coordinate formula, and like terms.",
+    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
     "hotspots": [
       {
-        "hotspot_id": "hs_4_1",
-        "title": "Polygon Perimeters",
+        "hotspot_id": "hs_1_1",
+        "title": "Indian Place Value System",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Equilateral Triangle = 3s, Square = 4s, Regular Pentagon = 5s, Regular Hexagon = 6s."
+        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
       },
       {
-        "hotspot_id": "hs_4_2",
-        "title": "Matchstick Square Rule",
+        "hotspot_id": "hs_1_2",
+        "title": "International Place Value System",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Building w connected squares requires 3w + 1 matchsticks (1st square takes 4, each added takes 3)."
+        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
       },
       {
-        "hotspot_id": "hs_4_3",
-        "title": "Endless 4-Column Grid Formula",
+        "hotspot_id": "hs_1_3",
+        "title": "Factor Shortcuts (x5 and x25)",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Number N in row r, col c: N = 4(r - 1) + c = 4r - 4 + c. 143 lies in Row 36, Column 3."
+        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
       },
       {
-        "hotspot_id": "hs_4_4",
-        "title": "Combining Like Terms",
+        "hotspot_id": "hs_1_4",
+        "title": "Sequential Digit Position Analytics",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Like terms share identical variables: 5y + 2y = 7y. Unlike terms (3x + 4y) cannot be merged."
+        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U01-C04"
+  "chapter_id": "G7-MAT-U02-C04",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

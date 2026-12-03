@@ -1,69 +1,72 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Lines and Angles",
+  "chapter_title": "Patterns in Mathematics",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Formula/Definition",
-      "front_question": "How are Point, Line Segment, Ray, and Line defined and distinguished by their endpoints and dimensions?",
-      "back_answer": "DEFINITIONS:\n- Point: Exact location in space with 0 dimensions and no length/width.\n- Line Segment: Straight path between 2 distinct endpoints (fixed length).\n- Ray: Straight path starting at 1 endpoint extending endlessly in 1 direction.\n- Line: Straight path extending endlessly in both opposite directions (infinite length).\nMEMORY TRIGGER: 'Point=0, Segment=2 Endpoints, Ray=1 Endpoint, Line=0 Endpoints'.\nCONTEXTUAL EXAMPLE: A laser beam is a Ray; a stretched guitar string is a Line Segment.\nVISUAL GRAPHIC: Dot A (point), AB with dots (segment), AB with arrow right (ray), AB with double arrows (line)."
+      "front_question": "What is the general algebraic formula for the sum of the first n consecutive odd numbers starting from 1?",
+      "back_answer": "FORMULA: 1 + 3 + 5 + ... + (2n - 1) = n^2.\nEXPLANATION: The sum of the first n consecutive odd integers is equal to n squared. For example, if n = 5, 1 + 3 + 5 + 7 + 9 = 5^2 = 25.\nMEMORY TRIGGER: 'Count the Odds, Square the Count!'\nCONTEXTUAL EXAMPLE: A tile layer adding L-shaped rows of 1, 3, 5, 7 tiles creates a 4x4 square array of 16 tiles.\nVISUAL GRAPHIC: A square grid partitioned into concentric L-shaped gnomon layers containing 1, 3, 5, and 7 dots."
     },
     {
       "card_id": 2,
-      "level": "Formula/Definition",
-      "front_question": "What are the exact degree bounds for Acute, Right, Obtuse, Straight, Reflex, and Complete angles?",
-      "back_answer": "BOUNDS:\n- Acute: 0° < θ < 90°\n- Right: θ = 90° (1/4 turn)\n- Obtuse: 90° < θ < 180°\n- Straight: θ = 180° (1/2 turn)\n- Reflex: 180° < θ < 360°\n- Complete: θ = 360° (1 full turn)\nMEMORY TRIGGER: 'Acute is small (<90), Right is 90, Obtuse is fat (>90), Straight is 180, Reflex bends back (>180)'.\nCONTEXTUAL EXAMPLE: Clock hands at 3:00 form a Right angle (90°); at 5:00 form an Obtuse angle (150°).\nVISUAL GRAPHIC: Protractor diagram showing angular sectors labeled Acute, Right, Obtuse, Straight, and Reflex."
+      "level": "Direct Calculation",
+      "front_question": "What is the sum of the first 15 consecutive odd numbers?",
+      "back_answer": "CALCULATION: Here n = 15 terms. Applying S = n^2 gives S = 15^2 = 225.\nEXPLANATION: Instead of adding 1 + 3 + 5 + ... + 29 one by one, directly compute 15 x 15 = 225.\nMEMORY TRIGGER: 'n terms = n squared!'\nCONTEXTUAL EXAMPLE: Summing odd page numbers from page 1 to 29 yields 225.\nVISUAL GRAPHIC: A 15x15 square grid containing 225 total unit square blocks."
     },
     {
       "card_id": 3,
       "level": "Formula/Definition",
-      "front_question": "What is the formula to convert a fractional rotation turn into degree measure?",
-      "back_answer": "FORMULA: Angle (°) = Fraction of Full Turn x 360°.\nEXPLANATION: One full turn equals 360 degrees. Multiply any fractional turn by 360° to find degrees.\nMEMORY TRIGGER: 'Turn Fraction x 360 = Degrees!'\nCONTEXTUAL EXAMPLE: A wheel turning 5/12 of a full rotation turns (5/12) x 360° = 150°.\nVISUAL GRAPHIC: A circle divided into 12 equal slices of 30° each, highlighting 5 slices in blue."
+      "front_question": "What is a Triangular Number, and what is the formula for the n-th triangular number T_n?",
+      "back_answer": "DEFINITION: A triangular number represents dots arranged in an equilateral triangular pattern.\nFORMULA: T_n = n(n + 1) / 2.\nEXPLANATION: T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15. Each term adds the next integer count.\nMEMORY TRIGGER: 'Triangle = Half a Rectangle of n by (n+1)'.\nCONTEXTUAL EXAMPLE: Bowling pins arranged in 4 rows form T_4 = 1 + 2 + 3 + 4 = 10 pins.\nVISUAL GRAPHIC: A triangular array with 1 dot at top, 2 in second row, 3 in third, and 4 in base row."
     },
     {
       "card_id": 4,
-      "level": "Direct Calculation",
-      "front_question": "What is the central angle between adjacent spokes on the Ashoka Chakra (24 spokes)?",
-      "back_answer": "CALCULATION: Angle = 360° / N = 360° / 24 = 15°.\nEXPLANATION: 24 equally spaced spokes divide the full 360° central rotation into 24 congruent 15° angles.\nMEMORY TRIGGER: '360 divided by Spokes = Central Angle!'\nCONTEXTUAL EXAMPLE: The 24 spokes on India's national emblem represent 24 hours of continuous progress.\nVISUAL GRAPHIC: Circular emblem with 24 blue spokes, indicating 15° arc angle between consecutive spokes."
+      "level": "Formula/Definition",
+      "front_question": "What sequence identity is formed when you add two consecutive triangular numbers T_n and T_{n-1}?",
+      "back_answer": "IDENTITY: T_n + T_{n-1} = n^2 (a Square Number).\nEXPLANATION: Adding adjacent triangular numbers yields a square number. E.g., T_3 + T_4 = 6 + 10 = 16 = 4^2.\nMEMORY TRIGGER: 'Two Consecutive Triangles Fit Into One Square!'\nCONTEXTUAL EXAMPLE: Combining a 3-dot triangle and 6-dot triangle forms a 3x3 square of 9 dots.\nVISUAL GRAPHIC: Two complementary triangular dot arrays joining along a diagonal line to form a square grid."
     },
     {
       "card_id": 5,
       "level": "Method-Rule",
-      "front_question": "How do you construct a perpendicular line and 4 right angles by paper folding?",
-      "back_answer": "PROCEDURE:\n1. Crease paper to form a straight line crease L1.\n2. Fold crease L1 directly onto itself so the two halves of L1 overlap perfectly.\n3. Flatten the fold to form crease L2.\nRESULT: Crease L2 intersects crease L1 at a 90° right angle, creating 4 right angles.\nMEMORY TRIGGER: 'Fold Crease onto Crease = Perpendicular 90°!'\nCONTEXTUAL EXAMPLE: Origami paper folding technique for constructing square grid corners.\nVISUAL GRAPHIC: Unfolded sheet showing two perpendicular intersecting fold lines labeled 90° at all 4 corners."
+      "front_question": "What is the recurrence rule for the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13, 21...)?",
+      "back_answer": "RECURRENCE RULE: V_1 = 1, V_2 = 2, and V_n = V_{n-1} + V_{n-2} for n >= 3.\nEXPLANATION: Every term after the first two is the exact sum of the immediately preceding two terms. 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21.\nMEMORY TRIGGER: 'Add the Last Two to Get the Next!'\nCONTEXTUAL EXAMPLE: Historical Sanskrit prosody analysis by Acharya Virahānka counting short and long poetic syllables.\nVISUAL GRAPHIC: A spiral composed of expanding quarter-circle arcs drawn inside squares of side lengths 1, 2, 3, 5, 8, 13."
     },
     {
       "card_id": 6,
-      "level": "Application",
-      "front_question": "At 4 o'clock, what is the measure and classification of the angle between the hour and minute hands of a clock?",
-      "back_answer": "CALCULATION: Each hour mark = 360° / 12 = 30°.\nSeparation at 4 o'clock = 4 hour divisions = 4 x 30° = 120°.\nCLASSIFICATION: Obtuse Angle (since 90° < 120° < 180°).\nMEMORY TRIGGER: '30 degrees per hour mark!'\nCONTEXTUAL EXAMPLE: Analog clock displaying 4:00 with minute hand at 12 and hour hand at 4.\nVISUAL GRAPHIC: Clock face with highlighted 120° arc between 12 and 4."
+      "level": "Direct Calculation",
+      "front_question": "Evaluate mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+      "back_answer": "CALCULATION: Symmetrical up-and-down sum rule = Peak^2. Central peak n = 7. Sum = 7^2 = 49.\nEXPLANATION: A sequence that counts up sequentially from 1 to n and back down to 1 always sums to n^2.\nMEMORY TRIGGER: 'Peak Squared!'\nCONTEXTUAL EXAMPLE: Walking up 7 steps and back down 7 steps totals 49 step units of effort.\nVISUAL GRAPHIC: A pyramid histogram rising from 1 block to 7 blocks at center and declining back to 1."
     },
     {
       "card_id": 7,
-      "level": "Method-Rule",
-      "front_question": "What are the core steps to measure an angle accurately using a protractor?",
-      "back_answer": "STEPS:\n1. Place protractor center baseline point directly over the angle vertex O.\n2. Align one arm of the angle precisely with the 0° baseline mark.\n3. Read the degree mark where the second arm crosses the scale, choosing the scale (inner/outer) that started at 0° on the aligned arm.\nMEMORY TRIGGER: 'Vertex on Center, Arm on Zero, Read the Matching Scale!'\nCONTEXTUAL EXAMPLE: Measuring architectural blueprint roof slope angles.\nVISUAL GRAPHIC: Semi-circular protractor aligned on angle AOB showing inner scale reading 65°."
+      "level": "Formula/Definition",
+      "front_question": "How are term rules expressed for even numbers, odd numbers, powers of 2, and powers of 3?",
+      "back_answer": "RULES:\n- Even Numbers: T_n = 2n (2, 4, 6, 8...)\n- Odd Numbers: T_n = 2n - 1 (1, 3, 5, 7...)\n- Powers of 2: P_n = 2^(n-1) (1, 2, 4, 8, 16...)\n- Powers of 3: P_n = 3^(n-1) (1, 3, 9, 27, 81...)\nEXPLANATION: These rules express the n-th term directly as a function of its position n.\nMEMORY TRIGGER: 'Even = 2n, Odd = 2n-1, Power = Base^(n-1)'.\nCONTEXTUAL EXAMPLE: Cell division doubles population every generation following powers of 2.\nVISUAL GRAPHIC: A table linking position n = 1, 2, 3, 4 to corresponding terms across all four sequences."
     },
     {
       "card_id": 8,
       "level": "Application",
-      "front_question": "How many lines can pass through 1 point versus 2 distinct points?",
-      "back_answer": "RULES:\n- Through 1 point: INFINITELY MANY distinct lines can pass (forming a pencil of lines).\n- Through 2 distinct points: EXACTLY ONE unique straight line can pass.\nMEMORY TRIGGER: '1 Point = Infinite Lines, 2 Points = 1 Unique Line!'\nCONTEXTUAL EXAMPLE: Multiple roads radiating from a roundabout vs. a straight railway track between two cities.\nVISUAL GRAPHIC: Single dot with 8 radiating lines vs. two points connected by one unique straight line."
+      "front_question": "How many total handshakes occur if n people meet at a conference and everyone shakes hands with everyone else once?",
+      "back_answer": "FORMULA: Total Handshakes = T_{n-1} = (n - 1)n / 2.\nEXPLANATION: Handshake counts form the triangular number sequence. For 6 people, handshakes = T_5 = 15.\nMEMORY TRIGGER: 'n People = (n-1)-th Triangular Number!'\nCONTEXTUAL EXAMPLE: 8 chess players in a tournament play every opponent once: T_7 = 28 total games.\nVISUAL GRAPHIC: A regular hexagon with lines connecting every vertex pair, forming 15 internal line segments."
     },
     {
       "card_id": 9,
-      "level": "Formula/Definition",
-      "front_question": "What is an Angle Bisector and how is it constructed by paper folding?",
-      "back_answer": "DEFINITION: A ray or line that divides an angle into two equal halves.\nFOLD RULE: Fold one arm of the angle directly over the second arm. The crease line passing through the vertex is the Angle Bisector.\nFORMULA: Half Angle = Original Angle / 2.\nMEMORY TRIGGER: 'Arm onto Arm = Angle Bisector!'\nCONTEXTUAL EXAMPLE: Bisecting a 90° corner angle yields two 45° angles.\nVISUAL GRAPHIC: Angle AOB with dotted crease line bisecting 60° into two 30° sub-angles."
+      "level": "Method-Rule",
+      "front_question": "What is an L-shaped Gnomon and how does it explain square numbers?",
+      "back_answer": "DEFINITION: A gnomon is an L-shaped layer added to a k x k square grid to enlarge it to a (k+1) x (k+1) square.\nRULE: The k-th gnomon contains (2k + 1) dots.\nEXPLANATION: Starting with 1 dot (1x1), adding 3 dots forms 2x2 (4), adding 5 forms 3x3 (9), adding 7 forms 4x4 (16).\nMEMORY TRIGGER: 'Gnomon L-shape adds the next odd number!'\nCONTEXTUAL EXAMPLE: Expanding a square courtyard by adding a row and column of border tiles.\nVISUAL GRAPHIC: Nested L-shaped colored strips surrounding a central single square block."
     },
     {
       "card_id": 10,
-      "level": "Direct Calculation",
-      "front_question": "Calculate the reflex angle corresponding to an interior acute angle of 45°.",
-      "back_answer": "CALCULATION: Reflex Angle = 360° - Interior Angle = 360° - 45° = 315°.\nEXPLANATION: Complete rotation (360°) minus interior angle equals the outer reflex angle.\nMEMORY TRIGGER: 'Reflex = 360 minus Interior!'\nCONTEXTUAL EXAMPLE: Outer rotation turn of a steering wheel when turning corner.\nVISUAL GRAPHIC: Angle opening showing 45° inner acute arc and 315° outer reflex arc."
+      "level": "Application",
+      "front_question": "What rule governs the Koch Snowflake fractal sequence of shapes?",
+      "back_answer": "FRACTAL RULE: Start with an equilateral triangle. Replace the middle third of every line segment with an outward equilateral triangular point. Repeat infinitely.\nPROPERTIES: Perimeter grows by 4/3 at each iteration while area remains bounded.\nMEMORY TRIGGER: 'Triangles on Triangles to Infinite Perimeter!'\nCONTEXTUAL EXAMPLE: Natural snowflake ice crystal growth patterns in atmospheric physics.\nVISUAL GRAPHIC: Iteration 0 (triangle) -> Iteration 1 (6-pointed star) -> Iteration 2 (snowflake crystal)."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C02"
+  "chapter_id": "G6-MAT-U05-C02",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

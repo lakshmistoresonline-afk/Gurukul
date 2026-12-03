@@ -1,29 +1,29 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadrilaterals",
-  "unit_or_theme": "Geometry",
+  "chapter_title": "A Square and A Cube",
+  "unit_or_theme": "Number Systems and Patterns",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "This chapter explores 4-sided closed polygons (quadrilaterals), proving interior angle sum properties (360 degrees), properties of rectangles, squares, parallelograms, rhombuses, trapeziums, and kites using geometric reasoning and triangle congruence.",
+    "chapter_executive_summary": "This chapter explores perfect squares, square roots, cubic numbers, and cube roots through puzzle-based stories and visual geometric models. Students discover patterns like ending digits, sums of consecutive odd numbers, factor locker puzzles, prime factorization, and prime triplet methods for roots.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "4.1 Angle Sum and Rectangles",
-        "full_explanation": "A quadrilateral divides into 2 triangles, giving an interior angle sum of 2 * 180 = 360 degrees. A rectangle has all 4 interior angles equal to 90 degrees and opposite sides equal.",
+        "section_number_title": "1.1 Perfect Squares and Square Roots",
+        "full_explanation": "A perfect square is formed by multiplying a natural number by itself (n * n = n^2). The area of a square of side x is x^2 sq units. Perfect squares always have an odd number of total factors. Ending digits of perfect squares can only be 0, 1, 4, 5, 6, or 9. The sum of the first n consecutive odd numbers equals n^2.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Practical Craft",
-            "box_title": "Wooden Strip Rectangle Frame",
-            "full_content": "Two wooden strips connected at equal midpoints form the diagonals of a rectangle regardless of intersection angle."
+            "box_type": "Pattern Discovery",
+            "box_title": "Queen Ratnamanjuri's Will",
+            "full_content": "Lockers remain open if and only if their locker numbers are perfect squares, because perfect squares possess an odd count of total factors."
           }
         ]
       },
       {
-        "section_number_title": "4.2 Parallelograms, Rhombuses, and Squares",
-        "full_explanation": "Parallelograms have opposite parallel and equal sides; adjacent angles add to 180 degrees. Rhombus has 4 equal sides with perpendicular bisecting diagonals. Squares combine all rectangle and rhombus properties.",
+        "section_number_title": "1.2 Cubic Numbers and Cube Roots",
+        "full_explanation": "A cubic number or perfect cube is formed by multiplying a natural number by itself three times (n * n * n = n^3). A unit cube of side 1 cm forms larger cubes of side 2 cm (8 cubes), 3 cm (27 cubes), etc. Cube roots are solved by prime factorisation into groups of 3 identical prime factors.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Theorem Proof",
-            "box_title": "Diagonals of a Rhombus",
-            "full_content": "Diagonals of a rhombus bisect each other at right angles (90 degrees)."
+            "box_type": "Try This",
+            "box_title": "Sum of Consecutive Odd Numbers for Cubes",
+            "full_content": "1 = 1^3, 3 + 5 = 8 = 2^3, 7 + 9 + 11 = 27 = 3^3, 13 + 15 + 17 + 19 = 64 = 4^3."
           }
         ]
       }
@@ -32,96 +32,98 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Quadrilateral",
-        "definition": "A 4-sided closed polygon in a plane.",
-        "contextual_example_or_usage": "Rectangles and trapeziums are quadrilaterals.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Square",
+        "definition": "A natural number that can be expressed as the product of an integer with itself.",
+        "contextual_example_or_usage": "16 is a perfect square because 4 x 4 = 16.",
+        "associated_units_or_parts_of_speech": "Noun / Area Units"
       },
       {
-        "term": "Parallelogram",
-        "definition": "A quadrilateral in which both pairs of opposite sides are parallel.",
-        "contextual_example_or_usage": "A rhombus is a special type of parallelogram.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Cube",
+        "definition": "A number obtained by multiplying a natural number by itself three times.",
+        "contextual_example_or_usage": "27 is a perfect cube because 3 x 3 x 3 = 27.",
+        "associated_units_or_parts_of_speech": "Noun / Volume Units"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Angle Sum Property of Quadrilaterals",
-        "statement_or_expression": "Angle A + Angle B + Angle C + Angle D = 360 degrees",
-        "variable_definitions": "A, B, C, D = interior angles of quadrilateral ABCD",
-        "model_application_example": "If three angles are 90, 80, 100, fourth angle = 360 - 270 = 90 degrees."
+        "name": "Sum of First n Odd Numbers",
+        "statement_or_expression": "1 + 3 + 5 + ... + (2n - 1) = n^2",
+        "variable_definitions": "n = number of consecutive odd numbers starting from 1",
+        "model_application_example": "1 + 3 + 5 + 7 + 9 = 5^2 = 25"
+      },
+      {
+        "name": "Non-Square Numbers Between Squares",
+        "statement_or_expression": "Between n^2 and (n+1)^2, there are 2n non-square numbers.",
+        "variable_definitions": "n = smaller natural number",
+        "model_application_example": "Between 16^2 and 17^2, there are 2(16) = 32 numbers."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Constructing a Square from Perpendicular Diagonals",
-      "objective_or_aim": "Construct a square with diagonal 6 cm without a protractor.",
+      "activity_or_procedure_title": "Finding Cube Roots via Prime Factorisation",
+      "objective_or_aim": "Determine the cube root of 27000.",
       "materials_or_prerequisites": [
-        "Ruler",
-        "Compass",
-        "Pencil"
+        "Paper",
+        "Pencil",
+        "Knowledge of prime factorisation"
       ],
       "step_by_step_procedure": [
-        "Step 1: Draw line segment AC = 6 cm.",
-        "Step 2: Construct the perpendicular bisector of AC, intersecting at midpoint O.",
-        "Step 3: With O as center and radius 3 cm, mark arcs on both sides of bisector at B and D.",
-        "Step 4: Join AB, BC, CD, and DA."
+        "Step 1: Express 27000 as prime factors: 2 x 2 x 2 x 3 x 3 x 3 x 5 x 5 x 5.",
+        "Step 2: Group identical factors into triplets: (2 x 2 x 2), (3 x 3 x 3), (5 x 5 x 5).",
+        "Step 3: Pick one number from each triplet: 2 x 3 x 5.",
+        "Step 4: Multiply them to get the cube root: 2 x 3 x 5 = 30."
       ],
-      "expected_observations_or_working": "ABCD forms a polygon with 4 equal sides and four 90-degree angles.",
-      "scientific_or_logical_conclusion": "Equal perpendicular bisecting diagonals uniquely construct a square."
+      "expected_observations_or_working": "27000 resolves cleanly into 3 triplets of primes.",
+      "scientific_or_logical_conclusion": "The cube root of 27000 is 30."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Quadrilateral Family Hierarchy",
+        "figure_title": "Unit Cubes Assembly",
         "labels_to_learn": [
-          "Quadrilateral",
-          "Trapezium",
-          "Parallelogram",
-          "Rectangle",
-          "Rhombus",
-          "Square",
-          "Kite"
+          "Side Length",
+          "Unit Cube",
+          "Volume"
         ],
-        "drawing_or_labeling_instructions": "Draw a Venn/hierarchy diagram showing squares as subset of rectangles and rhombuses.",
-        "key_structural_details": "Visualizes inherited geometric properties across quadrilateral categories."
+        "drawing_or_labeling_instructions": "Draw a 3x3x3 block composed of 27 individual unit cubes.",
+        "key_structural_details": "Visualizes how 3D cubic dimensions scale with edge length n^3."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Diagonal Properties Matrix",
+        "table_title": "First 5 Perfect Squares and Cubes",
         "headers": [
-          "Shape",
-          "Diagonals Equal?",
-          "Diagonals Bisect?",
-          "Bisect at 90 degrees?"
+          "n",
+          "Square (n^2)",
+          "Cube (n^3)"
         ],
         "rows": [
           [
-            "Parallelogram",
-            "No",
-            "Yes",
-            "No"
+            "1",
+            "1",
+            "1"
           ],
           [
-            "Rectangle",
-            "Yes",
-            "Yes",
-            "No"
+            "2",
+            "4",
+            "8"
           ],
           [
-            "Rhombus",
-            "No",
-            "Yes",
-            "Yes"
+            "3",
+            "9",
+            "27"
           ],
           [
-            "Square",
-            "Yes",
-            "Yes",
-            "Yes"
+            "4",
+            "16",
+            "64"
+          ],
+          [
+            "5",
+            "25",
+            "125"
           ]
         ]
       }
@@ -130,20 +132,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Chapter 4 Summary Exercises",
-        "question_number": "Q8",
-        "question_text": "If a quadrilateral has four equal sides and one angle of 90 degrees, prove it is a square.",
-        "complete_step_by_step_solution": "A quadrilateral with 4 equal sides is a rhombus. In a rhombus, adjacent angles are supplementary. If one angle is 90 degrees, adjacent angles are 180 - 90 = 90 degrees, making all 4 angles 90 degrees. A rhombus with four 90-degree angles is a square."
+        "exercise_section": "Figure it Out 1.2",
+        "question_number": "Q2",
+        "question_text": "What number will you multiply by 1323 to make it a cube number?",
+        "complete_step_by_step_solution": "Prime factorise 1323 = 3 x 3 x 3 x 7 x 7. The factor 3 is in a triplet, but 7 appears only twice. To form a triplet of 7s, we multiply by 7. Thus, 1323 x 7 = 9261 = 21^3."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Diagonals of rectangle ABCD intersect at O...",
+        "passage_or_source_text": "Queen Ratnamanjuri left a puzzle regarding 100 lockers...",
         "questions_and_answers": [
           {
-            "question": "Why are triangles AOB and DOC isosceles?",
-            "answer": "Since diagonals of a rectangle are equal and bisect each other, OA = OB = OC = OD. Thus OA=OB and OC=OD, making them isosceles."
+            "question": "Which lockers remain open at the end?",
+            "answer": "Only lockers whose numbers are perfect squares (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) because they have an odd number of factors."
           }
         ]
       }
@@ -153,41 +155,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "In which quadrilateral are diagonals equal and bisect each other at right angles?",
+        "question": "Which of the following cannot be the unit digit of a perfect square?",
         "options": [
-          "Rectangle",
-          "Rhombus",
-          "Parallelogram",
-          "Square"
+          "1",
+          "5",
+          "7",
+          "9"
         ],
-        "correct_answer": "Square",
-        "brief_explanation": "Squares satisfy both equal diagonal length and 90-degree intersection."
+        "correct_answer": "7",
+        "brief_explanation": "Perfect squares can only end in 0, 1, 4, 5, 6, or 9."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Two adjacent angles of a parallelogram are in the ratio 2:3. Find all interior angles.",
-        "model_answer": "Adjacent angles of a parallelogram add to 180 degrees. Let angles be 2x and 3x. 2x + 3x = 180 -> 5x = 180 -> x = 36. Angles are 72, 108, 72, 108 degrees.",
+        "question": "How many non-square natural numbers lie between 99^2 and 100^2?",
+        "model_answer": "The number of non-square numbers between n^2 and (n+1)^2 is 2n. Here n = 99, so 2 x 99 = 198 numbers.",
         "key_marking_points": [
-          "Set up equation 2x + 3x = 180",
-          "Solve x = 36",
-          "State four angles: 72, 108, 72, 108"
+          "State formula 2n",
+          "Substitute n = 99",
+          "Correct answer 198"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Prove that the opposite sides of a parallelogram are equal using SAS/AAS triangle congruence.",
-        "model_answer": "Let ABCD be a parallelogram. Draw diagonal AC. Since AB || CD, alternate interior angles CAB = ACD. Since AD || BC, alternate interior angles CAD = ACB. Side AC is common. By ASA congruence, Triangle ABC is congruent to Triangle CDA. Therefore, AB = CD and BC = DA by CPCTC."
+        "question": "Find the smallest number by which 256 must be divided so that the quotient is a perfect cube.",
+        "model_answer": "256 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 = (2 x 2 x 2) x (2 x 2 x 2) x 2 x 2. The prime factor 2 occurs 8 times. Grouping into triplets leaves two 2s extra (2 x 2 = 4). Dividing 256 by 4 gives 64, which is 4^3 (a perfect cube)."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "An architectural window frame UVWX is formed by joining midpoints of sides of a square wall section CASE.",
+        "case_scenario": "A gardener wants to arrange 1000 plants in a square grid such that the number of rows equals the number of columns.",
         "questions_and_answers": [
           {
-            "question": "Prove UVWX is also a square.",
-            "answer": "Side midpoints create 4 congruent isosceles right triangles at corners. Hypotenuses are equal, so UV = VW = WX = XU. Corner angles evaluate to 90 degrees, proving UVWX is a square."
+            "question": "How many minimum additional plants are needed?",
+            "answer": "31^2 = 961 and 32^2 = 1024. Next square is 1024, so 1024 - 1000 = 24 additional plants are needed."
           }
         ]
       }
@@ -195,33 +197,33 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Assuming every quadrilateral with perpendicular diagonals is a rhombus.",
-      "root_cause": "Forgetting that kites also have perpendicular diagonals without equal or bisecting sides.",
-      "correct_approach": "Highlight that diagonals must bisect EACH OTHER at 90 degrees to guarantee a rhombus."
+      "frequent_student_error": "Assuming 3^2 = 6 instead of 9.",
+      "root_cause": "Confusing exponentiation (multiplication of base by itself) with multiplying base by exponent.",
+      "correct_approach": "Emphasize that a^b means multiplying 'a' repeatedly 'b' times."
     }
   ],
   "grade": "8",
   "subject": "Maths I",
   "chapter_id": "G8-MAT-U05-C04",
-  "title": "Quadrilaterals - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v8mat04",
-  "video_title": "Quadrilaterals Interactive Video Studio",
+  "title": "A Square and A Cube - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "Quadrilaterals Concept Diagram",
-    "asset_url": "/assets/images/ch04_concept_map.png",
-    "url": "/assets/images/ch04_concept_map.png",
-    "filename": "ch04_concept_map.png",
+    "title": "A Square and A Cube Concept Diagram",
+    "asset_url": "/assets/images/ch01_concept_map.png",
+    "url": "/assets/images/ch01_concept_map.png",
+    "filename": "ch01_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_4_1",
+        "id": "hs_1_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Quadrilaterals."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of A Square and A Cube."
       },
       {
-        "id": "hs_4_2",
+        "id": "hs_1_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Quadrilaterals."
+        "tooltip_explanation": "Real-world application and exam synthesis for A Square and A Cube."
       }
     ]
   },

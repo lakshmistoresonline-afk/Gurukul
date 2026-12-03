@@ -1,140 +1,204 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Racing Seconds",
+  "chapter_title": "Travelling, Now and Then",
   "core_concepts": [
-    "Precision time units: seconds (s), minutes (min), hours (h)",
-    "Conversion rules: 1 min = 60 s, 1 h = 60 min = 3,600 s",
-    "3-handed analog clock reading and stopwatches",
-    "Elapsed time calculation and 12-hour/24-hour clock conversions"
+    "Indian Place Value System up to Ten Thousands (TTh, Th, H, T, O)",
+    "Reading, writing, and expanded form of 5-digit numbers",
+    "Comparing and ordering 5-digit numbers using place value",
+    "Rounding off numbers to nearest tens, hundreds, and thousands"
   ],
   "key_competencies": [
-    "Converting time intervals between hours, minutes, and seconds",
-    "Calculating start time, end time, and total elapsed duration",
-    "Estimating brief time durations (e.g., 60-second internal rhythm)"
+    "Reading odometer values and calculating travel distances",
+    "Decomposing large numbers into standard, word, and expanded forms",
+    "Ordering quantities in ascending and descending order"
   ],
   "common_misconceptions": [
-    "Using base-10 instead of base-60 during time addition/subtraction (e.g., writing 1 hour 80 minutes instead of 2 hours 20 minutes)",
-    "Incorrectly converting p.m. times to 24-hour format"
+    "Confusing face value with place value in 5-digit numbers",
+    "Comparing multi-digit numbers from right to left instead of starting from the highest place value column"
   ],
   "question_bank": {
     "section_a_knowledge": [
       {
-        "id": "Ch12_Q1",
+        "id": "Ch1_Q1",
         "type": "MCQ",
-        "question": "How many seconds are there in 4 and a half minutes?",
+        "question": "In the odometer reading 58,492 km, what is the place value of digit 8?",
         "options": [
-          "240 s",
-          "270 s",
-          "300 s",
-          "450 s"
+          "80",
+          "800",
+          "8,000",
+          "80,000"
         ],
-        "correct_answer": "270 s",
-        "explanation": "4 min = 4 x 60 = 240 s. Half min = 30 s. Total = 240 + 30 = 270 s."
+        "correct_answer": "8,000",
+        "explanation": "Digit 8 is in the Thousands (Th) position, so its place value is 8 x 1,000 = 8,000."
       },
       {
-        "id": "Ch12_Q2",
+        "id": "Ch1_Q2",
+        "type": "MCQ",
+        "question": "Which of the following represents 40,000 + 6,000 + 500 + 30 + 7 in standard form?",
+        "options": [
+          "46,537",
+          "40,6537",
+          "4,6537",
+          "465,37"
+        ],
+        "correct_answer": "46,537",
+        "explanation": "Combining the expanded values: 40,000 + 6,000 + 500 + 30 + 7 = 46,537."
+      },
+      {
+        "id": "Ch1_Q3",
         "type": "Fill in the Blanks",
-        "question": "06:45 p.m. expressed in 24-hour clock format is _____ hours.",
-        "correct_answer": "18:45",
-        "explanation": "Add 12 to the p.m. hour: 6 + 12 = 18. Time = 18:45 hours."
+        "question": "The predecessor of the smallest 5-digit number is _____.",
+        "correct_answer": "9,999",
+        "explanation": "The smallest 5-digit number is 10,000. Its predecessor is 10,000 - 1 = 9,999."
+      },
+      {
+        "id": "Ch1_Q4",
+        "type": "MCQ",
+        "question": "When rounded off to the nearest thousand, 64,820 becomes:",
+        "options": [
+          "64,000",
+          "65,000",
+          "64,800",
+          "60,000"
+        ],
+        "correct_answer": "65,000",
+        "explanation": "The digit in the hundreds place is 8 (>= 5), so 64,820 rounds up to 65,000."
+      },
+      {
+        "id": "Ch1_Q5",
+        "type": "Fill in the Blanks",
+        "question": "In the number 73,095, the face value of digit 3 is _____.",
+        "correct_answer": "3",
+        "explanation": "Face value of a digit is always the digit itself, regardless of its position."
       }
     ],
     "section_b_understanding": [
       {
-        "id": "Ch12_Q3",
+        "id": "Ch1_Q6",
         "type": "Short Answer / Spatial",
-        "question": "A 100-meter race winner finished in 14 seconds. The last runner finished in 18 seconds. Express the time difference in seconds.",
-        "correct_answer": "4 seconds",
-        "explanation": "18 seconds - 14 seconds = 4 seconds."
+        "question": "Arrange the following vehicle distance readings in ascending order: 34,510 km; 34,150 km; 34,501 km; 34,051 km.",
+        "correct_answer": "34,051 km < 34,150 km < 34,501 km < 34,510 km",
+        "explanation": "Comparing digits from left to right: all start with 34 thousands. Comparing hundreds: 0 hundreds (34,051) < 1 hundred (34,150) < 5 hundreds (34,501 and 34,510). Between 34,501 and 34,510, 1 ten > 0 tens."
+      },
+      {
+        "id": "Ch1_Q7",
+        "type": "Short Answer / Spatial",
+        "question": "Form the greatest and smallest 5-digit numbers using digits 9, 0, 4, 1, 7 without repeating any digit.",
+        "correct_answer": "Greatest: 97,410; Smallest: 10,479",
+        "explanation": "For greatest: arrange in descending order (9,7,4,1,0 -> 97,410). For smallest: arrange in ascending order, placing non-zero digit 1 first (1,0,4,7,9 -> 10,479)."
       }
     ],
     "section_c_compute": [
       {
-        "id": "Ch12_Q4",
+        "id": "Ch1_Q8",
         "type": "Procedural Calculation",
-        "question": "A school sports meet started at 09:15 a.m. and ended at 01:40 p.m. Calculate the total duration of the event.",
+        "question": "A tourist bus odometer read 23,450 km before a trip from Delhi to Leh. After the trip, it read 25,180 km. How many kilometers did the bus travel?",
         "steps": [
-          "Convert to 24-hour clock: 09:15 a.m. = 09:15; 01:40 p.m. = 13:40",
-          "Subtract start time from end time: 13:40 - 09:15",
-          "Minutes: 40 - 15 = 25 minutes",
-          "Hours: 13 - 9 = 4 hours",
-          "Total duration = 4 hours 25 minutes"
+          "Identify initial reading = 23,450 km",
+          "Identify final reading = 25,180 km",
+          "Subtract initial from final reading: 25,180 - 23,450",
+          "25,180 - 23,450 = 1,730 km"
         ],
-        "final_answer": "4 hours 25 minutes"
+        "final_answer": "1,730 km"
+      },
+      {
+        "id": "Ch1_Q9",
+        "type": "Procedural Calculation",
+        "question": "Find the difference between the place value and face value of digit 6 in 86,415.",
+        "steps": [
+          "Place value of 6 in 86,415 = 6,000",
+          "Face value of 6 = 6",
+          "Subtract: 6,000 - 6 = 5,994"
+        ],
+        "final_answer": "5,994"
       }
     ],
     "section_d_case_study": [
       {
-        "id": "Ch12_Q5",
+        "id": "Ch1_Q10",
         "type": "Competency Case Study",
-        "context_scenario": "In a swimming relay match, four swimmers recorded the following lap times: Swimmer 1 (52 seconds), Swimmer 2 (48 seconds), Swimmer 3 (55 seconds), and Swimmer 4 (45 seconds).",
+        "context_scenario": "Anish and his family are analyzing travel data recorded during their summer road trip across four cities: City A (12,340 km from base), City B (14,890 km), City C (18,200 km), and City D (21,450 km).",
         "sub_questions": [
           {
-            "sub_id": "5a",
-            "question": "What was the total relay team time expressed in minutes and seconds?",
-            "answer": "3 minutes 20 seconds (52+48+55+45 = 200 s = 3 min 20 s)"
+            "sub_id": "10a",
+            "question": "What is the expanded form of the distance to City D (21,450 km)?",
+            "answer": "20,000 + 1,000 + 400 + 50"
           },
           {
-            "sub_id": "5b",
-            "question": "How many seconds faster was Swimmer 4 than Swimmer 3?",
-            "answer": "10 seconds faster (55 - 45)"
+            "sub_id": "10b",
+            "question": "Round the distances of City B and City C to the nearest thousand and find their estimated sum.",
+            "answer": "City B (15,000 km) + City C (18,000 km) = 33,000 km"
           }
         ]
       }
     ]
   },
   "self_evaluation_criteria": {
-    "listening_comprehension": "Listens attentively to spoken word problems and peer mathematical explanations in Chapter 12 (Racing Seconds).",
-    "speaking_presentation": "Explains solution steps, terminology, and visual models clearly for Chapter 12 concepts.",
-    "reading_comprehension": "Interprets text problems, tables, diagrams, and rules accurately in Chapter 12.",
-    "writing_problem_solving": "Executes multi-step calculations, documents clean work, and includes correct units for Chapter 12 problems."
+    "listening_comprehension": "Listens attentively to spoken word problems and peer mathematical explanations in Chapter 1 (Travelling, Now and Then).",
+    "speaking_presentation": "Explains solution steps, terminology, and visual models clearly for Chapter 1 concepts.",
+    "reading_comprehension": "Interprets text problems, tables, diagrams, and rules accurately in Chapter 1.",
+    "writing_problem_solving": "Executes multi-step calculations, documents clean work, and includes correct units for Chapter 1 problems."
   },
   "portfolio_log_template": {
-    "project_title": "Sports Day Stopwatch Log & 24-Hour Railway Transit Log",
-    "activity_summary": "Recorded 100m sprint times in seconds, calculated elapsed duration across transit legs, and translated 12-hour AM/PM times to 24-hour railway clock format.",
+    "project_title": "Odometer Travel Log & 5-Digit Number Discovery",
+    "activity_summary": "Recorded odometer readings across a family road trip, composed expanded forms, rounded distances to nearest hundred, and calculated trip fuel budgets.",
     "self_rating_stars": 5,
-    "reflective_takeaway": "Because time uses base-60 sexagesimal units, 60 seconds make 1 minute, requiring regrouping by 60s rather than 100s!",
+    "reflective_takeaway": "I learned that digit position determines value; a 7 in the Ten Thousands place (70,000) is 100 times larger than a 7 in the Hundreds place (700)!",
     "artifact_showcase_type": "Student Project Worksheet / Photo / Diagram Grid"
   },
   "chapter_badge_milestone": {
-    "badge_id": "BADGE_12",
-    "badge_name": "Chrono Analyst",
+    "badge_id": "BADGE_01",
+    "badge_name": "Place Value Pioneer",
     "earning_status": "Mastered / Badge Unlocked",
-    "milestone_criteria": "Measure split-second stopwatch times, convert base-60 sexagesimal units, and translate 12h/24h clocks in Chapter 12."
+    "milestone_criteria": "Successfully master 5-digit place value (TTh), expanded form, and odometer delta distance calculations across Chapter 1."
   },
   "learning_outcome_checklist": [
-    "Master core concepts: Precision time units: seconds (s), minutes (min), hours (h), Conversion rules: 1 min = 60 s, 1 h = 60 min = 3,600 s",
-    "Demonstrate key competencies: Converting time intervals between hours, minutes, and seconds, Calculating start time, end time, and total elapsed duration",
-    "Identify and avoid common misconceptions: Using base-10 instead of base-60 during time addition/subtraction (e.g., writing 1 hour 80 minutes instead of 2 hours 20 minutes), Incorrectly converting p.m. times to 24-hour format",
-    "Complete all Section A-D Question Bank assessments for Chapter 12."
+    "Master core concepts: Indian Place Value System up to Ten Thousands (TTh, Th, H, T, O), Reading, writing, and expanded form of 5-digit numbers",
+    "Demonstrate key competencies: Reading odometer values and calculating travel distances, Decomposing large numbers into standard, word, and expanded forms",
+    "Identify and avoid common misconceptions: Confusing face value with place value in 5-digit numbers, Comparing multi-digit numbers from right to left instead of starting from the highest place value column",
+    "Complete all Section A-D Question Bank assessments for Chapter 1."
   ],
   "image_asset": {
-    "chapter_number": 12,
-    "image_id": "ch12_stopwatch_clocks",
-    "file_name": "ch12_stopwatch_clocks.png",
-    "local_url": "/assets/images/ch12_stopwatch_clocks.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "Base-60 Time System & Athletic Digital Stopwatch",
-    "description": "Digital stopwatch with split seconds and 12-hour AM/PM to 24-hour railway clock translation.",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Minutes Display",
-        "x_percent": 35.0,
-        "y_percent": 40.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       },
       {
-        "label": "Seconds Display",
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
         "x_percent": 50.0,
-        "y_percent": 40.0,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       },
       {
-        "label": "Split-Second Precision Display",
-        "x_percent": 65.0,
-        "y_percent": 40.0,
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       }
@@ -142,5 +206,8 @@
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C12"
+  "chapter_id": "G5-MAT-U02-C12",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

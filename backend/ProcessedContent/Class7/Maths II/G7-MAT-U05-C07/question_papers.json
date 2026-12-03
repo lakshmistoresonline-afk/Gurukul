@@ -1,28 +1,44 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Finding the Unknown",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch7",
-    "chapter_number": 7,
-    "title": "Algebraic Balance Scale",
-    "url": "/assets/images/ch7_weighing_scale_balance.png",
-    "caption": "Balanced scale illustrating 2e + 2 = 8 kg solved systematically via inverse operations.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 5,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "LHS Pan",
-        "popover_text": "LHS: 2 unknown egg weights 'e' + 2 kg weight."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 65,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "RHS Pan",
-        "popover_text": "RHS: 8 kg fixed weight."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -30,7 +46,7 @@
   "question_papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 7 Practice Paper (Weighing Scale & Mobile Models)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -39,26 +55,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In algebra, what does a letter symbol (variable) like 'x' or 'y' represent?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) A fixed constant number",
-                "B) An unknown numerical value",
-                "C) A geometric line",
-                "D) An operation symbol"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "B) An unknown numerical value",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "If a balanced weighing scale has (Sack + 2 kg) on LHS and 10 kg on RHS, what is the weight of the sack?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 12 kg",
-                "B) 10 kg",
-                "C) 8 kg",
-                "D) 5 kg"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "C) 8 kg",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -68,15 +84,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain the balance scale principle for maintaining equality in an equation.",
-              "marking_scheme_answer": "An equation represents a balanced scale. Performing the exact same operation (adding, subtracting, multiplying, or dividing equal amounts) on both sides maintains equality.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "A hanging mobile has total weight 16 kg. Left branch has 2 weights of 5 kg each. Right branch has 2 identical objects 'e'. Frame equation and solve for 'e'.",
-              "marking_scheme_answer": "Left weight = 10 kg. Right weight = 2e. Since mobile balances: 2e = 10 ⇒ e = 5 kg.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -85,8 +101,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Solve for x systematically and state balance operation at each step: 3x + 7 = 22.",
-              "marking_scheme_answer": "1) 3x + 7 = 22. 2) Subtract 7 from both sides (maintains balance): 3x = 22 - 7 ⇒ 3x = 15. 3) Divide both sides by 3 (maintains balance): x = 15 / 3 ⇒ x = 5. Check: 3(5) + 7 = 22 verified.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -96,8 +112,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A mobile puzzle has a top beam holding total weight 24 kg divided equally into 12 kg left and 12 kg right. Left side has 3 identical blocks 'b'. Right side has 2 blocks 'b' and a 4 kg weight. (a) Find 'b' from left side. (b) Verify right side balance.",
-              "marking_scheme_answer": "(a) Left side: 3b = 12 ⇒ b = 4 kg. (b) Right side: 2b + 4 = 2(4) + 4 = 8 + 4 = 12 kg. Both sides balance at 12 kg.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -106,7 +122,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 7 Practice Paper (Inverse Operations)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -115,26 +131,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the inverse operation of multiplication?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) Addition",
-                "B) Subtraction",
-                "C) Division",
-                "D) Exponentiation"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "C) Division",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Solve: 5z + 2 = 17.",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) z = 2",
-                "B) z = 3",
-                "C) z = 4",
-                "D) z = 5"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) z = 3",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -144,14 +160,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "State the 4 inverse operation pairings used to isolate variables in linear equations.",
-              "marking_scheme_answer": "1) Addition inverse is Subtraction (+a ↔ -a). 2) Subtraction inverse is Addition (-a ↔ +a). 3) Multiplication inverse is Division (×a ↔ ÷a). 4) Division inverse is Multiplication (÷a ↔ ×a).",
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Given 4k + 1 = 13, find values of: (a) k, (b) 8k + 2, (c) 4k - 1.",
-              "marking_scheme_answer": "4k + 1 = 13 ⇒ 4k = 12 ⇒ k = 3. (a) k = 3. (b) 8k + 2 = 8(3) + 2 = 26. (c) 4k - 1 = 12 - 1 = 11.",
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
               "marks": 3
             }
           ]
@@ -161,8 +177,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Solve 5z + 2 = 3z - 4 systematically step-by-step with complete justification.",
-              "marking_scheme_answer": "1) Subtract 3z from both sides: 5z - 3z + 2 = -4 ⇒ 2z + 2 = -4. 2) Subtract 2 from both sides: 2z = -6. 3) Divide both sides by 2: z = -3. Check: LHS = 5(-3)+2 = -13; RHS = 3(-3)-4 = -13. LHS = RHS verified.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -172,8 +188,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A taxi service charges fixed fee ₹800 plus ₹20 per km. Total bill is ₹2200. (a) Write cost equation for distance 'd'. (b) Solve for 'd'. (c) What is bill for 100 km?",
-              "marking_scheme_answer": "(a) 800 + 20d = 2200. (b) 20d = 1400 ⇒ d = 70 km. (c) Cost for 100 km = 800 + 20(100) = 800 + 2000 = ₹2800.",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -182,7 +198,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 7 Practice Paper (Function Machines)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -191,26 +207,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A function machine doubles an input 'x' and adds 5. What is the output expression?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) 2x + 5",
-                "B) x + 10",
-                "C) 2(x + 5)",
-                "D) 5x + 2"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "A) 2x + 5",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "If function machine output is 21 for 2x + 5, what was the input 'x'?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) 6",
-                "B) 8",
-                "C) 10",
-                "D) 12"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "B) 8",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -220,14 +236,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain how to run a function machine backward using inverse operations.",
-              "marking_scheme_answer": "To run backward, start with output value and apply the inverse of each operation in reverse order to determine the input.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Function machine steps: Input x → Multiply by 3 → Subtract 4 → Output 11. Find input x.",
-              "marking_scheme_answer": "Reverse steps: Output 11 → Add 4 (= 15) → Divide by 3 (= 5). Input x = 5.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -237,8 +253,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A complex function machine performs: Input x → Add 3 → Multiply result by 2 → Divide by 5 → Output 6. (a) Frame equation. (b) Solve for input x.",
-              "marking_scheme_answer": "(a) Equation: 2(x + 3) / 5 = 6. (b) Multiply by 5: 2(x + 3) = 30. Divide by 2: x + 3 = 15. Subtract 3: x = 12. Input x = 12.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -248,8 +264,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A temperature conversion machine converts Celsius (C) to Fahrenheit (F) via: F = (9/5)C + 32. (a) Find F when C = 25°C. (b) Run machine backward to find C when F = 95°F.",
-              "marking_scheme_answer": "(a) F = (9/5)(25) + 32 = 45 + 32 = 77°F. (b) 95 = (9/5)C + 32 ⇒ 63 = (9/5)C ⇒ C = 63 × (5/9) = 35°C.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -258,7 +274,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 7 Practice Paper (Algebraic Word Problems)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -267,26 +283,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "One quarter of a number increased by 9 equals the number. What is the number?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) 8",
-                "B) 12",
-                "C) 16",
-                "D) 24"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) 12",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "The sum of three consecutive integers is 45. What is the middle integer?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) 14",
-                "B) 15",
-                "C) 16",
-                "D) 17"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "B) 15",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -296,15 +312,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Rohan's father is 4 years more than 3 times Rohan's age. If father is 40 years old, find Rohan's age.",
-              "marking_scheme_answer": "Let Rohan's age be 'r'. Equation: 3r + 4 = 40 ⇒ 3r = 36 ⇒ r = 12 years.",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Perimeter of an isosceles triangle is 32 cm. Equal sides are 10 cm each. Find base length 'b'.",
-              "marking_scheme_answer": "Perimeter = 10 + 10 + b = 32 ⇒ 20 + b = 32 ⇒ b = 12 cm.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -313,8 +329,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A rectangle has length (2x + 3) cm and width (x + 1) cm. Its perimeter is 38 cm. (a) Frame equation. (b) Find x. (c) Calculate length and width.",
-              "marking_scheme_answer": "(a) Perimeter = 2[(2x + 3) + (x + 1)] = 38 ⇒ 2(3x + 4) = 38. (b) 6x + 8 = 38 ⇒ 6x = 30 ⇒ x = 5. (c) Length = 2(5)+3 = 13 cm; Width = 5+1 = 6 cm.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -324,8 +340,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In a school library, total books = 450. Fiction books are twice non-fiction books, and reference books are 30 more than non-fiction. (a) Frame equation with x as non-fiction. (b) Find number of non-fiction, fiction, and reference books.",
-              "marking_scheme_answer": "(a) Non-fiction = x, Fiction = 2x, Reference = x + 30. Total = x + 2x + (x + 30) = 450 ⇒ 4x + 30 = 450. (b) 4x = 420 ⇒ x = 105 non-fiction. Fiction = 210, Reference = 135.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -334,7 +350,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 7 Practice Paper (Error Analysis & Bījagaṇita History)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -343,26 +359,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What does the historical Indian term 'Bīja' mean in Bījagaṇita?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Root",
-                "B) Seed",
-                "C) Tree",
-                "D) Branch"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "B) Seed",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which is the correct expansion of 3(x + 2)?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 3x + 2",
-                "B) 3x + 6",
-                "C) x + 6",
-                "D) 3x + 5"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "B) 3x + 6",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -372,15 +388,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Identify and correct the mistake in: 4x + 6 = 10 ⇒ 4x = 10 + 6 = 16 ⇒ x = 4.",
-              "marking_scheme_answer": "Mistake: 6 was added instead of subtracted. Correct: 4x = 10 - 6 ⇒ 4x = 4 ⇒ x = 1.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Explain the philosophical connection between a seed (bīja) and an unknown variable in Bījagaṇita.",
-              "marking_scheme_answer": "Just as a complete tree is hidden inside a seed, the unknown answer is hidden inside an algebraic equation, awaiting systematic steps to grow and reveal itself.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -389,8 +405,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Correct three student errors: (i) 2(v - 4) = 6 ⇒ 2v - 4 = 6, (ii) 7 - 8z = 5 ⇒ 8z = 7 + 5, (iii) x/3 = 9 ⇒ x = 3.",
-              "marking_scheme_answer": "(i) Correct expansion: 2v - 8 = 6 ⇒ 2v = 14 ⇒ v = 7. (ii) Correct transposition: 7 - 5 = 8z ⇒ 8z = 2 ⇒ z = 1/4. (iii) Multiply by 3: x = 9 × 3 = 27.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -400,8 +416,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A math student attempts to solve 4(x - 3) = 2x + 6. (a) Expand LHS correctly. (b) Transpose variable terms to LHS and constants to RHS. (c) Solve for x. (d) Verify solution.",
-              "marking_scheme_answer": "(a) LHS = 4x - 12. (b) 4x - 2x = 6 + 12 ⇒ 2x = 18. (c) x = 9. (d) Verification: LHS = 4(9-3) = 4(6) = 24; RHS = 2(9)+6 = 18+6 = 24. LHS = RHS verified.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -410,7 +426,7 @@
     },
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 7 Practice Paper (Weighing Scale & Mobile Models)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -419,26 +435,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In algebra, what does a letter symbol (variable) like 'x' or 'y' represent?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) A fixed constant number",
-                "B) An unknown numerical value",
-                "C) A geometric line",
-                "D) An operation symbol"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "B) An unknown numerical value",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "If a balanced weighing scale has (Sack + 2 kg) on LHS and 10 kg on RHS, what is the weight of the sack?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 12 kg",
-                "B) 10 kg",
-                "C) 8 kg",
-                "D) 5 kg"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "C) 8 kg",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -448,15 +464,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain the balance scale principle for maintaining equality in an equation.",
-              "marking_scheme_answer": "An equation represents a balanced scale. Performing the exact same operation (adding, subtracting, multiplying, or dividing equal amounts) on both sides maintains equality.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "A hanging mobile has total weight 16 kg. Left branch has 2 weights of 5 kg each. Right branch has 2 identical objects 'e'. Frame equation and solve for 'e'.",
-              "marking_scheme_answer": "Left weight = 10 kg. Right weight = 2e. Since mobile balances: 2e = 10 ⇒ e = 5 kg.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -465,8 +481,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Solve for x systematically and state balance operation at each step: 3x + 7 = 22.",
-              "marking_scheme_answer": "1) 3x + 7 = 22. 2) Subtract 7 from both sides (maintains balance): 3x = 22 - 7 ⇒ 3x = 15. 3) Divide both sides by 3 (maintains balance): x = 15 / 3 ⇒ x = 5. Check: 3(5) + 7 = 22 verified.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -476,8 +492,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A mobile puzzle has a top beam holding total weight 24 kg divided equally into 12 kg left and 12 kg right. Left side has 3 identical blocks 'b'. Right side has 2 blocks 'b' and a 4 kg weight. (a) Find 'b' from left side. (b) Verify right side balance.",
-              "marking_scheme_answer": "(a) Left side: 3b = 12 ⇒ b = 4 kg. (b) Right side: 2b + 4 = 2(4) + 4 = 8 + 4 = 12 kg. Both sides balance at 12 kg.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -486,7 +502,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 7 Practice Paper (Inverse Operations)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -495,26 +511,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the inverse operation of multiplication?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) Addition",
-                "B) Subtraction",
-                "C) Division",
-                "D) Exponentiation"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "C) Division",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Solve: 5z + 2 = 17.",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) z = 2",
-                "B) z = 3",
-                "C) z = 4",
-                "D) z = 5"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) z = 3",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -524,14 +540,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "State the 4 inverse operation pairings used to isolate variables in linear equations.",
-              "marking_scheme_answer": "1) Addition inverse is Subtraction (+a ↔ -a). 2) Subtraction inverse is Addition (-a ↔ +a). 3) Multiplication inverse is Division (×a ↔ ÷a). 4) Division inverse is Multiplication (÷a ↔ ×a).",
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Given 4k + 1 = 13, find values of: (a) k, (b) 8k + 2, (c) 4k - 1.",
-              "marking_scheme_answer": "4k + 1 = 13 ⇒ 4k = 12 ⇒ k = 3. (a) k = 3. (b) 8k + 2 = 8(3) + 2 = 26. (c) 4k - 1 = 12 - 1 = 11.",
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
               "marks": 3
             }
           ]
@@ -541,8 +557,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Solve 5z + 2 = 3z - 4 systematically step-by-step with complete justification.",
-              "marking_scheme_answer": "1) Subtract 3z from both sides: 5z - 3z + 2 = -4 ⇒ 2z + 2 = -4. 2) Subtract 2 from both sides: 2z = -6. 3) Divide both sides by 2: z = -3. Check: LHS = 5(-3)+2 = -13; RHS = 3(-3)-4 = -13. LHS = RHS verified.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -552,8 +568,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A taxi service charges fixed fee ₹800 plus ₹20 per km. Total bill is ₹2200. (a) Write cost equation for distance 'd'. (b) Solve for 'd'. (c) What is bill for 100 km?",
-              "marking_scheme_answer": "(a) 800 + 20d = 2200. (b) 20d = 1400 ⇒ d = 70 km. (c) Cost for 100 km = 800 + 20(100) = 800 + 2000 = ₹2800.",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -562,7 +578,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 7 Practice Paper (Function Machines)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -571,26 +587,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A function machine doubles an input 'x' and adds 5. What is the output expression?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) 2x + 5",
-                "B) x + 10",
-                "C) 2(x + 5)",
-                "D) 5x + 2"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "A) 2x + 5",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "If function machine output is 21 for 2x + 5, what was the input 'x'?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) 6",
-                "B) 8",
-                "C) 10",
-                "D) 12"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "B) 8",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -600,14 +616,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain how to run a function machine backward using inverse operations.",
-              "marking_scheme_answer": "To run backward, start with output value and apply the inverse of each operation in reverse order to determine the input.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Function machine steps: Input x → Multiply by 3 → Subtract 4 → Output 11. Find input x.",
-              "marking_scheme_answer": "Reverse steps: Output 11 → Add 4 (= 15) → Divide by 3 (= 5). Input x = 5.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -617,8 +633,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A complex function machine performs: Input x → Add 3 → Multiply result by 2 → Divide by 5 → Output 6. (a) Frame equation. (b) Solve for input x.",
-              "marking_scheme_answer": "(a) Equation: 2(x + 3) / 5 = 6. (b) Multiply by 5: 2(x + 3) = 30. Divide by 2: x + 3 = 15. Subtract 3: x = 12. Input x = 12.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -628,8 +644,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A temperature conversion machine converts Celsius (C) to Fahrenheit (F) via: F = (9/5)C + 32. (a) Find F when C = 25°C. (b) Run machine backward to find C when F = 95°F.",
-              "marking_scheme_answer": "(a) F = (9/5)(25) + 32 = 45 + 32 = 77°F. (b) 95 = (9/5)C + 32 ⇒ 63 = (9/5)C ⇒ C = 63 × (5/9) = 35°C.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -638,7 +654,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 7 Practice Paper (Algebraic Word Problems)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -647,26 +663,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "One quarter of a number increased by 9 equals the number. What is the number?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) 8",
-                "B) 12",
-                "C) 16",
-                "D) 24"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) 12",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "The sum of three consecutive integers is 45. What is the middle integer?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) 14",
-                "B) 15",
-                "C) 16",
-                "D) 17"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "B) 15",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -676,15 +692,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Rohan's father is 4 years more than 3 times Rohan's age. If father is 40 years old, find Rohan's age.",
-              "marking_scheme_answer": "Let Rohan's age be 'r'. Equation: 3r + 4 = 40 ⇒ 3r = 36 ⇒ r = 12 years.",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Perimeter of an isosceles triangle is 32 cm. Equal sides are 10 cm each. Find base length 'b'.",
-              "marking_scheme_answer": "Perimeter = 10 + 10 + b = 32 ⇒ 20 + b = 32 ⇒ b = 12 cm.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -693,8 +709,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A rectangle has length (2x + 3) cm and width (x + 1) cm. Its perimeter is 38 cm. (a) Frame equation. (b) Find x. (c) Calculate length and width.",
-              "marking_scheme_answer": "(a) Perimeter = 2[(2x + 3) + (x + 1)] = 38 ⇒ 2(3x + 4) = 38. (b) 6x + 8 = 38 ⇒ 6x = 30 ⇒ x = 5. (c) Length = 2(5)+3 = 13 cm; Width = 5+1 = 6 cm.",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -704,8 +720,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In a school library, total books = 450. Fiction books are twice non-fiction books, and reference books are 30 more than non-fiction. (a) Frame equation with x as non-fiction. (b) Find number of non-fiction, fiction, and reference books.",
-              "marking_scheme_answer": "(a) Non-fiction = x, Fiction = 2x, Reference = x + 30. Total = x + 2x + (x + 30) = 450 ⇒ 4x + 30 = 450. (b) 4x = 420 ⇒ x = 105 non-fiction. Fiction = 210, Reference = 135.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -714,7 +730,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 7 Practice Paper (Error Analysis & Bījagaṇita History)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -723,26 +739,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What does the historical Indian term 'Bīja' mean in Bījagaṇita?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Root",
-                "B) Seed",
-                "C) Tree",
-                "D) Branch"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "B) Seed",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which is the correct expansion of 3(x + 2)?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 3x + 2",
-                "B) 3x + 6",
-                "C) x + 6",
-                "D) 3x + 5"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "B) 3x + 6",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -752,15 +768,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Identify and correct the mistake in: 4x + 6 = 10 ⇒ 4x = 10 + 6 = 16 ⇒ x = 4.",
-              "marking_scheme_answer": "Mistake: 6 was added instead of subtracted. Correct: 4x = 10 - 6 ⇒ 4x = 4 ⇒ x = 1.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Explain the philosophical connection between a seed (bīja) and an unknown variable in Bījagaṇita.",
-              "marking_scheme_answer": "Just as a complete tree is hidden inside a seed, the unknown answer is hidden inside an algebraic equation, awaiting systematic steps to grow and reveal itself.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -769,8 +785,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Correct three student errors: (i) 2(v - 4) = 6 ⇒ 2v - 4 = 6, (ii) 7 - 8z = 5 ⇒ 8z = 7 + 5, (iii) x/3 = 9 ⇒ x = 3.",
-              "marking_scheme_answer": "(i) Correct expansion: 2v - 8 = 6 ⇒ 2v = 14 ⇒ v = 7. (ii) Correct transposition: 7 - 5 = 8z ⇒ 8z = 2 ⇒ z = 1/4. (iii) Multiply by 3: x = 9 × 3 = 27.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -780,8 +796,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A math student attempts to solve 4(x - 3) = 2x + 6. (a) Expand LHS correctly. (b) Transpose variable terms to LHS and constants to RHS. (c) Solve for x. (d) Verify solution.",
-              "marking_scheme_answer": "(a) LHS = 4x - 12. (b) 4x - 2x = 6 + 12 ⇒ 2x = 18. (c) x = 9. (d) Verification: LHS = 4(9-3) = 4(6) = 24; RHS = 2(9)+6 = 18+6 = 24. LHS = RHS verified.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -791,5 +807,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C07"
+  "chapter_id": "G7-MAT-U05-C07",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

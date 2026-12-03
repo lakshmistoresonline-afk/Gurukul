@@ -1,84 +1,88 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Quadrilaterals",
-  "core_summary": "Investigates the geometry of plane quadrilaterals, establishing classification rules, parallelogram theorems, and midpoint relationships. Covers convex vs. non-convex shapes, proves properties regarding opposite sides, angles, and diagonal bisection, and details the Midpoint Theorem for triangles. Features Varignon's Theorem—proving that connecting midpoints of any quadrilateral forms a parallelogram—and demonstrates universal 2D plane tessellation with arbitrary quadrilaterals.",
+  "chapter_title": "Propositions and their Converses",
+  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
   "key_concepts": [
-    "Planar Classification of 4-Gons (distinguishing convex, non-convex, and self-intersecting quadrilaterals)",
-    "Parallelogram Theorem Equivalence (opposite sides equal <-> opposite angles equal <-> diagonals bisect each other)",
-    "Special Parallelograms (rectangles with equal diagonals, rhombuses with perpendicular diagonals, squares with both)",
-    "Midpoint Theorem for Triangles (segment joining side midpoints is parallel to third side and half its length)",
-    "Centroid Section Ratio (medians concur at centroid G, dividing each median in a 2:1 ratio)",
-    "Varignon's Theorem (midpoints of ANY quadrilateral form a parallelogram)",
-    "Varignon Shape Invariants (rectangle midpoints form a rhombus; rhombus midpoints form a rectangle)",
-    "Universal Plane Tessellation (any arbitrary quadrilateral tiles a 2D plane without gaps due to 360-degree corner sums)",
-    "Midpoint Rotation Tiling (rotating a quadrilateral 180 degrees around side midpoints creates seamless grid patterns)"
+    "Declarative Nature of Propositions (must be unambiguously true or false)",
+    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
+    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
+    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
+    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
+    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
+    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
+    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
+    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
   ],
   "key_terms": [
     {
-      "term": "Quadrilateral",
-      "definition": "A four-sided polygon lying in a single plane."
+      "term": "Proposition",
+      "definition": "A declarative statement that is definitively true or false."
     },
     {
-      "term": "Convex Quadrilateral",
-      "definition": "A quadrilateral where all interior angles are less than 180 degrees and diagonals intersect inside."
+      "term": "Converse",
+      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
     },
     {
-      "term": "Parallelogram",
-      "definition": "A quadrilateral with both pairs of opposite sides parallel."
+      "term": "Counterexample",
+      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
     },
     {
-      "term": "Midpoint Theorem",
-      "definition": "Theorem stating that the segment connecting midpoints of two triangle sides is parallel to the third side and half its length."
+      "term": "Implication",
+      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
     },
     {
-      "term": "Centroid (G)",
-      "definition": "The intersection point of a triangle's three medians, dividing each in a 2:1 ratio."
+      "term": "Premise / Hypothesis",
+      "definition": "The initial condition or assumption P in a conditional statement."
     },
     {
-      "term": "Varignon Parallelogram",
-      "definition": "The parallelogram formed by connecting adjacent side midpoints of any quadrilateral."
+      "term": "Conclusion / Consequence",
+      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
     },
     {
-      "term": "Tessellation",
-      "definition": "A tiling pattern covering a 2D plane using geometric shapes with no gaps or overlaps."
+      "term": "Equivalence",
+      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
     },
     {
-      "term": "Rhombus",
-      "definition": "A parallelogram with four equal side lengths and perpendicular diagonals."
+      "term": "Necessary Condition",
+      "definition": "A requirement that must be satisfied for a statement to hold."
     },
     {
-      "term": "Rectangle",
-      "definition": "A parallelogram with four right angles and equal diagonal lengths."
+      "term": "Sufficient Condition",
+      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
+    },
+    {
+      "term": "Fermat Prime Conjecture",
+      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
     }
   ],
   "key_takeaways": [
-    "Midpoint segment of a triangle DE = 1/2 BC and DE || BC.",
-    "The centroid divides every triangle median in a 2:1 ratio from vertex to opposite side.",
-    "Connecting the midpoints of ANY quadrilateral always yields a parallelogram (Varignon's Theorem).",
-    "Every single quadrilateral can tile a flat surface seamlessly because its four internal angles sum to exactly 360 degrees."
+    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
+    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
+    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
+    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
   ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U05-C12",
-  "title": "Quadrilaterals - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v9mat12",
-  "video_title": "Quadrilaterals Interactive Video Studio",
+  "title": "Propositions and their Converses - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "Quadrilaterals Concept Diagram",
-    "asset_url": "/assets/images/ch12_concept_map.png",
-    "url": "/assets/images/ch12_concept_map.png",
-    "filename": "ch12_concept_map.png",
+    "title": "Propositions and their Converses Concept Diagram",
+    "asset_url": "/assets/images/ch09_concept_map.png",
+    "url": "/assets/images/ch09_concept_map.png",
+    "filename": "ch09_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_12_1",
+        "id": "hs_9_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Quadrilaterals."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
       },
       {
-        "id": "hs_12_2",
+        "id": "hs_9_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Quadrilaterals."
+        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
       }
     ]
   },

@@ -1,8 +1,8 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Constructions and Tilings",
+  "chapter_title": "Geometric Twins",
   "scrambled_tile_sets": {
-    "activity_title": "Unscramble Constructions and Tilings Procedure Steps",
+    "activity_title": "Unscramble Geometric Twins Procedure Steps",
     "scrambled_tile_sets": [
       "Step 3: Solve equation",
       "Step 1: Identify given quantities",
@@ -29,32 +29,59 @@
   },
   "common_pitfalls_editing_checkers": [
     {
-      "common_error_or_misconception": "Changing the compass radius between drawing the first and second intersecting arcs when constructing 60° angle.",
-      "correct_fact_or_method": "The compass radius MUST remain strictly unchanged between step 1 (base arc) and step 2 (intersecting arc) to form an equilateral triangle."
+      "common_error_or_misconception": "Assuming SSA (Side-Side-Angle) guarantees congruence in non-right triangles.",
+      "correct_fact_or_method": "Remember that the angle must be strictly INCLUDED between the two sides for SAS. SSA only guarantees congruence in right triangles (RHS)."
     },
     {
-      "common_error_or_misconception": "Setting compass radius less than half the length of line segment when attempting perpendicular bisector.",
-      "correct_fact_or_method": "Always set compass radius strictly GREATER than half the line segment length (> 0.5 XY), otherwise the arcs will not intersect."
+      "common_error_or_misconception": "Writing congruence statements without respecting vertex order (e.g. writing ΔABC ≅ ΔZYX when A matches X).",
+      "correct_fact_or_method": "Always align corresponding vertices in the exact order: if A↔X, B↔Y, C↔Z, write ΔABC ≅ ΔXYZ."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch6",
-    "chapter_number": 6,
-    "title": "Regular Hexagon Construction",
-    "url": "/assets/images/ch6_regular_hexagon_construction.png",
-    "caption": "Construction of regular hexagon using straightedge and compass showing 6 central 60° equilateral triangles.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 25,
-        "y_percent": 25,
-        "w_percent": 50,
-        "h_percent": 50,
-        "label": "Central Equilateral Triangles",
-        "popover_text": "6 equilateral triangles meet at center O with 60° angles."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C06"
+  "chapter_id": "G7-MAT-U05-C06",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

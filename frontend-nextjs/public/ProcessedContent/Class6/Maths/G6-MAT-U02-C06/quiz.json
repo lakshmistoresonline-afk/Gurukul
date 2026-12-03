@@ -1,109 +1,112 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Perimeter and Area",
+  "chapter_title": "Patterns in Mathematics",
   "quizzes": [
     {
       "question_id": 1,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "What is the perimeter of a regular hexagon with side length 8 cm?",
+      "question_text": "What is the sum of the first 15 consecutive odd numbers starting from 1?",
       "options": [
-        "A. 32 cm",
-        "B. 40 cm",
-        "C. 48 cm",
-        "D. 64 cm"
+        "A. 150",
+        "B. 225",
+        "C. 300",
+        "D. 215"
       ],
-      "correct_answer": "C. 48 cm",
-      "step_by_step_solution": "A regular hexagon has 6 equal sides. Perimeter P = n x s = 6 x 8 cm = 48 cm."
+      "correct_answer": "B. 225",
+      "step_by_step_solution": "The sum of the first n consecutive odd numbers starting from 1 is given by the formula S = n^2. Here, n = 15, so S = 15^2 = 15 x 15 = 225."
     },
     {
       "question_id": 2,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "When a flat shape is cut and rearranged into a new shape, its total ____ remains conserved.",
+      "question_text": "The sum of two adjacent triangular numbers T_n and T_{n-1} always equals a ____ number.",
       "options": [],
-      "correct_answer": "Area",
-      "step_by_step_solution": "Cutting and rearranging conserves the total surface space (area), even though boundary length (perimeter) may change."
+      "correct_answer": "Square",
+      "step_by_step_solution": "By geometric dot representation, combining two adjacent triangular dot arrays forms a square array. Mathematically, T_n + T_{n-1} = n(n+1)/2 + (n-1)n/2 = n^2, which is a square number."
     },
     {
       "question_id": 3,
       "level": "Medium (Level 2)",
       "question_type": "Operational",
-      "question_text": "Find the width of a rectangle whose area is 300 sq m and length is 25 m.",
+      "question_text": "Evaluate the symmetrical counting sum mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
       "options": [],
-      "correct_answer": "12 m",
-      "step_by_step_solution": "Area = length x width => 300 = 25 x w => w = 300 / 25 = 12 m."
+      "correct_answer": "64",
+      "step_by_step_solution": "For a symmetrical up-and-down counting sequence 1 + 2 + ... + n + ... + 2 + 1, the total sum is given by n^2, where n is the central peak number. Here, peak n = 8, so Sum = 8^2 = 64."
     },
     {
       "question_id": 4,
       "level": "Medium (Level 2)",
       "question_type": "Word Problem",
-      "question_text": "A wire rectangle of length 12 cm and width 8 cm is reshaped into a square. Find the side length of the square.",
+      "question_text": "Find the 7th term of the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13...).",
       "options": [],
-      "correct_answer": "10 cm",
-      "step_by_step_solution": "Total wire length = Perimeter of rectangle = 2(12 + 8) = 40 cm. Side of square = Perimeter / 4 = 40 / 4 = 10 cm."
+      "correct_answer": "21",
+      "step_by_step_solution": "The Virahānka sequence rule is V_n = V_{n-1} + V_{n-2} for n >= 3, with V_1 = 1, V_2 = 2. Terms: V_1=1, V_2=2, V_3=3, V_4=5, V_5=8, V_6=13, V_7 = 8 + 13 = 21."
     },
     {
       "question_id": 5,
       "level": "Hard (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "A hall floor 10 m long and 8 m wide is tiled with square tiles of side 50 cm (0.5 m). (a) Calculate total tiles needed. (b) Find total cost at Rs 20 per tile.",
+      "question_text": "A school hall floor is decorated with square tiles arranged in concentric square rings around a central tile. Layer 1 has 1 tile, Layer 2 has 3 tiles, Layer 3 has 5 tiles, and so on. (a) How many tiles are in the 12th outer layer? (b) How many total tiles are required for all 12 layers?",
       "options": [],
-      "correct_answer": "(a) 320 tiles, (b) Rs 6400",
-      "step_by_step_solution": "(a) Hall Area = 10 x 8 = 80 sq m. Tile Area = 0.5 x 0.5 = 0.25 sq m. Number of tiles = 80 / 0.25 = 320 tiles. (b) Total cost = 320 x 20 = Rs 6400."
+      "correct_answer": "(a) 23 tiles, (b) 144 total tiles",
+      "step_by_step_solution": "(a) The layer tile counts form the odd number sequence T_n = 2n - 1. For the 12th layer (n=12), count = 2(12) - 1 = 23 tiles. (b) The total sum of tiles across 12 layers is the sum of the first 12 odd numbers = n^2 = 12^2 = 144 tiles."
     },
     {
       "question_id": 6,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "How many square meters equal 1 hectare?",
+      "question_text": "What is the 5th term in the sequence of powers of 2 starting at 1 (1, 2, 4, 8, ...)?",
       "options": [
-        "A. 1,000 sq m",
-        "B. 10,000 sq m",
-        "C. 100,000 sq m",
-        "D. 1,000,000 sq m"
+        "A. 10",
+        "B. 12",
+        "C. 16",
+        "D. 32"
       ],
-      "correct_answer": "B. 10,000 sq m",
-      "step_by_step_solution": "1 hectare is defined as the area of a square plot of side 100 m: 100 m x 100 m = 10,000 sq m."
+      "correct_answer": "C. 16",
+      "step_by_step_solution": "The sequence of powers of 2 starts as 2^0 = 1, 2^1 = 2, 2^2 = 4, 2^3 = 8, 2^4 = 16. The 5th term is 2^4 = 16."
     },
     {
       "question_id": 7,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "Among all rectangles possessing a fixed area of 36 sq cm, the shape with the minimum perimeter is a ____.",
+      "question_text": "The algebraic formula for the n-th triangular number T_n is ____.",
       "options": [],
-      "correct_answer": "Square",
-      "step_by_step_solution": "For a fixed area A, a square minimizes perimeter P = 4 x sqrt(A). For A = 36: square side = 6 cm, P = 24 cm (vs 12x3 rect P = 30 cm)."
+      "correct_answer": "n(n + 1) / 2",
+      "step_by_step_solution": "The n-th triangular number is the sum of the first n natural numbers: 1 + 2 + 3 + ... + n = n(n + 1) / 2."
     },
     {
       "question_id": 8,
       "level": "Medium (Level 2)",
       "question_type": "Short Practice Drill",
-      "question_text": "Match rectangular dimensions to their perimeter and area: (1) 6 cm x 4 cm, (2) Square side 7 cm.",
+      "question_text": "Match the term position n to its triangular number T_n value: (1) n=3, (2) n=4, (3) n=5.",
       "options": [],
-      "correct_answer": "(1) P = 20 cm, A = 24 sq cm; (2) P = 28 cm, A = 49 sq cm",
-      "step_by_step_solution": "(1) P = 2(6+4) = 20 cm, A = 6x4 = 24 sq cm. (2) P = 4(7) = 28 cm, A = 7x7 = 49 sq cm."
+      "correct_answer": "(1) T_3 = 6, (2) T_4 = 10, (3) T_5 = 15",
+      "step_by_step_solution": "Using T_n = n(n+1)/2: T_3 = 3(4)/2 = 6; T_4 = 4(5)/2 = 10; T_5 = 5(6)/2 = 15."
     },
     {
       "question_id": 9,
       "level": "HOTS (Level 3)",
       "question_type": "Word Problem",
-      "question_text": "L-Shaped Room: An L-shaped floor is formed by attaching a 6 m x 3 m rectangle to a 4 m x 2 m rectangle along a shared edge. Calculate total floor area and total outer perimeter.",
+      "question_text": "At a conference of 8 mathematicians, every person shakes hands with every other person exactly once. How many total handshakes occur?",
       "options": [],
-      "correct_answer": "Area = 26 sq m; Perimeter = 24 m",
-      "step_by_step_solution": "Total Area = (6 x 3) + (4 x 2) = 18 + 8 = 26 sq m. Summing outer boundary segments gives Perimeter = 24 m."
+      "correct_answer": "28 handshakes",
+      "step_by_step_solution": "For n people, the total number of handshakes is given by the (n-1)-th triangular number T_{n-1} = (n-1)n / 2. For n = 8 people: T_7 = (7 x 8) / 2 = 28 handshakes."
     },
     {
       "question_id": 10,
       "level": "HOTS (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "Garden Pathway Area: A 1 m wide concrete pathway surrounds a rectangular garden 12 m long and 8 m wide. (a) Find outer boundary dimensions. (b) Calculate the area of the pathway alone.",
+      "question_text": "Koch Snowflake Fractal: An initial equilateral triangle has 3 sides. In the 1st iteration, an equilateral triangle is added to the middle third of each side, turning 1 segment into 4 segments. (a) How many total segments does the shape have after 1 iteration? (b) After 2 iterations?",
       "options": [],
-      "correct_answer": "(a) 14 m x 10 m, (b) 44 sq m",
-      "step_by_step_solution": "(a) Outer length = 12 + 1 + 1 = 14 m; Outer width = 8 + 1 + 1 = 10 m. (b) Outer Area = 14 x 10 = 140 sq m. Inner Garden Area = 12 x 8 = 96 sq m. Pathway Area = 140 - 96 = 44 sq m."
+      "correct_answer": "(a) 12 segments, (b) 48 segments",
+      "step_by_step_solution": "(a) Initial sides = 3. Each side becomes 4 segments: 3 x 4 = 12 segments. (b) After 2nd iteration, each of the 12 segments becomes 4 segments: 12 x 4 = 48 segments."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C06"
+  "chapter_id": "G6-MAT-U02-C06",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

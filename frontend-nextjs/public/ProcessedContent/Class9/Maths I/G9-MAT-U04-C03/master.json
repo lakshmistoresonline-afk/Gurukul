@@ -1,39 +1,39 @@
 {
   "chapter_number": 3,
-  "chapter_title": "The World of Numbers",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "zero_omission_notes": {
-    "summary": "This chapter builds the real number system R from natural numbers N, whole numbers W, integers Z, rational numbers Q, to irrational numbers Q'. It covers the density property of rational numbers, decimal expansion signatures (terminating/non-terminating repeating vs non-terminating non-repeating), cyclic decimal patterns (1/7 = 0.142857...), mathematical proofs of irrationality (sqrt(2), sqrt(3)), square root spiral (Wheel of Theodorus), Indian mathematical achievements (Mādhava's infinite series for pi), and an introduction to imaginary numbers.",
+    "summary": "This chapter introduces two-dimensional Cartesian coordinate geometry as an indispensable system to describe spatial positions using numerical ordered pairs (x, y). It traces historical origins from the grid layouts of the Sindhu-Sarasvatī Civilisation and Baudhāyana's Śhulbasūtras (c. 800 BCE) to René Descartes' Cartesian plane. Key concepts include perpendicular axes intersecting at origin O(0,0), four quadrants, plotting points, determining perpendicular distances from axes, transformations (reflections across axes), distance calculations using the Baudhāyana-Pythagoras theorem, midpoint evaluation, and segment trisection.",
     "detailed_sections": [
       {
-        "section_number_and_title": "3.1 Hierarchy of Number Sets & Continuous Number Line",
-        "full_notes": "Numbers evolved from counting tallies to natural numbers N, zero insertion for whole numbers W, negative integers for debts Z, ratios of integers p/q (q != 0) for rational numbers Q, and non-repeating decimals for irrational numbers Q'. Real numbers R fill every point on continuous number line.",
+        "section_number_and_title": "1.1 Historical Context & Grid Systems",
+        "full_notes": "Ancient urban architectures, such as Harappa and Mohenjo-daro in the Sindhu-Sarasvatī Civilisation, utilized town planning on orthogonal grid patterns. Baudhāyana's Śhulbasūtras detailed geometric altar constructions (Vedis) using perpendicular reference lines called Prāchī (east-west axis) and Tiryak (north-south axis), anticipating modern coordinate positioning.",
         "margin_notes_and_sidebars": [
           {
             "type": "Historical Note",
-            "title": "Indian Mathematical Heritage",
-            "content": "Zero was conceptualized as a mathematical entity in Bhārat (Brāhmasphuṭasiddhānta by Brahmagupta, 628 CE), enabling place-value numeration."
+            "title": "Śhulbasūtras and Coordinate Geometry",
+            "content": "Baudhāyana used reference lines called Prāchī (east-west axis) and Tiryak (north-south axis) to construct sacrificial altars with exact spatial alignment."
           }
         ]
       },
       {
-        "section_number_and_title": "3.2 Decimal Expansion of Real Numbers",
-        "full_notes": "Rational numbers p/q yield decimal expansions that either terminate (denominator prime factors purely 2^m * 5^n) or recur in repeating blocks (non-terminating periodic). Irrational numbers have non-terminating, non-repeating decimal expansions.",
+        "section_number_and_title": "1.2 The Cartesian Plane and Quadrants",
+        "full_notes": "Two mutually perpendicular lines—the horizontal x-axis and vertical y-axis—intersect at origin O(0,0). They divide the plane into 4 quadrants: QI (+,+), QII (-,+), QIII (-,-), and QIV (+,-). Every point P is uniquely defined by an ordered pair (x,y), where x is the abscissa (perpendicular distance from y-axis) and y is the ordinate (perpendicular distance from x-axis).",
         "margin_notes_and_sidebars": [
           {
-            "type": "Curiosity Box",
-            "title": "Cyclic Decimals of 1/7",
-            "content": "1/7 = 0.142857142857... The repeating block 142857 rotates cyclically for multiples 2/7, 3/7, 4/7, 5/7, 6/7!"
+            "type": "Concept Check",
+            "title": "Points on Axes",
+            "content": "Any point lying on the x-axis has ordinate y = 0, expressed as (x, 0). Any point on the y-axis has abscissa x = 0, expressed as (0, y)."
           }
         ]
       },
       {
-        "section_number_and_title": "3.3 Proof of Irrationality & Square Root Spiral",
-        "full_notes": "Irrationality of sqrt(2) is proven by contradiction using prime factor parity. Geometric representation of sqrt(n) on number line is constructed sequentially using right-angled triangles in a Square Root Spiral.",
+        "section_number_and_title": "1.3 Distance Formula & Midpoint Properties",
+        "full_notes": "The distance between P1(x1, y1) and P2(x2, y2) is derived from the Baudhāyana-Pythagoras theorem on the right triangle formed by horizontal |x2 - x1| and vertical |y2 - y1| lengths: d = sqrt((x2 - x1)^2 + (y2 - y1)^2). The midpoint M is M = ((x1+x2)/2, (y1+y2)/2).",
         "margin_notes_and_sidebars": [
           {
-            "type": "Mathematical Note",
-            "title": "Mādhava's Series for Pi",
-            "content": "Mādhava of Saṅgamagrāma (14th century) derived infinite series pi/4 = 1 - 1/3 + 1/5 - 1/7 + ..., centuries before European calculus."
+            "type": "Formula Summary",
+            "title": "Distance from Origin",
+            "content": "The distance of any point P(x, y) from the origin O(0,0) is given by d = sqrt(x^2 + y^2)."
           }
         ]
       }
@@ -41,68 +41,75 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-3.1",
-      "aim_or_objective": "Constructing Square Root Spiral (Wheel of Theodorus)",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verification of Right-Angled Triangle on Coordinate Grid",
       "materials_or_prerequisites": [
-        "Drawing sheet",
-        "Protractor",
+        "Graph paper",
         "Ruler",
-        "Compass"
+        "Pencil",
+        "Calculator"
       ],
       "procedure_or_steps": [
-        "Draw isosceles right triangle O P0 P1 with legs O P0 = 1 unit and P0 P1 = 1 unit perpendicular.",
-        "Hypotenuse O P1 = sqrt(1^2 + 1^2) = sqrt(2).",
-        "At P1, erect perpendicular P1 P2 of unit length 1.",
-        "Connect O to P2. New hypotenuse O P2 = sqrt((sqrt(2))^2 + 1^2) = sqrt(3).",
-        "Repeat process to generate consecutive square roots."
+        "Plot points A(0,0), B(4,0), and C(0,3) on grid paper.",
+        "Calculate side length AB using distance formula: AB = 4.",
+        "Calculate side length AC using distance formula: AC = 3.",
+        "Calculate hypotenuse BC: BC = sqrt((4-0)^2 + (0-3)^2) = sqrt(16 + 9) = 5.",
+        "Verify AB^2 + AC^2 = 4^2 + 3^2 = 16 + 9 = 25 = BC^2."
       ],
-      "observations_or_results": "A spiral pattern unfolds where hypotenuses measure sqrt(2), sqrt(3), sqrt(4)=2, sqrt(5)...",
-      "conclusion_or_principle": "Every square root of a non-perfect square can be represented geometrically as an exact physical length."
+      "observations_or_results": "The squared length of the longest side equals the sum of squares of the other two sides.",
+      "conclusion_or_principle": "Points A, B, and C form a right-angled triangle at A, confirming the converse of Baudhāyana-Pythagoras theorem."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 3.1: Venn Diagram of Real Number System",
+        "figure_id_and_title": "Fig 1.1: The Four Quadrants of the Cartesian Plane",
         "labels_and_components": [
-          "Real Numbers R",
-          "Rational Numbers Q",
-          "Integers Z",
-          "Whole Numbers W",
-          "Natural Numbers N",
-          "Irrational Numbers Q'"
+          "x-axis",
+          "y-axis",
+          "Origin O(0,0)",
+          "Quadrant I",
+          "Quadrant II",
+          "Quadrant III",
+          "Quadrant IV"
         ],
-        "drawing_or_reading_instructions": "Draw outer box for Real Numbers R. Place Irrational Q' on left side. On right, draw nested circles: N inside W inside Z inside Q.",
-        "structural_or_conceptual_explanation": "N subset of W subset of Z subset of Q subset of R. Q union Q' = R."
+        "drawing_or_reading_instructions": "Draw horizontal x-axis and vertical y-axis. Mark O(0,0). Label Quadrants I through IV in counter-clockwise order starting top-right.",
+        "structural_or_conceptual_explanation": "QI: x>0, y>0; QII: x<0, y>0; QIII: x<0, y<0; QIV: x>0, y<0."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Classification of Decimal Expansions",
+        "table_title": "Signs of Coordinates in Quadrants",
         "headers": [
-          "Type of Expansion",
-          "Nature of Decimal",
-          "Number Category",
-          "Example"
+          "Quadrant",
+          "Abscissa (x)",
+          "Ordinate (y)",
+          "Example Point"
         ],
         "rows": [
           [
-            "Terminating",
-            "Finishes after finite digits",
-            "Rational (Q)",
-            "7/8 = 0.875"
+            "Quadrant I",
+            "Positive (+)",
+            "Positive (+)",
+            "(3, 5)"
           ],
           [
-            "Non-terminating Repeating",
-            "Infinite with recurring block",
-            "Rational (Q)",
-            "1/3 = 0.333..."
+            "Quadrant II",
+            "Negative (-)",
+            "Positive (+)",
+            "(-2, 4)"
           ],
           [
-            "Non-terminating Non-repeating",
-            "Infinite without repeating block",
-            "Irrational (Q')",
-            "sqrt(2) = 1.414213..."
+            "Quadrant III",
+            "Negative (-)",
+            "Negative (-)",
+            "(-4, -1)"
+          ],
+          [
+            "Quadrant IV",
+            "Positive (+)",
+            "Negative (-)",
+            "(5, -3)"
           ]
         ]
       }
@@ -110,80 +117,87 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Rational Number",
-      "definition_or_meaning": "Any number that can be expressed as p/q where p, q are integers and q != 0.",
-      "si_unit_or_notation": "Q = {p/q : p,q in Z, q != 0}",
-      "example_or_application": "-3/4, 0.35, 5."
+      "term_or_concept": "Cartesian Plane",
+      "definition_or_meaning": "A 2D plane defined by two mutually perpendicular reference lines (axes) intersecting at origin O(0,0).",
+      "si_unit_or_notation": "xy-plane / R^2",
+      "example_or_application": "Plotting point P(3, -4) in Quadrant IV."
     },
     {
-      "term_or_concept": "Irrational Number",
-      "definition_or_meaning": "A real number that cannot be written as a ratio of integers; non-terminating and non-repeating decimal.",
-      "si_unit_or_notation": "Q' = R \\ Q",
-      "example_or_application": "sqrt(2), pi, e."
+      "term_or_concept": "Distance Formula",
+      "definition_or_meaning": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2)",
+      "si_unit_or_notation": "Linear units",
+      "example_or_application": "Distance between (1,2) and (4,6) is 5 units."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 3.1 Q4",
-        "question": "Express 0.2353535... in p/q form.",
-        "answer": "Let x = 0.2353535... 10x = 2.353535... 1000x = 235.353535... Subtract: 990x = 233 => x = 233 / 990."
+        "q_no": "Ex 1.1 Q3",
+        "question": "Find the distance between the points A(-2, 5) and B(4, -3).",
+        "answer": "d = sqrt((4 - (-2))^2 + (-3 - 5)^2) = sqrt(6^2 + (-8)^2) = sqrt(36 + 64) = sqrt(100) = 10 units."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Which of the following numbers is irrational?",
+        "question": "The point (-4, 0) lies on which of the following?",
         "options": [
-          "A) sqrt(81)",
-          "B) 0.141414...",
-          "C) 22/7",
-          "D) sqrt(7)"
+          "A) Quadrant II",
+          "B) Quadrant III",
+          "C) x-axis",
+          "D) y-axis"
         ],
-        "answer": "D",
-        "explanation": "7 is not a perfect square, so sqrt(7) is non-terminating and non-repeating (irrational)."
+        "answer": "C",
+        "explanation": "Any point with ordinate y = 0 lies directly on the x-axis."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Insert two rational numbers between 1/3 and 1/2.",
-        "answer": "Convert to common denominator 24: 1/3 = 8/24, 1/2 = 12/24. Rationals are 9/24 (3/8) and 10/24 (5/12)."
+        "question": "Find the midpoint of segment joining P(-3, 8) and Q(5, -2).",
+        "answer": "Midpoint M = ((x1+x2)/2, (y1+y2)/2) = ((-3+5)/2, (8+(-2))/2) = (1, 3)."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Prove that 3 + 2*sqrt(5) is irrational given that sqrt(5) is irrational.",
-        "answer": "Assume r = 3 + 2*sqrt(5) is rational. Then sqrt(5) = (r - 3)/2. Since r is rational, (r-3)/2 must be rational, contradicting irrationality of sqrt(5)."
+        "question": "Show that the points (0,0), (3,0), and (0,4) form a right-angled triangle.",
+        "answer": "Side lengths: a = sqrt((3-0)^2 + 0^2) = 3; b = sqrt(0^2 + (4-0)^2) = 4; c = sqrt((3-0)^2 + (0-4)^2) = 5. Since 3^2 + 4^2 = 9 + 16 = 25 = 5^2, it satisfies Pythagoras theorem."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Prove by contradiction that sqrt(2) is an irrational number.",
-        "answer": "1. Assume sqrt(2) = p/q where p, q in Z, q != 0, and gcd(p,q) = 1.\n2. Squaring gives 2 = p^2 / q^2 => p^2 = 2q^2. Thus p^2 is even, so p is even (p = 2k).\n3. Substitute p = 2k: (2k)^2 = 2q^2 => 4k^2 = 2q^2 => q^2 = 2k^2. Thus q^2 is even, so q is even.\n4. This implies both p and q are even, contradicting gcd(p,q) = 1.\n5. Therefore, sqrt(2) must be irrational."
+        "question": "Prove algebraically using distance formula that the points A(1, 1), B(4, 5), and C(1, 5) form a right triangle, and find its area.",
+        "answer": "1. AB = sqrt((4-1)^2 + (5-1)^2) = sqrt(9 + 16) = sqrt(25) = 5.\n2. BC = sqrt((1-4)^2 + (5-5)^2) = sqrt(9 + 0) = 3.\n3. AC = sqrt((1-1)^2 + (5-1)^2) = sqrt(0 + 16) = 4.\n4. Check Pythagoras: AC^2 + BC^2 = 4^2 + 3^2 = 16 + 9 = 25 = AB^2. Hence right angled at C.\n5. Area = 1/2 * base * height = 1/2 * 3 * 4 = 6 sq units."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A computer simulator calculates physical distances using floating point binary representations, converting fractional decimals.",
+        "case_scenario": "A delivery drone operates on a 2D grid covering a city. Base station is at O(0,0). Drone delivers to house A(3, 4) and then house B(9, 12).",
         "qa": [
           {
-            "question": "Why cannot 1/3 be stored with absolute exactness in a finite decimal float?",
-            "answer": "Because 1/3 has a non-terminating infinite repeating decimal expansion (0.333...) which gets truncated."
+            "question": "What is the direct distance from base station to House A?",
+            "answer": "d = sqrt(3^2 + 4^2) = sqrt(25) = 5 km."
+          },
+          {
+            "question": "What is the distance between House A and House B?",
+            "answer": "d = sqrt((9-3)^2 + (12-4)^2) = sqrt(6^2 + 8^2) = sqrt(100) = 10 km."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Assuming 22/7 is the exact value of pi.",
-        "correct_fact_or_method": "22/7 is a rational approximation (0.142857...). Pi is an irrational transcendental number (3.14159265...)."
+        "common_error_or_misconception": "Swapping abscissa and ordinate, writing (y, x) instead of (x, y).",
+        "correct_fact_or_method": "Always write horizontal x first, then vertical y in alphabetical order (x, y)."
       }
     ]
   },
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C03"
+  "chapter_id": "G9-MAT-U04-C03",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

@@ -1,19 +1,19 @@
 {
   "chapter_number": 3,
-  "chapter_title": "The World of Numbers",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "image_asset": {
-    "local_url": "/assets/images/ch3_wheel_of_theodorus.png",
-    "title": "Wheel of Theodorus (Square Root Spiral) depicting exact geometric lengths sqrt(2), sqrt(3), sqrt(4)..."
+    "local_url": "/assets/images/ch1_cartesian_coordinates.png",
+    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4)."
   },
   "flashcards": [
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "What is the formal definition of a rational number p/q?",
-      "phonetic_guide": "[Phonetic Guide: What is the formal defini...]",
-      "back_answer": "A number that can be expressed in the form p/q where p and q are integers and q != 0.",
+      "front_question": "What are the coordinates of the origin in a two-dimensional Cartesian plane?",
+      "phonetic_guide": "[Phonetic Guide: What are the coordinates ...]",
+      "back_answer": "The origin is the intersection point O of the x-axis and y-axis, denoted by the ordered pair (0, 0).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Basic Recall in Chapter 3",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -23,11 +23,11 @@
     {
       "card_id": 2,
       "level": "Basic Recall",
-      "front_question": "What is an irrational number, and what signature characterizes its decimal expansion?",
-      "phonetic_guide": "[Phonetic Guide: What is an irrational num...]",
-      "back_answer": "An irrational number cannot be expressed as a ratio of integers; its decimal expansion is non-terminating and non-repeating (e.g., sqrt(2), pi).",
+      "front_question": "What is the technical term for the x-coordinate of a point on the coordinate plane?",
+      "phonetic_guide": "[Phonetic Guide: What is the technical ter...]",
+      "back_answer": "The x-coordinate is called the abscissa, representing the signed perpendicular distance of the point from the y-axis.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Basic Recall in Chapter 3",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -36,12 +36,12 @@
     },
     {
       "card_id": 3,
-      "level": "Conceptual Understanding",
-      "front_question": "What condition on denominator prime factorisation guarantees a terminating decimal expansion for rational p/q?",
-      "phonetic_guide": "[Phonetic Guide: What condition on denomin...]",
-      "back_answer": "The fraction p/q (in simplest form) terminates if and only if the prime factors of q consist solely of 2s and 5s (q = 2^m * 5^n).",
+      "level": "Basic Recall",
+      "front_question": "What is the technical term for the y-coordinate of a point on the coordinate plane?",
+      "phonetic_guide": "[Phonetic Guide: What is the technical ter...]",
+      "back_answer": "The y-coordinate is called the ordinate, representing the signed perpendicular distance of the point from the x-axis.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 3",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -50,12 +50,12 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental/Observational Insights",
-      "front_question": "What is the Wheel of Theodorus (Square Root Spiral)?",
-      "phonetic_guide": "[Phonetic Guide: What is the Wheel of Theo...]",
-      "back_answer": "A geometric spiral constructed by joining consecutive right-angled triangles with unit leg 1, yielding hypotenuses of exact lengths sqrt(2), sqrt(3), sqrt(4), sqrt(5)...",
+      "level": "Conceptual Understanding",
+      "front_question": "How do sign conventions differ across the four quadrants of a Cartesian plane?",
+      "phonetic_guide": "[Phonetic Guide: How do sign conventions d...]",
+      "back_answer": "Quadrant I: (+, +); Quadrant II: (-, +); Quadrant III: (-, -); Quadrant IV: (+, -).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Experimental/Observational Insights in Chapter 3",
+      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -64,12 +64,12 @@
     },
     {
       "card_id": 5,
-      "level": "Scientific Reasoning/Application",
-      "front_question": "Outline the proof by contradiction that sqrt(2) is irrational.",
-      "phonetic_guide": "[Phonetic Guide: Outline the proof by cont...]",
-      "back_answer": "Assume sqrt(2) = p/q with gcd(p,q)=1. Then 2q^2 = p^2, so p is even (p=2k). Substituting yields q^2 = 2k^2, so q is also even. Both being even contradicts gcd(p,q)=1.",
+      "level": "Conceptual Understanding",
+      "front_question": "What general coordinate form represents any point lying directly on (a) the x-axis and (b) the y-axis?",
+      "phonetic_guide": "[Phonetic Guide: What general coordinate f...]",
+      "back_answer": "(a) Any point on the x-axis has ordinate y = 0, expressed as (x, 0). (b) Any point on the y-axis has abscissa x = 0, expressed as (0, y).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 3",
+      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -78,12 +78,40 @@
     },
     {
       "card_id": 6,
-      "level": "Scientific Reasoning/Application",
-      "front_question": "Why do partial rational sums of Mādhava's infinite series for pi never equal pi exactly?",
-      "phonetic_guide": "[Phonetic Guide: Why do partial rational s...]",
-      "back_answer": "Mādhava's infinite series sum (1 - 1/3 + 1/5 - 1/7 ...) yields rational partial sums for any finite number of terms, whereas pi is transcendental and irrational.",
+      "level": "Experimental/Observational Insights",
+      "front_question": "How did ancient town planning in Harappa and Mohenjo-daro reflect early coordinate principles?",
+      "phonetic_guide": "[Phonetic Guide: How did ancient town plan...]",
+      "back_answer": "Urban structures were laid out on orthogonal grid systems with streets intersecting at right angles, providing a physical reference frame for location layout.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 3",
+      "graphic_description": "Visual icon for Experimental/Observational Insights in Chapter 1",
+      "sm2_metadata": {
+        "repetitions": 0,
+        "interval_days": 1,
+        "ease_factor": 2.5
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Scientific Reasoning/Application",
+      "front_question": "State the Baudhāyana-Pythagoras distance formula between two points (x1, y1) and (x2, y2).",
+      "phonetic_guide": "[Phonetic Guide: State the Baudhāyana-Pyth...]",
+      "back_answer": "The Euclidean distance d is given by d = sqrt((x2 - x1)^2 + (y2 - y1)^2), derived from the hypotenuse of the right triangle formed by horizontal |x2 - x1| and vertical |y2 - y1| lengths.",
+      "mnemonic_key": "Visualize key terms and geometric representation.",
+      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 1",
+      "sm2_metadata": {
+        "repetitions": 0,
+        "interval_days": 1,
+        "ease_factor": 2.5
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Scientific Reasoning/Application",
+      "front_question": "What are the coordinate reflection rules for a point (x, y) reflected across (a) the x-axis and (b) the y-axis?",
+      "phonetic_guide": "[Phonetic Guide: What are the coordinate r...]",
+      "back_answer": "(a) Reflection across the x-axis negates the y-coordinate: (x, -y). (b) Reflection across the y-axis negates the x-coordinate: (-x, y).",
+      "mnemonic_key": "Visualize key terms and geometric representation.",
+      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -93,5 +121,8 @@
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C03"
+  "chapter_id": "G9-MAT-U03-C03",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

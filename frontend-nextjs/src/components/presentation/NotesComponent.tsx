@@ -155,6 +155,31 @@ export default function NotesComponent({ data, subject }: NotesProps) {
             </div>
           )}
 
+          {/* Render Detailed Breakdown Sections Directly on Summary Tab */}
+          {breakdown.length > 0 && (
+            <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
+              <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Detailed Section &amp; Stanza Breakdown</h3>
+              <div className="space-y-4">
+                {breakdown.map((b: any, idx: number) => {
+                  if (typeof b === 'string') {
+                    return <p key={idx} className="text-xs text-slate-700 leading-relaxed font-medium">{renderSafeText(b)}</p>;
+                  }
+                  const secTitle = b.sectionTitle || b.title || b.heading || b.stanza_heading || `Section #${idx + 1}`;
+                  const secExcerpt = b.lines || b.text_excerpt || b.text || '';
+                  const secBody = b.analysis || b.explanation || b.content || b.full_notes || '';
+
+                  return (
+                    <div key={idx} className="p-5 bg-slate-50 border border-slate-100 rounded-2xl space-y-2">
+                      <div className="text-xs font-black uppercase tracking-wider text-indigo-700">{renderSafeText(secTitle)}</div>
+                      {secExcerpt && <div className="p-3 bg-white rounded-xl text-xs font-serif italic text-slate-800 border border-slate-200">&ldquo;{renderSafeText(secExcerpt)}&rdquo;</div>}
+                      {secBody && <div className="text-xs text-slate-700 leading-relaxed font-medium">{renderSafeText(secBody)}</div>}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {section3Pitfalls.length > 0 && (
             <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
               <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Misconceptions & Pitfalls</h3>

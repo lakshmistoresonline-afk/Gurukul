@@ -1,29 +1,29 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Surface Areas and Volumes",
-  "unit_or_theme": "Mensuration",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Focuses on determining surface areas and volumes of composite 3D solids formed by combining cubes, cuboids, cylinders, cones, and hemispheres.",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "12.1 Surface Area of Combination of Solids",
-        "full_explanation": "Total Surface Area of combined solid = sum of exposed Curved Surface Areas of individual constituent components. Unexposed contact surfaces must be excluded.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Critical Concept",
-            "box_title": "Exposed Surface Principle",
-            "full_content": "TSA of combination != sum of individual TSAs. Add only exposed CSAs!"
+            "box_type": "Theorem",
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "12.2 Volume of Combination of Solids",
-        "full_explanation": "Total Volume of combined solid = sum of volumes of individual solids.",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Volume Principle",
-            "box_title": "Additive Volume",
-            "full_content": "Total Volume = Vol1 + Vol2."
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,91 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Composite Solid",
-        "definition": "A 3D object constructed by combining two or more basic geometric solids.",
-        "contextual_example_or_usage": "Cone on top of Hemisphere (toy)",
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Curved Surface Area (CSA)",
-        "definition": "Area of curved surfaces excluding base/top caps.",
-        "contextual_example_or_usage": "CSA of cylinder = 2πrh",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Core 3D Solid Formulas",
-        "statement_or_expression": "Cylinder: CSA=2πrh, Vol=πr^2 h; Cone: CSA=πrl (l=√(r^2+h^2)), Vol=(1/3)πr^2 h; Hemisphere: CSA=2πr^2, Vol=(2/3)πr^3; Sphere: SA=4πr^2, Vol=(4/3)πr^3",
-        "variable_definitions": "r = radius, h = height, l = slant height",
-        "model_application_example": "Cone slant height l = √(3^2 + 4^2) = 5 cm."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Calculating TSA of Toy (Cone on Hemisphere)",
-      "objective_or_aim": "Find TSA of toy of radius 3.5 cm and total height 15.5 cm.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "Combination TSA rules"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "Radius r = 3.5 cm",
-        "Hemisphere height = 3.5 cm => Cone height h = 15.5 - 3.5 = 12 cm",
-        "Cone slant height l = √(3.5^2 + 12^2) = √(12.25 + 144) = √156.25 = 12.5 cm",
-        "TSA = CSA of cone + CSA of hemisphere = πrl + 2πr^2 = (22/7)*3.5*(12.5 + 7) = 11 * 19.5 = 214.5 cm^2."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "Flat circular base is hidden inside toy and not counted.",
-      "scientific_or_logical_conclusion": "TSA = 214.5 cm^2."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Composite Toy (Cone + Hemisphere)",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "Cone slant height l",
-          "Cone height h",
-          "Common radius r",
-          "Hemispherical base"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw cone mounted symmetrically on top of hemisphere.",
-        "key_structural_details": "Show shared circular boundary line."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "3D Solid Mensuration Master Table",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Solid",
-          "CSA",
-          "TSA",
-          "Volume"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "Cylinder",
-            "2πrh",
-            "2πr(h+r)",
-            "πr^2 h"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "Cone",
-            "πrl",
-            "πr(l+r)",
-            "(1/3)πr^2 h"
-          ],
-          [
-            "Sphere",
-            "4πr^2",
-            "4πr^2",
-            "(4/3)πr^3"
-          ],
-          [
-            "Hemisphere",
-            "2πr^2",
-            "3πr^2",
-            "(2/3)πr^3"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -125,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 12.1",
+        "exercise_section": "Exercise 1.1",
         "question_number": "Q1",
-        "question_text": "Two cubes each of volume 64 cm^3 are joined end to end. Find surface area of resulting cuboid.",
-        "complete_step_by_step_solution": "Side of cube a = 64^(1/3) = 4 cm. Resulting cuboid: l=8 cm, b=4 cm, h=4 cm. SA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2(80) = 160 cm^2."
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "When we combine basic solids, the surface area of the new solid is composed of outer exposed parts...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "Why don't we add total surface areas of combined components?",
-            "answer": "Because joining faces are hidden inside and no longer form part of the outer surface."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -148,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Total surface area of a solid hemisphere of radius r is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "2πr^2",
-          "3πr^2",
-          "4πr^2",
-          "(2/3)πr^3"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "3πr^2",
-        "brief_explanation": "TSA = CSA (2πr^2) + Base Area (πr^2) = 3πr^2."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "A solid is in shape of cone standing on hemisphere with both radii equal to 1 cm and height of cone equal to its radius. Find volume in terms of π.",
-        "model_answer": "r = 1, h = 1. Vol = Vol(cone) + Vol(hemisphere) = (1/3)π r^2 h + (2/3)π r^3 = (1/3)π(1) + (2/3)π(1) = π cm^3.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Individual volume formulas",
-          "Substitution",
-          "Exact π expression"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "A tent is in shape of cylinder surmounted by conical top. Height and diameter of cylindrical part are 2.1 m and 4 m, slant height of top is 2.8 m. Find area of canvas used and cost at ₹500 per m^2.",
-        "model_answer": "r = 2 m, h_cyl = 2.1 m, l_cone = 2.8 m. Canvas area = CSA(cyl) + CSA(cone) = 2π r h + π r l = π r (2h + l) = (22/7)*2*(4.2 + 2.8) = (44/7)*7 = 44 m^2. Cost = 44 * 500 = ₹22,000."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A gulab jamun contains sugar syrup up to about 30% of its volume. Shaped like cylinder with two hemispherical ends of length 5 cm and diameter 2.8 cm.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Find volume of syrup in 45 gulab jamuns.",
-            "answer": "r = 1.4 cm, cyl height = 5 - 2.8 = 2.2 cm. Vol of 1 = πr^2 h + (4/3)πr^3 ≈ 25.05 cm^3. Total Vol = 45 * 25.05 = 1127.25 cm^3. Syrup = 0.30 * 1127.25 ≈ 338 cm^3."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -190,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Adding base area of cylinder/cone twice when calculating surface area of combination.",
-      "root_cause": "Misunderstanding which surfaces are exposed.",
-      "correct_approach": "Visualize physical exterior before applying area formulas."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 12: Surface Areas and Volumes. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -211,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 12 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -223,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 12",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -234,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C12"
+  "chapter_id": "G10-MAT-U05-C12",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

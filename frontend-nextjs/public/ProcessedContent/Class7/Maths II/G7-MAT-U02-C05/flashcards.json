@@ -1,28 +1,44 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Connecting the Dots...",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch5",
-    "chapter_number": 5,
-    "title": "Statistical Dot Plot Distribution",
-    "url": "/assets/images/ch5_dotplot_distribution.png",
-    "caption": "Dot plot of student heights showing cluster at mode 115 cm and range spread.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 45,
-        "y_percent": 20,
-        "w_percent": 15,
-        "h_percent": 60,
-        "label": "Cluster / Mode",
-        "popover_text": "Peak at 115 cm represents mode (5 students)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 5,
-        "y_percent": 60,
-        "w_percent": 15,
-        "h_percent": 30,
-        "label": "Minimum Boundary",
-        "popover_text": "Minimum height value = 101 cm."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -30,9 +46,9 @@
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "phonetic_guide": "[Phonetic Guide: Define Arithmetic Me...]",
-      "front_question": "Define Arithmetic Mean and write its mathematical formula.",
-      "back_answer": "The Arithmetic Mean is the central 'fair-share' value of a dataset. Formula: Mean = (Sum of all data values) / (Total number of data values) = (∑ x_i) / N.",
+      "phonetic_guide": "[Phonetic Guide: What is the mathemat...]",
+      "front_question": "What is the mathematical definition of geometric congruence between two plane figures?",
+      "back_answer": "Two plane figures are congruent if they have the exact same shape and the exact same size, so that one can be superimposed onto the other to fit perfectly without gaps or overlaps.",
       "graphic_description": "Visual diagram representing key concept for card 1",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -44,9 +60,9 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: How is the Median de...]",
-      "front_question": "How is the Median determined for a dataset with (a) an odd number of observations N, and (b) an even number of observations N?",
-      "back_answer": "First sort data in order. (a) If N is odd, Median is the value at position (N+1)/2. (b) If N is even, Median is the average of the values at positions N/2 and (N/2)+1.",
+      "phonetic_guide": "[Phonetic Guide: Why does the order o...]",
+      "front_question": "Why does the order of vertices matter when writing a triangle congruence statement like ΔABC ≅ ΔXYZ?",
+      "back_answer": "The vertex order strictly specifies correspondence between matching vertices (A↔X, B↔Y, C↔Z), matching sides (AB=XY, BC=YZ, AC=XZ), and matching angles (∠A=∠X, ∠B=∠Y, ∠C=∠Z).",
       "graphic_description": "Visual diagram representing key concept for card 2",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -57,10 +73,10 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "phonetic_guide": "[Phonetic Guide: What is an outlier i...]",
-      "front_question": "What is an outlier in statistics, and how does it affect the mean versus the median?",
-      "back_answer": "An outlier is an extreme data value far removed from the rest of the cluster. Outliers significantly pull/distort the arithmetic mean toward the extreme, whereas the median remains stable and nearly unaffected.",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: State the SSS (Side-...]",
+      "front_question": "State the SSS (Side-Side-Side) congruence criterion for triangles.",
+      "back_answer": "If three sides of one triangle are respectively equal to three sides of another triangle, then the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 3",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -72,9 +88,9 @@
     {
       "card_id": 4,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: What is a Dot Plot a...]",
-      "front_question": "What is a Dot Plot and what data features does it visually display?",
-      "back_answer": "A Dot Plot displays individual data values as stacked dots above a number line. It visually reveals data frequency, clusters (dense areas), gaps, minimum/maximum range, and outliers.",
+      "phonetic_guide": "[Phonetic Guide: What is the key requ...]",
+      "front_question": "What is the key requirement regarding the angle position in the SAS congruence criterion?",
+      "back_answer": "The angle must be the INCLUDED angle—strictly located between the two known equal sides. Side-Side-Angle (SSA) does not guarantee congruence.",
       "graphic_description": "Visual diagram representing key concept for card 4",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -85,10 +101,10 @@
     },
     {
       "card_id": 5,
-      "level": "Scientific Reasoning & Application",
-      "phonetic_guide": "[Phonetic Guide: Why are clustered (d...]",
-      "front_question": "Why are clustered (double) bar graphs used, and what is the purpose of cropping the vertical axis scale?",
-      "back_answer": "Clustered bar graphs place multiple bars side-by-side per category for direct comparison between two datasets (e.g. town A vs town B). Cropping the scale (starting baseline above 0) zooms in to highlight small, subtle differences among large values.",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: State the RHS (Right...]",
+      "front_question": "State the RHS (Right-Hypotenuse-Side) congruence criterion.",
+      "back_answer": "If in two right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of the other triangle, the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 5",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -100,10 +116,38 @@
     {
       "card_id": 6,
       "level": "Scientific Reasoning & Application",
-      "phonetic_guide": "[Phonetic Guide: The mean mark of 6 s...]",
-      "front_question": "The mean mark of 6 students is 18. If one student scoring 8 marks is removed, calculate the new mean of the remaining 5 students.",
-      "back_answer": "Original total marks = 18 × 6 = 108. New total marks after removing 8 = 108 - 8 = 100. New mean = 100 / 5 = 20.",
+      "phonetic_guide": "[Phonetic Guide: Why does the AAA (An...]",
+      "front_question": "Why does the AAA (Angle-Angle-Angle) condition fail to establish congruence between two triangles?",
+      "back_answer": "AAA guarantees that two triangles have the same shape (similarity), but it does not guarantee that they have the same size (e.g., an equilateral triangle with 1 cm sides and another with 10 cm sides both have 60° angles but are not congruent).",
       "graphic_description": "Visual diagram representing key concept for card 6",
+      "mnemonic": "Key Rule Memory Anchor",
+      "sm2_ratings": {
+        "easy": "Repeat in 4 days",
+        "medium": "Repeat in 2 days",
+        "hard": "Repeat today"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Experimental / Observational Insights",
+      "phonetic_guide": "[Phonetic Guide: In a paper cut-out s...]",
+      "front_question": "In a paper cut-out superimposition test, what rigid motions are permitted to align two figures?",
+      "back_answer": "Translation (sliding), Rotation (turning), and Reflection (flipping) are permitted because rigid motions preserve distance and angle measures without altering size or shape.",
+      "graphic_description": "Visual diagram representing key concept for card 7",
+      "mnemonic": "Key Rule Memory Anchor",
+      "sm2_ratings": {
+        "easy": "Repeat in 4 days",
+        "medium": "Repeat in 2 days",
+        "hard": "Repeat today"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Scientific Reasoning & Application",
+      "phonetic_guide": "[Phonetic Guide: In ΔABC, if side AB ...]",
+      "front_question": "In ΔABC, if side AB = AC and ∠A = 50°, calculate the measure of ∠B and ∠C.",
+      "back_answer": "Since AB = AC, angles opposite to equal sides are equal (∠B = ∠C). Angle sum = 180° ⇒ 50° + 2(∠B) = 180° ⇒ 2(∠B) = 130° ⇒ ∠B = 65° and ∠C = 65°.",
+      "graphic_description": "Visual diagram representing key concept for card 8",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
         "easy": "Repeat in 4 days",
@@ -114,5 +158,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C05"
+  "chapter_id": "G7-MAT-U02-C05",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

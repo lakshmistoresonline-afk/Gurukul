@@ -1,126 +1,145 @@
 {
   "chapter_number": 9,
-  "chapter_title": "Coconut Farm",
+  "chapter_title": "Travelling, Now and Then",
   "mind_map": {
-    "root_node": "Coconut Farm (Division Algorithms, Partial Quotients & Equal Grouping)",
+    "root_node": "Travelling, Now and Then (5-Digit Numbers, Indian Place Value & Travel Logistics)",
     "main_branches": [
       {
-        "branch_title": "1. Division Terminology & Fundamental Identity",
+        "branch_title": "1. Historical Transport & Large Number Context",
         "sub_branches": [
           {
-            "sub_title": "Division Components & Terms",
+            "sub_title": "Transport Evolution & Scale",
             "key_nodes": [
-              "Dividend: Total quantity being split or partitioned",
-              "Divisor: Group size or number of equal parts required",
-              "Quotient: Count of equal groups formed",
-              "Remainder: Leftover amount strictly smaller than divisor"
+              "Historical Modes: Walking, animal-driven carts, hand-paddled log boats (limited distance range)",
+              "Modern High-Speed Modes: Motor boats, diesel/electric trains, highway buses, aviation",
+              "Numerical Scale Shift: Scaling daily travel range from single-digit km to 5-digit km magnitudes (up to 99,999 km)"
             ],
-            "misconception_alert": "Confusing dividend and divisor positions in division expressions (e.g., A / B means A divided by B).",
-            "formula_or_rule": "Division Terminology: Dividend / Divisor = Quotient with Remainder.",
-            "real_world_application": "Packaging harvested coconuts into bags and dividing crop earnings among farm hands."
+            "misconception_alert": "Believing larger physical vehicle size automatically implies higher speed or longer distance travel.",
+            "formula_or_rule": "Range Expansion Rule: Transport technological progress increases travel distance capability exponentially.",
+            "real_world_application": "Comparing historical trade routes with modern national highway networks."
           },
           {
-            "sub_title": "Fundamental Division Identity & Verification",
+            "sub_title": "5-Digit Place Value Structure",
             "key_nodes": [
-              "Division Identity Formula: Dividend = (Divisor x Quotient) + Remainder",
-              "Remainder Constraint: Remainder must be strictly non-negative and smaller than divisor (0 <= R < Divisor)",
-              "Self-Checking Protocol: Multiply quotient by divisor, add remainder, verify if result equals dividend"
+              "Positional Columns (Right to Left): Ones (O), Tens (T), Hundreds (H), Thousands (Th), Ten Thousands (TTh)",
+              "Baseline Magnitude: 10 Thousand = 10,000 (First 5-digit number, 4 zeroes)",
+              "Maximum 5-Digit Value: 99,999 (9 Ten Thousands + 9 Thousands + 9 Hundreds + 9 Tens + 9 Ones)",
+              "Ten Thousands Period: Grouping (TTh, Th) into thousands period separated by Indian system comma (e.g., 58,042)"
             ],
-            "misconception_alert": "Allowing a remainder that is equal to or greater than the divisor.",
-            "formula_or_rule": "Division Verification: Dividend = (Divisor x Quotient) + Remainder, with 0 <= Remainder < Divisor.",
-            "real_world_application": "Auditing factory inventory counts and financial cash distribution."
+            "misconception_alert": "Confusing a digit's face value with its positional place value (e.g., in 74,520, face value is 7 but place value is 70,000).",
+            "formula_or_rule": "Place Value = Digit x Column Weight (e.g., 7 x 10,000 = 70,000).",
+            "real_world_application": "Reading 5-digit population statistics and highway milestone markings."
           }
         ]
       },
       {
-        "branch_title": "2. Division Algorithms & Zero Placement",
+        "branch_title": "2. Number Operations, Ordering & Formations",
         "sub_branches": [
           {
-            "sub_title": "Partial Quotients Chunking Strategy",
+            "sub_title": "Expanded Form & Decompositions",
             "key_nodes": [
-              "Chunking Method: Subtract easy multiples of divisor (e.g., 10x, 20x, 50x) from dividend iteratively",
-              "Summing Partial Quotients: Add all intermediate quotient chunks to find final total quotient",
-              "Efficiency Gain: Reduces cognitive load compared to traditional digit-by-digit long division"
+              "Additive Decomposition: Expressing numbers as sum of place values (e.g., 67,543 = 60,000 + 7,000 + 500 + 40 + 3)",
+              "Predecessor & Successor: Predecessor = Number - 1; Successor = Number + 1",
+              "Transition Points: 9,999 + 1 = 10,000 (4-digit to 5-digit boundary)"
             ],
-            "misconception_alert": "Subtracting incorrect partial multiples that exceed the remaining dividend balance.",
-            "formula_or_rule": "Total Quotient = Sum of all partial quotient chunks.",
-            "real_world_application": "Calculating copra oil extraction ratios and bulk shipment logistics."
+            "misconception_alert": "Omitting zero terms in expanded form notation (e.g., writing 50,402 as 50,000 + 400 + 2 instead of accounting for 0 Thousands).",
+            "formula_or_rule": "Expanded Form = Sum of (Digit x Place Value Weight) for all non-zero digits.",
+            "real_world_application": "Breaking down bank cheque amounts and financial receipts."
           },
           {
-            "sub_title": "Zero Placement in Quotients",
+            "sub_title": "Digit Permutations & Comparative Analysis",
             "key_nodes": [
-              "Zero Quotient Rule: Record '0' in quotient when brought-down dividend digit is smaller than divisor (e.g., 612 / 6 = 102)",
-              "Place Value Alignment: Maintaining correct column alignment for quotient digits",
-              "Place-Value Shortcuts: Dividing numbers ending in zeroes by 10 or 100"
+              "Column-by-Column Comparison: Compare digits from leftmost place (Ten Thousands) to rightmost (Ones)",
+              "Greatest Number Formation: Arrange given digits in strict descending order (e.g., digits 3,0,8,5,2 -> 85,320)",
+              "Smallest Number Formation: Arrange digits in ascending order, ensuring leading digit is non-zero (e.g., digits 3,0,8,5,2 -> 20,358)"
             ],
-            "misconception_alert": "Omitting zero in the quotient when bringing down a digit that cannot be divided (e.g., writing 612 / 6 = 12 instead of 102).",
-            "formula_or_rule": "Zero Quotient Rule: If Divisor > Current Column Dividend, record 0 in Quotient before bringing down next digit.",
-            "real_world_application": "Calculating daily wage rates and per-unit production costs."
+            "misconception_alert": "Placing zero as the leading digit when forming smallest n-digit numbers (e.g., 02,358 is a 4-digit value, not 5-digit).",
+            "formula_or_rule": "Comparative Rule: A number with a larger digit in the highest place value column is strictly greater.",
+            "real_world_application": "Sorting vehicle license plate numbers and highway registration codes."
           }
         ]
       },
       {
-        "branch_title": "3. Farm Logistics & Revenue Distribution",
+        "branch_title": "3. Rounding Off, Estimation & Speed Calculations",
         "sub_branches": [
           {
-            "sub_title": "Copra Oil Yield & Sacks Packaging",
+            "sub_title": "Rounding Off Benchmarks",
             "key_nodes": [
-              "Packaging Sacks: Total Sacks = Total Coconuts / Sacks Capacity",
-              "Oil Extraction Ratio: e.g., 10 coconuts yield 1 Litre oil -> Oil Litres = Total Coconuts / 10",
-              "Remaining Coconuts: Remainder represents unextracted or leftover individual coconuts"
+              "Nearest Tens Rule: Inspect ones digit; if >= 5, round tens up, else round down",
+              "Nearest Hundreds Rule: Inspect tens digit; if >= 5, round hundreds up",
+              "Nearest Thousands Rule: Inspect hundreds digit; if >= 5, round thousands up",
+              "Logistical Utility: Enables rapid mental estimation for fuel budgets and total travel times"
             ],
-            "misconception_alert": "Rounding down quotient when leftover remainder requires an additional packaging sack.",
-            "formula_or_rule": "Sacks Required = Quotient + (1 if Remainder > 0 else 0).",
-            "real_world_application": "Managing copra warehouse storage and oil processing mills."
+            "misconception_alert": "Rounding down when the decision digit is exactly 5 (5 requires rounding up to higher benchmark).",
+            "formula_or_rule": "Benchmark Rule: Decision digit >= 5 -> Target place incremented by 1; trailing digits set to 0.",
+            "real_world_application": "Estimating total road trip expenses, fuel volume required, and hotel stays."
           },
           {
-            "sub_title": "Equal Wage Sharing & Cooperative Payrolls",
+            "sub_title": "Odometer Deltas & Speed-Distance-Time Math",
             "key_nodes": [
-              "Equal Wage Sharing: Worker Share = Total Farm Revenue / Number of Workers",
-              "Multi-Day Payrolls: Daily Rate = Weekly Total Earnings / 7 Days",
-              "Cooperative Profit Division: Net Profit = Gross Revenue - Total Expenses; Share = Net Profit / Members"
+              "Odometer Tracking: Final Odometer Reading - Initial Odometer Reading = Net Distance Covered",
+              "Speed Formula: Speed = Distance / Time (e.g., 200 km in 4 hours = 50 km/h)",
+              "Distance Formula: Distance = Speed x Time (e.g., 60 km/h for 3.5 hours = 210 km)",
+              "Time Formula: Time = Distance / Speed"
             ],
-            "misconception_alert": "Dividing revenue by work days instead of worker count when calculating individual daily pay.",
-            "formula_or_rule": "Equal Share = Total Pool Amount / Number of Recipients.",
-            "real_world_application": "Managing agricultural cooperatives, farm labor payrolls, and market distribution."
+            "misconception_alert": "Adding initial and final odometer readings instead of subtracting them to find distance.",
+            "formula_or_rule": "Distance Delta = Reading_final - Reading_initial; Distance = Speed x Time.",
+            "real_world_application": "Monitoring commercial bus transit logs, train arrival schedules, and vehicle fuel efficiency."
           }
         ]
       }
     ]
   },
   "image_asset": {
-    "chapter_number": 9,
-    "image_id": "ch09_division_matrix",
-    "file_name": "ch09_division_matrix.png",
-    "local_url": "/assets/images/ch09_division_matrix.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "Partial Quotient Chunking & Division Identity Matrix",
-    "description": "Partial quotient division algorithm chunking multiples and verifying Dividend = Divisor x Quotient + Remainder.",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Dividend Box",
-        "x_percent": 35.0,
-        "y_percent": 30.0,
-        "w_percent": 15.0,
-        "h_percent": 12.0
-      },
-      {
-        "label": "Divisor Column",
-        "x_percent": 18.0,
-        "y_percent": 30.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
+        "y_percent": 45.0,
         "w_percent": 12.0,
-        "h_percent": 12.0
+        "h_percent": 15.0
       },
       {
-        "label": "Partial Quotients Column",
-        "x_percent": 70.0,
-        "y_percent": 35.0,
-        "w_percent": 15.0,
-        "h_percent": 35.0
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
+        "x_percent": 50.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       }
     ]
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C09"
+  "chapter_id": "G5-MAT-U02-C09",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

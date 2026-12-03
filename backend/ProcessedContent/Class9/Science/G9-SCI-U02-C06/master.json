@@ -1,28 +1,28 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Forces and Laws of Motion",
+  "chapter_title": "Exploration: Entering the World of Secondary Science",
   "zero_omission_notes": {
-    "summary": "This chapter explores dynamics: how forces alter physical motion. It details balanced vs unbalanced forces, inertia and momentum, Newton's First Law (Law of Inertia), Newton's Second Law (F = ma, dp/dt), Newton's Third Law (Action-Reaction action pairs), and Impulse.",
+    "summary": "This foundational chapter establishes secondary science as an active process of inquiry, modeling, measurement, and interdisciplinary investigation. It details how complex natural phenomena are investigated through simplified physical/conceptual models, standardized SI base and derived units, order-of-magnitude estimation, and systematic error analysis.",
     "detailed_sections": [
       {
-        "section_number_and_title": "6.1 Balanced/Unbalanced Forces and Inertia",
-        "full_notes": "Force is a vector push or pull measured in Newtons (N). Balanced forces act on a body with equal magnitude and opposite direction, producing zero net force and no change in velocity. Unbalanced forces produce a net non-zero force resulting in acceleration. Inertia is the intrinsic resistance of an object to changes in its state of rest or uniform motion, directly proportional to its mass.",
+        "section_number_and_title": "1.1 The Nature of Scientific Inquiry and Modeling",
+        "full_notes": "Science is an active, iterative process of modeling reality. A scientific model simplifies complex real-world phenomena by isolating core variables while ignoring non-essential complications. Models allow scientists to test hypotheses, predict system behaviors, and refine theories based on empirical data.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Galileo Insight",
-            "title": "Galileo's Inclined Plane Experiment",
-            "content": "Galileo deduced that an object moving on a frictionless horizontal plane would continue moving indefinitely at constant velocity without needing a net force."
+            "type": "Historical Spotlight",
+            "title": "Meghnad Saha and Thermal Ionization",
+            "content": "Indian astrophysicist Meghnad Saha developed the thermal ionization equation by applying simplified atomic models to stellar atmospheres, demonstrating how core physical laws explain cosmic spectra."
           }
         ]
       },
       {
-        "section_number_and_title": "6.2 Newton's Three Laws of Motion and Momentum",
-        "full_notes": "First Law: An object remains in rest or uniform motion unless acted upon by an external unbalanced force. Linear Momentum (p = mv) is the quantity of motion. Second Law: The rate of change of momentum is directly proportional to net applied force: F = dp/dt = m(v - u)/t = ma. Third Law: To every action force, there is an equal and opposite reaction force acting on two different bodies simultaneously.",
+        "section_number_and_title": "1.2 Measurement, SI Units, and Scientific Communication",
+        "full_notes": "Quantitative scientific communication relies on the International System of Units (SI), which defines 7 fundamental base quantities: length (meter, m), mass (kilogram, kg), time (second, s), electric current (ampere, A), thermodynamic temperature (kelvin, K), amount of substance (mole, mol), and luminous intensity (candela, cd). Derived units (such as Newton, Joule, Watt) are combinations of base units.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Real-world Physics",
-            "title": "Catching a Cricket Ball",
-            "content": "A fielder pulls hands backward while catching a fast ball to increase time interval t, reducing rate of change of momentum and thereby decreasing impact force on hands."
+            "type": "Think as a Scientist",
+            "title": "Order of Magnitude Estimation",
+            "content": "Estimating quantities to the nearest power of 10 allows scientists to quickly test the physical plausibility of hypotheses and calculations before conducting detailed experiments."
           }
         ]
       }
@@ -30,60 +30,84 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 6.1",
-      "aim_or_objective": "To demonstrate inertia of rest using a coin and glass card trick.",
+      "activity_or_method_id": "Activity 1.1",
+      "aim_or_objective": "To measure the volume of an irregular solid using water displacement.",
       "materials_or_prerequisites": [
-        "Glass tumbler",
-        "Stiff playing card",
-        "Five-rupee coin"
+        "Graduated cylinder",
+        "Water",
+        "Small stone/pebble",
+        "Fine thread"
       ],
       "procedure_or_steps": [
-        "Place a stiff playing card over the open mouth of a glass tumbler.",
-        "Place a heavy five-rupee coin centered on top of the card.",
-        "Flick the card sharply and horizontally with a finger."
+        "Fill a graduated measuring cylinder partially with water and record initial volume V1.",
+        "Tie the pebble securely with thread and submerge it completely in water without creating bubbles or touching walls.",
+        "Record the new water level V2.",
+        "Calculate pebble volume V = V2 - V1."
       ],
-      "observations_or_results": "The card shoots off horizontally, while the coin drops vertically into the glass tumbler.",
-      "conclusion_or_principle": "The coin retains its state of rest due to inertia when the card moves rapidly."
+      "observations_or_results": "The water level rises by an amount exactly equal to the volume occupied by the submerged pebble.",
+      "conclusion_or_principle": "An insoluble object displaces a fluid volume equal to its own physical volume."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 6.1: Newton's Third Law Action-Reaction Springs",
+        "figure_id_and_title": "Fig 1.1: SI Base Units Architecture",
         "labels_and_components": [
-          "Spring Balance A",
-          "Spring Balance B",
-          "Fixed Wall",
-          "Force FAB",
-          "Force FBA"
+          "Meter (m)",
+          "Kilogram (kg)",
+          "Second (s)",
+          "Kelvin (K)",
+          "Ampere (A)",
+          "Mole (mol)",
+          "Candela (cd)"
         ],
-        "drawing_or_reading_instructions": "Show two spring balances hooked together; Balance A attached to wall, pulling Balance B reveals identical force readings on both dials.",
-        "structural_or_conceptual_explanation": "Proves that forces always exist in equal and opposite simultaneous action-reaction pairs on interacting objects."
+        "drawing_or_reading_instructions": "Draw a central node labeled 'International System of Units (SI)' with seven radiating branches for base units.",
+        "structural_or_conceptual_explanation": "Illustrates how all physical measurements reduce to seven fundamental base standards."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Summary of Newton's Laws of Motion",
+        "table_title": "SI Base Quantities and Units",
         "headers": [
-          "Law",
-          "Core Principle",
-          "Key Mathematical Formula"
+          "Base Quantity",
+          "SI Unit Name",
+          "Symbol"
         ],
         "rows": [
           [
-            "First Law",
-            "Inertia; resistance to motion state change",
-            "F_net = 0 => v = constant"
+            "Length",
+            "meter",
+            "m"
           ],
           [
-            "Second Law",
-            "Force proportional to momentum rate of change",
-            "F = m*a"
+            "Mass",
+            "kilogram",
+            "kg"
           ],
           [
-            "Third Law",
-            "Action and reaction are equal and opposite",
-            "F_AB = -F_BA"
+            "Time",
+            "second",
+            "s"
+          ],
+          [
+            "Electric Current",
+            "ampere",
+            "A"
+          ],
+          [
+            "Thermodynamic Temperature",
+            "kelvin",
+            "K"
+          ],
+          [
+            "Amount of Substance",
+            "mole",
+            "mol"
+          ],
+          [
+            "Luminous Intensity",
+            "candela",
+            "cd"
           ]
         ]
       }
@@ -91,80 +115,83 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Linear Momentum",
-      "definition_or_meaning": "The product of an object's mass and its velocity.",
-      "si_unit_or_notation": "p = m*v [kg*m/s]",
-      "example_or_application": "A 1000 kg car moving at 20 m/s has p = 20,000 kg·m/s."
+      "term_or_concept": "Scientific Model",
+      "definition_or_meaning": "A simplified representation of a natural system used to explain and predict physical behaviors.",
+      "si_unit_or_notation": "N/A",
+      "example_or_application": "Point-mass idealization in gravity calculations."
     },
     {
-      "term_or_concept": "Newton (N)",
-      "definition_or_meaning": "The SI derived unit of force required to accelerate a 1 kg mass at 1 m/s².",
-      "si_unit_or_notation": "1 N = 1 kg*m/s^2",
-      "example_or_application": "Weight of ~100g apple under gravity is approx 1 N."
+      "term_or_concept": "SI Base Unit",
+      "definition_or_meaning": "Standard fundamental unit defined independently by international scientific agreement.",
+      "si_unit_or_notation": "m, kg, s, K, A, mol, cd",
+      "example_or_application": "Measuring distance in meters (m)."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "A constant force acts on a 5 kg mass for 2 s, increasing its velocity from 3 m/s to 7 m/s. Find force magnitude. If applied for 5 s, find final velocity.",
-        "answer": "1) F = m(v - u)/t = 5*(7 - 3)/2 = 5*4/2 = 10 N.\n2) Final velocity v = u + (F/m)*t = 3 + (10/5)*5 = 3 + 10 = 13 m/s."
+        "question": "Why is model simplification essential in scientific research?",
+        "answer": "Real-world systems are too complex with infinite variables; simplification isolates primary forces and relationships so they can be modeled mathematically."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Which physical property is a direct quantitative measure of an object's inertia?",
+        "question": "Which of the following is a fundamental SI base unit?",
         "options": [
-          "A) Velocity",
-          "B) Mass",
-          "C) Volume",
-          "D) Shape"
+          "A) Newton",
+          "B) Joule",
+          "C) Kelvin",
+          "D) Watt"
         ],
-        "answer": "B) Mass",
-        "explanation": "Mass is the quantitative measure of inertia; heavier objects require greater force to change motion state."
+        "answer": "C) Kelvin",
+        "explanation": "Kelvin is the SI base unit for thermodynamic temperature; Newton, Joule, and Watt are derived units."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Why do passengers jerk forward when a fast-moving bus slams on its brakes?",
-        "answer": "The bus lower floor and passenger feet stop suddenly due to braking force. However, the upper body continues moving forward at the original bus speed due to inertia of motion."
+        "question": "Differentiate between fundamental SI units and derived units with examples.",
+        "answer": "Fundamental units (e.g., meter, kilogram, second) are defined independently. Derived units (e.g., m/s for speed, N = kg·m/s² for force) are formed by algebraic combinations of fundamental units."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Explain why action and reaction forces do not cancel each other out even though they are equal and opposite.",
-        "answer": "Action and reaction forces act simultaneously on TWO DIFFERENT objects (e.g., foot pushes ground backward; ground pushes foot forward). Equal and opposite forces cancel only when acting on the SAME single object."
+        "question": "Explain how order-of-magnitude estimates aid in evaluating physical claims.",
+        "answer": "Order-of-magnitude estimations convert numbers to nearest powers of ten. This allows rapid checks on whether experimental results or proposed models fall within physically reasonable limits without getting bogged down in precision decimals."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "State Newton's Second Law of Motion. Derive F = ma from mathematical principles.",
-        "answer": "Statement: The rate of change of momentum of a body is directly proportional to the applied unbalanced force and takes place in the direction of the force.\nDerivation:\nInitial momentum p1 = m*u\nFinal momentum p2 = m*v\nChange in momentum delta(p) = p2 - p1 = m(v - u)\nRate of change of momentum = m(v - u) / t\nBy Second Law: F is proportional to m(v - u)/t\nSince (v - u)/t = acceleration a, F is proportional to m*a\nF = k*m*a. In SI units, constant k = 1 (when 1 N accelerates 1 kg at 1 m/s²), yielding F = m*a."
+        "question": "Describe the main steps of scientific inquiry and explain why scientific models are subject to continuous refinement.",
+        "answer": "Scientific inquiry involves: 1) Observation, 2) Hypothesis formulation, 3) Controlled experimentation, 4) Data collection and quantitative measurement, and 5) Model development. Models are continuously refined because new experimental technologies provide higher precision or reveal edge-case anomalies that earlier simplified models failed to account for."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A gardener pushes a lawn mower across grass. To make it accelerate, they push harder.",
+        "case_scenario": "A research team measures a lab sample mass as 0.0052 kg and expresses it as 5.2 x 10^-3 kg.",
         "qa": [
           {
-            "question": "Relate this scenario to Newton's Second Law.",
-            "answer": "The pushing force must exceed frictional resistance to yield a net unbalanced force. Acceleration is directly proportional to net force for a constant mower mass (a = F_net / m)."
+            "question": "What is the benefit of using scientific notation here?",
+            "answer": "Scientific notation removes ambiguity regarding significant figures and makes very large or small numbers easier to read and compute."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Believing an object requires a continuous net force to keep moving at constant velocity.",
-        "correct_fact_or_method": "By Newton's First Law, zero net force is required to maintain constant velocity; force is only required to CHANGE velocity."
+        "common_error_or_misconception": "Believing scientific theories/models are absolute and unchangeable truths.",
+        "correct_fact_or_method": "Scientific models are provisional explanations that evolve when new empirical evidence contradicts earlier predictions."
       }
     ]
   },
   "grade": "9",
   "subject": "Science",
-  "chapter_id": "G9-SCI-U01-C06"
+  "chapter_id": "G9-SCI-U02-C06",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

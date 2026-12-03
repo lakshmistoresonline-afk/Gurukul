@@ -1,59 +1,68 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Exploring Algebraic Identities",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "image_asset": {
-    "title": "Area decomposition proof of identity (a+b)^2 = a^2 + 2ab + b^2 using partitioned square regions.",
-    "local_url": "/assets/images/ch4_geometric_identities.png",
+    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4).",
+    "local_url": "/assets/images/ch1_cartesian_coordinates.png",
     "hotspots": [
       {
-        "id": "hs_a2",
-        "label": "Square a^2",
-        "x_percent": 30.0,
-        "y_percent": 30.0,
-        "w_percent": 25.0,
-        "h_percent": 25.0,
-        "tooltip": "Primary square region of side length a."
+        "id": "hs_origin",
+        "label": "Origin O(0,0)",
+        "x_percent": 50.0,
+        "y_percent": 50.0,
+        "w_percent": 6.0,
+        "h_percent": 6.0,
+        "tooltip": "Point of perpendicular intersection of x and y axes."
       },
       {
-        "id": "hs_ab",
-        "label": "Rectangles 2ab",
-        "x_percent": 65.0,
-        "y_percent": 30.0,
+        "id": "hs_q1",
+        "label": "Quadrant I (+,+)",
+        "x_percent": 75.0,
+        "y_percent": 25.0,
         "w_percent": 20.0,
-        "h_percent": 25.0,
-        "tooltip": "Two congruent side rectangles each having area a * b."
+        "h_percent": 20.0,
+        "tooltip": "Region where both abscissa x > 0 and ordinate y > 0."
+      },
+      {
+        "id": "hs_q3",
+        "label": "Quadrant III (-,-)",
+        "x_percent": 25.0,
+        "y_percent": 75.0,
+        "w_percent": 20.0,
+        "h_percent": 20.0,
+        "tooltip": "Region where both abscissa x < 0 and ordinate y < 0."
       }
     ]
   },
   "sections": [
     {
-      "section_number_and_title": "4.1 Binomial & Trinomial Square Identities",
-      "content": "Identities hold true for all variable values. Binomial square (a+b)^2 = a^2 + 2ab + b^2 is proven geometrically by area decomposition of a square into two sub-squares and two rectangles. Difference of squares: a^2 - b^2 = (a-b)(a+b). Trinomial square: (a+b+c)^2 = a^2 + b^2 + c^2 + 2ab + 2bc + 2ca. Śhrīdharāchārya's method a^2 = (a+b)(a-b) + b^2 enables mental squaring.",
+      "section_number_and_title": "1.1 Historical Origins & Orthogonal Grids",
+      "content": "Urban layouts in the Sindhu-Sarasvatī Civilisation (Harappa and Mohenjo-daro) featured planned grid systems with streets intersecting at right angles. Baudhāyana's Śhulbasūtras (c. 800 BCE) defined perpendicular reference lines—Prāchī (east-west axis) and Tiryak (north-south axis)—to construct Vedic altars (Vedis). René Descartes later formalized two-dimensional coordinate geometry.",
       "key_takeaways": [
-        "(a+b)^2 - (a-b)^2 = 4ab.",
-        "Śhrīdharāchārya method simplifies mental arithmetic."
+        "Prāchī and Tiryak were ancient Indian orthogonal reference lines.",
+        "Orthogonal grids allow unambiguous spatial positioning."
       ]
     },
     {
-      "section_number_and_title": "4.2 Cubic Expansions & Conditional Identities",
-      "content": "Cube expansion (a+b)^3 = a^3 + b^3 + 3ab(a+b) decomposes geometrically into 2 cubes and 6 rectangular prisms. Sum of cubes: a^3 + b^3 = (a+b)(a^2 - ab + b^2); Difference of cubes: a^3 - b^3 = (a-b)(a^2 + ab + b^2). Conditional Identity: If a + b + c = 0, then a^3 + b^3 + c^3 = 3abc.",
+      "section_number_and_title": "1.2 Two-Dimensional Cartesian Coordinate System",
+      "content": "A 2D Cartesian plane is defined by two perpendicular axes: the horizontal x-axis and vertical y-axis intersecting at Origin O(0,0). Every point P is defined by an ordered pair (x, y), where x is the abscissa (distance from y-axis) and y is the ordinate (distance from x-axis). The axes divide the plane into 4 quadrants: QI (+,+), QII (-,+), QIII (-,-), and QIV (+,-).",
       "key_takeaways": [
-        "Volume decomposition visually proves cubic expansions.",
-        "Conditional identity 3abc applies whenever a+b+c=0."
+        "Points on x-axis have y = 0, expressed as (x, 0).",
+        "Points on y-axis have x = 0, expressed as (0, y)."
       ]
     },
     {
-      "section_number_and_title": "4.3 Factorisation of Polynomials",
-      "content": "Quadratic polynomials ax^2 + bx + c are factorised by splitting middle term b into p + q where p+q = b and p*q = a*c. Factor Theorem states that (x - r) is a factor of p(x) if and only if p(r) = 0.",
+      "section_number_and_title": "1.3 Distance Formula, Midpoint & Spatial Transformations",
+      "content": "The distance between P1(x1, y1) and P2(x2, y2) is derived using the Baudhāyana-Pythagoras theorem: d = sqrt((x2 - x1)^2 + (y2 - y1)^2). The distance from origin O(0,0) is d = sqrt(x^2 + y^2). Midpoint M is M = ((x1+x2)/2, (y1+y2)/2). Reflecting (x, y) across x-axis gives (x, -y); across y-axis gives (-x, y).",
       "key_takeaways": [
-        "p(r) = 0 implies (x - r) is a factor.",
-        "Splitting middle term converts quadratics to grouped factors."
+        "Distance d is always non-negative.",
+        "Section and trisection formulas divide line segments in given ratios."
       ]
     }
   ],
   "comparison_tables": [
     {
-      "table_title": "Key Conceptual Comparison - Ch 4",
+      "table_title": "Key Conceptual Comparison - Ch 1",
       "headers": [
         "Concept A",
         "Concept B",
@@ -70,13 +79,13 @@
   ],
   "scripted_dialogues": [
     {
-      "dialogue_id": "d_ch4_01",
+      "dialogue_id": "d_ch1_01",
       "title": "Mastering the Core Insight",
       "exchanges": [
         {
           "speaker": "Aarav (Student)",
           "avatar_role": "Student Explorer",
-          "speech_text": "How do we systematically approach the key concepts of Exploring Algebraic Identities?"
+          "speech_text": "How do we systematically approach the key concepts of Orienting Yourself: The Use of Coordinates?"
         },
         {
           "speaker": "Dr. Sharma (Master Educator)",
@@ -88,8 +97,8 @@
   ],
   "stem_lab_drawers": [
     {
-      "drawer_id": "lab_ch4",
-      "experiment_title": "STEM Visual Verification - Ch 4",
+      "drawer_id": "lab_ch1",
+      "experiment_title": "STEM Visual Verification - Ch 1",
       "apparatus": [
         "Graph Paper",
         "Ruler",
@@ -112,8 +121,8 @@
   ],
   "formula_calculators": [
     {
-      "calc_id": "calc_ch4",
-      "formula_name": "Core Formula Evaluator Ch 4",
+      "calc_id": "calc_ch1",
+      "formula_name": "Core Formula Evaluator Ch 1",
       "expression": "Result = f(Inputs)",
       "variables": [
         {
@@ -133,5 +142,8 @@
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C04"
+  "chapter_id": "G9-MAT-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

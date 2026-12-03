@@ -1,18 +1,29 @@
 {
   "chapter_number": 10,
-  "chapter_title": "The Human Eye and the Colourful World",
-  "unit_or_theme": "Natural Phenomena",
+  "chapter_title": "Chemical Reactions and Equations",
+  "unit_or_theme": "Chemical Substances - Nature and Behaviour",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Details human eye anatomy, power of accommodation, vision defects (myopia, hypermetropia, presbyopia) and lens corrections, prismatic dispersion, rainbow formation, atmospheric refraction (twinkling stars, early sunrise), and Tyndall light scattering.",
+    "chapter_executive_summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "10.1 Human Eye Optics & Defects",
-        "full_explanation": "Ciliary muscles alter crystalline lens curvature to adjust focal length (accommodation; near point 25 cm). Myopia (near-sightedness, image before retina) corrected by concave lens; Hypermetropia (far-sightedness, image behind retina) corrected by convex lens.",
+        "section_number_title": "1.1 Chemical Equations",
+        "full_explanation": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Defect Note",
-            "box_title": "Presbyopia",
-            "full_content": "Old age diminishment of accommodation due to weakening ciliary muscles; corrected using bifocal lenses."
+            "box_type": "Important Note",
+            "box_title": "State Symbols",
+            "full_content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_title": "1.2 Types of Chemical Reactions",
+        "full_explanation": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "Daily Life Note",
+            "box_title": "Respiration as Exothermic",
+            "full_content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -21,79 +32,90 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Dispersion of Light",
-        "definition": "The splitting of white light into its component seven colors (VIBGYOR) when passing through a glass prism due to wavelength-dependent refraction.",
-        "contextual_example_or_usage": "Red bends least, violet bends most.",
+        "term": "Combination Reaction",
+        "definition": "A chemical reaction in which two or more substances combine to form a single product.",
+        "contextual_example_or_usage": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "Redox Reaction",
+        "definition": "A reaction where oxidation and reduction occur simultaneously.",
+        "contextual_example_or_usage": "CuO + H2 -> Cu + H2O",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Rayleigh Scattering Law",
-        "statement_or_expression": "Scattering Intensity is inversely proportional to wavelength raised to fourth power (1 / lambda^4).",
-        "variable_definitions": "Shorter blue wavelengths scatter much more strongly than longer red wavelengths.",
-        "model_application_example": "Explains blue sky and reddish sunrise/sunset."
+        "name": "Law of Conservation of Mass",
+        "statement_or_expression": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+        "variable_definitions": "Sum of mass of reactants = Sum of mass of products",
+        "model_application_example": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Activity 10.2: Recombination of Spectrum",
-      "objective_or_aim": "To show white light spectrum recombines into white light using inverted prism.",
+      "activity_or_procedure_title": "Activity 1.1: Burning of Magnesium Ribbon",
+      "objective_or_aim": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Two identical glass prisms P1 and P2",
-        "Light beam source",
-        "Screen"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "step_by_step_procedure": [
-        "Pass white light beam through prism P1 to obtain spectrum.",
-        "Place identical prism P2 in inverted position relative to P1.",
-        "Observe emergent beam on screen."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "expected_observations_or_working": "Re-emerging light beam on screen is pure white light.",
-      "scientific_or_logical_conclusion": "Prism does not create colors; it merely separates components of white light."
+      "expected_observations_or_working": "Magnesium burns with dazzling white flame producing white powder.",
+      "scientific_or_logical_conclusion": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Fig 10.2 Correction of Myopic Eye",
+        "figure_title": "Fig 1.6 Electrolysis of Water",
         "labels_to_learn": [
-          "Myopic eye (focus before retina)",
-          "Concave lens",
-          "Corrected parallel rays focused on Retina"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_labeling_instructions": "Draw eyeball with elongated axis; place concave lens in front to diverge incoming rays so final focus lands on retina.",
-        "key_structural_details": "Concave lens provides necessary divergence to push focus back onto retina."
+        "drawing_or_labeling_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "key_structural_details": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Vision Defects Comparison",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Defect",
-          "Cause",
-          "Far/Near Point Shift",
-          "Corrective Lens"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Myopia",
-            "Excessive curvature of lens or elongated eyeball",
-            "Far point closer than infinity",
-            "Concave Lens"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Hypermetropia",
-            "Focal length too long or shortened eyeball",
-            "Near point farther than 25 cm",
-            "Convex Lens"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "Presbyopia",
-            "Weakening ciliary muscles & loss of lens flexibility",
-            "Near point recedes with age",
-            "Bifocal Lens"
+            "S",
+            "1",
+            "1"
+          ],
+          [
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -104,18 +126,18 @@
       {
         "exercise_section": "End of Chapter Exercises",
         "question_number": "Q1",
-        "question_text": "The human eye forms the image of an object at its?",
-        "complete_step_by_step_solution": "The light-sensitive screen at the back of eye is retina. Option (d) Retina is correct."
+        "question_text": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "complete_step_by_step_solution": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Atmospheric refraction causes advanced sunrise and delayed sunset by about 2 minutes each.",
+        "passage_or_source_text": "When quicklime (CaO) is added to water, a large amount of heat is evolved forming slaked lime.",
         "questions_and_answers": [
           {
-            "question": "Why is sunrise seen 2 minutes before actual horizon crossing?",
-            "answer": "Light rays from below horizon refract through progressively denser air layers, bending downward so the sun appears apparent above horizon."
+            "question": "Write the balanced chemical equation for this reaction.",
+            "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
           }
         ]
       }
@@ -125,40 +147,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "The change in focal length of an eye lens is caused by the action of the?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Pupil",
-          "Retina",
-          "Ciliary muscles",
-          "Iris"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "correct_answer": "Ciliary muscles",
-        "brief_explanation": "Ciliary muscles relax/contract to adjust eye lens thickness and focal length."
+        "correct_answer": "Displacement",
+        "brief_explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Why do stars twinkle while planets do not twinkle?",
-        "model_answer": "Stars are point-sized distant sources; starlight refracts continuously through fluctuating atmospheric air density, causing apparent position and brightness to flicker. Planets are close extended sources, so point light variations average out to zero.",
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "model_answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly.",
         "key_marking_points": [
-          "Stars: Point sources subjected to atmospheric refraction fluctuations",
-          "Planets: Extended sources averaging out brightness changes"
+          "Removal of basic magnesium carbonate coating",
+          "Allows direct contact of Mg with oxygen"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Explain rainbow formation in atmosphere with labeled ray diagram.",
-        "model_answer": "A rainbow is a natural spectrum caused by dispersion of sunlight by spherical raindrops. 1. Refraction & Dispersion: Sunlight entering raindrop refracts and splits into colors. 2. Total Internal Reflection: Light reflects internally at back drop surface. 3. Refraction: Light refracts again exiting drop, reaching observer's eye as colorful arc (red top, violet bottom)."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "model_answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "Astronauts in space observe the sky as dark black rather than blue.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "questions_and_answers": [
           {
-            "question": "Why does space appear black to astronauts?",
-            "answer": "There is no atmosphere in outer space to scatter sunlight, so no light reaches the eye from sky directions."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
@@ -166,12 +188,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Confusing cause of myopia (eye lens too curved) with hypermetropia (eye lens too flat).",
-      "root_cause": "Failing to correlate focal length shortness with eye curvature.",
-      "correct_approach": "Remember Myopia = High converging power (needs diverging concave lens); Hypermetropia = Low converging power (needs converging convex lens)."
+      "frequent_student_error": "Confusing oxidation of a compound with oxidation of its element.",
+      "root_cause": "Misunderstanding reactant vs product roles in redox.",
+      "correct_approach": "Identify oxidation/reduction strictly based on the reactants."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C10"
+  "chapter_id": "G10-SCI-U05-C10",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

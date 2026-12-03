@@ -1,29 +1,29 @@
 {
   "chapter_number": 10,
-  "chapter_title": "Circles",
-  "unit_or_theme": "Geometry",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Explores tangents to a circle, proving that the tangent at any point is perpendicular to the radius through the point of contact, and that tangents drawn from an external point to a circle are equal in length.",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "10.1 Tangent to a Circle & Radius Perpendicularity",
-        "full_explanation": "A tangent touches a circle at exactly one point. Theorem 10.1: The tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Theorem 10.1",
-            "box_title": "Radius-Tangent Perpendicularity",
-            "full_content": "OP ⊥ XY at point of contact P."
+            "box_type": "Theorem",
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "10.2 Tangents from an External Point",
-        "full_explanation": "Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal (PQ = PR).",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Theorem 10.2",
-            "box_title": "Equal Tangents",
-            "full_content": "Tangents PQ and PR from external P are equal (PQ = PR)."
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,82 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Tangent",
-        "definition": "A line that intersects a circle at exactly one point.",
-        "contextual_example_or_usage": "Line AB touching circle at P",
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Point of Contact",
-        "definition": "The common point of the tangent line and the circle.",
-        "contextual_example_or_usage": "Point P on circle",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Tangent Length Property",
-        "statement_or_expression": "PQ = PR (Tangents from external point P)",
-        "variable_definitions": "P = external point, Q, R = points of contact",
-        "model_application_example": "If PQ = 8 cm, then PR = 8 cm."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Proving Equal Tangents Theorem",
-      "objective_or_aim": "Prove PQ = PR for external point P.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "RHS Congruence"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "Join OP, OQ, OR.",
-        "In ΔOQP and ΔORP: ∠OQP = ∠ORP = 90° (Radius ⊥ Tangent).",
-        "OP = OP (Common hypotenuse).",
-        "OQ = OR (Radii).",
-        "ΔOQP ≅ ΔORP by RHS => PQ = PR by CPCT."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "RHS criteria proves congruence immediately.",
-      "scientific_or_logical_conclusion": "Lengths of tangents from external point are equal."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Tangents from External Point P",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "Center O",
-          "External Point P",
-          "Points of contact Q and R",
-          "Tangents PQ and PR"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw circle with center O, external point P, and rays PQ and PR touching circle.",
-        "key_structural_details": "OQ ⊥ PQ and OR ⊥ PR."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Line-Circle Positions Summary",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Position",
-          "Intersection Points",
-          "Name of Line"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "Non-intersecting",
-            "0",
-            "Non-intersecting line"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "Intersecting",
-            "2",
-            "Secant"
-          ],
-          [
-            "Touching",
-            "1",
-            "Tangent"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -116,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 10.2",
+        "exercise_section": "Exercise 1.1",
         "question_number": "Q1",
-        "question_text": "From point Q, length of tangent to a circle is 24 cm and distance of Q from center is 25 cm. Find radius.",
-        "complete_step_by_step_solution": "r = √(25^2 - 24^2) = √(625 - 576) = √49 = 7 cm."
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "There is no tangent to a circle passing through a point lying inside the circle...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "How many tangents can be drawn from a point inside a circle?",
-            "answer": "Zero."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -139,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "If TP and TQ are two tangents to circle with center O so that ∠POQ = 110°, then ∠PTQ is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "60°",
-          "70°",
-          "80°",
-          "90°"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "70°",
-        "brief_explanation": "OPTQ is a quadrilateral. ∠OPT = ∠OQT = 90°. ∠PTQ = 180° - 110° = 70°."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Prove that in two concentric circles, chord of larger circle touching smaller circle is bisected at point of contact.",
-        "model_answer": "Let AB be chord of C1 touching C2 at P. OP ⊥ AB (Radius ⊥ Tangent). Perpendicular from center to chord bisects the chord => AP = PB.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Concentric diagram",
-          "Perpendicular to chord property",
-          "Conclusion statement"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Prove that the parallelogram circumscribing a circle is a rhombus.",
-        "model_answer": "Let ABCD circumscribe circle touching at P,Q,R,S. AB+CD = AD+BC (Equal tangent sums). Since ABCD is parallelogram, AB=CD and AD=BC => 2AB = 2AD => AB = AD. Adjacent sides equal => ABCD is a rhombus."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A triangle ABC is drawn to circumscribe a circle of radius 4 cm such that segments BD and DC are 8 cm and 6 cm.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Find sides AB and AC.",
-            "answer": "Using equal tangents and area formula (Heron's = sum of 3 inner triangles): AB = 15 cm, AC = 13 cm."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -181,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Assuming secant and tangent are the same.",
-      "root_cause": "Failing to distinguish 1 point of contact vs 2 intersection points.",
-      "correct_approach": "Secant intersects at 2 points; Tangent touches at exactly 1 point."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 10: Circles. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -202,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 10 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -214,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 10",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -225,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C10"
+  "chapter_id": "G10-MAT-U05-C10",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

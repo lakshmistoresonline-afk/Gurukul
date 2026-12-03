@@ -1,6 +1,6 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Arithmetic Expressions",
+  "chapter_title": "Large Numbers Around Us",
   "quiz_config": {
     "timer_seconds": 600,
     "total_questions": 4,
@@ -11,115 +11,118 @@
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "Which algebraic property is illustrated by the statement: 8 * (5 + 6) = 8 * 5 + 8 * 6?",
+      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
       "options": [
-        "A) Commutative Property of Addition",
-        "B) Associative Property of Addition",
-        "C) Distributive Property of Multiplication over Addition",
-        "D) Additive Identity Property"
+        "A) 1 Lakh",
+        "B) 10 Lakhs",
+        "C) 100 Lakhs",
+        "D) 1000 Lakhs"
       ],
-      "correct_answer": "C) Distributive Property of Multiplication over Addition",
-      "hint_modal": "Recall core principles from Chapter 2: The distributive law states that multiplying a sum by a fact...",
+      "correct_answer": "B) 10 Lakhs",
+      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 2",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "The distributive law states that multiplying a sum by a factor is equal to multiplying each addend individually by the factor and summing the products: a * (b + c) = a * b + a * c."
+        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "True/False with Justification",
-      "question": "True or False: Removing brackets preceded by a minus sign in -(a - b) yields -a - b. Justify your answer.",
+      "question_type": "Fill-in-the-Blank",
+      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
       "options": [],
-      "correct_answer": "False",
-      "hint_modal": "Recall core principles from Chapter 2: When a bracket is preceded by a minus sign, every term insid...",
+      "correct_answer": "10^7",
+      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 2",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "When a bracket is preceded by a minus sign, every term inside reverses its sign upon bracket removal: -(a - b) = -a + b."
+        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Structural Analysis",
-      "question": "Evaluate the expression 39 - 2 * 6 + 11 by partitioning it into individual terms.",
+      "question_type": "Short Answer / Calculation",
+      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
       "options": [],
-      "correct_answer": "38",
-      "hint_modal": "Recall core principles from Chapter 2: The expression contains three terms separated by operational...",
+      "correct_answer": "20,600",
+      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 2",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "The expression contains three terms separated by operational priority: 39, -(2 * 6), and +11. First evaluate the multiplication term: 2 * 6 = 12. The expression becomes 39 - 12 + 11 = 27 + 11 = 38."
+        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
       }
     },
     {
       "question_id": 4,
       "level": "Level 3 (Hard)",
-      "question_type": "Case-Study & Problem Solving",
-      "question": "A snail climbs 3 cm during the day and slips down 2 cm at night on a vertical pole 10 cm high. Using an arithmetic expression, determine the exact day it reaches the top.",
+      "question_type": "Critical Thinking & Reasoning",
+      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
       "options": [],
-      "correct_answer": "Day 8",
-      "hint_modal": "Recall core principles from Chapter 2: Net daily progress = 3 - 2 = 1 cm per 24-hour cycle. After 7...",
+      "correct_answer": "5",
+      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 2",
+        "part1_given": "Given problem context from Chapter 1",
         "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Net daily progress = 3 - 2 = 1 cm per 24-hour cycle. After 7 complete days and nights, the snail reaches height 7 * 1 = 7 cm. On the 8th day, the snail climbs 3 cm during daytime: 7 + 3 = 10 cm, reaching the top of the pole without slipping. Thus, it reaches the top on Day 8."
+        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch2_expressions_token_model",
-    "chapter_number": 2,
-    "chapter_title": "Arithmetic Expressions",
-    "title": "Term Partitioning, Laws & Zero-Pair Token Model Diagram",
-    "file_name": "ch2_expressions_token_model.png",
-    "local_url": "/assets/images/ch2_expressions_token_model.png",
+    "asset_id": "ch1_place_value_shortcuts",
+    "chapter_number": 1,
+    "chapter_title": "Large Numbers Around Us",
+    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "file_name": "ch1_place_value_shortcuts.png",
+    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Visual diagram demonstrating term partitioning, algebraic laws, zero-pair token modeling, and bracket negation.",
+    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
     "hotspots": [
       {
-        "hotspot_id": "hs_2_1",
-        "title": "Term Partitioning & Order",
+        "hotspot_id": "hs_1_1",
+        "title": "Indian Place Value System",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Addition and subtraction signs partition expressions into individual terms evaluated before summation."
+        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
       },
       {
-        "hotspot_id": "hs_2_2",
-        "title": "Algebraic Laws of Arithmetic",
+        "hotspot_id": "hs_1_2",
+        "title": "International Place Value System",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Commutative: a+b=b+a. Associative: (a+b)+c=a+(b+c). Distributive: a*(b+c)=ab+ac."
+        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
       },
       {
-        "hotspot_id": "hs_2_3",
-        "title": "Zero-Pair Token Model",
+        "hotspot_id": "hs_1_3",
+        "title": "Factor Shortcuts (x5 and x25)",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Subtracting b is adding its additive inverse: a-b = a+(-b). 18 blue (+1) + 10 red (-1) = 8 blue."
+        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
       },
       {
-        "hotspot_id": "hs_2_4",
-        "title": "Bracket Negation Rules",
+        "hotspot_id": "hs_1_4",
+        "title": "Sequential Digit Position Analytics",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Negating a bracket flips internal signs: -(a+b) = -a-b and -(a-b) = -a+b."
+        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U01-C02"
+  "chapter_id": "G7-MAT-U05-C02",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

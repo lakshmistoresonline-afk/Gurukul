@@ -1,90 +1,123 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Work, Energy, and Mechanical Systems",
-  "unit_or_theme": "Energy & Mechanics",
+  "chapter_title": "Exploration: Entering the World of Secondary Science",
+  "unit_or_theme": "Scientific Methodology & Inquiry",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Defines work W = F*s*cos(theta), kinetic energy KE = 1/2 mv^2, potential energy PE = mgh, work-energy theorem, power P = W/t, and conservation of energy.",
+    "chapter_executive_summary": "Introduces secondary science as an active journey of inquiry, emphasizing simplified modeling, standardized SI units, order-of-magnitude estimation, and critical communication across traditional academic boundaries.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "7.1 Work-Energy Theorem and Mechanical Energy",
-        "full_explanation": "Work measures energy transfer. Mechanical energy is conservative under gravity: KE + PE = Constant.",
-        "margin_boxes_and_in_text_notes": []
+        "section_number_title": "1.1 The Nature of Scientific Inquiry and Modeling",
+        "full_explanation": "Science relies on developing simplified models to explain complex physical systems. Models isolate critical variables while intentionally ignoring negligible secondary factors to make mathematical predictions tractable.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "Think as a Scientist",
+            "box_title": "Historical Spotlight: Meghnad Saha",
+            "full_content": "Meghnad Saha utilized simplified astrophysical models to derive the thermal ionization equation, demonstrating how basic physical principles govern complex stellar atmospheres."
+          }
+        ]
+      },
+      {
+        "section_number_title": "1.2 Measurement, SI Units, and Scientific Communication",
+        "full_explanation": "Precise communication requires universally accepted base SI units (meter, kilogram, second, ampere, kelvin, mole, candela) and derived units to ensure reproducibility and global scientific collaboration.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "In-Text Note",
+            "box_title": "Estimation Techniques",
+            "full_content": "Order-of-magnitude estimates allow scientists to check the plausibility of experimental results and theoretical calculations quickly."
+          }
+        ]
       }
     ]
   },
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Joule",
-        "definition": "SI unit of work and energy, defined as work done by 1 Newton moving an object by 1 meter.",
-        "contextual_example_or_usage": "1 J = 1 N * 1 m.",
-        "associated_units_or_parts_of_speech": "Noun (J)"
+        "term": "Scientific Model",
+        "definition": "A conceptual, mathematical, or physical representation of a system that highlights key features while omitting non-essential details.",
+        "contextual_example_or_usage": "Using point-mass approximations in kinematics.",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "SI Base Unit",
+        "definition": "Standard unit of measurement defined by the International System of Units for fundamental physical quantities.",
+        "contextual_example_or_usage": "Measuring thermodynamic temperature in Kelvin (K).",
+        "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Work Done by Constant Force",
-        "statement_or_expression": "W = F * s",
-        "variable_definitions": "W=Work (J), F=Force in direction of motion (N), s=displacement (m)",
-        "model_application_example": "Pushing 10 N object by 5 m = 50 J."
-      },
-      {
-        "name": "Kinetic Energy",
-        "statement_or_expression": "E_k = 0.5 * m * v^2",
-        "variable_definitions": "E_k=Kinetic energy (J), m=mass (kg), v=velocity (m/s)",
-        "model_application_example": "2 kg ball at 3 m/s has E_k = 0.5*2*9 = 9 J."
+        "name": "Order of Magnitude Estimation",
+        "statement_or_expression": "N = A x 10^b (where 0.5 <= A < 5)",
+        "variable_definitions": "N = physical quantity, b = order of magnitude integer exponent",
+        "model_application_example": "Estimating the number of cells in the human body (~10^13 to 10^14)."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Investigating Energy Transformation with a Simple Pendulum",
-      "objective_or_aim": "Demonstrate interconversion of PE and KE.",
+      "activity_or_procedure_title": "Activity 1.1: Estimating the Volume of an Irregular Object",
+      "objective_or_aim": "To determine the volume of a pebble using water displacement and calculate measurement uncertainty.",
       "materials_or_prerequisites": [
-        "Stand",
-        "Thread",
-        "Metallic Bob"
+        "Graduated cylinder",
+        "Water",
+        "Pebble",
+        "Thread"
       ],
       "step_by_step_procedure": [
-        "Displace bob to extreme position A (PE maximum).",
-        "Release bob to swing to mean position B.",
-        "Observe swing to opposite extreme position C."
+        "Fill a graduated cylinder with a known initial volume of water (V1).",
+        "Tie the pebble with a thin thread and submerge it completely without touching cylinder walls.",
+        "Record the final water level reading (V2).",
+        "Calculate displaced volume: V_pebble = V2 - V1."
       ],
-      "expected_observations_or_working": "Bob moves fastest at mean position B (KE max, PE min).",
-      "scientific_or_logical_conclusion": "Total mechanical energy E = KE + PE is conserved."
+      "expected_observations_or_working": "The water level rises proportionally to the space occupied by the submerged pebble.",
+      "scientific_or_logical_conclusion": "The volume of an insoluble solid equals the volume of fluid it displaces (Archimedes' principle application)."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Conservation of Energy in Freely Falling Body",
+        "figure_title": "SI Base Units Framework",
         "labels_to_learn": [
-          "Position A (Height h, KE=0, PE=mgh)",
-          "Position B (Height h-x, KE=mgx, PE=mg(h-x))",
-          "Position C (Ground, KE=mgh, PE=0)"
+          "Meter (m)",
+          "Kilogram (kg)",
+          "Second (s)",
+          "Kelvin (K)",
+          "Ampere (A)",
+          "Mole (mol)",
+          "Candela (cd)"
         ],
-        "drawing_or_labeling_instructions": "Draw vertical drop line with positions A, B, C.",
-        "key_structural_details": "Show total energy E = mgh at every point."
+        "drawing_or_labeling_instructions": "Draw a central hub showing 'SI Base Units' with 7 radial branches representing each fundamental dimension.",
+        "key_structural_details": "Highlight the connection between base quantities and derived units like Newton (kg*m/s^2) and Joule (kg*m^2/s^2)."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Commercial vs SI Units of Energy",
+        "table_title": "Standard SI Prefixes and Multipliers",
         "headers": [
-          "Unit Name",
+          "Prefix",
           "Symbol",
-          "Relation to Joules"
+          "Power of 10"
         ],
         "rows": [
           [
-            "Joule",
-            "J",
-            "1 J = 1 W*s"
+            "Kilo-",
+            "k",
+            "10^3"
           ],
           [
-            "Kilowatt-Hour",
-            "kWh",
-            "1 kWh = 3.6 x 10^6 J"
+            "Milli-",
+            "m",
+            "10^-3"
+          ],
+          [
+            "Micro-",
+            "u",
+            "10^-6"
+          ],
+          [
+            "Nano-",
+            "n",
+            "10^-9"
           ]
         ]
       }
@@ -95,18 +128,18 @@
       {
         "exercise_section": "End of Chapter Exercises",
         "question_number": "Q1",
-        "question_text": "Explain the central principle of Work, Energy, and Mechanical Systems.",
-        "complete_step_by_step_solution": "The main concept involves understanding how structural mechanisms and physical/biological principles govern Energy & Mechanics."
+        "question_text": "Why do scientists use simplified models rather than accounting for every detail of a system?",
+        "complete_step_by_step_solution": "1. Real-world systems contain an overwhelming number of interacting variables.\n2. Simplified models isolate core physical mechanisms, making analytical calculations possible.\n3. Secondary effects can be added iteratively as perturbations once the baseline model is understood."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Defines work W = F*s*cos(theta), kinetic energy KE = 1/2 mv^2, potential energy PE = mgh, work-energy theorem, power P = W/t, and conservation of energy.",
+        "passage_or_source_text": "Meghnad Saha's work on thermal ionization demonstrated how simplified physical models could explain complex stellar spectra by considering only temperature, pressure, and ionization energy.",
         "questions_and_answers": [
           {
-            "question": "Summarize the key takeaway of this chapter.",
-            "answer": "Defines work W = F*s*cos(theta), kinetic energy KE = 1/2 mv^2, potential energy PE = mgh, work-energy theorem, power P = W/t, and conservation of energy."
+            "question": "What key parameters did Saha include in his model?",
+            "answer": "Temperature, pressure, and ionization energy."
           }
         ]
       }
@@ -116,40 +149,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the core subject of Chapter 7?",
+        "question": "Which of the following is an SI base unit?",
         "options": [
-          "Work, Energy, and Mechanical Systems",
-          "Random Topic",
-          "Unrelated Subject",
-          "None"
+          "Newton",
+          "Joule",
+          "Kelvin",
+          "Watt"
         ],
-        "correct_answer": "Work, Energy, and Mechanical Systems",
-        "brief_explanation": "Directly stated in textbook chapter header."
+        "correct_answer": "Kelvin",
+        "brief_explanation": "Kelvin is the SI base unit for thermodynamic temperature."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Define key term 'Joule' and state its significance.",
-        "model_answer": "SI unit of work and energy, defined as work done by 1 Newton moving an object by 1 meter.",
+        "question": "Differentiate between accuracy and precision in scientific measurements.",
+        "model_answer": "Accuracy refers to how close a measured value is to the true value. Precision refers to the repeatability or closeness of multiple agreement measurements to each other.",
         "key_marking_points": [
-          "Correct definition",
-          "Appropriate context usage"
+          "Accuracy = closeness to true value",
+          "Precision = reproducibility/consistency of readings"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Comprehensive analysis of systems described in Chapter 7: Work, Energy, and Mechanical Systems.",
-        "model_answer": "Defines work W = F*s*cos(theta), kinetic energy KE = 1/2 mv^2, potential energy PE = mgh, work-energy theorem, power P = W/t, and conservation of energy. Key processes operate through established physical and biological principles."
+        "question": "Discuss the significance of order-of-magnitude estimation in problem-solving and experimental design.",
+        "model_answer": "Order-of-magnitude estimation allows scientists to evaluate physical possibilities quickly without lengthy calculations. It helps spot experimental errors, design appropriate measurement apparatus, and prioritize significant variables."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "Practical scenario demonstrating Energy & Mechanics principles in real-world application.",
+        "case_scenario": "A student measures the length of a lab bench using a wooden meter scale with worn-out edges. They record values of 1.25 m, 1.26 m, and 1.25 m, but the actual length is 1.30 m.",
         "questions_and_answers": [
           {
-            "question": "Analyze the scenario outcomes.",
-            "answer": "Applies Joule and related scientific laws."
+            "question": "Analyze whether the student's measurements are precise, accurate, or both.",
+            "answer": "The measurements are precise because they are close to each other (1.25, 1.26, 1.25), but inaccurate because they systematically deviate from the true value of 1.30 m due to the worn edge error."
           }
         ]
       }
@@ -157,26 +190,26 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Misinterpreting fundamental concepts in Work, Energy, and Mechanical Systems.",
-      "root_cause": "Conflating everyday non-scientific terms with precise scientific definitions.",
-      "correct_approach": "Apply exact SI units and standard scientific terminology."
+      "frequent_student_error": "Confusing precision with accuracy.",
+      "root_cause": "Everyday language treats the terms synonymously.",
+      "correct_approach": "Remember that precision is consistency of results, whereas accuracy is correctness relative to a standard."
     }
   ],
   "image_asset": {
-    "asset_id": "IMG-CH07-01",
-    "title": "Work, Energy Transformation & Free Fall Conservation",
-    "url": "/assets/images/ch7_work_energy.png"
+    "asset_id": "IMG-CH01-01",
+    "title": "Scientific Method, Idealized Modeling & Measurement Units",
+    "url": "/assets/images/ch1_scientific_inquiry.png"
   },
   "scripted_dialogue": [
     {
       "speaker": "Teacher",
       "role": "Instructor",
-      "speech_text": "Welcome to Chapter 7! Let's explore key scientific concepts and practical lab investigations."
+      "speech_text": "Welcome to Chapter 1! Let's explore key scientific concepts and practical lab investigations."
     },
     {
       "speaker": "Student",
       "role": "Inquirer",
-      "speech_text": "How do these principles apply to real-world phenomena and experiments in Chapter 7?"
+      "speech_text": "How do these principles apply to real-world phenomena and experiments in Chapter 1?"
     }
   ],
   "stem_lab_drawer": {
@@ -197,27 +230,30 @@
   "scripted_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "How much work is done by a porter carrying a 20 kg suitcase on his head while walking along a horizontal platform?"
+      "speech_text": "Why do scientists use order-of-magnitude estimation instead of calculating exact decimal values right away?"
     },
     {
       "speaker": "Student",
-      "speech_text": "Zero work against gravity! The vertical force of gravity is perpendicular (90 degrees) to the horizontal displacement, so W = F * s * cos(90°) = 0."
+      "speech_text": "To quickly check if theoretical models make physical sense and spot gross experimental zero-errors before spending time on high-precision measurements!"
+    },
+    {
+      "speaker": "Teacher",
+      "speech_text": "Precisely! Order-of-magnitude estimates isolate the powers of 10 to check plausibility."
     }
   ],
   "formula_calculator": {
-    "calculator_name": "Work, Energy, and Power Calculator",
-    "formula": "W = F*s*cos(theta); Ek = 0.5*m*v^2; Ep = m*g*h; P = W/t",
+    "calculator_name": "Unit Converter & Order of Magnitude",
+    "formula": "Value in SI = Value * Multiplier",
     "variables": [
-      "F (Force N)",
-      "s (displacement m)",
-      "m (mass kg)",
-      "v (velocity m/s)",
-      "h (height m)",
-      "t (time s)"
+      "Quantity",
+      "Conversion Factor"
     ],
-    "example": "m=50 kg, h=10 m, g=9.8 m/s^2, t=5 s => W = 50*9.8*10 = 4900 J; P = 4900/5 = 980 W."
+    "example": "Converting 5.2 km to meters: 5.2 * 1000 = 5200 m (Order of magnitude: 10^3 m)."
   },
   "grade": "9",
   "subject": "Science",
-  "chapter_id": "G9-SCI-U01-C07"
+  "chapter_id": "G9-SCI-U02-C07",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

@@ -1,19 +1,19 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "image_asset": {
-    "local_url": "/assets/images/ch8_sequences_progressions.png",
-    "title": "Dot arrays for triangular numbers T_n and step plot for Arithmetic Progression."
+    "local_url": "/assets/images/ch1_cartesian_coordinates.png",
+    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4)."
   },
   "flashcards": [
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "What is the formula for the nth term t_n of an Arithmetic Progression (AP)?",
-      "phonetic_guide": "[Phonetic Guide: What is the formula for t...]",
-      "back_answer": "t_n = a + (n - 1)d, where 'a' is the first term and 'd' is the common difference.",
+      "front_question": "What are the coordinates of the origin in a two-dimensional Cartesian plane?",
+      "phonetic_guide": "[Phonetic Guide: What are the coordinates ...]",
+      "back_answer": "The origin is the intersection point O of the x-axis and y-axis, denoted by the ordered pair (0, 0).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Basic Recall in Chapter 8",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -23,11 +23,11 @@
     {
       "card_id": 2,
       "level": "Basic Recall",
-      "front_question": "What is the formula for the nth term t_n of a Geometric Progression (GP)?",
-      "phonetic_guide": "[Phonetic Guide: What is the formula for t...]",
-      "back_answer": "t_n = a * r^(n - 1), where 'a' is the first term and 'r' is the common ratio.",
+      "front_question": "What is the technical term for the x-coordinate of a point on the coordinate plane?",
+      "phonetic_guide": "[Phonetic Guide: What is the technical ter...]",
+      "back_answer": "The x-coordinate is called the abscissa, representing the signed perpendicular distance of the point from the y-axis.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Basic Recall in Chapter 8",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -36,12 +36,12 @@
     },
     {
       "card_id": 3,
-      "level": "Conceptual Understanding",
-      "front_question": "How do explicit and recursive rules differ in defining sequence terms?",
-      "phonetic_guide": "[Phonetic Guide: How do explicit and recur...]",
-      "back_answer": "An explicit rule calculates term t_n directly from position n (e.g., t_n = 2n + 1). A recursive rule computes t_n from preceding terms (e.g., t_n = t_(n-1) + 2).",
+      "level": "Basic Recall",
+      "front_question": "What is the technical term for the y-coordinate of a point on the coordinate plane?",
+      "phonetic_guide": "[Phonetic Guide: What is the technical ter...]",
+      "back_answer": "The y-coordinate is called the ordinate, representing the signed perpendicular distance of the point from the x-axis.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 8",
+      "graphic_description": "Visual icon for Basic Recall in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -50,12 +50,12 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental/Observational Insights",
-      "front_question": "What is the Virahānka-Fibonacci sequence rule and its history?",
-      "phonetic_guide": "[Phonetic Guide: What is the Virahānka-Fib...]",
-      "back_answer": "Discovered by Indian prosodist Virahānka (c. 600 CE) when counting poetic syllable combinations: V_1=1, V_2=1, V_n = V_(n-1) + V_(n-2).",
+      "level": "Conceptual Understanding",
+      "front_question": "How do sign conventions differ across the four quadrants of a Cartesian plane?",
+      "phonetic_guide": "[Phonetic Guide: How do sign conventions d...]",
+      "back_answer": "Quadrant I: (+, +); Quadrant II: (-, +); Quadrant III: (-, -); Quadrant IV: (+, -).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Experimental/Observational Insights in Chapter 8",
+      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -64,12 +64,12 @@
     },
     {
       "card_id": 5,
-      "level": "Scientific Reasoning/Application",
-      "front_question": "What are the two formulas for the sum of the first n terms S_n of an AP?",
-      "phonetic_guide": "[Phonetic Guide: What are the two formulas...]",
-      "back_answer": "S_n = (n/2) * [2a + (n-1)d] and S_n = (n/2) * [a + l], where l is the last term t_n.",
+      "level": "Conceptual Understanding",
+      "front_question": "What general coordinate form represents any point lying directly on (a) the x-axis and (b) the y-axis?",
+      "phonetic_guide": "[Phonetic Guide: What general coordinate f...]",
+      "back_answer": "(a) Any point on the x-axis has ordinate y = 0, expressed as (x, 0). (b) Any point on the y-axis has abscissa x = 0, expressed as (0, y).",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 8",
+      "graphic_description": "Visual icon for Conceptual Understanding in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -78,12 +78,40 @@
     },
     {
       "card_id": 6,
-      "level": "Scientific Reasoning/Application",
-      "front_question": "What property relates two consecutive triangular numbers T_n and T_(n-1)?",
-      "phonetic_guide": "[Phonetic Guide: What property relates two...]",
-      "back_answer": "The sum of any two consecutive triangular numbers equals a perfect square number: T_n + T_(n-1) = n^2.",
+      "level": "Experimental/Observational Insights",
+      "front_question": "How did ancient town planning in Harappa and Mohenjo-daro reflect early coordinate principles?",
+      "phonetic_guide": "[Phonetic Guide: How did ancient town plan...]",
+      "back_answer": "Urban structures were laid out on orthogonal grid systems with streets intersecting at right angles, providing a physical reference frame for location layout.",
       "mnemonic_key": "Visualize key terms and geometric representation.",
-      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 8",
+      "graphic_description": "Visual icon for Experimental/Observational Insights in Chapter 1",
+      "sm2_metadata": {
+        "repetitions": 0,
+        "interval_days": 1,
+        "ease_factor": 2.5
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Scientific Reasoning/Application",
+      "front_question": "State the Baudhāyana-Pythagoras distance formula between two points (x1, y1) and (x2, y2).",
+      "phonetic_guide": "[Phonetic Guide: State the Baudhāyana-Pyth...]",
+      "back_answer": "The Euclidean distance d is given by d = sqrt((x2 - x1)^2 + (y2 - y1)^2), derived from the hypotenuse of the right triangle formed by horizontal |x2 - x1| and vertical |y2 - y1| lengths.",
+      "mnemonic_key": "Visualize key terms and geometric representation.",
+      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 1",
+      "sm2_metadata": {
+        "repetitions": 0,
+        "interval_days": 1,
+        "ease_factor": 2.5
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Scientific Reasoning/Application",
+      "front_question": "What are the coordinate reflection rules for a point (x, y) reflected across (a) the x-axis and (b) the y-axis?",
+      "phonetic_guide": "[Phonetic Guide: What are the coordinate r...]",
+      "back_answer": "(a) Reflection across the x-axis negates the y-coordinate: (x, -y). (b) Reflection across the y-axis negates the x-coordinate: (-x, y).",
+      "mnemonic_key": "Visualize key terms and geometric representation.",
+      "graphic_description": "Visual icon for Scientific Reasoning/Application in Chapter 1",
       "sm2_metadata": {
         "repetitions": 0,
         "interval_days": 1,
@@ -93,5 +121,8 @@
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C08"
+  "chapter_id": "G9-MAT-U04-C08",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

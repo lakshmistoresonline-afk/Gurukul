@@ -1,17 +1,28 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Areas Related to Circles",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Derives perimeters and areas of circular sub-regions: sector area (θ/360 * πr^2), arc length (θ/360 * 2πr), and segment area (Sector area - Triangle area).",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "11.1 Area of Sector and Segment",
-        "full_explanation": "Sector: bounded by 2 radii and arc. Area = (θ/360) * πr^2. Arc length = (θ/360) * 2πr. Segment: bounded by chord and arc. Area = Sector area - Triangle area.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Formula Box",
-            "title": "Sector Area",
-            "content": "Area = (θ / 360) * πr^2"
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -19,53 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-1101",
-      "aim_or_objective": "Find area swept by 14 cm minute hand in 5 minutes.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Sector formula"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "Angle in 60 min = 360°",
-        "Angle in 5 min θ = (360/60) * 5 = 30°",
-        "Area = (30/360) * (22/7) * 14^2 = (1/12) * (22/7) * 196 = 154/3 cm^2"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Area swept = 154/3 cm^2 ≈ 51.33 cm^2.",
-      "conclusion_or_principle": "Clock hand sweeps sector proportional to time angle."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 11.1 Sector and Segment",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Minor Sector",
-          "Major Sector",
-          "Minor Segment",
-          "Chord"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Draw circle showing radii-bound sector and chord-bound segment.",
-        "structural_or_conceptual_explanation": "Visual distinction between sector and segment."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Circle Sub-region Formulas",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Sub-region",
-          "Formula"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "Arc Length",
-            "(θ/360) * 2πr"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "Sector Area",
-            "(θ/360) * πr^2"
-          ],
-          [
-            "Segment Area",
-            "Sector Area - (1/2)r^2 sin θ"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -73,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Sector Area Formula",
-      "definition_or_meaning": "Area of region bounded by two radii and central angle θ.",
-      "si_unit_or_notation": "A = (θ / 360) * πr^2",
-      "example_or_application": "θ = 60°, r = 6 cm -> A = 6π cm^2"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 11.1 Q1",
-        "question": "Find area of sector of circle with radius 6 cm if angle is 60°.",
-        "answer": "Area = (60/360) * (22/7) * 36 = 132/7 cm^2."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Area of sector of angle p (in degrees) of circle with radius R is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) (p/180)*2πR",
-          "B) (p/180)*πR^2",
-          "C) (p/360)*2πR",
-          "D) (p/720)*2πR^2"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
-        "answer": "D",
-        "explanation": "(p/720)*2πR^2 reduces to (p/360)*πR^2."
+        "answer": "A",
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Find area of quadrant of circle with circumference 22 cm.",
-        "answer": "2πr = 22 => r = 7/2 cm. Quadrant area = (1/4)*(22/7)*(49/4) = 77/8 cm^2."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Find area of shaded region bounded by square of side 14 cm and 4 congruent corner quadrants.",
-        "answer": "Area of square = 14^2 = 196 cm^2. 4 quadrants area = 1 full circle area = π r^2 = (22/7)*7^2 = 154 cm^2. Shaded area = 196 - 154 = 42 cm^2."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "A chord of radius 15 cm subtends 60° at center. Find areas of minor and major segments (π=3.14, √3=1.73).",
-        "answer": "Sector area = (60/360)*3.14*225 = 117.75 cm^2. Equilateral Δ area = (1.73/4)*225 = 97.3125 cm^2. Minor segment = 117.75 - 97.3125 = 20.4375 cm^2. Major segment = 3.14*225 - 20.4375 = 686.0625 cm^2."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Silver brooch diameter 35 mm made with 5 wire diameters dividing into 10 equal sectors.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find total length of silver wire required.",
-            "answer": "Circumference + 5*Diameter = (22/7)*35 + 5(35) = 110 + 175 = 285 mm."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Using circumference formula 2πr when computing sector area.",
-        "correct_fact_or_method": "Arc length uses 2πr; Sector area uses πr^2."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C11"
+  "chapter_id": "G10-MAT-U05-C11",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

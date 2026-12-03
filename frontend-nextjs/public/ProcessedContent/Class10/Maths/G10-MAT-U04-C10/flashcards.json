@@ -1,12 +1,12 @@
 {
   "chapter_number": 10,
-  "chapter_title": "Circles",
+  "chapter_title": "Real Numbers",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "Define a Tangent to a circle and its Point of Contact.",
-      "back_answer": "A tangent to a circle is a straight line that intersects (touches) the circle at exactly one point. The point where the tangent touches the circle is called the point of contact.",
+      "front_question": "State the Fundamental Theorem of Arithmetic.",
+      "back_answer": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -28,8 +28,8 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "front_question": "State Theorem 10.1 regarding radius and tangent at the point of contact.",
-      "back_answer": "The tangent at any point of a circle is perpendicular to the radius through the point of contact. (OP ⊥ XY at P).",
+      "front_question": "What is the mathematical relationship between the HCF, LCM, and product of two positive integers a and b?",
+      "back_answer": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -50,9 +50,9 @@
     },
     {
       "card_id": 3,
-      "level": "Conceptual Understanding",
-      "front_question": "State Theorem 10.2 regarding tangents drawn from an external point.",
-      "back_answer": "The lengths of tangents drawn from an external point to a circle are equal. (PQ = PR from point P).",
+      "level": "Experimental / Observational Insights",
+      "front_question": "If p is a prime number and p divides a^2 (where a is a positive integer), what can be concluded about p and a?",
+      "back_answer": "By Theorem 1.2, if a prime p divides a^2, then p must also divide a.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -73,9 +73,9 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental / Observational Insights",
-      "front_question": "How many tangents can be drawn to a circle: (i) from a point inside, (ii) on the circle, (iii) from an external point?",
-      "back_answer": "(i) Inside: 0 tangents.\n(ii) On the circle: exactly 1 tangent.\n(iii) External point: exactly 2 tangents.",
+      "level": "Scientific Reasoning & Application",
+      "front_question": "Explain why 6^n cannot end with the digit 0 for any natural number n.",
+      "back_answer": "For a number to end in digit 0, its prime factorisation must contain the prime factor 5. Since 6^n = (2 × 3)^n = 2^n × 3^n, its prime factors are only 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 cannot be a factor, so 6^n never ends in 0.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -97,8 +97,8 @@
     {
       "card_id": 5,
       "level": "Scientific Reasoning & Application",
-      "front_question": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
-      "back_answer": "Let AB be a diameter. Tangents at A and B are perpendicular to AB (Theorem 10.1). Thus the interior angles on the same side of transversal AB sum to 90° + 90° = 180° (or alternate interior angles are equal to 90°), proving the tangents are parallel.",
+      "front_question": "Outline the proof by contradiction strategy used to prove √2 is irrational.",
+      "back_answer": "Assume √2 is rational, i.e., √2 = a/b where a and b are coprime integers. Squaring gives a^2 = 2b^2, meaning 2 divides a^2 and thus 2 divides a. Writing a = 2c gives 4c^2 = 2b^2 => b^2 = 2c^2, so 2 divides b. This contradicts that a and b are coprime, proving √2 is irrational.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -119,9 +119,9 @@
     },
     {
       "card_id": 6,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "From point Q, length of tangent to circle is 24 cm and distance of Q from center is 25 cm. Calculate radius r.",
-      "back_answer": "In right ΔOPQ, r = √(25^2 - 24^2) = √(625 - 576) = √49 = 7 cm.",
+      "level": "Conceptual Understanding",
+      "front_question": "Find the HCF and LCM of 96 and 404 using the prime factorisation method.",
+      "back_answer": "Prime factorisations: 96 = 2^5 × 3, 404 = 2^2 × 101. HCF is the product of smallest powers of common factors: HCF = 2^2 = 4. LCM = (96 × 404) / 4 = 9696.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -143,5 +143,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C10"
+  "chapter_id": "G10-MAT-U04-C10",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

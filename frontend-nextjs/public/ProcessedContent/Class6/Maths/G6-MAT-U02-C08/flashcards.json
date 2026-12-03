@@ -1,45 +1,72 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Playing with Constructions",
+  "chapter_title": "Patterns in Mathematics",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Formula/Definition",
-      "front_question": "How is a Circle defined mathematically, and what is the relationship between Radius r and Diameter d?",
-      "back_answer": "DEFINITION: A circle is a closed plane curve formed by all points equidistant from a fixed center point O.\nEQUIDISTANCE PROPERTY: Distance(Center O, Boundary Point P) = r (Radius).\nDIAMETER FORMULA: d = 2 x r, or r = d / 2.\nMEMORY TRIGGER: 'Center O to edge = Radius; Full across through center = Diameter = 2r!'\nCONTEXTUAL EXAMPLE: A bicycle wheel hub (center), spokes (radii), and rim (boundary).\nVISUAL GRAPHIC: Circle showing center point O, radius ray r, and full diameter line segment d = 2r."
+      "front_question": "What is the general algebraic formula for the sum of the first n consecutive odd numbers starting from 1?",
+      "back_answer": "FORMULA: 1 + 3 + 5 + ... + (2n - 1) = n^2.\nEXPLANATION: The sum of the first n consecutive odd integers is equal to n squared. For example, if n = 5, 1 + 3 + 5 + 7 + 9 = 5^2 = 25.\nMEMORY TRIGGER: 'Count the Odds, Square the Count!'\nCONTEXTUAL EXAMPLE: A tile layer adding L-shaped rows of 1, 3, 5, 7 tiles creates a 4x4 square array of 16 tiles.\nVISUAL GRAPHIC: A square grid partitioned into concentric L-shaped gnomon layers containing 1, 3, 5, and 7 dots."
     },
     {
       "card_id": 2,
-      "level": "Method-Rule",
-      "front_question": "What are Concentric Circles and how are they constructed?",
-      "back_answer": "DEFINITION: Circles that share the exact same center point O but have different radius lengths.\nCONSTRUCTION STEPS:\n1. Mark center point O on paper.\n2. Set compass opening to radius r_1, fix needle at O, draw first circle.\n3. Adjust compass opening to radius r_2 without moving center needle from O, draw second circle.\nMEMORY TRIGGER: 'Same Center, Different Radii!'\nCONTEXTUAL EXAMPLE: Dartboard rings or ripples formed by dropping a stone in water.\nVISUAL GRAPHIC: Target bullseye showing three concentric circles of radii 2cm, 4cm, 6cm around center O."
+      "level": "Direct Calculation",
+      "front_question": "What is the sum of the first 15 consecutive odd numbers?",
+      "back_answer": "CALCULATION: Here n = 15 terms. Applying S = n^2 gives S = 15^2 = 225.\nEXPLANATION: Instead of adding 1 + 3 + 5 + ... + 29 one by one, directly compute 15 x 15 = 225.\nMEMORY TRIGGER: 'n terms = n squared!'\nCONTEXTUAL EXAMPLE: Summing odd page numbers from page 1 to 29 yields 225.\nVISUAL GRAPHIC: A 15x15 square grid containing 225 total unit square blocks."
     },
     {
       "card_id": 3,
-      "level": "Method-Rule",
-      "front_question": "Why is a Compass superior to a Ruler for transferring exact line segment lengths?",
-      "back_answer": "EXPLANATION: A compass locks an exact physical span distance between its needle point and pencil leg. Transferring this span eliminates visual tick-mark reading errors and alignment parallax errors inherent in ruler tick markings.\nRULE: Use compass needle and pencil span to duplicate segment lengths accurately.\nMEMORY TRIGGER: 'Compass locks physical span without tick errors!'\nCONTEXTUAL EXAMPLE: Precision architectural drafting segment replication.\nVISUAL GRAPHIC: Compass needle set on endpoint A and pencil tip set on B transferring length AB."
+      "level": "Formula/Definition",
+      "front_question": "What is a Triangular Number, and what is the formula for the n-th triangular number T_n?",
+      "back_answer": "DEFINITION: A triangular number represents dots arranged in an equilateral triangular pattern.\nFORMULA: T_n = n(n + 1) / 2.\nEXPLANATION: T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15. Each term adds the next integer count.\nMEMORY TRIGGER: 'Triangle = Half a Rectangle of n by (n+1)'.\nCONTEXTUAL EXAMPLE: Bowling pins arranged in 4 rows form T_4 = 1 + 2 + 3 + 4 = 10 pins.\nVISUAL GRAPHIC: A triangular array with 1 dot at top, 2 in second row, 3 in third, and 4 in base row."
     },
     {
       "card_id": 4,
-      "level": "Method-Rule",
-      "front_question": "What are the 4 core steps to construct a Rectangle ABCD of given length 6 cm and width 4 cm using Ruler and Set-Square?",
-      "back_answer": "CONSTRUCTION STEPS:\n1. Draw base line segment AB = 6 cm using ruler.\n2. Place set-square baseline along AB at point A and draw a 90° perpendicular ray. Mark 4 cm along ray to locate point D.\n3. Repeat set-square 90° perpendicular ray at point B and mark 4 cm to locate point C.\n4. Join points C and D to complete rectangle ABCD.\nMEMORY TRIGGER: 'Base Line, Perpendicular Rays at Ends, Mark Height, Join Top!'\nCONTEXTUAL EXAMPLE: Technical blueprint drawing of rectangular table surface.\nVISUAL GRAPHIC: Construction diagram showing set-square aligned on AB constructing perpendicular AD."
+      "level": "Formula/Definition",
+      "front_question": "What sequence identity is formed when you add two consecutive triangular numbers T_n and T_{n-1}?",
+      "back_answer": "IDENTITY: T_n + T_{n-1} = n^2 (a Square Number).\nEXPLANATION: Adding adjacent triangular numbers yields a square number. E.g., T_3 + T_4 = 6 + 10 = 16 = 4^2.\nMEMORY TRIGGER: 'Two Consecutive Triangles Fit Into One Square!'\nCONTEXTUAL EXAMPLE: Combining a 3-dot triangle and 6-dot triangle forms a 3x3 square of 9 dots.\nVISUAL GRAPHIC: Two complementary triangular dot arrays joining along a diagonal line to form a square grid."
     },
     {
       "card_id": 5,
-      "level": "Application",
-      "front_question": "How do you construct an exact Regular Hexagon inscribed inside a circle of radius r using compass radius steps?",
-      "back_answer": "STEP-BY-STEP PROCEDURE:\n1. Draw circle of radius r centered at O.\n2. Keep compass span locked at radius r.\n3. Place needle at any point A on circumference and mark arc B at distance r.\n4. Move needle to B and mark C at distance r. Continue marking arcs D, E, F.\n5. Join consecutive points AB, BC, CD, DE, EF, FA.\nRESULT: Formed polygon is a Regular Hexagon of side length r.\nMEMORY TRIGGER: '6 radius step arcs around circumference form a Regular Hexagon!'\nCONTEXTUAL EXAMPLE: Designing honeycomb hexagonal tile mosaics.\nVISUAL GRAPHIC: Circle with 6 stepped radius arcs around circumference joined into a hexagon."
+      "level": "Method-Rule",
+      "front_question": "What is the recurrence rule for the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13, 21...)?",
+      "back_answer": "RECURRENCE RULE: V_1 = 1, V_2 = 2, and V_n = V_{n-1} + V_{n-2} for n >= 3.\nEXPLANATION: Every term after the first two is the exact sum of the immediately preceding two terms. 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21.\nMEMORY TRIGGER: 'Add the Last Two to Get the Next!'\nCONTEXTUAL EXAMPLE: Historical Sanskrit prosody analysis by Acharya Virahānka counting short and long poetic syllables.\nVISUAL GRAPHIC: A spiral composed of expanding quarter-circle arcs drawn inside squares of side lengths 1, 2, 3, 5, 8, 13."
     },
     {
       "card_id": 6,
       "level": "Direct Calculation",
-      "front_question": "What is the diameter of a circle whose compass opening radius was set to 4.5 cm?",
-      "back_answer": "CALCULATION: Radius r = 4.5 cm. Diameter d = 2 x r = 2 x 4.5 cm = 9.0 cm.\nEXPLANATION: Diameter is twice the radius length.\nMEMORY TRIGGER: 'Diameter = 2 x 4.5 = 9.0 cm!'\nCONTEXTUAL EXAMPLE: Selecting circular pipe fitting size.\nVISUAL GRAPHIC: Circle diagram showing radius 4.5 cm and total diameter 9.0 cm."
+      "front_question": "Evaluate mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+      "back_answer": "CALCULATION: Symmetrical up-and-down sum rule = Peak^2. Central peak n = 7. Sum = 7^2 = 49.\nEXPLANATION: A sequence that counts up sequentially from 1 to n and back down to 1 always sums to n^2.\nMEMORY TRIGGER: 'Peak Squared!'\nCONTEXTUAL EXAMPLE: Walking up 7 steps and back down 7 steps totals 49 step units of effort.\nVISUAL GRAPHIC: A pyramid histogram rising from 1 block to 7 blocks at center and declining back to 1."
+    },
+    {
+      "card_id": 7,
+      "level": "Formula/Definition",
+      "front_question": "How are term rules expressed for even numbers, odd numbers, powers of 2, and powers of 3?",
+      "back_answer": "RULES:\n- Even Numbers: T_n = 2n (2, 4, 6, 8...)\n- Odd Numbers: T_n = 2n - 1 (1, 3, 5, 7...)\n- Powers of 2: P_n = 2^(n-1) (1, 2, 4, 8, 16...)\n- Powers of 3: P_n = 3^(n-1) (1, 3, 9, 27, 81...)\nEXPLANATION: These rules express the n-th term directly as a function of its position n.\nMEMORY TRIGGER: 'Even = 2n, Odd = 2n-1, Power = Base^(n-1)'.\nCONTEXTUAL EXAMPLE: Cell division doubles population every generation following powers of 2.\nVISUAL GRAPHIC: A table linking position n = 1, 2, 3, 4 to corresponding terms across all four sequences."
+    },
+    {
+      "card_id": 8,
+      "level": "Application",
+      "front_question": "How many total handshakes occur if n people meet at a conference and everyone shakes hands with everyone else once?",
+      "back_answer": "FORMULA: Total Handshakes = T_{n-1} = (n - 1)n / 2.\nEXPLANATION: Handshake counts form the triangular number sequence. For 6 people, handshakes = T_5 = 15.\nMEMORY TRIGGER: 'n People = (n-1)-th Triangular Number!'\nCONTEXTUAL EXAMPLE: 8 chess players in a tournament play every opponent once: T_7 = 28 total games.\nVISUAL GRAPHIC: A regular hexagon with lines connecting every vertex pair, forming 15 internal line segments."
+    },
+    {
+      "card_id": 9,
+      "level": "Method-Rule",
+      "front_question": "What is an L-shaped Gnomon and how does it explain square numbers?",
+      "back_answer": "DEFINITION: A gnomon is an L-shaped layer added to a k x k square grid to enlarge it to a (k+1) x (k+1) square.\nRULE: The k-th gnomon contains (2k + 1) dots.\nEXPLANATION: Starting with 1 dot (1x1), adding 3 dots forms 2x2 (4), adding 5 forms 3x3 (9), adding 7 forms 4x4 (16).\nMEMORY TRIGGER: 'Gnomon L-shape adds the next odd number!'\nCONTEXTUAL EXAMPLE: Expanding a square courtyard by adding a row and column of border tiles.\nVISUAL GRAPHIC: Nested L-shaped colored strips surrounding a central single square block."
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "What rule governs the Koch Snowflake fractal sequence of shapes?",
+      "back_answer": "FRACTAL RULE: Start with an equilateral triangle. Replace the middle third of every line segment with an outward equilateral triangular point. Repeat infinitely.\nPROPERTIES: Perimeter grows by 4/3 at each iteration while area remains bounded.\nMEMORY TRIGGER: 'Triangles on Triangles to Infinite Perimeter!'\nCONTEXTUAL EXAMPLE: Natural snowflake ice crystal growth patterns in atmospheric physics.\nVISUAL GRAPHIC: Iteration 0 (triangle) -> Iteration 1 (6-pointed star) -> Iteration 2 (snowflake crystal)."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C08"
+  "chapter_id": "G6-MAT-U02-C08",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

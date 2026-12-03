@@ -1,161 +1,164 @@
 {
   "chapter_number": 3,
-  "chapter_title": "The World of Numbers",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "questions": [
     {
-      "question_id": "C3_L1_01",
+      "question_id": "C1_L1_01",
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "Which of the following numbers belongs to the set of irrational numbers (Q')?",
+      "question": "What are the coordinates of the origin where the horizontal x-axis and vertical y-axis intersect in a Cartesian plane?",
       "options": [
-        "A) 0.35",
-        "B) 22/7",
-        "C) sqrt(5)",
-        "D) sqrt(49)"
+        "A) (1, 1)",
+        "B) (0, 0)",
+        "C) (0, 1)",
+        "D) (1, 0)"
       ],
-      "correct_answer": "C) sqrt(5)",
+      "correct_answer": "B) (0, 0)",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "5 is a prime number and not a perfect square, making sqrt(5) a non-terminating, non-repeating decimal, which is by definition irrational. 0.35 is a terminating decimal, 22/7 is a ratio of integers p/q, and sqrt(49) = 7.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "The origin is the reference point where both the horizontal axis (x-axis) and vertical axis (y-axis) intersect, having an abscissa of 0 and an ordinate of 0, represented as (0, 0).",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L1_02",
+      "question_id": "C1_L1_02",
       "level": "Level 1 (Easy)",
       "question_type": "Fill-in-the-Blank",
-      "question": "A rational number p/q has a terminating decimal expansion if and only if the prime factorisation of its denominator q contains powers of only ________ and ________.",
+      "question": "In the ordered pair (x, y), the horizontal distance from the y-axis is called the ________, while the vertical distance from the x-axis is called the ordinate.",
       "options": [],
-      "correct_answer": "2 and 5",
+      "correct_answer": "abscissa",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "By number theory, a rational fraction in simplest form terminates if and only if q = 2^m * 5^n for non-negative integers m, n.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "By mathematical definition, the x-coordinate of a point is termed the abscissa (measuring perpendicular distance from the y-axis) and the y-coordinate is termed the ordinate.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L1_03",
+      "question_id": "C1_L1_03",
       "level": "Level 1 (Easy)",
       "question_type": "True/False with Justification",
-      "question": "True or False: The number 22/7 is an irrational number because it represents pi.",
+      "question": "True or False: Any point lying on the x-axis has an ordinate equal to 0.",
       "options": [],
-      "correct_answer": "False",
+      "correct_answer": "True",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "False. 22/7 is a ratio of two integers p/q (p=22, q=7) and is therefore a rational number (with a repeating decimal 3.142857...). Pi itself is an irrational number, and 22/7 is merely a convenient rational approximation.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "True. Points on the x-axis have no vertical displacement above or below the horizontal line, which means their y-coordinate (ordinate) is always 0, giving the general form (x, 0).",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L2_01",
+      "question_id": "C1_L2_01",
       "level": "Level 2 (Medium)",
       "question_type": "Short Answer",
-      "question": "Convert the recurring decimal x = 0.454545... into a rational fraction in simplest p/q form.",
+      "question": "Calculate the distance between the points P(-3, 4) and Q(3, -4) using the Baudhāyana-Pythagoras distance formula.",
       "options": [],
-      "correct_answer": "5/11",
+      "correct_answer": "10 units",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "Let x = 0.454545... (1)\nMultiply by 100 (periodicity = 2):\n100x = 45.454545... (2)\nSubtract (1) from (2):\n99x = 45 => x = 45 / 99 = 5 / 11.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "Using the distance formula d = sqrt((x2 - x1)^2 + (y2 - y1)^2):\nd = sqrt((3 - (-3))^2 + (-4 - 4)^2) = sqrt(6^2 + (-8)^2) = sqrt(36 + 64) = sqrt(100) = 10 units.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L2_02",
+      "question_id": "C1_L2_02",
       "level": "Level 2 (Medium)",
       "question_type": "Structural Analysis",
-      "question": "Describe how to geometrically construct a line segment of exact length sqrt(3) units using right-angled triangles starting from a unit square.",
+      "question": "Find the reflection of the point A(-5, 7) across (a) the x-axis and (b) the y-axis.",
       "options": [],
-      "correct_answer": "Square Root Spiral (Wheel of Theodorus) construction",
+      "correct_answer": "(a) (-5, -7), (b) (5, 7)",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "1. Draw right triangle O P0 P1 with legs 1 and 1. Hypotenuse O P1 = sqrt(1^2 + 1^2) = sqrt(2).\n2. At P1, draw a perpendicular segment P1 P2 of length 1.\n3. Connect O to P2. The hypotenuse O P2 = sqrt((sqrt(2))^2 + 1^2) = sqrt(2 + 1) = sqrt(3) units.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "Reflecting a point (x, y) across the x-axis negates its y-coordinate, yielding (-5, -7). Reflecting (x, y) across the y-axis negates its x-coordinate, yielding (5, 7).",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L3_01",
+      "question_id": "C1_L3_01",
       "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Proof",
-      "question": "Prove by contradiction that sqrt(2) is an irrational number.",
+      "question_type": "Critical Thinking & Reasoning",
+      "question": "Show algebraically that the points A(1, 1), B(4, 5), and C(1, 5) form a right-angled triangle on the Cartesian plane, and calculate its area.",
       "options": [],
-      "correct_answer": "Proof complete via prime factor parity contradiction",
+      "correct_answer": "Right-angled at C(1,5) with Area = 6 square units",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "1. Assume sqrt(2) is rational, so sqrt(2) = p/q where p, q are co-prime integers (gcd(p,q)=1) and q != 0.\n2. Squaring both sides gives 2 = p^2 / q^2 => p^2 = 2q^2. Thus p^2 is even, implying p is even (p = 2k).\n3. Substituting p = 2k gives (2k)^2 = 2q^2 => 4k^2 = 2q^2 => q^2 = 2k^2. Thus q^2 is even, implying q is even.\n4. Both p and q are even, which means they share a common factor of 2, contradicting the premise that gcd(p,q) = 1.\n5. Therefore, sqrt(2) must be irrational.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "1. Side lengths:\n   - AB = sqrt((4-1)^2 + (5-1)^2) = sqrt(9 + 16) = sqrt(25) = 5 units.\n   - BC = sqrt((1-4)^2 + (5-5)^2) = sqrt(9 + 0) = 3 units.\n   - AC = sqrt((1-1)^2 + (5-1)^2) = sqrt(0 + 16) = 4 units.\n2. Verification of Baudhāyana-Pythagoras theorem: AC^2 + BC^2 = 4^2 + 3^2 = 16 + 9 = 25 = AB^2. Hence triangle ABC is right-angled at C.\n3. Area = (1/2) * base * height = (1/2) * BC * AC = (1/2) * 3 * 4 = 6 sq units.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     },
     {
-      "question_id": "C3_L3_02",
+      "question_id": "C1_L3_02",
       "level": "Level 3 (Hard)",
       "question_type": "Case-Study Scenario",
-      "question": "Mādhava of Saṅgamagrāma derived the infinite series pi/4 = 1 - 1/3 + 1/5 - 1/7 + ... Explain why rational partial sums of this series never equal pi exactly, regardless of how many terms are added.",
+      "question": "A city traffic monitoring drone flies over a grid. Base station is at O(0,0). Drone delivers a payload to location A(3, 4) and then travels to location B(9, 12). (i) What is the drone's straight-line distance from O to A? (ii) What is the distance between location A and location B?",
       "options": [],
-      "correct_answer": "Partial sums are rational numbers, whereas pi is irrational",
+      "correct_answer": "(i) 5 km, (ii) 10 km",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "Any finite sum of rational fractions yields another rational number p/q. Because pi is an irrational number (its decimal expansion is infinite and non-repeating), no rational number can ever equal pi exactly. The series converges to pi as terms approach infinity, but finite partial sums remain strictly rational approximations.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 3",
+        "step_by_step_explanation": "(i) Distance OA = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5 km.\n(ii) Distance AB = sqrt((9 - 3)^2 + (12 - 4)^2) = sqrt(6^2 + 8^2) = sqrt(36 + 64) = sqrt(100) = 10 km.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 1",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch3_wheel_of_theodorus.png",
-        "target_hotspot_id": "hs_sqrt2"
+        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
+        "target_hotspot_id": "hs_origin"
       }
     }
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C03"
+  "chapter_id": "G9-MAT-U04-C03",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

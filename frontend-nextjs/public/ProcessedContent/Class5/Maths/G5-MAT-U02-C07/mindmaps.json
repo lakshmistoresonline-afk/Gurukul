@@ -1,119 +1,145 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Shapes and Patterns",
+  "chapter_title": "Travelling, Now and Then",
   "mind_map": {
-    "root_node": "Shapes and Patterns (Tessellations, Polygons, Tangrams & 3D Nets)",
+    "root_node": "Travelling, Now and Then (5-Digit Numbers, Indian Place Value & Travel Logistics)",
     "main_branches": [
       {
-        "branch_title": "1. Tessellations (Tiling Patterns)",
+        "branch_title": "1. Historical Transport & Large Number Context",
         "sub_branches": [
           {
-            "sub_title": "Gapless Surface Coverage Rules",
+            "sub_title": "Transport Evolution & Scale",
             "key_nodes": [
-              "Tessellation Definition: Covering a 2D plane completely using repeating geometric tiles without gaps or overlaps",
-              "Vertex Fitting Condition: Interior angles of meeting tile corners at any vertex must sum to exactly 360°",
-              "Tessellating Shapes: Squares (90° x 4 = 360°), Rectangles, Regular Hexagons (120° x 3 = 360°), Equilateral Triangles (60° x 6 = 360°)"
+              "Historical Modes: Walking, animal-driven carts, hand-paddled log boats (limited distance range)",
+              "Modern High-Speed Modes: Motor boats, diesel/electric trains, highway buses, aviation",
+              "Numerical Scale Shift: Scaling daily travel range from single-digit km to 5-digit km magnitudes (up to 99,999 km)"
             ],
-            "misconception_alert": "Believing any regular polygon can tile a plane seamlessly without checking interior angle sums at vertices.",
-            "formula_or_rule": "Tessellation Vertex Rule: Sum of meeting corner angles = 360°.",
-            "real_world_application": "Bathroom floor tiling, honeycomb structures, and Rajasthani brick wall patterns."
+            "misconception_alert": "Believing larger physical vehicle size automatically implies higher speed or longer distance travel.",
+            "formula_or_rule": "Range Expansion Rule: Transport technological progress increases travel distance capability exponentially.",
+            "real_world_application": "Comparing historical trade routes with modern national highway networks."
           },
           {
-            "sub_title": "Non-Tessellating Figures & Irregular Tiling",
+            "sub_title": "5-Digit Place Value Structure",
             "key_nodes": [
-              "Non-Tessellating Shapes: Circles, Regular Pentagons (108° cannot divide 360° evenly, leaving 24° gaps)",
-              "Composite Tiling: Combining 2 or more shape types to fill 360° vertices (e.g., octagons + squares)",
-              "Irregular Tiling: Hand-drawn irregular interlocking tiles (Escher-style motifs)"
+              "Positional Columns (Right to Left): Ones (O), Tens (T), Hundreds (H), Thousands (Th), Ten Thousands (TTh)",
+              "Baseline Magnitude: 10 Thousand = 10,000 (First 5-digit number, 4 zeroes)",
+              "Maximum 5-Digit Value: 99,999 (9 Ten Thousands + 9 Thousands + 9 Hundreds + 9 Tens + 9 Ones)",
+              "Ten Thousands Period: Grouping (TTh, Th) into thousands period separated by Indian system comma (e.g., 58,042)"
             ],
-            "misconception_alert": "Assuming regular pentagons tessellate because they are symmetrical polygons.",
-            "formula_or_rule": "Gap Identification: 360° - Sum(Corner Angles) > 0 indicates non-tessellating gaps.",
-            "real_world_application": "Pavement brick design and artistic parquet flooring."
+            "misconception_alert": "Confusing a digit's face value with its positional place value (e.g., in 74,520, face value is 7 but place value is 70,000).",
+            "formula_or_rule": "Place Value = Digit x Column Weight (e.g., 7 x 10,000 = 70,000).",
+            "real_world_application": "Reading 5-digit population statistics and highway milestone markings."
           }
         ]
       },
       {
-        "branch_title": "2. Polygon Classification & Tangram Geometry",
+        "branch_title": "2. Number Operations, Ordering & Formations",
         "sub_branches": [
           {
-            "sub_title": "2D Polygon Taxonomy",
+            "sub_title": "Expanded Form & Decompositions",
             "key_nodes": [
-              "Polygon Definition: Closed 2D plane figure made entirely of straight line segments",
-              "Triangles by Side Properties: Equilateral (3 equal sides, all 60°), Isosceles (2 equal sides), Scalene (3 different side lengths)",
-              "Quadrilaterals (4 Sides): Square, Rectangle, Rhombus (4 equal sides), Parallelogram (opposite sides parallel/equal), Trapezium",
-              "Higher Polygons: Pentagon (5 sides), Hexagon (6 sides), Octagon (8 sides)"
+              "Additive Decomposition: Expressing numbers as sum of place values (e.g., 67,543 = 60,000 + 7,000 + 500 + 40 + 3)",
+              "Predecessor & Successor: Predecessor = Number - 1; Successor = Number + 1",
+              "Transition Points: 9,999 + 1 = 10,000 (4-digit to 5-digit boundary)"
             ],
-            "misconception_alert": "Classifying a rotated square as a 'diamond' or rhombus without verifying if angles are right angles.",
-            "formula_or_rule": "Polygon Side Hierarchy: N-sided closed figure has N vertices and N interior angles.",
-            "real_world_application": "Architectural truss design, sign board classification, and mosaic art."
+            "misconception_alert": "Omitting zero terms in expanded form notation (e.g., writing 50,402 as 50,000 + 400 + 2 instead of accounting for 0 Thousands).",
+            "formula_or_rule": "Expanded Form = Sum of (Digit x Place Value Weight) for all non-zero digits.",
+            "real_world_application": "Breaking down bank cheque amounts and financial receipts."
           },
           {
-            "sub_title": "7-Piece Tangram Dissection",
+            "sub_title": "Digit Permutations & Comparative Analysis",
             "key_nodes": [
-              "Tangram Composition: 5 Triangles (2 large, 1 medium, 2 small), 1 Square, 1 Parallelogram",
-              "Area Preservation: Rearranging pieces forms diverse animal/human silhouettes with identical total surface area",
-              "Spatial Reasoning: Combining 2 small triangles to form the square or medium triangle"
+              "Column-by-Column Comparison: Compare digits from leftmost place (Ten Thousands) to rightmost (Ones)",
+              "Greatest Number Formation: Arrange given digits in strict descending order (e.g., digits 3,0,8,5,2 -> 85,320)",
+              "Smallest Number Formation: Arrange digits in ascending order, ensuring leading digit is non-zero (e.g., digits 3,0,8,5,2 -> 20,358)"
             ],
-            "misconception_alert": "Overlapping tangram pieces when creating puzzle target shapes.",
-            "formula_or_rule": "Tangram Area Conservation: Sum of 7 individual piece areas = Area of outer bounding square.",
-            "real_world_application": "Creative spatial puzzle solving, logo design, and floor tile mosaics."
+            "misconception_alert": "Placing zero as the leading digit when forming smallest n-digit numbers (e.g., 02,358 is a 4-digit value, not 5-digit).",
+            "formula_or_rule": "Comparative Rule: A number with a larger digit in the highest place value column is strictly greater.",
+            "real_world_application": "Sorting vehicle license plate numbers and highway registration codes."
           }
         ]
       },
       {
-        "branch_title": "3. 3D Nets & Polyhedron Geometry",
+        "branch_title": "3. Rounding Off, Estimation & Speed Calculations",
         "sub_branches": [
           {
-            "sub_title": "3D Nets & Unfolding Patterns",
+            "sub_title": "Rounding Off Benchmarks",
             "key_nodes": [
-              "3D Net Definition: Flat 2D pattern of polygon faces that folds into a closed 3D solid figure",
-              "Cube Net: 6 identical square faces connected along edges (11 distinct valid folding nets exist)",
-              "Prism & Pyramid Nets: Triangular prisms, square-based pyramids unfolded flat"
+              "Nearest Tens Rule: Inspect ones digit; if >= 5, round tens up, else round down",
+              "Nearest Hundreds Rule: Inspect tens digit; if >= 5, round hundreds up",
+              "Nearest Thousands Rule: Inspect hundreds digit; if >= 5, round thousands up",
+              "Logistical Utility: Enables rapid mental estimation for fuel budgets and total travel times"
             ],
-            "misconception_alert": "Assuming any 6-square shape forms a cube net (overlapping faces occur if edges are misjoined).",
-            "formula_or_rule": "Net Validation: A net must fold cleanly along shared edges without overlapping faces.",
-            "real_world_application": "Cardboard packaging box manufacture and sheet metal fabrication."
+            "misconception_alert": "Rounding down when the decision digit is exactly 5 (5 requires rounding up to higher benchmark).",
+            "formula_or_rule": "Benchmark Rule: Decision digit >= 5 -> Target place incremented by 1; trailing digits set to 0.",
+            "real_world_application": "Estimating total road trip expenses, fuel volume required, and hotel stays."
           },
           {
-            "sub_title": "Polyhedron Metrics & Euler's Formula",
+            "sub_title": "Odometer Deltas & Speed-Distance-Time Math",
             "key_nodes": [
-              "Cube Metrics: 6 Faces (F), 8 Vertices (V), 12 Edges (E)",
-              "Regular Dodecahedron: 12 pentagonal faces; Regular Icosahedron: 20 triangular faces",
-              "Euler's Polyhedron Formula: F + V - E = 2 (Valid for all convex polyhedra)"
+              "Odometer Tracking: Final Odometer Reading - Initial Odometer Reading = Net Distance Covered",
+              "Speed Formula: Speed = Distance / Time (e.g., 200 km in 4 hours = 50 km/h)",
+              "Distance Formula: Distance = Speed x Time (e.g., 60 km/h for 3.5 hours = 210 km)",
+              "Time Formula: Time = Distance / Speed"
             ],
-            "misconception_alert": "Counting edges twice when inspecting 3D solid models.",
-            "formula_or_rule": "Euler's Polyhedron Formula: Faces + Vertices - Edges = 2 (F + V - E = 2).",
-            "real_world_application": "Geodesic dome construction, 3D computer graphics modeling, and crystallography."
+            "misconception_alert": "Adding initial and final odometer readings instead of subtracting them to find distance.",
+            "formula_or_rule": "Distance Delta = Reading_final - Reading_initial; Distance = Speed x Time.",
+            "real_world_application": "Monitoring commercial bus transit logs, train arrival schedules, and vehicle fuel efficiency."
           }
         ]
       }
     ]
   },
   "image_asset": {
-    "chapter_number": 7,
-    "image_id": "ch07_tessellations_nets",
-    "file_name": "ch07_tessellations_nets.png",
-    "local_url": "/assets/images/ch07_tessellations_nets.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "Surface Tessellations & Unfolded 3D Polyhedron Nets",
-    "description": "Seamless tiling tessellation vertex angle rules (360°) and unfolded 6-face cube net with Euler formula F+V-E=2.",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Tessellation 360 deg Vertex Fit",
-        "x_percent": 25.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
         "y_percent": 45.0,
-        "w_percent": 20.0,
-        "h_percent": 20.0
+        "w_percent": 12.0,
+        "h_percent": 15.0
       },
       {
-        "label": "3D Unfolded Cube Net",
-        "x_percent": 70.0,
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
         "y_percent": 45.0,
-        "w_percent": 22.0,
-        "h_percent": 30.0
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
+        "x_percent": 50.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       }
     ]
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C07"
+  "chapter_id": "G5-MAT-U02-C07",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

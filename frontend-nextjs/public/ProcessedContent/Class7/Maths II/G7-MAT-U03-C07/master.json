@@ -1,66 +1,82 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Finding the Unknown",
+  "chapter_title": "Geometric Twins",
   "mastery_score_percent": 100,
   "status": "Mastered",
   "image_asset": {
-    "asset_id": "img_ch7",
-    "chapter_number": 7,
-    "title": "Algebraic Balance Scale",
-    "url": "/assets/images/ch7_weighing_scale_balance.png",
-    "caption": "Balanced scale illustrating 2e + 2 = 8 kg solved systematically via inverse operations.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 5,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "LHS Pan",
-        "popover_text": "LHS: 2 unknown egg weights 'e' + 2 kg weight."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 65,
-        "y_percent": 20,
-        "w_percent": 30,
-        "h_percent": 60,
-        "label": "RHS Pan",
-        "popover_text": "RHS: 8 kg fixed weight."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "zero_omission_notes": {
-    "summary": "This chapter introduces elementary algebra, equations, and systematic methods for finding unknown quantities. It begins with visual balance metaphors like weighing scales and hanging mobiles, where equality (LHS = RHS) is maintained if equal weights are added, removed, multiplied, or divided on both sides. It moves from trial-and-error to systematic inverse operations (addition ↔ subtraction, multiplication ↔ division). Word problems, function machines, error analysis ('Mind the Mistake, Mend the Mistake'), and a historical note on Bījagaṇita (ancient Indian algebra) are integrated.",
+    "summary": "This chapter introduces the concept of geometric congruence in plane figures, focusing specifically on triangles. Figures are defined as congruent if they have identical shape and size, meaning one can be superimposed onto another through translation, rotation, or reflection to fit exactly. The chapter systematically builds criteria for triangle congruence: SSS (Side-Side-Side), SAS (Side-Angle-Side), ASA (Angle-Side-Angle) / AAS (Angle-Angle-Side), and RHS (Right-Hypotenuse-Side) for right-angled triangles. It emphasizes vertex correspondence (order of vertices in congruence notation like ΔABC ≅ ΔXYZ) and explores properties such as equal angles opposite to equal sides in isosceles triangles and 60° angles in equilateral triangles.",
     "detailed_sections": [
       {
-        "section_number_and_title": "7.1 Weighing Scale and Hanging Mobile Models",
-        "full_notes": "An equation represents a balance scale where Left Hand Side (LHS) equals Right Hand Side (RHS). Removing equal weights or adding equal weights to both pans preserves balance. Unkowns are represented using letter-numbers (variables like x, y, e, k).",
+        "section_number_and_title": "1.1 Concept of Congruence and Superimposition",
+        "full_notes": "Two geometric figures are congruent if they possess both the same shape and the same size. Testing for congruence involves superimposition—placing one figure over another. During superimposition, figures can be moved, rotated, or flipped (reflected). If two figures fit perfectly without gaps or overhangs, they are congruent, denoted by the symbol '≅'.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Metaphor",
-            "title": "Balance Scale",
-            "content": "An equation is a statement of equality between two expressions, like a balanced weighing scale."
+            "type": "Did You Know?",
+            "title": "Rigid Motions",
+            "content": "Translations, rotations, and reflections are called rigid motions because they preserve distance and angle measures, leaving the size and shape unchanged."
           }
         ]
       },
       {
-        "section_number_and_title": "7.2 Systematic Equation Solving via Inverse Operations",
-        "full_notes": "Instead of trial-and-error, apply inverse operations to both sides of the equation to isolate the variable:\n- Addition inverse = Subtraction\n- Subtraction inverse = Addition\n- Multiplication inverse = Division\n- Division inverse = Multiplication\nExample: Solve 5x - 4 = 7 ⇒ Add 4 to both sides: 5x = 11 ⇒ Divide both sides by 5: x = 11/5 = 2.2.",
+        "section_number_and_title": "1.2 Vertex Correspondence and Congruence Notation",
+        "full_notes": "When expressing congruence between two triangles, vertex order matters strictly. Writing ΔABC ≅ ΔXYZ implies that vertex A corresponds to X, B to Y, and C to Z. Corresponding sides (AB = XY, BC = YZ, AC = XZ) and corresponding angles (∠A = ∠X, ∠B = ∠Y, ∠C = ∠Z) are inherently equal.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Rule",
-            "title": "Preserving Equality",
-            "content": "Performing the exact same mathematical operation on both sides of an equation maintains equality."
+            "type": "Try These",
+            "title": "Expressing Congruence Correctly",
+            "content": "If ΔHEN ≅ ΔBIG, list all other valid statements of congruence: ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
           }
         ]
       },
       {
-        "section_number_and_title": "7.3 Function Machines and Historical Context (Bījagaṇita)",
-        "full_notes": "Function machines transform an input 'x' through operations to yield an output. To find input from output, run machine backward using inverse operations.\nHistory: Algebra in ancient India was called Bījagaṇita. 'Bīja' means seed; solving an equation is like helping the seed grow step-by-step to reveal the hidden tree (unknown answer).",
+        "section_number_and_title": "1.3 Minimal Conditions for Triangle Congruence",
+        "full_notes": "To prove two triangles congruent, it is not necessary to measure all three sides and all three angles. Minimal sufficient conditions are:\n1. SSS (Side-Side-Side): Three sides of one triangle are equal to three sides of another.\n2. SAS (Side-Angle-Side): Two sides and the included angle of one triangle are equal to two sides and the included angle of another.\n3. ASA (Angle-Side-Angle) & AAS (Angle-Angle-Side): Two angles and one side (included or non-included) are equal.\n4. RHS (Right-Hypotenuse-Side): In right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of another.\nNote: SSA (Side-Side-Angle) does NOT guarantee congruence in general.",
         "margin_notes_and_sidebars": [
           {
-            "type": "History",
-            "title": "Bījagaṇita",
-            "content": "Ancient Indian algebra term where 'Bīja' (seed) symbolizes the unknown variable."
+            "type": "Caution",
+            "title": "Non-Congruence Conditions",
+            "content": "AAA (Angle-Angle-Angle) guarantees same shape (similarity) but NOT same size. SSA (Side-Side-Angle) can result in two non-congruent triangles."
           }
         ]
       }
@@ -68,60 +84,75 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-7.1",
-      "aim_or_objective": "Find unknown weights from balanced hanging mobiles.",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verify whether two plane figures are congruent.",
       "materials_or_prerequisites": [
-        "Diagram of mobile",
-        "Paper",
-        "Pencil"
+        "Tracing paper",
+        "Scissors",
+        "Ruler",
+        "Protractor"
       ],
       "procedure_or_steps": [
-        "1. Observe total weight displayed at top circle (e.g. 16).",
-        "2. Left branch has 3 bread slices (each 2 kg) = 6 kg.",
-        "3. Right branch has 2 fried eggs (weight 'e').",
-        "4. Frame equation: 2e = 6.",
-        "5. Divide both sides by 2: e = 3 kg."
+        "1. Trace the given figure onto tracing paper.",
+        "2. Cut out the traced figure.",
+        "3. Place the cutout over the target figure.",
+        "4. Rotate or flip the cutout if necessary to test complete coverage."
       ],
-      "observations_or_results": "Each fried egg weighs 3 kg.",
-      "conclusion_or_principle": "Proven Principle: Hanging Mobile Weight Puzzle holds true."
+      "observations_or_results": "If the cutout overlaps the target figure exactly along all boundaries, the two figures are congruent.",
+      "conclusion_or_principle": "Proven Principle: Paper Cut-out Superimposition Test holds true."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 7.1 - Balanced Weighing Scale Model",
+        "figure_id_and_title": "Fig 1.1 - Right Triangle Congruence (RHS)",
         "labels_and_components": [
-          "LHS Pan (Sack + 2kg)",
-          "Pivot / Equal Sign (=)",
-          "RHS Pan (10kg + 2kg)"
+          "Hypotenuse (5 cm)",
+          "Base (4 cm)",
+          "Right Angle (90°)"
         ],
-        "drawing_or_reading_instructions": "Draw scale balance with sack + 2kg on left, 10kg + 2kg on right.",
-        "structural_or_conceptual_explanation": "Removing 2kg from both pans leaves Sack = 10kg."
+        "drawing_or_reading_instructions": "Draw ΔABC with ∠B = 90°, BC = 4 cm, AC = 5 cm. Draw ΔXYZ with ∠Y = 90°, YZ = 4 cm, XZ = 5 cm.",
+        "structural_or_conceptual_explanation": "Demonstrates RHS criterion where equal hypotenuse and one leg guarantee congruence."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Equation Error Analysis (Mind the Mistake)",
+        "table_title": "Triangle Congruence Criteria Summary",
         "headers": [
-          "Incorrect Steps",
-          "Identified Mistake",
-          "Correct Steps & Solution"
+          "Criterion",
+          "Required Equal Parts",
+          "Guarantees Congruence?"
         ],
         "rows": [
           [
-            "4x + 6 = 10 ⇒ 4x = 10 + 6",
-            "Added 6 instead of subtracting 6",
-            "4x = 10 - 6 ⇒ 4x = 4 ⇒ x = 1"
+            "SSS",
+            "3 Sides",
+            "Yes"
           ],
           [
-            "7 - 8z = 5 ⇒ 8z = 7 - 5",
-            "Correct step 8z = 2, but z = 4 wrong",
-            "8z = 2 ⇒ z = 2/8 = 1/4"
+            "SAS",
+            "2 Sides + Included Angle",
+            "Yes"
           ],
           [
-            "2v - 4 = 6 ⇒ v - 4 = 6 - 2",
-            "Divided only 2v by 2, forgot to divide -4",
-            "2v = 10 ⇒ v = 5"
+            "ASA / AAS",
+            "2 Angles + 1 Side",
+            "Yes"
+          ],
+          [
+            "RHS",
+            "Right Angle + Hypotenuse + 1 Leg",
+            "Yes"
+          ],
+          [
+            "SSA",
+            "2 Sides + Non-included Angle",
+            "No (General case)"
+          ],
+          [
+            "AAA",
+            "3 Angles",
+            "No (Guarantees similarity only)"
           ]
         ]
       }
@@ -129,115 +160,125 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Equation",
-      "definition_or_meaning": "A mathematical statement asserting that two expressions are equal (LHS = RHS).",
+      "term_or_concept": "Congruence (≅)",
+      "definition_or_meaning": "Relation between two figures having the exact same shape and exact same size.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "2e = 6; 4 + 2y = 16"
+      "example_or_application": "Two identical 5-rupee coins placed on top of each other."
     },
     {
-      "term_or_concept": "Variable (Letter-Number)",
-      "definition_or_meaning": "A symbol/letter representing an unknown numerical value.",
+      "term_or_concept": "SSS Criterion",
+      "definition_or_meaning": "If three sides of one triangle equal three sides of another, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "'x', 'y', 'n', 'k'"
+      "example_or_application": "Triangles with side lengths 3 cm, 4 cm, 5 cm."
     },
     {
-      "term_or_concept": "Inverse Operations Rule",
-      "definition_or_meaning": "+a ↔ -a; ×a ↔ ÷a",
+      "term_or_concept": "SAS Criterion",
+      "definition_or_meaning": "If two sides and the included angle equal two sides and the included angle, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "If x + 5 = 12, then x = 12 - 5 = 7."
+      "example_or_application": "Sides 5 cm, 7 cm with included angle 47°."
     },
     {
-      "term_or_concept": "Bījagaṇita",
-      "definition_or_meaning": "Historical Indian name for algebra ('seed mathematics').",
+      "term_or_concept": "ASA / AAS Criterion",
+      "definition_or_meaning": "If two angles and one side equal two angles and the corresponding side, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "Solving hidden unknown values step-by-step."
+      "example_or_application": "Angles 50°, 60° with a side of 6 cm."
+    },
+    {
+      "term_or_concept": "RHS Criterion",
+      "definition_or_meaning": "In right triangles, if Hypotenuse and one Leg are equal, Δ1 ≅ Δ2.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "Right triangles with hypotenuse 5 cm and leg 4 cm."
+    },
+    {
+      "term_or_concept": "Isosceles Triangle Angle Rule",
+      "definition_or_meaning": "In a triangle, angles opposite to equal sides are equal.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "If AB = AC in ΔABC, then ∠B = ∠C."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "One quarter of a number increased by 9 gives the same number. What is the number?",
-        "answer": "Let number be x. Equation: (1/4)x + 9 = x.\nSubtract (1/4)x from both sides: 9 = x - (1/4)x = (3/4)x.\nMultiply both sides by 4/3: x = 9 × (4/3) = 12. The number is 12."
+        "question": "Suppose ΔHEN is congruent to ΔBIG. List all the other correct ways of expressing this congruence.",
+        "answer": "The corresponding vertices are H↔B, E↔I, N↔G. The 6 valid permutations maintaining correspondence are: ΔHEN ≅ ΔBIG, ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
       },
       {
         "q_no": "Q2",
-        "question": "Given 4k + 1 = 13, find values of: (a) 8k + 2 (b) 4k (c) k (d) 4k - 1 (e) -k - 2",
-        "answer": "From 4k + 1 = 13 ⇒ 4k = 12 ⇒ k = 3.\n(a) 8k + 2 = 2(4k + 1) = 2(13) = 26.\n(b) 4k = 12.\n(c) k = 3.\n(d) 4k - 1 = 12 - 1 = 11.\n(e) -k - 2 = -3 - 2 = -5."
-      },
-      {
-        "q_no": "Q3",
-        "question": "A taxi driver charges fixed fee ₹800 plus ₹20 per km. Total bill is ₹2200. Find distance traveled.",
-        "answer": "Let distance be 'd' km. Equation: 800 + 20d = 2200.\nSubtract 800: 20d = 1400.\nDivide by 20: d = 1400 / 20 = 70 km."
+        "question": "In a figure with AB = AD and CB = CD, identify congruent triangles and check if AC bisects ∠BAD and ∠BCD.",
+        "answer": "In ΔABC and ΔADC: AB = AD (Given), CB = CD (Given), AC = AC (Common side). By SSS criterion, ΔABC ≅ ΔADC. Since corresponding angles are equal (CPCT), ∠BAC = ∠DAC and ∠BCA = ∠DCA. Therefore, AC bisects both ∠BAD and ∠BCD."
       },
       {
         "q_no": "Extract-Q",
-        "question": "Based on extract 'The word bīja means seed. Just as a tree is hidden inside a seed, the answer to a problem is hidden inside an unknown number.': What is the historical significance of Bījagaṇita in Indian mathematics?",
-        "answer": "Bījagaṇita was the ancient Indian system of algebra focused on unearthing hidden unknown values step-by-step from symbolic expressions."
+        "question": "Based on extract 'When two triangles have the same sidelengths, we say that the SSS condition is satisfied. The SSS condition guarantees congruence.': What does SSS stand for and what does it ensure?",
+        "answer": "SSS stands for Side-Side-Side condition. It ensures that two triangles with identical side lengths are completely congruent."
       }
     ],
     "objective_questions_1_mark": [
       {
-        "type": "Fill Blanks",
-        "question": "If 3x - 5 = 10, then x = _____",
+        "type": "MCQ",
+        "question": "Which of the following is NOT a sufficient condition for triangle congruence? (a) SSS (b) SAS (c) AAA (d) RHS",
         "options": [
-          "A) Standard Option 1",
-          "B) Standard Option 2",
-          "C) Standard Option 3",
-          "D) Standard Option 4"
+          "(a) Option A",
+          "(b) Option B",
+          "(c) Option C",
+          "(d) Option D"
         ],
-        "answer": "5 (since 3x = 15 ⇒ x = 5).",
-        "explanation": "Step-by-step verification: 5 (since 3x = 15 ⇒ x = 5)."
+        "answer": "(c) AAA. Reason: AAA ensures equal shape but not equal size.",
+        "explanation": "Step-by-step verification: (c) AAA. Reason: AAA ensures equal shape but not equal size."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Solve for x: 3(x + 2) = 15.",
-        "answer": "Method 1: Divide by 3 ⇒ x + 2 = 5 ⇒ x = 3.\nMethod 2: Expand bracket ⇒ 3x + 6 = 15 ⇒ 3x = 9 ⇒ x = 3."
+        "question": "Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Analytical Application: Solve for x: 3(x + 2) = 15.",
-        "answer": "Method 1: Divide by 3 ⇒ x + 2 = 5 ⇒ x = 3.\nMethod 2: Expand bracket ⇒ 3x + 6 = 15 ⇒ 3x = 9 ⇒ x = 3."
+        "question": "Analytical Application: Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Solve the equation 5z + 2 = 3z - 4 systematically step-by-step with justification.",
-        "answer": "1. Subtract 3z from both sides: 5z - 3z + 2 = -4 ⇒ 2z + 2 = -4 (Subtracting equal terms preserves equality).\n2. Subtract 2 from both sides: 2z = -4 - 2 = -6 (Subtracting 2 isolates term with variable).\n3. Divide both sides by 2: z = -6 / 2 = -3.\nCheck: LHS = 5(-3) + 2 = -13; RHS = 3(-3) - 4 = -13. LHS = RHS verified."
+        "question": "In right-angled ΔABC (∠B = 90°) and ΔPQR (∠Q = 90°), AC = 10 cm, BC = 6 cm, PR = 10 cm, QR = 6 cm. Prove ΔABC ≅ ΔPQR and find AB if PQ = 8 cm.",
+        "answer": "In right ΔABC and ΔPQR: ∠B = ∠Q = 90°, Hypotenuse AC = PR = 10 cm, Side BC = QR = 6 cm. By RHS criterion, ΔABC ≅ ΔPQR. By CPCT, corresponding side AB = PQ = 8 cm."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A function machine doubles an input 'x', adds 3, and then divides the result by 5 to output 7.",
+        "case_scenario": "An architect is designing a symmetrical bridge truss containing two triangular support frames ΔPQS and ΔRQS on opposite sides of a central beam QS. Given PQ = RQ and ∠PQS = ∠RQS.",
         "qa": [
           {
-            "question": "Write an algebraic equation representing the function machine.",
-            "answer": "(2x + 3) / 5 = 7."
+            "question": "Prove that the two triangular frames ΔPQS and ΔRQS are congruent.",
+            "answer": "In ΔPQS and ΔRQS: PQ = RQ (Given), ∠PQS = ∠RQS (Given), QS = QS (Common side). By SAS criterion, ΔPQS ≅ ΔRQS."
           },
           {
-            "question": "Find the original input 'x' using inverse operations.",
-            "answer": "Multiply by 5: 2x + 3 = 35. Subtract 3: 2x = 32. Divide by 2: x = 16. Input = 16."
+            "question": "If PS = 12 m, what is the length of RS?",
+            "answer": "Since ΔPQS ≅ ΔRQS, by CPCT, RS = PS = 12 m."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Changing the sign of a term when moving it without proper operation balancing (e.g. thinking 2x = 8 means x = 8 - 2).",
-        "correct_fact_or_method": "2x represents multiplication, so its inverse is division: x = 8 / 2 = 4."
+        "common_error_or_misconception": "Assuming SSA (Side-Side-Angle) guarantees congruence in non-right triangles.",
+        "correct_fact_or_method": "Remember that the angle must be strictly INCLUDED between the two sides for SAS. SSA only guarantees congruence in right triangles (RHS)."
       },
       {
-        "common_error_or_misconception": "Distributing a factor to only the first term inside parentheses (e.g. 3(x + 2) = 3x + 2).",
-        "correct_fact_or_method": "Multiply the factor across ALL terms inside parentheses: 3(x + 2) = 3x + 6."
+        "common_error_or_misconception": "Writing congruence statements without respecting vertex order (e.g. writing ΔABC ≅ ΔZYX when A matches X).",
+        "correct_fact_or_method": "Always align corresponding vertices in the exact order: if A↔X, B↔Y, C↔Z, write ΔABC ≅ ΔXYZ."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C07"
+  "chapter_id": "G7-MAT-U03-C07",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

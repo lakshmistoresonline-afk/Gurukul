@@ -1,10 +1,10 @@
 {
   "chapter_number": 11,
-  "chapter_title": "The World of Algorithms",
+  "chapter_title": "Propositions and their Converses",
   "papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 11 Practice Paper (Algorithmic Logic & Modulo)",
+      "paper_title": "Set 1 - Chapter 9 Practice Paper (Logic & Implications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -13,26 +13,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the result of the modulo operation 33 mod 7?",
+              "question_text": "Which of the following declarative sentences qualifies as a mathematical proposition?",
               "options": [
-                "A) 4",
-                "B) 5",
-                "C) 2",
-                "D) 1"
+                "A) How many sides does a rhombus have?",
+                "B) Every square is a rectangle.",
+                "C) Please draw a right-angled triangle.",
+                "D) x + 7 = 10"
               ],
-              "correct_answer": "B) 5",
+              "correct_answer": "B) Every square is a rectangle.",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "An algorithm must be finite, ordered, and:",
+              "question_text": "What is the converse of the implication 'If a number is divisible by 6, then it is divisible by 3'?",
               "options": [
-                "A) Ambiguous",
-                "B) Infinite",
-                "C) Unambiguous",
-                "D) Random"
+                "A) If a number is not divisible by 6, it is not divisible by 3.",
+                "B) If a number is divisible by 3, then it is divisible by 6.",
+                "C) If a number is divisible by 6, it is divisible by 2.",
+                "D) A number is divisible by 6 if and only if it is divisible by 3."
               ],
-              "correct_answer": "C) Unambiguous",
+              "correct_answer": "B) If a number is divisible by 3, then it is divisible by 6.",
               "marks": 1
             }
           ]
@@ -42,14 +42,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Define an algorithm and state the historical origin of the word.",
-              "marking_scheme_answer": "An algorithm is a finite, ordered, unambiguous step-by-step procedure for solving a problem. The word derives from 9th-century Persian mathematician Muhammad ibn Musa al-Khwarizmi.",
+              "question_text": "Write the converse of: 'If a triangle is isosceles, then the angles opposite to the equal sides are equal.' State whether the converse is true.",
+              "marking_scheme_answer": "Converse: 'If two angles of a triangle are equal, then the sides opposite to them are equal.' Truth value: True. (Converse of Isosceles Triangle Theorem).",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Evaluate 145 mod 12 and 250 mod 15.",
-              "marking_scheme_answer": "145 = 12*12 + 1 => 145 mod 12 = 1. 250 = 16*15 + 10 => 250 mod 15 = 10.",
+              "question_text": "Define a counterexample and provide a geometric counterexample to refute: 'If all four angles of a quadrilateral are 90 degrees, then it is a square.'",
+              "marking_scheme_answer": "A counterexample is a specific case that disproves a universal claim. Counterexample: A rectangle with side lengths 4 cm and 6 cm has four 90-degree angles but is not a square because adjacent sides are unequal.",
               "marks": 3
             }
           ]
@@ -59,14 +59,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Compare Euclidean subtraction GCD algorithm with Āryabhaṭa's remainder division GCD algorithm. Explain why Āryabhaṭa's method is computationally faster using gcd(99, 2).",
-              "marking_scheme_answer": "1. Subtraction uses gcd(m, n) = gcd(n, m - n); step complexity O(N). For gcd(99, 2), it takes 49 subtraction steps. 2. Āryabhaṭa uses remainder reduction gcd(m, n) = gcd(n, m mod n); step complexity O(log N). For gcd(99, 2), step 1: 99 mod 2 = 1; step 2: 2 mod 1 = 0 -> GCD = 1 (takes 2 steps).",
+              "question_text": "Explain the difference between a converse and a contrapositive statement for 'If P then Q'. Prove why a proposition and its contrapositive are logically equivalent, while a proposition and its converse are logically independent.",
+              "marking_scheme_answer": "1. Converse swaps hypothesis and conclusion (If Q then P). Contrapositive negates and swaps both (If not Q then not P). 2. Equivalence: P -> Q and ~Q -> ~P share identical truth tables in all truth interpretations. 3. Independence: Truth of P -> Q does not guarantee truth of Q -> P (e.g. multiples of 6 vs 3).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Safe LCM Computation. (a) State the relationship between m, n, gcd(m, n), and lcm(m, n). (b) Explain why computing lcm(m, n) = (m // gcd(m, n)) * n avoids integer overflow in computer programming.",
-              "marking_scheme_answer": "(a) m * n = gcd(m, n) * lcm(m, n). (b) Multiplying large integers m * n first can exceed standard 32-bit or 64-bit memory bounds (overflow). Dividing m by gcd(m, n) first reduces the integer size before multiplication, preventing numerical overflow while guaranteeing an exact integer result.",
+              "question_text": "Case Study: Baudhāyana-Pythagoras Equivalence. A mason uses a 12-knot rope loop with knot spaces in ratio 3:4:5 to lay out a wall foundation corner. (a) State the Baudhāyana-Pythagoras Theorem and its converse. (b) Explain which of the two mathematical statements justifies the mason's method.",
+              "marking_scheme_answer": "(a) Theorem: In a right triangle with hypotenuse c, a^2 + b^2 = c^2. Converse: If triangle sides satisfy a^2 + b^2 = c^2, the angle opposite side c is 90 degrees. (b) The mason uses the CONVERSE theorem because they know side lengths 3, 4, 5 satisfy 3^2 + 4^2 = 5^2, allowing them to conclude the corner angle is exactly 90 degrees.",
               "marks": 5
             }
           ]
@@ -75,7 +75,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 11 Practice Paper (GCD & Euclidean Subtraction)",
+      "paper_title": "Set 2 - Chapter 9 Practice Paper (Disproofs & Counterexamples)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -84,26 +84,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Euclidean subtraction relies on which mathematical property?",
+              "question_text": "How many counterexamples are required to disprove a universal mathematical assertion 'For all x, P(x)'?",
               "options": [
-                "A) gcd(m, n) = m + n",
-                "B) gcd(m, n) = gcd(n, m - n)",
-                "C) gcd(m, n) = m * n",
-                "D) gcd(m, n) = m / n"
+                "A) Zero",
+                "B) Exactly one",
+                "C) At least three",
+                "D) Infinitely many"
               ],
-              "correct_answer": "B) gcd(m, n) = gcd(n, m - n)",
+              "correct_answer": "B) Exactly one",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "If d divides m and n, then d must also divide:",
+              "question_text": "Which mathematician disproved Fermat's conjecture that F_n = 2^(2^n) + 1 is always prime?",
               "options": [
-                "A) m + n only",
-                "B) m - n only",
-                "C) Both m + n and m - n",
-                "D) Neither"
+                "A) Euclid",
+                "B) Baudhāyana",
+                "C) Leonhard Euler",
+                "D) Carl Friedrich Gauss"
               ],
-              "correct_answer": "C) Both m + n and m - n",
+              "correct_answer": "C) Leonhard Euler",
               "marks": 1
             }
           ]
@@ -113,14 +113,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Prove algebraic property: If d divides m and n, then d divides (m - n).",
-              "marking_scheme_answer": "Let m = k1*d and n = k2*d for integers k1, k2. Then m - n = k1*d - k2*d = (k1 - k2)*d. Since (k1 - k2) is an integer, d divides (m - n).",
+              "question_text": "Refute the following claim by constructing a clear counterexample: 'If two triangles have equal perimeters, then they must be congruent.'",
+              "marking_scheme_answer": "Counterexample: Triangle A with sides (3 cm, 4 cm, 5 cm) has perimeter 12 cm. Triangle B with sides (4 cm, 4 cm, 4 cm) has perimeter 12 cm. Both have perimeter 12 cm, but Triangle A is right-angled while Triangle B is equilateral; hence they are not congruent.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Trace Euclidean subtraction for gcd(35, 10).",
-              "marking_scheme_answer": "35 - 10 = 25 -> gcd(25, 10). 25 - 10 = 15 -> gcd(15, 10). 15 - 10 = 5 -> gcd(10, 5). 10 - 5 = 5 -> gcd(5, 5). Equal => GCD = 5. Total 4 subtraction steps.",
+              "question_text": "Formulate the converse of: 'If two lines are parallel, then their alternate interior angles are equal.' Is the converse true?",
+              "marking_scheme_answer": "Converse: 'If alternate interior angles formed by a transversal cutting two lines are equal, then the two lines are parallel.' Truth value: True (Converse of Alternate Interior Angles Theorem).",
               "marks": 3
             }
           ]
@@ -130,14 +130,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Trace Āryabhaṭa's division algorithm for gcd(825, 375). Compare the number of steps with Euclidean subtraction.",
-              "marking_scheme_answer": "Step 1: 825 mod 375 = 75 (825 = 2*375 + 75). Step 2: 375 mod 75 = 0 (375 = 5*75 + 0). Remainder 0 => GCD = 75. Takes 2 remainder steps vs 8 subtraction steps in Euclidean method.",
+              "question_text": "Euler showed that F_5 = 2^(2^5) + 1 = 4,294,967,297 is composite (641 x 6,700,417). Explain how Euler discovered this counterexample and what it demonstrates about inductive reasoning in mathematics.",
+              "marking_scheme_answer": "Fermat tested n=0,1,2,3,4 (yielding 3, 5, 17, 257, 65537 - all prime) and inductively claimed all F_n are prime. Euler checked n=5, found 641 divides F_5, providing a counterexample. This proves inductive pattern checking across limited samples cannot substitute for formal mathematical proof.",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Tile Floor Laying Algorithm. A mason wants to tile a room of dimensions 540 cm by 192 cm using the largest possible square tiles without cutting any tile. (a) What tile size should be chosen? (b) How many square tiles will be required?",
-              "marking_scheme_answer": "(a) Tile size = gcd(540, 192). 540 mod 192 = 156 -> 192 mod 156 = 36 -> 156 mod 36 = 12 -> 36 mod 12 = 0. Tile size = 12 cm x 12 cm. (b) Tiles along length = 540 / 12 = 45. Tiles along width = 192 / 12 = 16. Total tiles = 45 x 16 = 720 tiles.",
+              "question_text": "Case Study: Diagonals Experiment. Students pin two equal-length thin sticks together at their midpoints and connect their endpoints to form a quadrilateral. (a) What quadrilateral is always formed? (b) What additional condition turns it into a square?",
+              "marking_scheme_answer": "(a) A rectangle is always formed because equal diagonals bisecting each other guarantee a rectangle. (b) To form a square, the sticks must be pinned so they intersect at a 90-degree right angle (perpendicular bisecting diagonals).",
               "marks": 5
             }
           ]
@@ -146,7 +146,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 11 Practice Paper (Lamé's Theorem & Fibonacci Inputs)",
+      "paper_title": "Set 3 - Chapter 9 Practice Paper (Truth Trees & Bi-conditionals)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -155,26 +155,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which pair of consecutive numbers represents the worst-case input for Euclidean GCD algorithm step count?",
+              "question_text": "When both a proposition 'If P then Q' and its converse 'If Q then P' are true, we write:",
               "options": [
-                "A) Powers of 2",
-                "B) Prime numbers",
-                "C) Consecutive Fibonacci numbers",
-                "D) Multiples of 10"
+                "A) P implies Q",
+                "B) P if and only if Q (P <==> Q)",
+                "C) P or Q",
+                "D) P is not Q"
               ],
-              "correct_answer": "C) Consecutive Fibonacci numbers",
+              "correct_answer": "B) P if and only if Q (P <==> Q)",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "In remainder division gcd(m, n) = gcd(n, r), the remainder r satisfies:",
+              "question_text": "Which pair of statements represents a proposition and a true converse?",
               "options": [
-                "A) r >= n",
-                "B) 0 <= r < n",
-                "C) r = n",
-                "D) r > m"
+                "A) Multiples of 4 -> Multiples of 2",
+                "B) Rhombus -> Equal diagonals",
+                "C) Perfect square -> Odd number of distinct factors",
+                "D) Equilateral triangle -> Right angle"
               ],
-              "correct_answer": "B) 0 <= r < n",
+              "correct_answer": "C) Perfect square -> Odd number of distinct factors",
               "marks": 1
             }
           ]
@@ -184,14 +184,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Explain Lamé's Theorem regarding the worst-case step complexity of the Euclidean GCD algorithm.",
-              "marking_scheme_answer": "Lamé's Theorem proves that the number of division steps in Euclidean GCD algorithm is at most 5 times the number of decimal digits of the smaller input. The worst-case occurs when inputs are consecutive Fibonacci numbers because every quotient is 1.",
+              "question_text": "Frame the converse of: 'If a number is prime and greater than 2, then it is odd.' Determine whether the converse is true.",
+              "marking_scheme_answer": "Converse: 'If an odd number is greater than 2, then it is prime.' Truth value: False. Counterexample: 9, 15, or 21 are odd numbers greater than 2, but none are prime.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Compute gcd(89, 55) using Āryabhaṭa's division algorithm and count the division steps.",
-              "marking_scheme_answer": "89 mod 55 = 34 (1) -> 55 mod 34 = 21 (2) -> 34 mod 21 = 13 (3) -> 21 mod 13 = 8 (4) -> 13 mod 8 = 5 (5) -> 8 mod 5 = 3 (6) -> 5 mod 3 = 2 (7) -> 3 mod 2 = 1 (8) -> 2 mod 1 = 0 (9). GCD = 1. Takes 9 steps.",
+              "question_text": "Explain why 'If a polygon is a regular hexagon, then its interior angles sum to 720 degrees' has a false converse.",
+              "marking_scheme_answer": "Converse: 'If the interior angles of a polygon sum to 720 degrees, then it is a regular hexagon.' This is false because any irregular 6-gon also has an interior angle sum of 720 degrees without having equal sides or angles.",
               "marks": 3
             }
           ]
@@ -201,14 +201,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "State Bezout's Identity. Find integers x and y satisfying Bezout's identity for a = 240 and b = 46 such that gcd(240, 46) = 240x + 46y.",
-              "marking_scheme_answer": "Bezout Identity: For any non-zero integers a, b, gcd(a, b) can be expressed as linear combination xa + yb. Extended Euclid on (240, 46): 240 = 5*46 + 10 => 10 = 240 - 5*46. 46 = 4*10 + 6 => 6 = 46 - 4*10. 10 = 1*6 + 4 => 4 = 10 - 6. 6 = 1*4 + 2 => 2 = 6 - 4. Substituting back yields 2 = (-9)*240 + (47)*46. Thus x = -9, y = 47.",
+              "question_text": "Construct a truth evaluation table for the following implications: (1) 'n is even -> n^2 is even', (2) 'n^2 is even -> n is even'. Deduce whether 'n is even' and 'n^2 is even' are logically equivalent.",
+              "marking_scheme_answer": "1. If n = 2k, n^2 = 4k^2 = 2(2k^2) (Even) -> True. 2. If n^2 is even, n cannot be odd (since odd^2 = 2(2k^2+2k)+1 = odd) -> True. Since both implication and converse hold, 'n is even' <==> 'n^2 is even' (Logically Equivalent).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Cryptographic Key Generation. Public-key RSA encryption requires finding modular inverse e * d mod phi = 1. If phi = 120 and e = 7: (a) Verify gcd(120, 7) = 1. (b) Find integer d such that 7d mod 120 = 1.",
-              "marking_scheme_answer": "(a) 120 mod 7 = 1 => 7 mod 1 = 0 -> gcd(120, 7) = 1. Coprime verified. (b) 120 = 17*7 + 1 => 1 = 120 - 17*7 => -17*7 = 1 mod 120. d = -17 mod 120 = 103. Verification: 7 * 103 = 721 = 6*120 + 1.",
+              "question_text": "Case Study: Steiner-Lehmus Theorem. (a) State the theorem regarding angle bisectors of a triangle. (b) Explain why proving equal angle bisectors implies an isosceles triangle was historically considered challenging compared to its converse.",
+              "marking_scheme_answer": "(a) Steiner-Lehmus Theorem: If two angle bisectors of a triangle are equal in length, then the triangle is isosceles. (b) The original theorem ('Isosceles -> Equal bisectors') is easily proved by SAS triangle congruence. Its converse ('Equal bisectors -> Isosceles') requires non-trivial indirect proof or trigonometric inequalities because direct congruence steps cannot be applied backwards.",
               "marks": 5
             }
           ]
@@ -217,7 +217,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 11 Practice Paper (Sequential Lists & Data Structures)",
+      "paper_title": "Set 4 - Chapter 9 Practice Paper (Necessary vs Sufficient Conditions)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -226,26 +226,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "In algorithm execution, intermediate results are typically organized using a sequence called a:",
+              "question_text": "In the conditional statement 'If P then Q', P is described as a _____ condition for Q.",
               "options": [
-                "A) Graph",
-                "B) List",
-                "C) Matrix",
-                "D) Tree"
+                "A) Necessary",
+                "B) Sufficient",
+                "C) Bi-conditional",
+                "D) Equivalent"
               ],
-              "correct_answer": "B) List",
+              "correct_answer": "B) Sufficient",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the time complexity class of Āryabhaṭa's remainder division algorithm?",
+              "question_text": "In the statement 'If P then Q', Q is described as a _____ condition for P.",
               "options": [
-                "A) O(1)",
-                "B) O(N)",
-                "C) O(log N)",
-                "D) O(N^2)"
+                "A) Necessary",
+                "B) Sufficient",
+                "C) Arbitrary",
+                "D) Negative"
               ],
-              "correct_answer": "C) O(log N)",
+              "correct_answer": "A) Necessary",
               "marks": 1
             }
           ]
@@ -255,14 +255,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Describe the role of sequential lists in executing iterative algorithms.",
-              "marking_scheme_answer": "Sequential lists store step-by-step state variables, intermediate values, and remainders during algorithm execution, allowing the program to reference prior state results.",
+              "question_text": "Distinguish between 'necessary condition' and 'sufficient condition' using the example of a square and a rectangle.",
+              "marking_scheme_answer": "Being a rectangle (all angles 90 deg) is a NECESSARY condition for a shape to be a square. Having equal adjacent sides in addition to 90 deg angles is a SUFFICIENT condition for a rectangle to be a square.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Write pseudocode steps for finding the maximum number in a list of N numbers.",
-              "marking_scheme_answer": "1. Set max_val = list[0]. 2. For each element item in list[1..N-1]: if item > max_val, set max_val = item. 3. Return max_val.",
+              "question_text": "Frame the converse of: 'If a quadrilateral is a parallelogram, its opposite sides are equal.' Is it true?",
+              "marking_scheme_answer": "Converse: 'If opposite sides of a quadrilateral are equal, then it is a parallelogram.' Truth value: True (Standard Parallelogram Converse Theorem).",
               "marks": 3
             }
           ]
@@ -272,14 +272,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Design an algorithm to find all common factors of two positive integers m and n. Trace your algorithm for m = 36 and n = 48.",
-              "marking_scheme_answer": "1. Compute g = gcd(m, n). 2. Find all factors of g from 1 to g. Trace for (36, 48): g = gcd(36, 48) = 12. Factors of 12: 1, 2, 3, 4, 6, 12. List of common factors = [1, 2, 3, 4, 6, 12].",
+              "question_text": "Prove that 'If two triangles are congruent, then their areas are equal' has a false converse. State a sufficient condition to make equal area triangles congruent.",
+              "marking_scheme_answer": "Converse: 'If two triangles have equal areas, they are congruent.' False. Counterexample: Triangle A (base 4, height 3, area 6) and Triangle B (base 6, height 2, area 6) have equal areas but different side lengths. Sufficient condition: Equal areas AND two corresponding equal sides (or equal base and corresponding height with equal included angle).",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: Traffic Light Synchronizer. Two traffic signals change color every 45 seconds and 60 seconds respectively. If they change simultaneously at 8:00 AM: (a) When will they next change together? (b) Explain how GCD/LCM algorithms solve this scheduling problem.",
-              "marking_scheme_answer": "(a) Next simultaneous change occurs at LCM(45, 60). gcd(45, 60) = 15. LCM = (45 * 60) / 15 = 180 seconds = 3 minutes. Next simultaneous change at 8:03 AM. (b) LCM determines the smallest common cycle length where independent periodic events realign.",
+              "question_text": "Case Study: Circle Geometry. (a) State the theorem connecting chords and distance from center. (b) Frame its converse and verify its validity.",
+              "marking_scheme_answer": "(a) Theorem: Equal chords of a circle are equidistant from the center. (b) Converse: Chords equidistant from the center of a circle are equal in length. Truth value: True. Proof uses RHS congruence on triangles formed by perpendiculars from center to chord midpoints.",
               "marks": 5
             }
           ]
@@ -288,7 +288,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 11 Practice Paper (Exhaustive Unit Test)",
+      "paper_title": "Set 5 - Chapter 9 Practice Paper (Exhaustive Unit Test)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -297,26 +297,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "If m mod n = 0, then gcd(m, n) equals:",
+              "question_text": "Which of the following is the contrapositive of 'If x = 2, then x^2 = 4'?",
               "options": [
-                "A) m",
-                "B) n",
-                "C) 0",
-                "D) 1"
+                "A) If x^2 = 4, then x = 2",
+                "B) If x != 2, then x^2 != 4",
+                "C) If x^2 != 4, then x != 2",
+                "D) If x = -2, then x^2 = 4"
               ],
-              "correct_answer": "B) n",
+              "correct_answer": "C) If x^2 != 4, then x != 2",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "In Āryabhaṭa's text Aryabhatiya (499 CE), remainder division algorithm is described for solving:",
+              "question_text": "A statement 'For all natural numbers n, n^2 + n + 41 is prime' is disproved by testing n = :",
               "options": [
-                "A) Linear equations",
-                "B) Kuttaka (Pulverizer / GCD)",
-                "C) Quadratic roots",
-                "D) Circle areas"
+                "A) 1",
+                "B) 10",
+                "C) 40",
+                "D) 41"
               ],
-              "correct_answer": "B) Kuttaka (Pulverizer / GCD)",
+              "correct_answer": "D) 41",
               "marks": 1
             }
           ]
@@ -326,14 +326,14 @@
           "questions": [
             {
               "question_number": 3,
-              "question_text": "Calculate gcd(1071, 462) using remainder division.",
-              "marking_scheme_answer": "1071 mod 462 = 147 (1071 = 2*462 + 147) -> 462 mod 147 = 21 (462 = 3*147 + 21) -> 147 mod 21 = 0 (147 = 7*21 + 0). GCD = 21.",
+              "question_text": "Verify why n = 41 acts as a counterexample for n^2 + n + 41 being prime.",
+              "marking_scheme_answer": "For n = 41: 41^2 + 41 + 41 = 41(41 + 1 + 1) = 41 x 43 = 1763, which is divisible by 41 and 43, hence composite.",
               "marks": 3
             },
             {
               "question_number": 4,
-              "question_text": "Using gcd(1071, 462) = 21, find lcm(1071, 462).",
-              "marking_scheme_answer": "LCM = (1071 * 462) / 21 = 1071 * 22 = 23,562.",
+              "question_text": "Give a real-life non-mathematical implication and its converse to illustrate logical independence.",
+              "marking_scheme_answer": "Implication: 'If it is raining, then the ground is wet' (True). Converse: 'If the ground is wet, then it is raining' (False - ground could be wet from a sprinkler or water hose).",
               "marks": 3
             }
           ]
@@ -343,14 +343,14 @@
           "questions": [
             {
               "question_number": 5,
-              "question_text": "Prove by mathematical induction that for any integer k >= 1, gcd(k*m, k*n) = k * gcd(m, n).",
-              "marking_scheme_answer": "Let d = gcd(m, n). Then m = d*a, n = d*b with gcd(a, b) = 1. Then k*m = (k*d)*a and k*n = (k*d)*b. Since gcd(a, b) = 1, the greatest common divisor of (k*d)*a and (k*d)*b is k*d. Thus gcd(k*m, k*n) = k * gcd(m, n).",
+              "question_text": "Prove by contrapositive: 'If 3n + 2 is an odd integer, then n is an odd integer.'",
+              "marking_scheme_answer": "Contrapositive: 'If n is even, then 3n + 2 is even.' Proof: Let n = 2k (even). Then 3n + 2 = 3(2k) + 2 = 6k + 2 = 2(3k + 1), which is an even integer. Since contrapositive is true, the original statement is true.",
               "marks": 5
             },
             {
               "question_number": 6,
-              "question_text": "Case Study: High-Frequency Trading Log Analysis. A system logs server A events every 1024 microseconds and server B events every 1536 microseconds. (a) Compute gcd(1536, 1024). (b) Find the sync interval (LCM) in milliseconds.",
-              "marking_scheme_answer": "(a) 1536 mod 1024 = 512 -> 1024 mod 512 = 0. GCD = 512 microseconds. (b) LCM = (1536 * 1024) / 512 = 3072 microseconds = 3.072 milliseconds.",
+              "question_text": "Case Study: Logical Analysis of Geometry Axioms. Evaluate: 'If two lines intersect, vertically opposite angles are equal.' (a) Write the converse. (b) Provide a counterexample showing why the converse fails when line pairs are not straight continuous lines.",
+              "marking_scheme_answer": "(a) Converse: 'If two angles are equal and share a vertex, they are formed by two intersecting lines.' (b) Counterexample: Two 45-degree angles sharing a vertex inside a polygon or adjacent angles formed by three rays (not two continuous straight lines) can be equal without forming vertically opposite line pairs.",
               "marks": 5
             }
           ]
@@ -360,5 +360,8 @@
   ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U01-C11"
+  "chapter_id": "G9-MAT-U05-C11",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

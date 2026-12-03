@@ -1,29 +1,29 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Power Play",
-  "unit_or_theme": "Exponents and Powers",
+  "chapter_title": "A Square and A Cube",
+  "unit_or_theme": "Number Systems and Patterns",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "This chapter introduces exponents, powers, repeated doubling patterns (lotus pond puzzle), negative exponents, laws of exponents, zero exponent law, and scientific notation for representing large and small quantities.",
+    "chapter_executive_summary": "This chapter explores perfect squares, square roots, cubic numbers, and cube roots through puzzle-based stories and visual geometric models. Students discover patterns like ending digits, sums of consecutive odd numbers, factor locker puzzles, prime factorization, and prime triplet methods for roots.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "2.1 Multiplicative Growth and Exponents",
-        "full_explanation": "Multiplicative growth doubles or multiplies quantities repeatedly. Exponential notation expresses repeated multiplication: a^n means base 'a' multiplied 'n' times.",
+        "section_number_title": "1.1 Perfect Squares and Square Roots",
+        "full_explanation": "A perfect square is formed by multiplying a natural number by itself (n * n = n^2). The area of a square of side x is x^2 sq units. Perfect squares always have an odd number of total factors. Ending digits of perfect squares can only be 0, 1, 4, 5, 6, or 9. The sum of the first n consecutive odd numbers equals n^2.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Puzzle",
-            "box_title": "Magical Pond Lotus Problem",
-            "full_content": "If lotuses double every day and cover the pond on Day 30, the pond was half covered on Day 29."
+            "box_type": "Pattern Discovery",
+            "box_title": "Queen Ratnamanjuri's Will",
+            "full_content": "Lockers remain open if and only if their locker numbers are perfect squares, because perfect squares possess an odd count of total factors."
           }
         ]
       },
       {
-        "section_number_title": "2.2 Laws of Exponents and Negative Powers",
-        "full_explanation": "Establishes product law x^a * x^b = x^(a+b), quotient law x^a / x^b = x^(a-b), power of power (x^a)^b = x^(a*b), zero exponent x^0 = 1 (x != 0), and negative exponent x^(-n) = 1/(x^n).",
+        "section_number_title": "1.2 Cubic Numbers and Cube Roots",
+        "full_explanation": "A cubic number or perfect cube is formed by multiplying a natural number by itself three times (n * n * n = n^3). A unit cube of side 1 cm forms larger cubes of side 2 cm (8 cubes), 3 cm (27 cubes), etc. Cube roots are solved by prime factorisation into groups of 3 identical prime factors.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Math Talk",
-            "box_title": "Why x^0 = 1",
-            "full_content": "x^a / x^a = x^(a-a) = x^0. But any non-zero quantity divided by itself equals 1, hence x^0 = 1."
+            "box_type": "Try This",
+            "box_title": "Sum of Consecutive Odd Numbers for Cubes",
+            "full_content": "1 = 1^3, 3 + 5 = 8 = 2^3, 7 + 9 + 11 = 27 = 3^3, 13 + 15 + 17 + 19 = 64 = 4^3."
           }
         ]
       }
@@ -32,96 +32,98 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Base",
-        "definition": "The number that is multiplied repeatedly in an exponential expression.",
-        "contextual_example_or_usage": "In 5^3, 5 is the base.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Square",
+        "definition": "A natural number that can be expressed as the product of an integer with itself.",
+        "contextual_example_or_usage": "16 is a perfect square because 4 x 4 = 16.",
+        "associated_units_or_parts_of_speech": "Noun / Area Units"
       },
       {
-        "term": "Exponent / Power",
-        "definition": "The number of times the base is multiplied by itself.",
-        "contextual_example_or_usage": "In 5^3, 3 is the exponent.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Cube",
+        "definition": "A number obtained by multiplying a natural number by itself three times.",
+        "contextual_example_or_usage": "27 is a perfect cube because 3 x 3 x 3 = 27.",
+        "associated_units_or_parts_of_speech": "Noun / Volume Units"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Product Law of Exponents",
-        "statement_or_expression": "x^a * x^b = x^(a + b)",
-        "variable_definitions": "x = non-zero base, a and b = integers",
-        "model_application_example": "2^3 * 2^4 = 2^(3+4) = 2^7 = 128"
+        "name": "Sum of First n Odd Numbers",
+        "statement_or_expression": "1 + 3 + 5 + ... + (2n - 1) = n^2",
+        "variable_definitions": "n = number of consecutive odd numbers starting from 1",
+        "model_application_example": "1 + 3 + 5 + 7 + 9 = 5^2 = 25"
       },
       {
-        "name": "Negative Exponent Rule",
-        "statement_or_expression": "x^(-n) = 1 / (x^n)",
-        "variable_definitions": "x != 0, n = positive integer",
-        "model_application_example": "4^(-2) = 1 / (4^2) = 1 / 16"
+        "name": "Non-Square Numbers Between Squares",
+        "statement_or_expression": "Between n^2 and (n+1)^2, there are 2n non-square numbers.",
+        "variable_definitions": "n = smaller natural number",
+        "model_application_example": "Between 16^2 and 17^2, there are 2(16) = 32 numbers."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Paper Folding Thickness Exploration",
-      "objective_or_aim": "Demonstrate exponential growth using paper folding.",
+      "activity_or_procedure_title": "Finding Cube Roots via Prime Factorisation",
+      "objective_or_aim": "Determine the cube root of 27000.",
       "materials_or_prerequisites": [
-        "A large sheet of paper"
+        "Paper",
+        "Pencil",
+        "Knowledge of prime factorisation"
       ],
       "step_by_step_procedure": [
-        "Step 1: Measure initial sheet thickness t.",
-        "Step 2: Fold in half once -> 2 layers (2^1).",
-        "Step 3: Fold in half twice -> 4 layers (2^2).",
-        "Step 4: Continue folding n times -> 2^n layers."
+        "Step 1: Express 27000 as prime factors: 2 x 2 x 2 x 3 x 3 x 3 x 5 x 5 x 5.",
+        "Step 2: Group identical factors into triplets: (2 x 2 x 2), (3 x 3 x 3), (5 x 5 x 5).",
+        "Step 3: Pick one number from each triplet: 2 x 3 x 5.",
+        "Step 4: Multiply them to get the cube root: 2 x 3 x 5 = 30."
       ],
-      "expected_observations_or_working": "Layer count grows rapidly as 1, 2, 4, 8, 16, 32, 64...",
-      "scientific_or_logical_conclusion": "Repeated doubling creates steep exponential growth."
+      "expected_observations_or_working": "27000 resolves cleanly into 3 triplets of primes.",
+      "scientific_or_logical_conclusion": "The cube root of 27000 is 30."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Exponential Growth Line",
+        "figure_title": "Unit Cubes Assembly",
         "labels_to_learn": [
-          "Base",
-          "Exponent",
-          "Power Scale"
+          "Side Length",
+          "Unit Cube",
+          "Volume"
         ],
-        "drawing_or_labeling_instructions": "Draw a power line showing powers of 7: 7^-2, 7^-1, 7^0=1, 7^1=7, 7^2=49.",
-        "key_structural_details": "Illustrates symmetry between positive and negative exponents around 1."
+        "drawing_or_labeling_instructions": "Draw a 3x3x3 block composed of 27 individual unit cubes.",
+        "key_structural_details": "Visualizes how 3D cubic dimensions scale with edge length n^3."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Powers of 2 Table",
+        "table_title": "First 5 Perfect Squares and Cubes",
         "headers": [
-          "Exponent (n)",
-          "Expression (2^n)",
-          "Value"
+          "n",
+          "Square (n^2)",
+          "Cube (n^3)"
         ],
         "rows": [
           [
-            "-2",
-            "1/2^2",
-            "0.25"
-          ],
-          [
-            "-1",
-            "1/2^1",
-            "0.5"
-          ],
-          [
-            "0",
-            "2^0",
+            "1",
+            "1",
             "1"
           ],
           [
-            "1",
-            "2^1",
-            "2"
+            "2",
+            "4",
+            "8"
           ],
           [
-            "2",
-            "2^2",
-            "4"
+            "3",
+            "9",
+            "27"
+          ],
+          [
+            "4",
+            "16",
+            "64"
+          ],
+          [
+            "5",
+            "25",
+            "125"
           ]
         ]
       }
@@ -130,20 +132,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Chapter 2 Practice",
-        "question_number": "Q8(i)",
-        "question_text": "Identify the greater number between 4^3 and 3^4.",
-        "complete_step_by_step_solution": "Compute values: 4^3 = 4 x 4 x 4 = 64. 3^4 = 3 x 3 x 3 x 3 = 81. Since 81 > 64, 3^4 is greater than 4^3."
+        "exercise_section": "Figure it Out 1.2",
+        "question_number": "Q2",
+        "question_text": "What number will you multiply by 1323 to make it a cube number?",
+        "complete_step_by_step_solution": "Prime factorise 1323 = 3 x 3 x 3 x 7 x 7. The factor 3 is in a triplet, but 7 appears only twice. To form a triplet of 7s, we multiply by 7. Thus, 1323 x 7 = 9261 = 21^3."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "A dairy plans to produce 8.5 billion packets of milk with unique ID digits 0-9...",
+        "passage_or_source_text": "Queen Ratnamanjuri left a puzzle regarding 100 lockers...",
         "questions_and_answers": [
           {
-            "question": "How many digits are required per code?",
-            "answer": "10^10 = 10 billion > 8.5 billion, so a 10-digit code is required."
+            "question": "Which lockers remain open at the end?",
+            "answer": "Only lockers whose numbers are perfect squares (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) because they have an odd number of factors."
           }
         ]
       }
@@ -153,41 +155,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the value of (100)^0?",
+        "question": "Which of the following cannot be the unit digit of a perfect square?",
         "options": [
-          "0",
           "1",
-          "100",
-          "Undefined"
+          "5",
+          "7",
+          "9"
         ],
-        "correct_answer": "1",
-        "brief_explanation": "Any non-zero real number raised to power 0 equals 1."
+        "correct_answer": "7",
+        "brief_explanation": "Perfect squares can only end in 0, 1, 4, 5, 6, or 9."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Simplify (5^7 / 5^4) * 5^-2.",
-        "model_answer": "5^(7-4) * 5^-2 = 5^3 * 5^-2 = 5^(3-2) = 5^1 = 5.",
+        "question": "How many non-square natural numbers lie between 99^2 and 100^2?",
+        "model_answer": "The number of non-square numbers between n^2 and (n+1)^2 is 2n. Here n = 99, so 2 x 99 = 198 numbers.",
         "key_marking_points": [
-          "Quotient rule application",
-          "Product rule application",
-          "Final result 5"
+          "State formula 2n",
+          "Substitute n = 99",
+          "Correct answer 198"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Simplify and express in exponential form: ((13^-2)^-3 * 13^4) / 13^8.",
-        "model_answer": "(13^(-2*-3) * 13^4) / 13^8 = (13^6 * 13^4) / 13^8 = 13^(6+4) / 13^8 = 13^10 / 13^8 = 13^(10-8) = 13^2 = 169."
+        "question": "Find the smallest number by which 256 must be divided so that the quotient is a perfect cube.",
+        "model_answer": "256 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 = (2 x 2 x 2) x (2 x 2 x 2) x 2 x 2. The prime factor 2 occurs 8 times. Grouping into triplets leaves two 2s extra (2 x 2 = 4). Dividing 256 by 4 gives 64, which is 4^3 (a perfect cube)."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "Bacteria double every 20 minutes in a culture dish starting with 100 bacteria at 12:00 PM.",
+        "case_scenario": "A gardener wants to arrange 1000 plants in a square grid such that the number of rows equals the number of columns.",
         "questions_and_answers": [
           {
-            "question": "How many bacteria are present at 2:00 PM?",
-            "answer": "Time duration = 2 hours = 120 minutes = 6 doubling periods. Count = 100 * 2^6 = 100 * 64 = 6400 bacteria."
+            "question": "How many minimum additional plants are needed?",
+            "answer": "31^2 = 961 and 32^2 = 1024. Next square is 1024, so 1024 - 1000 = 24 additional plants are needed."
           }
         ]
       }
@@ -195,12 +197,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Writing 2^-3 = -8.",
-      "root_cause": "Treating a negative exponent as making the value negative rather than taking the reciprocal.",
-      "correct_approach": "Explain that negative exponents denote division/reciprocal: 2^-3 = 1/(2^3) = 1/8."
+      "frequent_student_error": "Assuming 3^2 = 6 instead of 9.",
+      "root_cause": "Confusing exponentiation (multiplication of base by itself) with multiplying base by exponent.",
+      "correct_approach": "Emphasize that a^b means multiplying 'a' repeatedly 'b' times."
     }
   ],
   "grade": "8",
   "subject": "Maths I",
-  "chapter_id": "G8-MAT-U01-C02"
+  "chapter_id": "G8-MAT-U04-C02",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

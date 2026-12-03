@@ -1,29 +1,29 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Proportional Reasoning-1",
-  "unit_or_theme": "Ratios and Proportions",
+  "chapter_title": "A Square and A Cube",
+  "unit_or_theme": "Number Systems and Patterns",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "This chapter establishes foundational proportional reasoning using real-life contexts (recipes, scaling photos, map scale, construction). It teaches ratio simplification via HCF, multiplicative factor of change, direct variation, and unit rate methods.",
+    "chapter_executive_summary": "This chapter explores perfect squares, square roots, cubic numbers, and cube roots through puzzle-based stories and visual geometric models. Students discover patterns like ending digits, sums of consecutive odd numbers, factor locker puzzles, prime factorization, and prime triplet methods for roots.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "7.1 Ratios and Scaling Factors",
-        "full_explanation": "A ratio compares two quantities of the same unit through division (a:b = a/b). Two ratios are proportional if they simplify to equal fractions or share a constant scaling multiplier.",
+        "section_number_title": "1.1 Perfect Squares and Square Roots",
+        "full_explanation": "A perfect square is formed by multiplying a natural number by itself (n * n = n^2). The area of a square of side x is x^2 sq units. Perfect squares always have an odd number of total factors. Ending digits of perfect squares can only be 0, 1, 4, 5, 6, or 9. The sum of the first n consecutive odd numbers equals n^2.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Real Life",
-            "box_title": "Lemonade Recipe Scaling",
-            "full_content": "Doubling lemon juice and water keeps taste identical because the ratio remains constant."
+            "box_type": "Pattern Discovery",
+            "box_title": "Queen Ratnamanjuri's Will",
+            "full_content": "Lockers remain open if and only if their locker numbers are perfect squares, because perfect squares possess an odd count of total factors."
           }
         ]
       },
       {
-        "section_number_title": "7.2 Solving Proportions and Unit Rates",
-        "full_explanation": "In proportion a/b = c/d, cross multiplication yields a*d = b*c. The unit rate measures the amount of one quantity per 1 unit of another.",
+        "section_number_title": "1.2 Cubic Numbers and Cube Roots",
+        "full_explanation": "A cubic number or perfect cube is formed by multiplying a natural number by itself three times (n * n * n = n^3). A unit cube of side 1 cm forms larger cubes of side 2 cm (8 cubes), 3 cm (27 cubes), etc. Cube roots are solved by prime factorisation into groups of 3 identical prime factors.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Method Box",
-            "box_title": "Simplification via HCF",
-            "full_content": "To simplify a:b to lowest terms, divide both terms by HCF(a, b)."
+            "box_type": "Try This",
+            "box_title": "Sum of Consecutive Odd Numbers for Cubes",
+            "full_content": "1 = 1^3, 3 + 5 = 8 = 2^3, 7 + 9 + 11 = 27 = 3^3, 13 + 15 + 17 + 19 = 64 = 4^3."
           }
         ]
       }
@@ -32,84 +32,98 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Ratio",
-        "definition": "A quantitative comparison of two numbers showing how many times one value contains another.",
-        "contextual_example_or_usage": "Ratio of 2 cups sugar to 3 cups flour is 2:3.",
-        "associated_units_or_parts_of_speech": "Noun / Dimensionless"
+        "term": "Perfect Square",
+        "definition": "A natural number that can be expressed as the product of an integer with itself.",
+        "contextual_example_or_usage": "16 is a perfect square because 4 x 4 = 16.",
+        "associated_units_or_parts_of_speech": "Noun / Area Units"
       },
       {
-        "term": "Proportion",
-        "definition": "An equation stating that two ratios are equal.",
-        "contextual_example_or_usage": "2/3 = 6/9 forms a proportion.",
-        "associated_units_or_parts_of_speech": "Noun"
+        "term": "Perfect Cube",
+        "definition": "A number obtained by multiplying a natural number by itself three times.",
+        "contextual_example_or_usage": "27 is a perfect cube because 3 x 3 x 3 = 27.",
+        "associated_units_or_parts_of_speech": "Noun / Volume Units"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Cross Product Property",
-        "statement_or_expression": "If a/b = c/d, then a * d = b * c",
-        "variable_definitions": "a, b, c, d = non-zero quantities",
-        "model_application_example": "If 3/5 = x/20 -> 3 * 20 = 5 * x -> 60 = 5x -> x = 12."
+        "name": "Sum of First n Odd Numbers",
+        "statement_or_expression": "1 + 3 + 5 + ... + (2n - 1) = n^2",
+        "variable_definitions": "n = number of consecutive odd numbers starting from 1",
+        "model_application_example": "1 + 3 + 5 + 7 + 9 = 5^2 = 25"
+      },
+      {
+        "name": "Non-Square Numbers Between Squares",
+        "statement_or_expression": "Between n^2 and (n+1)^2, there are 2n non-square numbers.",
+        "variable_definitions": "n = smaller natural number",
+        "model_application_example": "Between 16^2 and 17^2, there are 2(16) = 32 numbers."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Photo Resizing Aspect Ratio Test",
-      "objective_or_aim": "Determine if resizing a 4x6 inch photo to 8x12 inches preserves proportion.",
+      "activity_or_procedure_title": "Finding Cube Roots via Prime Factorisation",
+      "objective_or_aim": "Determine the cube root of 27000.",
       "materials_or_prerequisites": [
-        "Ruler",
-        "Digital image editor"
+        "Paper",
+        "Pencil",
+        "Knowledge of prime factorisation"
       ],
       "step_by_step_procedure": [
-        "Step 1: Write initial ratio Width:Height = 4:6 = 2:3.",
-        "Step 2: Write resized ratio Width:Height = 8:12 = 2:3.",
-        "Step 3: Compare simplified forms 2:3 == 2:3."
+        "Step 1: Express 27000 as prime factors: 2 x 2 x 2 x 3 x 3 x 3 x 5 x 5 x 5.",
+        "Step 2: Group identical factors into triplets: (2 x 2 x 2), (3 x 3 x 3), (5 x 5 x 5).",
+        "Step 3: Pick one number from each triplet: 2 x 3 x 5.",
+        "Step 4: Multiply them to get the cube root: 2 x 3 x 5 = 30."
       ],
-      "expected_observations_or_working": "Both ratios reduce to 2:3, scaling by factor 2.",
-      "scientific_or_logical_conclusion": "The photo scales without visual distortion."
+      "expected_observations_or_working": "27000 resolves cleanly into 3 triplets of primes.",
+      "scientific_or_logical_conclusion": "The cube root of 27000 is 30."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Direct Proportionality Graph",
+        "figure_title": "Unit Cubes Assembly",
         "labels_to_learn": [
-          "X-axis (Quantity)",
-          "Y-axis (Cost)",
-          "Straight Line through Origin"
+          "Side Length",
+          "Unit Cube",
+          "Volume"
         ],
-        "drawing_or_labeling_instructions": "Draw a linear graph passing through (0,0) showing direct proportion.",
-        "key_structural_details": "Demonstrates constant slope y/x = k."
+        "drawing_or_labeling_instructions": "Draw a 3x3x3 block composed of 27 individual unit cubes.",
+        "key_structural_details": "Visualizes how 3D cubic dimensions scale with edge length n^3."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Recipe Scaling Table",
+        "table_title": "First 5 Perfect Squares and Cubes",
         "headers": [
-          "Batch Size",
-          "Lemon Juice (mL)",
-          "Water (mL)",
-          "Ratio Juice:Water"
+          "n",
+          "Square (n^2)",
+          "Cube (n^3)"
         ],
         "rows": [
           [
-            "1 Batch",
-            "100",
-            "500",
-            "1:5"
+            "1",
+            "1",
+            "1"
           ],
           [
-            "2 Batches",
-            "200",
-            "1000",
-            "1:5"
+            "2",
+            "4",
+            "8"
           ],
           [
-            "5 Batches",
-            "500",
-            "2500",
-            "1:5"
+            "3",
+            "9",
+            "27"
+          ],
+          [
+            "4",
+            "16",
+            "64"
+          ],
+          [
+            "5",
+            "25",
+            "125"
           ]
         ]
       }
@@ -118,20 +132,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Proportion Problems",
+        "exercise_section": "Figure it Out 1.2",
         "question_number": "Q2",
-        "question_text": "If 12 pens cost Rs 180, what is the cost of 7 pens?",
-        "complete_step_by_step_solution": "Unit rate = 180 / 12 = Rs 15 per pen. Cost of 7 pens = 7 * 15 = Rs 105."
+        "question_text": "What number will you multiply by 1323 to make it a cube number?",
+        "complete_step_by_step_solution": "Prime factorise 1323 = 3 x 3 x 3 x 7 x 7. The factor 3 is in a triplet, but 7 appears only twice. To form a triplet of 7s, we multiply by 7. Thus, 1323 x 7 = 9261 = 21^3."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "A map uses a scale of 1 cm : 50 km...",
+        "passage_or_source_text": "Queen Ratnamanjuri left a puzzle regarding 100 lockers...",
         "questions_and_answers": [
           {
-            "question": "What actual distance is represented by 4.5 cm on map?",
-            "answer": "Distance = 4.5 * 50 = 225 km."
+            "question": "Which lockers remain open at the end?",
+            "answer": "Only lockers whose numbers are perfect squares (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) because they have an odd number of factors."
           }
         ]
       }
@@ -141,41 +155,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the simplest form of the ratio 25 : 100?",
+        "question": "Which of the following cannot be the unit digit of a perfect square?",
         "options": [
-          "1 : 2",
-          "1 : 4",
-          "1 : 5",
-          "2 : 5"
+          "1",
+          "5",
+          "7",
+          "9"
         ],
-        "correct_answer": "1 : 4",
-        "brief_explanation": "HCF(25, 100) = 25. Divide both terms by 25 -> 1 : 4."
+        "correct_answer": "7",
+        "brief_explanation": "Perfect squares can only end in 0, 1, 4, 5, 6, or 9."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Are 4, 8, 12, 24 in proportion?",
-        "model_answer": "Check cross products: 4 * 24 = 96. 8 * 12 = 96. Since product of extremes equals product of means (96 = 96), they are in proportion.",
+        "question": "How many non-square natural numbers lie between 99^2 and 100^2?",
+        "model_answer": "The number of non-square numbers between n^2 and (n+1)^2 is 2n. Here n = 99, so 2 x 99 = 198 numbers.",
         "key_marking_points": [
-          "Product of extremes 4*24=96",
-          "Product of means 8*12=96",
-          "Conclude proportion holds"
+          "State formula 2n",
+          "Substitute n = 99",
+          "Correct answer 198"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "A car travels 210 km on 14 liters of petrol. How far will it travel on 20 liters? How much petrol is needed for 450 km?",
-        "model_answer": "1. Kilometer per liter = 210 / 14 = 15 km/L. 2. Distance on 20 L = 20 * 15 = 300 km. 3. Petrol for 450 km = 450 / 15 = 30 liters."
+        "question": "Find the smallest number by which 256 must be divided so that the quotient is a perfect cube.",
+        "model_answer": "256 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 = (2 x 2 x 2) x (2 x 2 x 2) x 2 x 2. The prime factor 2 occurs 8 times. Grouping into triplets leaves two 2s extra (2 x 2 = 4). Dividing 256 by 4 gives 64, which is 4^3 (a perfect cube)."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A construction crew mixes cement, sand, and gravel in ratio 1 : 2 : 4 to make concrete.",
+        "case_scenario": "A gardener wants to arrange 1000 plants in a square grid such that the number of rows equals the number of columns.",
         "questions_and_answers": [
           {
-            "question": "If 1400 kg of concrete is needed, calculate the mass of each ingredient.",
-            "answer": "Total ratio parts = 1 + 2 + 4 = 7 parts. 1 part = 1400 / 7 = 200 kg. Cement = 200 kg, Sand = 400 kg, Gravel = 800 kg."
+            "question": "How many minimum additional plants are needed?",
+            "answer": "31^2 = 961 and 32^2 = 1024. Next square is 1024, so 1024 - 1000 = 24 additional plants are needed."
           }
         ]
       }
@@ -183,33 +197,33 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Adding a constant quantity to both terms of a ratio and assuming proportion is maintained.",
-      "root_cause": "Confusing additive relationships with multiplicative proportional scaling.",
-      "correct_approach": "Emphasize that proportion requires MULTIPLYING or DIVIDING by a factor, not adding."
+      "frequent_student_error": "Assuming 3^2 = 6 instead of 9.",
+      "root_cause": "Confusing exponentiation (multiplication of base by itself) with multiplying base by exponent.",
+      "correct_approach": "Emphasize that a^b means multiplying 'a' repeatedly 'b' times."
     }
   ],
   "grade": "8",
   "subject": "Maths I",
   "chapter_id": "G8-MAT-U03-C07",
-  "title": "Proportional Reasoning-1 - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v8mat07",
-  "video_title": "Proportional Reasoning-1 Interactive Video Studio",
+  "title": "A Square and A Cube - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "Proportional Reasoning-1 Concept Diagram",
-    "asset_url": "/assets/images/ch07_concept_map.png",
-    "url": "/assets/images/ch07_concept_map.png",
-    "filename": "ch07_concept_map.png",
+    "title": "A Square and A Cube Concept Diagram",
+    "asset_url": "/assets/images/ch01_concept_map.png",
+    "url": "/assets/images/ch01_concept_map.png",
+    "filename": "ch01_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_7_1",
+        "id": "hs_1_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Proportional Reasoning-1."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of A Square and A Cube."
       },
       {
-        "id": "hs_7_2",
+        "id": "hs_1_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Proportional Reasoning-1."
+        "tooltip_explanation": "Real-world application and exam synthesis for A Square and A Cube."
       }
     ]
   },

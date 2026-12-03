@@ -1,51 +1,72 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Perimeter and Area",
+  "chapter_title": "Patterns in Mathematics",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Formula/Definition",
-      "front_question": "How are Perimeter and Area defined and distinguished by their dimensions and units?",
-      "back_answer": "DEFINITIONS:\n- Perimeter: Total continuous 1D distance around the outer boundary of a closed flat shape. Units: linear cm, m.\n- Area: Total 2D surface region enclosed within the boundary of a closed shape. Units: square units (sq cm, sq m, cm^2, m^2).\nMEMORY TRIGGER: 'Perimeter = Boundary Fence (1D); Area = Grass Carpet (2D)!'\nCONTEXTUAL EXAMPLE: Fencing a field measures Perimeter; turfing the field measures Area.\nVISUAL GRAPHIC: Rectangle with highlighted outer blue border (Perimeter) and shaded green interior (Area)."
+      "front_question": "What is the general algebraic formula for the sum of the first n consecutive odd numbers starting from 1?",
+      "back_answer": "FORMULA: 1 + 3 + 5 + ... + (2n - 1) = n^2.\nEXPLANATION: The sum of the first n consecutive odd integers is equal to n squared. For example, if n = 5, 1 + 3 + 5 + 7 + 9 = 5^2 = 25.\nMEMORY TRIGGER: 'Count the Odds, Square the Count!'\nCONTEXTUAL EXAMPLE: A tile layer adding L-shaped rows of 1, 3, 5, 7 tiles creates a 4x4 square array of 16 tiles.\nVISUAL GRAPHIC: A square grid partitioned into concentric L-shaped gnomon layers containing 1, 3, 5, and 7 dots."
     },
     {
       "card_id": 2,
-      "level": "Formula/Definition",
-      "front_question": "What are the exact perimeter formulas for a Rectangle, Square, and Regular n-gon?",
-      "back_answer": "FORMULAS:\n- Rectangle: P = 2 x (length + width) = 2(l + w)\n- Square: P = 4 x side = 4s\n- Regular n-gon: P = n x side = ns\n- Equilateral Triangle (n=3): P = 3s\n- Regular Hexagon (n=6): P = 6s\nMEMORY TRIGGER: 'Rectangle = 2(l+w); Square = 4s; Regular = n x s!'\nCONTEXTUAL EXAMPLE: Perimeter of a regular hexagon of side 7 cm = 6 x 7 = 42 cm.\nVISUAL GRAPHIC: Shapes labeled with side lengths and perimeter formulas."
+      "level": "Direct Calculation",
+      "front_question": "What is the sum of the first 15 consecutive odd numbers?",
+      "back_answer": "CALCULATION: Here n = 15 terms. Applying S = n^2 gives S = 15^2 = 225.\nEXPLANATION: Instead of adding 1 + 3 + 5 + ... + 29 one by one, directly compute 15 x 15 = 225.\nMEMORY TRIGGER: 'n terms = n squared!'\nCONTEXTUAL EXAMPLE: Summing odd page numbers from page 1 to 29 yields 225.\nVISUAL GRAPHIC: A 15x15 square grid containing 225 total unit square blocks."
     },
     {
       "card_id": 3,
       "level": "Formula/Definition",
-      "front_question": "What are the exact area formulas for a Rectangle and Square, and unit conversion rules?",
-      "back_answer": "FORMULAS:\n- Rectangle Area: A = length x width = l x w\n- Square Area: A = side x side = s^2\nUNIT CONVERSIONS:\n- 1 sq m = 1 m x 1 m = 100 cm x 100 cm = 10,000 sq cm\n- 1 hectare = 10,000 sq m\nMEMORY TRIGGER: 'Area = l x w or s^2; 1 sq m = 10,000 sq cm!'\nCONTEXTUAL EXAMPLE: Area of plot 25 m x 12 m = 300 sq m.\nVISUAL GRAPHIC: 1m x 1m grid divided into 100cm x 100cm = 10,000 unit square centimeters."
+      "front_question": "What is a Triangular Number, and what is the formula for the n-th triangular number T_n?",
+      "back_answer": "DEFINITION: A triangular number represents dots arranged in an equilateral triangular pattern.\nFORMULA: T_n = n(n + 1) / 2.\nEXPLANATION: T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15. Each term adds the next integer count.\nMEMORY TRIGGER: 'Triangle = Half a Rectangle of n by (n+1)'.\nCONTEXTUAL EXAMPLE: Bowling pins arranged in 4 rows form T_4 = 1 + 2 + 3 + 4 = 10 pins.\nVISUAL GRAPHIC: A triangular array with 1 dot at top, 2 in second row, 3 in third, and 4 in base row."
     },
     {
       "card_id": 4,
-      "level": "Method-Rule",
-      "front_question": "What happens to total Area and Perimeter when a plane figure is cut and rearranged?",
-      "back_answer": "CONSERVATION RULE:\n- Area remains CONSERVED (completely unchanged) because total surface material is preserved.\n- Perimeter CAN CHANGE depending on the new boundary arrangement.\nMEMORY TRIGGER: 'Cutting & Rearranging: Area stays Same, Perimeter changes!'\nCONTEXTUAL EXAMPLE: Cutting a 12cm x 8cm rectangular wire loop into a square changes perimeter to 40 cm while area changes from 96 sq cm to 100 sq cm.\nVISUAL GRAPHIC: Rectangle sliced along diagonal rearranged into parallelogram showing equal shaded area."
+      "level": "Formula/Definition",
+      "front_question": "What sequence identity is formed when you add two consecutive triangular numbers T_n and T_{n-1}?",
+      "back_answer": "IDENTITY: T_n + T_{n-1} = n^2 (a Square Number).\nEXPLANATION: Adding adjacent triangular numbers yields a square number. E.g., T_3 + T_4 = 6 + 10 = 16 = 4^2.\nMEMORY TRIGGER: 'Two Consecutive Triangles Fit Into One Square!'\nCONTEXTUAL EXAMPLE: Combining a 3-dot triangle and 6-dot triangle forms a 3x3 square of 9 dots.\nVISUAL GRAPHIC: Two complementary triangular dot arrays joining along a diagonal line to form a square grid."
     },
     {
       "card_id": 5,
-      "level": "Application",
-      "front_question": "A wire rectangle of length 12 cm and width 8 cm is reshaped into a square. Which shape encloses more area?",
-      "back_answer": "CALCULATION:\n- Wire length = Perimeter = 2(12 + 8) = 40 cm.\n- Side of square = 40 / 4 = 10 cm.\n- Area of rectangle = 12 x 8 = 96 sq cm.\n- Area of square = 10 x 10 = 100 sq cm.\nRESULT: The square encloses 4 sq cm MORE area than the rectangle.\nPRINCIPLE: Among all rectangles with fixed perimeter, a Square encloses MAXIMUM area!\nMEMORY TRIGGER: 'Square maximizes area for fixed perimeter!'\nCONTEXTUAL EXAMPLE: Optimizing garden fence layout for maximum planting space.\nVISUAL GRAPHIC: 12x8 rectangle (96 sq cm) alongside 10x10 square (100 sq cm)."
+      "level": "Method-Rule",
+      "front_question": "What is the recurrence rule for the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13, 21...)?",
+      "back_answer": "RECURRENCE RULE: V_1 = 1, V_2 = 2, and V_n = V_{n-1} + V_{n-2} for n >= 3.\nEXPLANATION: Every term after the first two is the exact sum of the immediately preceding two terms. 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21.\nMEMORY TRIGGER: 'Add the Last Two to Get the Next!'\nCONTEXTUAL EXAMPLE: Historical Sanskrit prosody analysis by Acharya Virahānka counting short and long poetic syllables.\nVISUAL GRAPHIC: A spiral composed of expanding quarter-circle arcs drawn inside squares of side lengths 1, 2, 3, 5, 8, 13."
     },
     {
       "card_id": 6,
       "level": "Direct Calculation",
-      "front_question": "Find the cost of tiling a courtyard 10 m long and 8 m wide with square tiles of side 50 cm (0.5 m) at Rs 20 per tile.",
-      "back_answer": "CALCULATION:\n- Courtyard Area = 10 x 8 = 80 sq m.\n- Tile Area = 0.5 x 0.5 = 0.25 sq m.\n- Number of tiles = Courtyard Area / Tile Area = 80 / 0.25 = 320 tiles.\n- Total Cost = 320 tiles x Rs 20 = Rs 6,400.\nMEMORY TRIGGER: 'Tiles = Total Area / Single Tile Area!'\nCONTEXTUAL EXAMPLE: Flooring cost estimation in civil engineering.\nVISUAL GRAPHIC: Tiled floor layout showing unit grid divisions."
+      "front_question": "Evaluate mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+      "back_answer": "CALCULATION: Symmetrical up-and-down sum rule = Peak^2. Central peak n = 7. Sum = 7^2 = 49.\nEXPLANATION: A sequence that counts up sequentially from 1 to n and back down to 1 always sums to n^2.\nMEMORY TRIGGER: 'Peak Squared!'\nCONTEXTUAL EXAMPLE: Walking up 7 steps and back down 7 steps totals 49 step units of effort.\nVISUAL GRAPHIC: A pyramid histogram rising from 1 block to 7 blocks at center and declining back to 1."
     },
     {
       "card_id": 7,
+      "level": "Formula/Definition",
+      "front_question": "How are term rules expressed for even numbers, odd numbers, powers of 2, and powers of 3?",
+      "back_answer": "RULES:\n- Even Numbers: T_n = 2n (2, 4, 6, 8...)\n- Odd Numbers: T_n = 2n - 1 (1, 3, 5, 7...)\n- Powers of 2: P_n = 2^(n-1) (1, 2, 4, 8, 16...)\n- Powers of 3: P_n = 3^(n-1) (1, 3, 9, 27, 81...)\nEXPLANATION: These rules express the n-th term directly as a function of its position n.\nMEMORY TRIGGER: 'Even = 2n, Odd = 2n-1, Power = Base^(n-1)'.\nCONTEXTUAL EXAMPLE: Cell division doubles population every generation following powers of 2.\nVISUAL GRAPHIC: A table linking position n = 1, 2, 3, 4 to corresponding terms across all four sequences."
+    },
+    {
+      "card_id": 8,
+      "level": "Application",
+      "front_question": "How many total handshakes occur if n people meet at a conference and everyone shakes hands with everyone else once?",
+      "back_answer": "FORMULA: Total Handshakes = T_{n-1} = (n - 1)n / 2.\nEXPLANATION: Handshake counts form the triangular number sequence. For 6 people, handshakes = T_5 = 15.\nMEMORY TRIGGER: 'n People = (n-1)-th Triangular Number!'\nCONTEXTUAL EXAMPLE: 8 chess players in a tournament play every opponent once: T_7 = 28 total games.\nVISUAL GRAPHIC: A regular hexagon with lines connecting every vertex pair, forming 15 internal line segments."
+    },
+    {
+      "card_id": 9,
       "level": "Method-Rule",
-      "front_question": "How do you calculate the area of an irregular or L-shaped composite polygon?",
-      "back_answer": "DECOMPOSITION PROCEDURE:\n1. Divide the composite shape into non-overlapping simple sub-rectangles using horizontal or vertical split lines.\n2. Determine missing lengths and widths for each sub-rectangle.\n3. Calculate area of each sub-rectangle (A = l x w).\n4. Sum sub-rectangle areas to find Total Area.\nMEMORY TRIGGER: 'Split into Rectangles, Multiply, and Sum!'\nCONTEXTUAL EXAMPLE: Floor plan area calculation for L-shaped living room.\nVISUAL GRAPHIC: L-shaped region sliced into Rectangles R1 and R2 with dimensions labeled."
+      "front_question": "What is an L-shaped Gnomon and how does it explain square numbers?",
+      "back_answer": "DEFINITION: A gnomon is an L-shaped layer added to a k x k square grid to enlarge it to a (k+1) x (k+1) square.\nRULE: The k-th gnomon contains (2k + 1) dots.\nEXPLANATION: Starting with 1 dot (1x1), adding 3 dots forms 2x2 (4), adding 5 forms 3x3 (9), adding 7 forms 4x4 (16).\nMEMORY TRIGGER: 'Gnomon L-shape adds the next odd number!'\nCONTEXTUAL EXAMPLE: Expanding a square courtyard by adding a row and column of border tiles.\nVISUAL GRAPHIC: Nested L-shaped colored strips surrounding a central single square block."
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "What rule governs the Koch Snowflake fractal sequence of shapes?",
+      "back_answer": "FRACTAL RULE: Start with an equilateral triangle. Replace the middle third of every line segment with an outward equilateral triangular point. Repeat infinitely.\nPROPERTIES: Perimeter grows by 4/3 at each iteration while area remains bounded.\nMEMORY TRIGGER: 'Triangles on Triangles to Infinite Perimeter!'\nCONTEXTUAL EXAMPLE: Natural snowflake ice crystal growth patterns in atmospheric physics.\nVISUAL GRAPHIC: Iteration 0 (triangle) -> Iteration 1 (6-pointed star) -> Iteration 2 (snowflake crystal)."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C06"
+  "chapter_id": "G6-MAT-U05-C06",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

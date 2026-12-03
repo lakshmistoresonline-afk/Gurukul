@@ -1,105 +1,159 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Surface Areas and Volumes",
+  "chapter_title": "Real Numbers",
   "mind_map": {
-    "root_topic": "Surface Areas and Volumes",
+    "root_topic": "Real Numbers",
     "branches": [
       {
-        "theme": "Surface Area of Combined Solids",
+        "theme": "The Fundamental Theorem of Arithmetic",
         "sub_branches": [
           {
-            "concept": "Exposed Area Calculation",
+            "concept": "Unique Prime Factorisation",
             "details": [
-              "Total Surface Area of composite solid = Sum of exposed Curved Surface Areas (CSAs) of individual components.",
-              "Internal overlapping contact faces are excluded from TSA."
+              "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+              "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
             ],
             "evidence_or_examples": [
-              "Toy made of cone mounted on hemisphere (r=3.5 cm, total height 15.5 cm => cone h=12 cm, l=12.5 cm): TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr^2 = 214.5 cm^2.",
-              "Two cubes of volume 64 cm^3 (side 4 cm) joined end-to-end: cuboid l=8, b=4, h=4 => TSA = 2(32 + 16 + 32) = 160 cm^2."
+              "140 = 2^2 * 5 * 7",
+              "96 = 2^5 * 3 and 404 = 2^2 * 101"
             ],
             "key_terms": [
-              "Composite Solid",
-              "Exposed Surface Area",
-              "Curved Surface Area (CSA)",
-              "Slant Height"
+              "Composite Number",
+              "Prime Factor",
+              "Factor Tree",
+              "Uniqueness Theorem"
+            ]
+          },
+          {
+            "concept": "HCF and LCM Relationships",
+            "details": [
+              "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+              "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+              "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
+            ],
+            "evidence_or_examples": [
+              "For 96 and 404: HCF = 2^2 = 4, LCM = (96 * 404) / 4 = 9696.",
+              "Relation HCF * LCM = a * b holds ONLY for two positive integers, not three."
+            ],
+            "key_terms": [
+              "HCF",
+              "LCM",
+              "Product Formula"
             ]
           }
         ]
       },
       {
-        "theme": "Volume of Combined Solids",
+        "theme": "Revisiting Irrational Numbers & Divisibility Properties",
         "sub_branches": [
           {
-            "concept": "Additive Volume Principle",
+            "concept": "Theorem on Prime Divisibility",
             "details": [
-              "Total volume of composite solid = Sum of individual volumes of component solids.",
-              "No volume subtraction is needed for internal contact faces."
+              "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
             ],
             "evidence_or_examples": [
-              "Solid cone standing on hemisphere radius 1 cm with h = r: Total Vol = (1/3)π(1)^3 + (2/3)π(1)^3 = π cm^3.",
-              "Gulab jamun cylinder with two hemispherical ends (r=1.4 cm, length 5 cm): total syrup volume for 45 pieces = 30% of total volume ≈ 338 cm^3."
+              "If 2 divides a^2, then 2 divides a; used as key lemma in irrationality proofs."
             ],
             "key_terms": [
-              "Additive Volume",
-              "Cylinder Volume",
-              "Cone Volume",
-              "Sphere/Hemisphere Volume"
+              "Theorem 1.2",
+              "Divisibility Lemma"
+            ]
+          },
+          {
+            "concept": "Proof of Irrationality by Contradiction",
+            "details": [
+              "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+              "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
+            ],
+            "evidence_or_examples": [
+              "Proof that √2 is irrational",
+              "Proof that √3, √5, and 3 + 2√5 are irrational"
+            ],
+            "key_terms": [
+              "Proof by Contradiction",
+              "Coprime Integers",
+              "Irrational Number"
             ]
           }
         ]
       }
     ],
     "d3_react_flow_tree": {
-      "id": "node_12_root",
-      "label": "Surface Areas and Volumes",
+      "id": "node_1_root",
+      "label": "Real Numbers",
       "node_color": "#0284c7",
       "icon": "book-open",
       "children": [
         {
-          "id": "node_12_b1",
-          "label": "Surface Area of Combined Solids",
+          "id": "node_1_b1",
+          "label": "The Fundamental Theorem of Arithmetic",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Surface Area of Combined Solids",
+          "hover_popover": "Main Theme: The Fundamental Theorem of Arithmetic",
           "children": [
             {
-              "id": "node_12_c2",
-              "label": "Exposed Area Calculation",
+              "id": "node_1_c2",
+              "label": "Unique Prime Factorisation",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Exposed Area Calculation",
+              "hover_popover": "Concept: Unique Prime Factorisation",
               "details": [
-                "Total Surface Area of composite solid = Sum of exposed Curved Surface Areas (CSAs) of individual components.",
-                "Internal overlapping contact faces are excluded from TSA."
+                "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+                "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
+              ]
+            },
+            {
+              "id": "node_1_c3",
+              "label": "HCF and LCM Relationships",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: HCF and LCM Relationships",
+              "details": [
+                "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+                "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+                "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
               ]
             }
           ]
         },
         {
-          "id": "node_12_b3",
-          "label": "Volume of Combined Solids",
+          "id": "node_1_b4",
+          "label": "Revisiting Irrational Numbers & Divisibility Properties",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Volume of Combined Solids",
+          "hover_popover": "Main Theme: Revisiting Irrational Numbers & Divisibility Properties",
           "children": [
             {
-              "id": "node_12_c4",
-              "label": "Additive Volume Principle",
+              "id": "node_1_c5",
+              "label": "Theorem on Prime Divisibility",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Additive Volume Principle",
+              "hover_popover": "Concept: Theorem on Prime Divisibility",
               "details": [
-                "Total volume of composite solid = Sum of individual volumes of component solids.",
-                "No volume subtraction is needed for internal contact faces."
+                "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
+              ]
+            },
+            {
+              "id": "node_1_c6",
+              "label": "Proof of Irrationality by Contradiction",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: Proof of Irrationality by Contradiction",
+              "details": [
+                "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+                "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
               ]
             }
           ]
         }
       ]
     },
-    "mermaid_syntax": "graph TD\n  Root[Surface Areas and Volumes]\n  Root --> B_2[Surface Area of Combined Solids]\n  B_2 --> C_3[Exposed Area Calculation]\n  Root --> B_4[Volume of Combined Solids]\n  B_4 --> C_5[Additive Volume Principle]"
+    "mermaid_syntax": "graph TD\n  Root[Real Numbers]\n  Root --> B_2[The Fundamental Theorem of Arithmetic]\n  B_2 --> C_3[Unique Prime Factorisation]\n  B_3 --> C_4[HCF and LCM Relationships]\n  Root --> B_5[Revisiting Irrational Numbers & Divisibility Properties]\n  B_5 --> C_6[Theorem on Prime Divisibility]\n  B_6 --> C_7[Proof of Irrationality by Contradiction]"
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C12"
+  "chapter_id": "G10-MAT-U05-C12",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

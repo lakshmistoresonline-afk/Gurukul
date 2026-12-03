@@ -1,18 +1,29 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Magnetic Effects of Electric Current",
-  "unit_or_theme": "How Things Work",
+  "chapter_title": "Chemical Reactions and Equations",
+  "unit_or_theme": "Chemical Substances - Nature and Behaviour",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Explores magnetic field lines, Oersted's discovery, Right-Hand Thumb Rule, circular loops, solenoids, electromagnets, Fleming's Left-Hand Rule, electric motor principle, domestic circuits (live, neutral, earth wires), fuse protection, and short-circuiting.",
+    "chapter_executive_summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "12.1 Magnetic Fields & Field Lines",
-        "full_explanation": "Magnetic field is a vector quantity with direction from North to South outside magnet. Field lines form continuous closed loops and never intersect.",
+        "section_number_title": "1.1 Chemical Equations",
+        "full_explanation": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Rule Note",
-            "box_title": "Right-Hand Thumb Rule",
-            "full_content": "Point thumb along current direction; curled fingers give direction of surrounding magnetic field lines."
+            "box_type": "Important Note",
+            "box_title": "State Symbols",
+            "full_content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_title": "1.2 Types of Chemical Reactions",
+        "full_explanation": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "Daily Life Note",
+            "box_title": "Respiration as Exothermic",
+            "full_content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -21,83 +32,90 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Solenoid",
-        "definition": "A long cylindrical coil of many tightly wound insulated copper wire turns that generates a uniform magnetic field similar to a bar magnet when current flows.",
-        "contextual_example_or_usage": "Inserting a soft iron core inside forms an Electromagnet.",
+        "term": "Combination Reaction",
+        "definition": "A chemical reaction in which two or more substances combine to form a single product.",
+        "contextual_example_or_usage": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "Redox Reaction",
+        "definition": "A reaction where oxidation and reduction occur simultaneously.",
+        "contextual_example_or_usage": "CuO + H2 -> Cu + H2O",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Fleming's Left-Hand Rule",
-        "statement_or_expression": "Stretch Thumb, Forefinger, and Middle finger mutually perpendicular: Forefinger = Magnetic Field, Middle finger = Current, Thumb = Force/Motion direction.",
-        "variable_definitions": "F = B x I x L (Force on current carrying conductor in magnetic field).",
-        "model_application_example": "Determines rotation direction of electric motor armature."
+        "name": "Law of Conservation of Mass",
+        "statement_or_expression": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+        "variable_definitions": "Sum of mass of reactants = Sum of mass of products",
+        "model_application_example": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Activity 12.2: Mapping Magnetic Field Lines",
-      "objective_or_aim": "To trace magnetic field line pattern around a bar magnet using iron filings.",
+      "activity_or_procedure_title": "Activity 1.1: Burning of Magnesium Ribbon",
+      "objective_or_aim": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Bar magnet",
-        "Cardboard sheet",
-        "Iron filings",
-        "Salt shaker"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "step_by_step_procedure": [
-        "Place bar magnet under cardboard sheet.",
-        "Sprinkle iron filings evenly using shaker.",
-        "Tap cardboard gently."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "expected_observations_or_working": "Iron filings align in curved lines emerging from North pole and entering South pole.",
-      "scientific_or_logical_conclusion": "Visualizes magnetic field lines showing maximum field strength near poles."
+      "expected_observations_or_working": "Magnesium burns with dazzling white flame producing white powder.",
+      "scientific_or_logical_conclusion": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Fig 12.10 Domestic Electric Circuit",
+        "figure_title": "Fig 1.6 Electrolysis of Water",
         "labels_to_learn": [
-          "Live wire (Red/Brown, 220V)",
-          "Neutral wire (Black/Blue, 0V)",
-          "Earth wire (Green/Yellow)",
-          "Electricity Meter",
-          "Fuse Box",
-          "Parallel Sockets"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_labeling_instructions": "Draw 3 parallel line wires entering house through fuse and meter to supply appliance sockets.",
-        "key_structural_details": "Earth wire connects metallic casing of appliances to ground for shock protection."
+        "drawing_or_labeling_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "key_structural_details": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Domestic Wire Color Codes",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Wire Type",
-          "Old Color Code",
-          "New International Color Code",
-          "Voltage Potential"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Live Wire",
-            "Red",
-            "Brown",
-            "220 V AC"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Neutral Wire",
-            "Black",
-            "Blue",
-            "0 V (Ground potential)"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "Earth Wire",
-            "Green",
-            "Green / Yellow",
-            "0 V (Safety earth)"
+            "S",
+            "1",
+            "1"
+          ],
+          [
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -108,18 +126,18 @@
       {
         "exercise_section": "End of Chapter Exercises",
         "question_number": "Q1",
-        "question_text": "Which of the following correctly describes the magnetic field near a long straight wire?",
-        "complete_step_by_step_solution": "Field consists of concentric circles centered on the wire. Option (d) is correct."
+        "question_text": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "complete_step_by_step_solution": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Short-circuiting occurs when live and neutral wires come in direct contact due to damaged insulation.",
+        "passage_or_source_text": "When quicklime (CaO) is added to water, a large amount of heat is evolved forming slaked lime.",
         "questions_and_answers": [
           {
-            "question": "What happens to circuit resistance and current during a short circuit?",
-            "answer": "Resistance drops almost to zero and current increases abruptly to a dangerously high level, causing sparks/fire."
+            "question": "Write the balanced chemical equation for this reaction.",
+            "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
           }
         ]
       }
@@ -129,40 +147,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Which rule determines direction of magnetic field around a straight current conductor?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Fleming's Left-Hand Rule",
-          "Fleming's Right-Hand Rule",
-          "Right-Hand Thumb Rule",
-          "Ohm's Law"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "correct_answer": "Right-Hand Thumb Rule",
-        "brief_explanation": "Thumb along current gives curled finger direction of magnetic field lines."
+        "correct_answer": "Displacement",
+        "brief_explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Why do two magnetic field lines never intersect each other?",
-        "model_answer": "If two field lines intersected at a point, a compass needle placed at that intersection would point in two different directions simultaneously, which is physically impossible.",
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "model_answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly.",
         "key_marking_points": [
-          "Intersection implies two magnetic field directions at one point",
-          "Physically impossible"
+          "Removal of basic magnesium carbonate coating",
+          "Allows direct contact of Mg with oxygen"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Explain working principle of an Electric Motor with labeled diagram.",
-        "model_answer": "Principle: A current-carrying coil placed in a magnetic field experiences a mechanical force causing rotation (Fleming's Left-Hand Rule). Construction: Rectangular armature coil ABCD between magnet poles N-S, connected to split-ring commutator segments P-Q and carbon brushes X-Y. Working: Current in arm AB flows A->B (force downwards); current in CD flows C->D (force upwards), forming anti-clockwise torque. Split-ring reverses current direction every half rotation, ensuring continuous uni-directional rotation."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "model_answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A 5kW electric oven is connected to a 220V domestic circuit equipped with a 5A fuse.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "questions_and_answers": [
           {
-            "question": "What will happen when the oven is switched on?",
-            "answer": "Current drawn I = P / V = 5000 W / 220 V = 22.7 A. Since 22.7 A exceeds the 5 A fuse rating, the fuse wire will melt and break the circuit to prevent fire."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
@@ -170,12 +188,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Confusing Fleming's Left-Hand Rule (Motors) with Right-Hand Thumb Rule (Field direction).",
-      "root_cause": "Mixing up rule names and applications.",
-      "correct_approach": "Use Left-Hand for Force/Motion in Electric Motors; Right-Hand Thumb for Magnetic Field lines around wires."
+      "frequent_student_error": "Confusing oxidation of a compound with oxidation of its element.",
+      "root_cause": "Misunderstanding reactant vs product roles in redox.",
+      "correct_approach": "Identify oxidation/reduction strictly based on the reactants."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C12"
+  "chapter_id": "G10-SCI-U02-C12",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

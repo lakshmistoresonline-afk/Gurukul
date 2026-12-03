@@ -64,14 +64,17 @@ export default function HindiNotesComponent({ data }: HindiNotesProps) {
     return <div className="p-8 text-center text-slate-500">कोई नोट्स उपलब्ध नहीं हैं।</div>;
   }
 
-  const genre = data.genre || '';
-  const author = data.author || '';
-  const themeAndMoral = data.core_theme_and_moral || {};
-  const summaryAndExp = data.detailed_summary_and_explanation || {};
-  const characterSketches = data.character_and_element_sketches || [];
-  const vocabulary = data.exhaustive_vocabulary || data.vocabulary || [];
-  const grammar = data.comprehensive_grammar || data.grammar || {};
-  const questionBank = data.question_bank || data.comprehension_and_extracts || [];
+  const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
+
+  const genre = chData.genre || data.genre || '';
+  const author = chData.author || data.author || '';
+  const themeAndMoral = chData.core_theme_and_moral || chData.centralTheme || data.core_theme_and_moral || {};
+  const summaryAndExp = chData.detailed_summary_and_explanation || chData.detailedBreakdown || data.detailed_summary_and_explanation || {};
+  const summaryText = chData.overview || chData.summary || chData.core_summary || (typeof themeAndMoral === 'string' ? themeAndMoral : themeAndMoral.core_message || themeAndMoral.summary) || '';
+  const characterSketches = chData.character_and_element_sketches || chData.characterAnalysis || data.character_and_element_sketches || [];
+  const vocabulary = chData.exhaustive_vocabulary || chData.vocabulary || chData.key_terms || data.exhaustive_vocabulary || [];
+  const grammar = chData.comprehensive_grammar || chData.grammar || chData.grammarFocus || data.comprehensive_grammar || {};
+  const questionBank = chData.question_bank || chData.comprehension_and_extracts || data.question_bank || [];
 
   return (
     <div className="space-y-6">
@@ -118,10 +121,15 @@ export default function HindiNotesComponent({ data }: HindiNotesProps) {
           </div>
 
           <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">मूल भाव एवं सारांश</h3>
-          {themeAndMoral.core_message && (
-            <p className="text-slate-700 text-sm leading-relaxed font-medium">
-              {renderSafeText(themeAndMoral.core_message)}
+          {summaryText && (
+            <p className="text-slate-800 text-sm sm:text-base leading-relaxed font-medium">
+              {renderSafeText(summaryText)}
             </p>
+          )}
+          {themeAndMoral.core_message && themeAndMoral.core_message !== summaryText && (
+            <div className="p-4 bg-indigo-50/70 border border-indigo-100 rounded-2xl text-xs font-bold text-indigo-900">
+              मुख्य संदेश: {renderSafeText(themeAndMoral.core_message)}
+            </div>
           )}
 
           {summaryAndExp.stanzas_or_paragraphs && Array.isArray(summaryAndExp.stanzas_or_paragraphs) && (

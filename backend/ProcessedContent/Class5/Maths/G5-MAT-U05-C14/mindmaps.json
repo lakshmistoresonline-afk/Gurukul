@@ -1,132 +1,145 @@
 {
   "chapter_number": 14,
-  "chapter_title": "Maps and Locations",
+  "chapter_title": "Travelling, Now and Then",
   "mind_map": {
-    "root_node": "Maps and Locations (Cardinal Directions, Grid Coordinates & Map Scale)",
+    "root_node": "Travelling, Now and Then (5-Digit Numbers, Indian Place Value & Travel Logistics)",
     "main_branches": [
       {
-        "branch_title": "1. Cardinal Directions & Compass Navigation",
+        "branch_title": "1. Historical Transport & Large Number Context",
         "sub_branches": [
           {
-            "sub_title": "Orientation Standards & Sun Navigation",
+            "sub_title": "Transport Evolution & Scale",
             "key_nodes": [
-              "Four Main Cardinal Directions: North (N, top of map), South (S, bottom), East (E, right), West (W, left)",
-              "Sun Orientation Rule: Sun rises in East, sets in West",
-              "Opposite Cardinal Pairs: North <-> South; East <-> West"
+              "Historical Modes: Walking, animal-driven carts, hand-paddled log boats (limited distance range)",
+              "Modern High-Speed Modes: Motor boats, diesel/electric trains, highway buses, aviation",
+              "Numerical Scale Shift: Scaling daily travel range from single-digit km to 5-digit km magnitudes (up to 99,999 km)"
             ],
-            "misconception_alert": "Confusing left/right relative turn directions with fixed compass directions.",
-            "formula_or_rule": "Compass Rose Rule: Clockwise sequence is N -> E -> S -> W.",
-            "real_world_application": "Siberian crane migration path tracking, sea navigation, and hiking."
+            "misconception_alert": "Believing larger physical vehicle size automatically implies higher speed or longer distance travel.",
+            "formula_or_rule": "Range Expansion Rule: Transport technological progress increases travel distance capability exponentially.",
+            "real_world_application": "Comparing historical trade routes with modern national highway networks."
           },
           {
-            "sub_title": "Intermediate Directions & Compass Rose",
+            "sub_title": "5-Digit Place Value Structure",
             "key_nodes": [
-              "Four Intermediate Directions: North-East (NE), South-East (SE), South-West (SW), North-West (NW)",
-              "45° Angular Bisection: Intermediate directions bisect 90° cardinal right angles",
-              "Magnetic Compass Needle: Magnetized needle always aligns along magnetic North-South axis"
+              "Positional Columns (Right to Left): Ones (O), Tens (T), Hundreds (H), Thousands (Th), Ten Thousands (TTh)",
+              "Baseline Magnitude: 10 Thousand = 10,000 (First 5-digit number, 4 zeroes)",
+              "Maximum 5-Digit Value: 99,999 (9 Ten Thousands + 9 Thousands + 9 Hundreds + 9 Tens + 9 Ones)",
+              "Ten Thousands Period: Grouping (TTh, Th) into thousands period separated by Indian system comma (e.g., 58,042)"
             ],
-            "misconception_alert": "Naming intermediate directions as 'East-North' instead of standard 'North-East'.",
-            "formula_or_rule": "Intermediate Direction Rule: Always lead with North or South (e.g., NE, SE, SW, NW).",
-            "real_world_application": "Aviation flight headings, weather wind direction reporting, and maritime navigation."
+            "misconception_alert": "Confusing a digit's face value with its positional place value (e.g., in 74,520, face value is 7 but place value is 70,000).",
+            "formula_or_rule": "Place Value = Digit x Column Weight (e.g., 7 x 10,000 = 70,000).",
+            "real_world_application": "Reading 5-digit population statistics and highway milestone markings."
           }
         ]
       },
       {
-        "branch_title": "2. Cartesian Grid Coordinate System (x, y)",
+        "branch_title": "2. Number Operations, Ordering & Formations",
         "sub_branches": [
           {
-            "sub_title": "Coordinate Plotting & Origin",
+            "sub_title": "Expanded Form & Decompositions",
             "key_nodes": [
-              "Coordinate Pair Structure: (x, y) where x = Horizontal column index, y = Vertical row index",
-              "Origin Point: (0, 0) intersection of horizontal baseline and vertical axis",
-              "Plotting Protocol: Move x units right from origin, then y units up"
+              "Additive Decomposition: Expressing numbers as sum of place values (e.g., 67,543 = 60,000 + 7,000 + 500 + 40 + 3)",
+              "Predecessor & Successor: Predecessor = Number - 1; Successor = Number + 1",
+              "Transition Points: 9,999 + 1 = 10,000 (4-digit to 5-digit boundary)"
             ],
-            "misconception_alert": "Reversing horizontal (x) and vertical (y) coordinates (plotting (x,y) as (y,x)).",
-            "formula_or_rule": "Coordinate Rule: Always read (Horizontal X, Vertical Y).",
-            "real_world_application": "City street grid navigation, seating chart locations, and GPS mapping."
+            "misconception_alert": "Omitting zero terms in expanded form notation (e.g., writing 50,402 as 50,000 + 400 + 2 instead of accounting for 0 Thousands).",
+            "formula_or_rule": "Expanded Form = Sum of (Digit x Place Value Weight) for all non-zero digits.",
+            "real_world_application": "Breaking down bank cheque amounts and financial receipts."
           },
           {
-            "sub_title": "Taxicab Grid Distance & Route Tracing",
+            "sub_title": "Digit Permutations & Comparative Analysis",
             "key_nodes": [
-              "Taxicab Grid Distance: Distance = |x2 - x1| + |y2 - y1| (blocks traveled along grid lines)",
-              "Grid Enclosed Area: Length x Width calculated from coordinate bounds",
-              "Shortest Grid Path: Multiple distinct grid paths can share equal taxicab distance"
+              "Column-by-Column Comparison: Compare digits from leftmost place (Ten Thousands) to rightmost (Ones)",
+              "Greatest Number Formation: Arrange given digits in strict descending order (e.g., digits 3,0,8,5,2 -> 85,320)",
+              "Smallest Number Formation: Arrange digits in ascending order, ensuring leading digit is non-zero (e.g., digits 3,0,8,5,2 -> 20,358)"
             ],
-            "misconception_alert": "Measuring diagonal Euclidean distance across grid blocks instead of taxicab block distance.",
-            "formula_or_rule": "Taxicab Distance Formula: D = |Delta X| + |Delta Y|.",
-            "real_world_application": "Urban delivery driver routing, robotics grid navigation, and chessboard movements."
+            "misconception_alert": "Placing zero as the leading digit when forming smallest n-digit numbers (e.g., 02,358 is a 4-digit value, not 5-digit).",
+            "formula_or_rule": "Comparative Rule: A number with a larger digit in the highest place value column is strictly greater.",
+            "real_world_application": "Sorting vehicle license plate numbers and highway registration codes."
           }
         ]
       },
       {
-        "branch_title": "3. Map Reading, Legends & Scale Translations",
+        "branch_title": "3. Rounding Off, Estimation & Speed Calculations",
         "sub_branches": [
           {
-            "sub_title": "Cartographic Symbols & Metro Maps",
+            "sub_title": "Rounding Off Benchmarks",
             "key_nodes": [
-              "Map Legend / Key: Decoding colored lines, markers, icons (e.g., Delhi Metro line colors)",
-              "Route Tracing: Identifying interchange stations and counting stop counts",
-              "Physical Map Conventions: Blue = Water bodies, Green = Forests, Brown = Mountains"
+              "Nearest Tens Rule: Inspect ones digit; if >= 5, round tens up, else round down",
+              "Nearest Hundreds Rule: Inspect tens digit; if >= 5, round hundreds up",
+              "Nearest Thousands Rule: Inspect hundreds digit; if >= 5, round thousands up",
+              "Logistical Utility: Enables rapid mental estimation for fuel budgets and total travel times"
             ],
-            "misconception_alert": "Misinterpreting line color codes on transit maps as physical track colors.",
-            "formula_or_rule": "Map Legend Rule: Refer to Key legend to decode abstract line colors and markers.",
-            "real_world_application": "Navigating subway networks, tourist sightseeing, and environmental maps."
+            "misconception_alert": "Rounding down when the decision digit is exactly 5 (5 requires rounding up to higher benchmark).",
+            "formula_or_rule": "Benchmark Rule: Decision digit >= 5 -> Target place incremented by 1; trailing digits set to 0.",
+            "real_world_application": "Estimating total road trip expenses, fuel volume required, and hotel stays."
           },
           {
-            "sub_title": "Map Scale Reduction & Ground Distance",
+            "sub_title": "Odometer Deltas & Speed-Distance-Time Math",
             "key_nodes": [
-              "Scale Reduction Factor: Ratio scaling large ground distances onto printable paper (e.g., 1 cm = 5 km)",
-              "Ground Distance Calculation: Ground Distance = Map Distance (cm) x Scale Factor (km/cm)",
-              "Map Distance Calculation: Map Distance = Ground Distance / Scale Factor"
+              "Odometer Tracking: Final Odometer Reading - Initial Odometer Reading = Net Distance Covered",
+              "Speed Formula: Speed = Distance / Time (e.g., 200 km in 4 hours = 50 km/h)",
+              "Distance Formula: Distance = Speed x Time (e.g., 60 km/h for 3.5 hours = 210 km)",
+              "Time Formula: Time = Distance / Speed"
             ],
-            "misconception_alert": "Measuring map distance with ruler without multiplying by scale factor.",
-            "formula_or_rule": "Map Scale Conversion: Ground Distance = Map Distance x Scale Factor.",
-            "real_world_application": "Reading transit route maps, architectural floor plans, and atlas maps."
+            "misconception_alert": "Adding initial and final odometer readings instead of subtracting them to find distance.",
+            "formula_or_rule": "Distance Delta = Reading_final - Reading_initial; Distance = Speed x Time.",
+            "real_world_application": "Monitoring commercial bus transit logs, train arrival schedules, and vehicle fuel efficiency."
           }
         ]
       }
     ]
   },
   "image_asset": {
-    "chapter_number": 14,
-    "image_id": "ch14_cartesian_grid",
-    "file_name": "ch14_cartesian_grid.png",
-    "local_url": "/assets/images/ch14_cartesian_grid.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "Cartesian Grid Coordinates & Navigation Map",
-    "description": "Cartesian coordinate grid system with origin (0,0), X-axis, Y-axis, and plotted coordinate points (x, y).",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Origin Point (0,0)",
-        "x_percent": 20.0,
-        "y_percent": 80.0,
-        "w_percent": 10.0,
-        "h_percent": 10.0
-      },
-      {
-        "label": "Horizontal X-Axis",
-        "x_percent": 50.0,
-        "y_percent": 82.0,
-        "w_percent": 50.0,
-        "h_percent": 5.0
-      },
-      {
-        "label": "Vertical Y-Axis",
-        "x_percent": 18.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
         "y_percent": 45.0,
-        "w_percent": 5.0,
-        "h_percent": 50.0
+        "w_percent": 12.0,
+        "h_percent": 15.0
       },
       {
-        "label": "Plotted Location Point (4,3)",
-        "x_percent": 60.0,
-        "y_percent": 50.0,
-        "w_percent": 8.0,
-        "h_percent": 8.0
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
+        "x_percent": 50.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
       }
     ]
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C14"
+  "chapter_id": "G5-MAT-U05-C14",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

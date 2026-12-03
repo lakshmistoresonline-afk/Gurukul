@@ -1,18 +1,29 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Heredity",
-  "unit_or_theme": "World of Living",
+  "chapter_title": "Chemical Reactions and Equations",
+  "unit_or_theme": "Chemical Substances - Nature and Behaviour",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Explains inheritance principles based on Mendel's monohybrid and dihybrid pea plant experiments. Details dominant vs recessive traits, gene expression mechanisms, and XX/XY chromosomal sex determination in humans.",
+    "chapter_executive_summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "8.1 Inheritance of Traits",
-        "full_explanation": "Mendel crossed pure tall (TT) and dwarf (tt) pea plants. F1 generation yielded all tall (Tt) plants. F2 self-pollination yielded 3 tall : 1 dwarf phenotypic ratio and 1 TT : 2 Tt : 1 tt genotypic ratio.",
+        "section_number_title": "1.1 Chemical Equations",
+        "full_explanation": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Genetics Note",
-            "box_title": "Why Pea Plants?",
-            "full_content": "Pisum sativum was chosen due to distinct contrasting traits, short life cycle, self-pollination, and fertile offspring."
+            "box_type": "Important Note",
+            "box_title": "State Symbols",
+            "full_content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_title": "1.2 Types of Chemical Reactions",
+        "full_explanation": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "Daily Life Note",
+            "box_title": "Respiration as Exothermic",
+            "full_content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -21,71 +32,90 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Allele",
-        "definition": "One of two or more alternative forms of a gene occupying the same locus on homologous chromosomes.",
-        "contextual_example_or_usage": "T (tall allele) and t (dwarf allele).",
+        "term": "Combination Reaction",
+        "definition": "A chemical reaction in which two or more substances combine to form a single product.",
+        "contextual_example_or_usage": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "Redox Reaction",
+        "definition": "A reaction where oxidation and reduction occur simultaneously.",
+        "contextual_example_or_usage": "CuO + H2 -> Cu + H2O",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Mendelian Dihybrid Ratio",
-        "statement_or_expression": "F2 Phenotypic Ratio = 9 : 3 : 3 : 1",
-        "variable_definitions": "9 Round Yellow : 3 Round Green : 3 Wrinkled Yellow : 1 Wrinkled Green.",
-        "model_application_example": "Demonstrates Law of Independent Assortment."
+        "name": "Law of Conservation of Mass",
+        "statement_or_expression": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+        "variable_definitions": "Sum of mass of reactants = Sum of mass of products",
+        "model_application_example": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Activity 8.1: Observing Ear Lobe Inheritance",
-      "objective_or_aim": "To study trait variations in human populations.",
+      "activity_or_procedure_title": "Activity 1.1: Burning of Magnesium Ribbon",
+      "objective_or_aim": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Classroom student data sheet"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "step_by_step_procedure": [
-        "Examine ear lobes of all classmates.",
-        "Classify into free ear lobes vs attached ear lobes.",
-        "Calculate percentage of each."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "expected_observations_or_working": "Majority of students possess free ear lobes (dominant trait); fewer possess attached ear lobes (recessive).",
-      "scientific_or_logical_conclusion": "Human physical traits follow Mendelian inheritance patterns."
+      "expected_observations_or_working": "Magnesium burns with dazzling white flame producing white powder.",
+      "scientific_or_logical_conclusion": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Fig 8.6 Sex Determination in Humans",
+        "figure_title": "Fig 1.6 Electrolysis of Water",
         "labels_to_learn": [
-          "Mother (XX)",
-          "Father (XY)",
-          "Egg (X)",
-          "Sperm (X or Y)",
-          "Female Child (XX)",
-          "Male Child (XY)"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_labeling_instructions": "Draw Punnett square cross between XX mother and XY father showing 50% XX and 50% XY outcome.",
-        "key_structural_details": "Father determines the sex of the child based on whether X or Y sperm fertilizes the egg."
+        "drawing_or_labeling_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "key_structural_details": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Mendel Monohybrid Cross Punnett Square",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Gametes",
-          "T",
-          "t"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "T",
-            "TT (Tall)",
-            "Tt (Tall)"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "t",
-            "Tt (Tall)",
-            "tt (Dwarf)"
+            "H",
+            "2",
+            "2"
+          ],
+          [
+            "S",
+            "1",
+            "1"
+          ],
+          [
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -96,18 +126,18 @@
       {
         "exercise_section": "End of Chapter Exercises",
         "question_number": "Q1",
-        "question_text": "A Mendelian experiment consisted of breeding tall pea plants bearing violet flowers with short pea plants bearing white flowers. Progeny were all tall with violet flowers. Genotype of tall parent is?",
-        "complete_step_by_step_solution": "All progeny tall and violet indicates pure homozygous dominant for both traits (TTWW). Option (c) TTWW is correct."
+        "question_text": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "complete_step_by_step_solution": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "Sex determination in humans is genetically controlled by sex chromosomes.",
+        "passage_or_source_text": "When quicklime (CaO) is added to water, a large amount of heat is evolved forming slaked lime.",
         "questions_and_answers": [
           {
-            "question": "What is the probability of a human couple having a male child?",
-            "answer": "50% (1:1 ratio), because father contributes 50% X sperms and 50% Y sperms."
+            "question": "Write the balanced chemical equation for this reaction.",
+            "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
           }
         ]
       }
@@ -117,40 +147,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "What is the phenotypic ratio of a Mendelian monohybrid cross in F2 generation?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "1:2:1",
-          "3:1",
-          "9:3:3:1",
-          "2:1"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "correct_answer": "3:1",
-        "brief_explanation": "3 dominant phenotype (Tall) to 1 recessive phenotype (Dwarf)."
+        "correct_answer": "Displacement",
+        "brief_explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "How do genes control traits in living organisms?",
-        "model_answer": "Cellular DNA contains information for synthesizing specific proteins. Enzymes (proteins) catalyze chemical reactions producing hormones/pigments that express physical traits (e.g. growth hormone enzyme efficiency controls plant height).",
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "model_answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly.",
         "key_marking_points": [
-          "Gene codes for specific protein/enzyme",
-          "Enzyme activity determines cellular trait expression"
+          "Removal of basic magnesium carbonate coating",
+          "Allows direct contact of Mg with oxygen"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Explain inheritance of two contrasting pairs of traits (Dihybrid cross) with Punnett square and state law inferred.",
-        "model_answer": "Cross pure Round Yellow (RRYY) with Wrinkled Green (rryy). F1 yields RrYy (Round Yellow). F2 selfing yields 9 Round Yellow : 3 Round Green : 3 Wrinkled Yellow : 1 Wrinkled Green. Inferred Law of Independent Assortment: Alleles of different genes segregate independently during gamete formation."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "model_answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "In a family, relatives blame the mother for giving birth to three consecutive female children.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "questions_and_answers": [
           {
-            "question": "Is the mother scientifically responsible for the sex of children? Justify.",
-            "answer": "No. Mother produces only X-containing eggs. Sex is determined by whether the father's sperm carries an X chromosome (producing female XX) or Y chromosome (producing male XY)."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
@@ -158,12 +188,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Confusing genotypic ratio (1:2:1) with phenotypic ratio (3:1) in monohybrid cross.",
-      "root_cause": "Failing to distinguish physical appearance from allele combinations.",
-      "correct_approach": "Always label Phenotypic (3 Tall: 1 Dwarf) vs Genotypic (1 TT : 2 Tt : 1 tt) explicitly."
+      "frequent_student_error": "Confusing oxidation of a compound with oxidation of its element.",
+      "root_cause": "Misunderstanding reactant vs product roles in redox.",
+      "correct_approach": "Identify oxidation/reduction strictly based on the reactants."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C08"
+  "chapter_id": "G10-SCI-U03-C08",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

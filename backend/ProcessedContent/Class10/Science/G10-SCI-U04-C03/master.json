@@ -1,17 +1,28 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Metals and Non-metals",
+  "chapter_title": "Chemical Reactions and Equations",
   "zero_omission_notes": {
-    "summary": "Details physical/chemical traits of metals and non-metals, ionic compound formation, reactivity series, extraction metallurgy (roasting, calcination, thermit process), and corrosion prevention.",
+    "summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_sections": [
       {
-        "section_number_and_title": "3.1 Physical Properties & Exceptions",
-        "full_notes": "Metals are malleable, ductile, lustrous, good conductors. Exceptions: Mercury is liquid; Gallium/Caesium melt on palm; Iodine is lustrous non-metal; Carbon graphite conducts electricity.",
+        "section_number_and_title": "1.1 Chemical Equations",
+        "full_notes": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Fact",
-            "title": "Ductility of Gold",
-            "content": "Gold is the most ductile metal; 1 gram of gold can be drawn into a wire 2 km long."
+            "type": "Important Note",
+            "title": "State Symbols",
+            "content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Types of Chemical Reactions",
+        "full_notes": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Daily Life Note",
+            "title": "Respiration as Exothermic",
+            "content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -19,58 +30,67 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 3.12: Action of Iron Nail on CuSO4 Solution",
-      "aim_or_objective": "To demonstrate metal displacement based on reactivity series.",
+      "activity_or_method_id": "Activity 1.1: Burning of Magnesium Ribbon",
+      "aim_or_objective": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Iron nails",
-        "Copper sulphate solution",
-        "Test tubes",
-        "Thread"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "procedure_or_steps": [
-        "Immerse iron nail in blue CuSO4 solution for 20 minutes.",
-        "Observe color change in solution and nail surface."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "observations_or_results": "Blue CuSO4 solution turns pale green (FeSO4); reddish-brown copper deposits on iron nail.",
-      "conclusion_or_principle": "Iron is more reactive than copper: Fe + CuSO4 -> FeSO4 + Cu."
+      "observations_or_results": "Magnesium burns with dazzling white flame producing white powder.",
+      "conclusion_or_principle": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Table 3.2 Activity Series of Metals",
+        "figure_id_and_title": "Fig 1.6 Electrolysis of Water",
         "labels_and_components": [
-          "K, Na, Ca, Mg, Al (Most reactive)",
-          "Zn, Fe, Pb, H (Moderate)",
-          "Cu, Hg, Ag, Au (Least reactive)"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_reading_instructions": "Arrange symbols vertically in decreasing reactivity order.",
-        "structural_or_conceptual_explanation": "Metals above Hydrogen displace H2 gas from dilute acids."
+        "drawing_or_reading_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "structural_or_conceptual_explanation": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Table 3.4 Melting and Boiling Points of Ionic Compounds",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Compound",
-          "Melting Point (K)",
-          "Boiling Point (K)"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "NaCl",
-            "1074",
-            "1686"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "CaO",
-            "2850",
-            "3120"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "MgCl2",
-            "981",
-            "1685"
+            "S",
+            "1",
+            "1"
+          ],
+          [
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -78,80 +98,89 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Amphoteric Oxide",
-      "definition_or_meaning": "Metal oxides that react with both acids and bases to produce salt and water.",
+      "term_or_concept": "Combination Reaction",
+      "definition_or_meaning": "A chemical reaction in which two or more substances combine to form a single product.",
       "si_unit_or_notation": "Noun",
-      "example_or_application": "Al2O3 and ZnO are amphoteric oxides."
+      "example_or_application": "CaO(s) + H2O(l) -> Ca(OH)2(aq)"
     },
     {
-      "term_or_concept": "Thermit Reaction",
-      "definition_or_meaning": "Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Heat",
-      "si_unit_or_notation": "Exothermic reduction of Iron(III) oxide by Aluminium producing molten iron.",
-      "example_or_application": "Used in welding railway tracks on site."
+      "term_or_concept": "Redox Reaction",
+      "definition_or_meaning": "A reaction where oxidation and reduction occur simultaneously.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CuO + H2 -> Cu + H2O"
+    },
+    {
+      "term_or_concept": "Law of Conservation of Mass",
+      "definition_or_meaning": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+      "si_unit_or_notation": "Sum of mass of reactants = Sum of mass of products",
+      "example_or_application": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Which pair gives displacement reaction?",
-        "answer": "(d) AgNO3 solution and copper metal. Copper is more reactive than silver and displaces it."
+        "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "answer": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Which metal is stored under kerosene oil?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Sodium",
-          "Magnesium",
-          "Zinc",
-          "Calcium"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "answer": "Sodium",
-        "explanation": "Sodium reacts vigorously with oxygen and moisture in air, catching fire."
+        "answer": "Displacement",
+        "explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Give reasons why Aluminium is used for cooking utensils despite high reactivity.",
-        "answer": "Aluminium reacts with oxygen to form a thin, strong, non-porous protective oxide layer (Al2O3) that prevents further corrosion. It is also light and a good conductor of heat."
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Write chemical equations for roasting and calcination of Zinc ores.",
-        "answer": "Roasting: 2ZnS + 3O2 -> 2ZnO + 2SO2. Calcination: ZnCO3 -> ZnO + CO2."
+        "question": "Write the balanced chemical equation for this reaction.",
+        "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Describe the electrolytic refining of crude copper with diagram setup details.",
-        "answer": "Anode: Impure crude copper block. Cathode: Thin sheet of pure copper. Electrolyte: Acidified CuSO4 solution. On passing current, pure Cu dissolves from anode and deposits at cathode (Cu2+ + 2e- -> Cu). Insoluble impurities settle at bottom as anode mud."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "Iron nails placed in test tube A (water+air) rust, but nails in B (boiled water+oil layer) and C (dry calcium chloride) do not.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "qa": [
           {
-            "question": "What conditions are essential for iron rusting based on this experiment?",
-            "answer": "Both oxygen (air) and moisture (water) are simultaneously required for rusting."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Thinking ionic compounds conduct electricity in solid state.",
-        "correct_fact_or_method": "State that ionic compounds conduct electricity only in molten or aqueous state due to free moving ions."
+        "common_error_or_misconception": "Confusing oxidation of a compound with oxidation of its element.",
+        "correct_fact_or_method": "Identify oxidation/reduction strictly based on the reactants."
       }
     ]
   },
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C03"
+  "chapter_id": "G10-SCI-U04-C03",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

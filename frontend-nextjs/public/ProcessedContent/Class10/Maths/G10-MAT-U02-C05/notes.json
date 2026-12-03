@@ -1,29 +1,29 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Arithmetic Progressions",
-  "unit_or_theme": "Algebra",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Introduces sequences where each term is obtained by adding a fixed common difference 'd' to the preceding term, deriving formulas for the nth term an = a + (n-1)d and sum of n terms Sn = n/2 [2a + (n-1)d].",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "5.1 Definition & General Term of an AP",
-        "full_explanation": "An AP is a list of numbers in which each term is obtained by adding a constant d to the preceding term. General form: a, a+d, a+2d, ... nth term: an = a + (n-1)d.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Formula",
-            "box_title": "nth Term of AP",
-            "full_content": "an = a + (n - 1)d, where a is first term and d is common difference."
+            "box_type": "Theorem",
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "5.2 Sum of First n Terms of an AP",
-        "full_explanation": "Sn = n/2 [2a + (n-1)d] or Sn = n/2 [a + l], where l is the last term.",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Historical Note",
-            "box_title": "Gauss Trick",
-            "full_content": "Carl Friedrich Gauss summed 1 to 100 instantly as a boy by pairing terms (1+100, 2+99...)."
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,79 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Common Difference (d)",
-        "definition": "The fixed difference between consecutive terms of an AP: d = a_(k+1) - a_k.",
-        "contextual_example_or_usage": "For 2, 7, 12..., d = 5.",
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Finite AP",
-        "definition": "An AP containing a finite number of terms, possessing a clear last term.",
-        "contextual_example_or_usage": "2, 4, 6, 8, 10",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Sum of First n Terms",
-        "statement_or_expression": "Sn = (n / 2) * [2a + (n - 1)d] = (n / 2) * [a + l]",
-        "variable_definitions": "a = first term, d = common difference, n = number of terms, l = last term",
-        "model_application_example": "Sum of first 100 positive integers = 100 * 101 / 2 = 5050."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Determining if a Sequence forms an AP",
-      "objective_or_aim": "Check if 2, 4, 8, 16... is an AP.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "Difference computation"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "a2 - a1 = 4 - 2 = 2",
-        "a3 - a2 = 8 - 4 = 4",
-        "Compare differences: 2 != 4",
-        "Since d is not constant, sequence is NOT an AP."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "Differences between successive terms vary.",
-      "scientific_or_logical_conclusion": "Requires constant d to be an AP."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Staircase Model of AP",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "Step height (a)",
-          "Step increment (d)"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw steps increasing uniformly in height.",
-        "key_structural_details": "Visualizing equal step additions reflecting constant difference d."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "AP Formulas Quick Reference",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Target Variable",
-          "Formula",
-          "Required Inputs"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "nth term (an)",
-            "a + (n-1)d",
-            "a, n, d"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "Sum of n terms (Sn)",
-            "n/2 [2a + (n-1)d]",
-            "a, n, d"
-          ],
-          [
-            "Sum using last term",
-            "n/2 [a + l]",
-            "a, n, l"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -113,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 5.2",
-        "question_number": "Q4",
-        "question_text": "Which term of the AP 3, 8, 13, 18... is 78?",
-        "complete_step_by_step_solution": "a = 3, d = 5. an = 78 => 3 + (n-1)5 = 78 => 5(n-1) = 75 => n-1 = 15 => n = 16. 16th term."
+        "exercise_section": "Exercise 1.1",
+        "question_number": "Q1",
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "The sum of the first n positive integers is given by Sn = n(n+1)/2...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "Find sum of first 10 natural numbers.",
-            "answer": "10(11)/2 = 55."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -136,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "11th term of AP -3, -1/2, 2... is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "28",
-          "22",
-          "-38",
-          "-46.5"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "22",
-        "brief_explanation": "a = -3, d = -1/2 - (-3) = 5/2. a11 = -3 + 10(5/2) = -3 + 25 = 22."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Find sum of first 22 terms of AP 8, 3, -2...",
-        "model_answer": "a = 8, d = -5, n = 22. S22 = 22/2 [2(8) + (22-1)(-5)] = 11 [16 - 105] = 11 [-89] = -979.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Formula identification",
-          "Value substitution",
-          "Final product calculation"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "If sum of first 7 terms of AP is 49 and that of 17 terms is 289, find sum of first n terms.",
-        "model_answer": "S7 = 7/2 [2a+6d] = 49 => a+3d = 7. S17 = 17/2 [2a+16d] = 289 => a+8d = 17. Subtracting gives 5d = 10 => d = 2, a = 1. Sn = n/2 [2(1) + (n-1)2] = n/2 [2n] = n^2."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A manufacturer of TV sets produced 600 sets in 3rd year and 700 sets in 7th year, assuming uniform annual increase.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Find production in 1st year.",
-            "answer": "a3 = a+2d = 600, a7 = a+6d = 700 => 4d = 100 => d = 25. First year a = 550."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -178,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Confusing an (nth term value) with n (term position number).",
-      "root_cause": "Semantic confusion between position and value.",
-      "correct_approach": "n must always be a positive integer representing position; an is the actual numerical value at that position."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 5: Arithmetic Progressions. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -199,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 5 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -211,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 5",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -222,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C05"
+  "chapter_id": "G10-MAT-U02-C05",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

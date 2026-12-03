@@ -1,89 +1,166 @@
 {
   "chapter_number": 9,
-  "chapter_title": "Symmetry",
+  "chapter_title": "Patterns in Mathematics",
   "mind_map": {
-    "root_topic": "Chapter 9: Symmetry",
+    "root_topic": "Chapter 1: Patterns in Mathematics",
     "branches": [
       {
-        "theme": "9.1 Reflectional (Line) Symmetry",
+        "theme": "1.1 Patterns All Around Us & What is Mathematics?",
         "sub_branches": [
           {
-            "concept_or_rule": "Axis of Symmetry & Mirror Half Overlap",
+            "concept_or_rule": "Nature & Daily Life Patterns",
             "step_by_step_procedure": [
-              "A figure has line symmetry if an axis divides it into two mirror-image halves.",
-              "Folding along line of symmetry causes both halves to coincide perfectly."
+              "Observe regularities in daily events (calendar cycles, financial transactions, architectural tilings, leaf arrangements).",
+              "Identify repeating units or structural rules governing the arrangement."
             ],
             "formulas_and_identities": [
-              "Reflection Condition: Point (x, y) maps to (-x, y) across y-axis"
+              "Pattern Rule: Sequence term T_n = f(n)"
             ],
-            "example_problem": "An isosceles triangle has 1 line of symmetry (vertical altitude)."
+            "example_problem": "Identify rule in daily calendar days: Sunday, Monday... Repeats every 7 days (Mod 7 cycle)."
           },
           {
-            "concept_or_rule": "Line Symmetry in Regular Polygons",
+            "concept_or_rule": "Mathematics as the Search for Patterns",
             "step_by_step_procedure": [
-              "A regular polygon with n sides has equal sides and angles.",
-              "It possesses exactly n lines of reflection symmetry."
+              "Combine artistic creativity with scientific rigor to explore structural connections.",
+              "Formulate hypotheses about why patterns occur.",
+              "Prove generalizations logically to establish universal mathematical laws."
             ],
             "formulas_and_identities": [
-              "Lines of Symmetry (Regular n-gon) = n"
+              "Pattern Discovery -> Generalization -> Mathematical Proof"
             ],
-            "example_problem": "Equilateral triangle (n=3) has 3 lines; Square (n=4) has 4 lines; Regular pentagon (n=5) has 5 lines."
+            "example_problem": "Why do consecutive odd sums form square numbers? Proved visually via L-shaped gnomons."
           }
         ]
       },
       {
-        "theme": "9.2 Rotational Symmetry & Order",
+        "theme": "1.2 Natural Number Sequences & Term Rules",
         "sub_branches": [
           {
-            "concept_or_rule": "Center of Rotation & Symmetry Order",
+            "concept_or_rule": "Fundamental Sequences (Counting, Even, Odd)",
             "step_by_step_procedure": [
-              "A shape has rotational symmetry if it matches its original orientation after rotation < 360° around center point O.",
-              "Order n equals total matching orientations during a full 360° turn."
+              "Counting numbers: Start at 1, add 1 sequentially (1, 2, 3, 4...).",
+              "Even numbers: Start at 2, add 2 sequentially (2, 4, 6, 8...).",
+              "Odd numbers: Start at 1, add 2 sequentially (1, 3, 5, 7...)."
             ],
             "formulas_and_identities": [
-              "Order n = Total matching positions in 360°"
+              "Counting Numbers: T_n = n",
+              "Even Numbers: T_n = 2n",
+              "Odd Numbers: T_n = 2n - 1"
             ],
-            "example_problem": "A 4-blade windmill matches original position 4 times in 360° (Order 4)."
+            "example_problem": "Find the 15th odd number: T_15 = 2(15) - 1 = 29."
           },
           {
-            "concept_or_rule": "Smallest Angle of Rotational Symmetry",
+            "concept_or_rule": "Exponential & Recurrence Sequences (Powers & Virahānka)",
             "step_by_step_procedure": [
-              "Calculate smallest rotation angle = 360° / Order n.",
-              "360° MUST be an exact integer multiple of smallest rotation angle."
+              "Powers of 2: Start at 1, multiply by 2 successively (1, 2, 4, 8, 16...).",
+              "Powers of 3: Start at 1, multiply by 3 successively (1, 3, 9, 27, 81...).",
+              "Virahānka (Fibonacci) sequence: Set V_1 = 1, V_2 = 2; add preceding two terms (1, 2, 3, 5, 8, 13, 21...)."
             ],
             "formulas_and_identities": [
-              "Smallest Rotational Angle = 360° / n"
+              "Powers of 2: P_n = 2^(n-1)",
+              "Powers of 3: P_n = 3^(n-1)",
+              "Virahānka Recurrence: V_n = V_{n-1} + V_{n-2} (V_1 = 1, V_2 = 2)"
             ],
-            "example_problem": "Square (Order 4): Smallest angle = 360° / 4 = 90°. Equilateral triangle (Order 3): 360° / 3 = 120°."
+            "example_problem": "Find 7th Virahānka number: 1, 2, 3, 5, 8, 13, 21. Answer: 21."
           }
         ]
       },
       {
-        "theme": "9.3 Combined Symmetry in Cultural & Natural Objects",
+        "theme": "1.3 Visualising Number Sequences through Geometric Arrays",
         "sub_branches": [
           {
-            "concept_or_rule": "Ashoka Chakra Geometry & Symmetry",
+            "concept_or_rule": "2D Dot Arrays (Triangular, Square, Hexagonal)",
             "step_by_step_procedure": [
-              "24 equally spaced spokes divide 360° into 24 sectors.",
-              "Possesses 24 lines of reflection symmetry and rotational symmetry of Order 24.",
-              "Smallest angle of rotational symmetry = 360° / 24 = 15°."
+              "Triangular numbers: Arrange dots in equilateral triangles (1, 3, 6, 10, 15...).",
+              "Square numbers: Arrange dots in square grids (1, 4, 9, 16, 25...).",
+              "Hexagonal numbers: Arrange dots in concentric regular hexagonal rings (1, 7, 19, 37...)."
             ],
             "formulas_and_identities": [
-              "Ashoka Chakra Angle = 360° / 24 = 15°"
+              "Triangular Number Formula: T_n = n(n + 1) / 2",
+              "Square Number Formula: S_n = n^2",
+              "Hexagonal Ring Formula: H_n = 1 + 3n(n - 1)"
             ],
-            "example_problem": "Rotate Ashoka Chakra by 15° -> Looks identical to original."
+            "example_problem": "Calculate the 5th triangular number T_5: 5(6)/2 = 15."
           },
           {
-            "concept_or_rule": "Rectangle Diagonal Non-Symmetry Fallacy",
+            "concept_or_rule": "3D Spatial Arrays (Cube Numbers)",
             "step_by_step_procedure": [
-              "Examine non-square rectangle diagonals.",
-              "Diagonals divide rectangle into congruent triangles, BUT folding along diagonal causes vertices to overhang.",
-              "Conclude rectangle has only 2 lines of symmetry (midsegments), NOT 4."
+              "Stack 2D square dot layers into 3D cubic prisms.",
+              "An n x n x n cube array contains n^3 dots."
             ],
             "formulas_and_identities": [
-              "Non-square Rectangle Lines of Symmetry = 2"
+              "Cube Number Formula: C_n = n^3"
             ],
-            "example_problem": "Fold rectangular sheet along diagonal: Opposite corners overhang."
+            "example_problem": "Find 4th cube number C_4: 4^3 = 64."
+          }
+        ]
+      },
+      {
+        "theme": "1.4 Mathematical Identities & Inter-sequence Relationships",
+        "sub_branches": [
+          {
+            "concept_or_rule": "L-Shaped Gnomon Decompositions & Sum of Odd Numbers",
+            "step_by_step_procedure": [
+              "Start with a single dot (1x1 square).",
+              "Enlarge to a 2x2 square by adding an L-shaped gnomon layer of 3 dots.",
+              "Enlarge to a 3x3 square by adding a gnomon of 5 dots.",
+              "Conclude that summing the first n odd numbers equals n^2."
+            ],
+            "formulas_and_identities": [
+              "1 + 3 + 5 + ... + (2n - 1) = n^2"
+            ],
+            "example_problem": "Sum of first 12 odd numbers: 12^2 = 144."
+          },
+          {
+            "concept_or_rule": "Symmetrical Up-and-Down Counting Sequences",
+            "step_by_step_procedure": [
+              "Identify the central peak integer n in series 1 + 2 + ... + n + ... + 2 + 1.",
+              "Note that combining two triangles T_{n-1} and T_n with peak n forms n^2."
+            ],
+            "formulas_and_identities": [
+              "1 + 2 + ... + n + ... + 2 + 1 = n^2"
+            ],
+            "example_problem": "Evaluate 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1. Peak n = 7 => 7^2 = 49."
+          },
+          {
+            "concept_or_rule": "Triangular to Square Number Connection",
+            "step_by_step_procedure": [
+              "Take two adjacent triangular dot arrays T_{n-1} and T_n.",
+              "Align them along their diagonal boundary.",
+              "Observe that they form a complete n x n square dot grid."
+            ],
+            "formulas_and_identities": [
+              "T_n + T_{n-1} = n^2"
+            ],
+            "example_problem": "Add T_3 (6) and T_4 (10): 6 + 10 = 16 = 4^2."
+          }
+        ]
+      },
+      {
+        "theme": "1.5 Geometric Shape Patterns & Network Connections",
+        "sub_branches": [
+          {
+            "concept_or_rule": "Polygon Diagonals & Complete Graph Handshakes",
+            "step_by_step_procedure": [
+              "Connect n points where every pair is joined by a segment (Complete Graph).",
+              "Count total connections: equals the (n-1)-th triangular number T_{n-1}."
+            ],
+            "formulas_and_identities": [
+              "Handshake / Connection Formula = n(n - 1) / 2 = T_{n-1}"
+            ],
+            "example_problem": "6 people meet and everyone shakes hands once: T_5 = 5(6)/2 = 15 handshakes."
+          },
+          {
+            "concept_or_rule": "Fractal Iterations (Koch Snowflake)",
+            "step_by_step_procedure": [
+              "Start with an equilateral triangle (Iteration 0).",
+              "Replace middle third of each side with an outward equilateral triangular point.",
+              "Repeat process infinitely to generate expanding perimeter with finite area."
+            ],
+            "formulas_and_identities": [
+              "Number of sides at iteration k: N_k = 3 x 4^k"
+            ],
+            "example_problem": "Find side count at 2nd iteration: 3 x 4^2 = 48 sides."
           }
         ]
       }
@@ -91,5 +168,8 @@
   },
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C09"
+  "chapter_id": "G6-MAT-U03-C09",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

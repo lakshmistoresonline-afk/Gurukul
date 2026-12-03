@@ -1,55 +1,55 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadrilaterals",
+  "chapter_title": "A Square and A Cube",
   "questions": [
     {
       "question_id": 1,
       "cognitive_level": "Level 1 (Easy)",
       "question_type": "Multiple Choice Question (MCQ)",
-      "question_text": "What is the sum of the interior angles of any convex quadrilateral?",
+      "question_text": "Which of the following digits can NEVER be the unit digit of a perfect square?",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [
-        "A) 180 degrees",
-        "B) 360 degrees",
-        "C) 540 degrees",
-        "D) 720 degrees"
+        "A) 1",
+        "B) 5",
+        "C) 7",
+        "D) 9"
       ],
-      "correct_answer": "B) 360 degrees",
+      "correct_answer": "C) 7",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "A quadrilateral can be split into 2 non-overlapping triangles. Since each triangle has an angle sum of 180 degrees, the quadrilateral interior angle sum is 2 * 180 = 360 degrees."
+        "final_solution": "The square of any integer always ends in 0, 1, 4, 5, 6, or 9. Numbers ending in 2, 3, 7, or 8 cannot be perfect squares."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 2,
       "cognitive_level": "Level 1 (Easy)",
       "question_type": "Fill-in-the-Blank",
-      "question_text": "In a parallelogram, adjacent angles are _____.",
+      "question_text": "The sum of the first n consecutive odd natural numbers is equal to _____.",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
-      "correct_answer": "supplementary (add up to 180 degrees)",
+      "correct_answer": "n^2 (or n squared)",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "Because opposite sides are parallel, adjacent interior angles are consecutive interior angles between parallel lines, making them supplementary."
+        "final_solution": "For example, 1 + 3 + 5 + 7 + 9 = 25 = 5^2. The sum of the first n consecutive odd numbers starting from 1 is always n^2."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 3,
       "cognitive_level": "Level 1 (Easy)",
       "question_type": "True/False with Justification",
-      "question_text": "True or False: Every quadrilateral whose diagonals are perpendicular to each other is a rhombus.",
+      "question_text": "True or False: A perfect square always has an even number of total factors.",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
@@ -57,91 +57,94 @@
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "False. A kite also has perpendicular diagonals, but its diagonals do not bisect each other and its 4 sides are not all equal."
+        "final_solution": "False. Perfect squares always have an ODD number of total factors because one factor pairs with itself (e.g., 16 has factors 1, 2, 4, 8, 16 - total 5 factors)."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 4,
       "cognitive_level": "Level 2 (Medium)",
       "question_type": "Short Answer",
-      "question_text": "Two adjacent angles of a parallelogram are in the ratio 2:3. Find the measure of all four interior angles.",
+      "question_text": "How many non-square natural numbers lie between 99^2 and 100^2?",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
-      "correct_answer": "72 degrees, 108 degrees, 72 degrees, 108 degrees",
+      "correct_answer": "198",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "Adjacent angles add to 180 degrees: 2x + 3x = 180 -> 5x = 180 -> x = 36. Angles are 2(36) = 72° and 3(36) = 108°. Opposite angles are equal, so the four angles are 72°, 108°, 72°, 108°."
+        "final_solution": "Between any two consecutive square numbers n^2 and (n+1)^2, there are 2n non-square numbers. Here n = 99, so 2 * 99 = 198."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 5,
       "cognitive_level": "Level 2 (Medium)",
       "question_type": "Diagram / Structural Analysis",
-      "question_text": "Construct a diagonal matrix comparison: In which quadrilateral(s) are diagonals both EQUAL in length AND bisect each other at RIGHT ANGLES?",
+      "question_text": "A 3x3x3 large cube is assembled using identical 1 cm x 1 cm x 1 cm unit cubes. How many total unit cubes are required, and what mathematical concept does this illustrate?",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
-      "correct_answer": "Square only",
+      "correct_answer": "27 unit cubes; illustrates perfect cubes (3^3 = 27).",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "Rectangles have equal diagonals that bisect each other (not at 90°). Rhombuses have diagonals bisecting at 90° (not equal length). Squares satisfy both conditions simultaneously."
+        "final_solution": "Volume scales with length cubed: 3 cm x 3 cm x 3 cm = 27 cubic centimeters, demonstrating that 27 is a perfect cube."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 6,
       "cognitive_level": "Level 3 (Hard)",
       "question_type": "Advanced Analysis & Reasoning",
-      "question_text": "Prove using triangle congruence (ASA/CPCTC) that opposite sides of a parallelogram are equal.",
+      "question_text": "Find the smallest natural number by which 1323 must be multiplied so that the product becomes a perfect cube.",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
-      "correct_answer": "In parallelogram ABCD, draw diagonal AC. AB || CD => Angle CAB = ACD. AD || BC => Angle CAD = ACB. AC is common. Triangle ABC congruent to CDA by ASA. Thus AB = CD and BC = DA by CPCTC.",
+      "correct_answer": "7",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "By drawing diagonal AC, alternate interior angles are equal. Common side AC creates ASA triangle congruence, proving opposite sides equal by CPCTC."
+        "final_solution": "Prime factorising 1323 gives 3 * 3 * 3 * 7 * 7 = (3^3) * (7^2). The factor 3 forms a complete triplet, but 7 appears only twice. To form a complete triplet of 7s, we must multiply by 7, giving 1323 * 7 = 9261 = 21^3."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     },
     {
       "question_id": 7,
       "cognitive_level": "Level 3 (Hard)",
       "question_type": "Case-Study Competency Scenario",
-      "question_text": "A wooden window frame UVWX is constructed by joining the midpoints of the four sides of a square wall section CASE. Prove that UVWX is also a square.",
+      "question_text": "In Queen Ratnamanjuri's will puzzle, there are 100 lockers numbered 1 to 100, all initially closed. Person 1 toggles every locker, Person 2 toggles every 2nd locker, Person 3 toggles every 3rd locker, up to Person 100. Which lockers remain open at the end, and why?",
       "timer_seconds": 90,
       "hint_modal": "Recall the fundamental theorems and rules presented in the chapter.",
       "options": [],
-      "correct_answer": "Joining side midpoints creates 4 congruent isosceles right triangles at corners. Hypotenuses UV=VW=WX=XU. Corner angles = 180 - 45 - 45 = 90 degrees, proving UVWX is a square.",
+      "correct_answer": "Lockers 1, 4, 9, 16, 25, 36, 49, 64, 81, and 100 remain open.",
       "solution_key": {
         "formula_principle": "Core Mathematical Principle",
         "step_by_step_substitution": "Step-by-step evaluation procedure",
-        "final_solution": "Each corner triangle has leg lengths equal to half the square side. Hypotenuses are equal by Pythagoras theorem, and corner angles evaluate to 90°, fulfilling square criteria."
+        "final_solution": "A locker is toggled once for each of its factors. Lockers with an even number of factors end up closed. Only perfect squares have an odd number of factors (due to the repeated square root factor), so they receive an odd number of toggles and remain open."
       },
       "hotspot_choice": {
-        "image_asset": "/assets/images/ch4_quadrilaterals.png",
-        "target_hotspot_id": "hs_ch4_1"
+        "image_asset": "/assets/images/ch1_square_cube.png",
+        "target_hotspot_id": "hs_ch1_1"
       }
     }
   ],
   "grade": "8",
   "subject": "Maths I",
-  "chapter_id": "G8-MAT-U01-C04"
+  "chapter_id": "G8-MAT-U02-C04",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

@@ -1,80 +1,88 @@
 {
   "chapter_number": 11,
-  "chapter_title": "The World of Algorithms",
-  "core_summary": "Explores the nature of algorithms as finite, ordered, unambiguous step-by-step procedures for solving mathematical and computational problems. Traces the evolution of list-based data structures and Greatest Common Divisor (GCD) algorithms from brute-force factor checking to Euclidean iterative subtraction and Āryabhaṭa's division-by-remainder method. Highlights how remainder reduction reduces computational complexity from linear O(N) steps to logarithmic O(log N) steps.",
+  "chapter_title": "Propositions and their Converses",
+  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
   "key_concepts": [
-    "Unambiguous Finite Step Procedures (defining algorithms as structured, deterministic rules)",
-    "Role of Lists and Data Structures (storing, ordering, and accessing intermediate computational values)",
-    "Modulo Arithmetic and Remainder Extraction (m mod n yielding the integer remainder after division)",
-    "Common Divisor Properties (proving that any common divisor of m and n also divides m - n and m mod n)",
-    "Euclidean Subtraction Algorithm (iteratively replacing gcd(m, n) with gcd(n, m - n))",
-    "Āryabhaṭa's Remainder Algorithm (replacing repetitive subtractions with gcd(n, m mod n))",
-    "Computational Complexity and Efficiency (comparing step counts between linear subtraction and logarithmic division)",
-    "Product Identity for GCD and LCM (utilizing m * n = gcd(m, n) * lcm(m, n) for efficient LCM calculation)",
-    "Historical Development of Positional Algorithms (contributions of Āryabhaṭa and Al-Khwārizmī in establishing decimal algorithms)"
+    "Declarative Nature of Propositions (must be unambiguously true or false)",
+    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
+    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
+    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
+    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
+    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
+    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
+    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
+    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
   ],
   "key_terms": [
     {
-      "term": "Algorithm",
-      "definition": "A finite, ordered sequence of well-defined rules for solving a specific problem."
+      "term": "Proposition",
+      "definition": "A declarative statement that is definitively true or false."
     },
     {
-      "term": "Modulo Operator (m mod n)",
-      "definition": "An operation returning the integer remainder when m is divided by n."
+      "term": "Converse",
+      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
     },
     {
-      "term": "Greatest Common Divisor (GCD)",
-      "definition": "The largest positive integer that divides two or more integers without a remainder."
+      "term": "Counterexample",
+      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
     },
     {
-      "term": "Least Common Multiple (LCM)",
-      "definition": "The smallest positive integer that is a multiple of two or more numbers."
+      "term": "Implication",
+      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
     },
     {
-      "term": "Euclidean Subtraction",
-      "definition": "A GCD algorithm that repeatedly subtracts the smaller number from the larger."
+      "term": "Premise / Hypothesis",
+      "definition": "The initial condition or assumption P in a conditional statement."
     },
     {
-      "term": "Āryabhaṭa's Remainder Method",
-      "definition": "A GCD algorithm using division remainders to rapidly reduce problem size."
+      "term": "Conclusion / Consequence",
+      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
     },
     {
-      "term": "Computational Complexity",
-      "definition": "A measure of the time or number of steps an algorithm requires as input size grows."
+      "term": "Equivalence",
+      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
     },
     {
-      "term": "List Structure",
-      "definition": "An ordered collection of items used by algorithms to track state and intermediate results."
+      "term": "Necessary Condition",
+      "definition": "A requirement that must be satisfied for a statement to hold."
+    },
+    {
+      "term": "Sufficient Condition",
+      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
+    },
+    {
+      "term": "Fermat Prime Conjecture",
+      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
     }
   ],
   "key_takeaways": [
-    "An algorithm must be finite, deterministic, and unambiguous.",
-    "Remainder-based algorithms (Āryabhaṭa's method) perform division in one step instead of dozens of subtractions, drastically improving efficiency.",
-    "The GCD of two numbers divides their difference and their division remainder.",
-    "LCM can be calculated efficiently without prime factorization using the formula LCM(m, n) = (m * n) / GCD(m, n)."
+    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
+    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
+    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
+    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
   ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U05-C11",
-  "title": "The World of Algorithms - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v9mat11",
-  "video_title": "The World of Algorithms Interactive Video Studio",
+  "title": "Propositions and their Converses - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "The World of Algorithms Concept Diagram",
-    "asset_url": "/assets/images/ch11_concept_map.png",
-    "url": "/assets/images/ch11_concept_map.png",
-    "filename": "ch11_concept_map.png",
+    "title": "Propositions and their Converses Concept Diagram",
+    "asset_url": "/assets/images/ch09_concept_map.png",
+    "url": "/assets/images/ch09_concept_map.png",
+    "filename": "ch09_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_11_1",
+        "id": "hs_9_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of The World of Algorithms."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
       },
       {
-        "id": "hs_11_2",
+        "id": "hs_9_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for The World of Algorithms."
+        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
       }
     ]
   },

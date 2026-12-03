@@ -1,17 +1,28 @@
 {
   "chapter_number": 9,
-  "chapter_title": "Light – Reflection and Refraction",
+  "chapter_title": "Chemical Reactions and Equations",
   "zero_omission_notes": {
-    "summary": "Covers laws of reflection/refraction, image formation by spherical mirrors (concave/convex) and lenses, New Cartesian sign convention, mirror formula (1/v + 1/u = 1/f), lens formula (1/v - 1/u = 1/f), magnification, and optical power in dioptres.",
+    "summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_sections": [
       {
-        "section_number_and_title": "9.1 Spherical Mirrors",
-        "full_notes": "Concave mirrors converge light (used in torches, solar furnaces, dentist mirrors). Convex mirrors diverge light, providing wide field rear view in vehicles.",
+        "section_number_and_title": "1.1 Chemical Equations",
+        "full_notes": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Sign Convention Note",
-            "title": "Cartesian Rules",
-            "content": "Object distance u is always negative. Focal length f is negative for concave mirror/lens and positive for convex mirror/lens."
+            "type": "Important Note",
+            "title": "State Symbols",
+            "content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Types of Chemical Reactions",
+        "full_notes": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Daily Life Note",
+            "title": "Respiration as Exothermic",
+            "content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -19,73 +30,67 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 9.10: Refraction through Glass Slab",
-      "aim_or_objective": "To observe lateral displacement of light passing through rectangular glass slab.",
+      "activity_or_method_id": "Activity 1.1: Burning of Magnesium Ribbon",
+      "aim_or_objective": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Glass slab",
-        "Drawing board",
-        "Pins",
-        "Protractor",
-        "Ruler"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "procedure_or_steps": [
-        "Fix paper on board and place glass slab.",
-        "Insert 2 pins along incident ray at angle i.",
-        "View from opposite side and fix 2 pins matching image line.",
-        "Draw incident, refracted, and emergent rays."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "observations_or_results": "Emergent ray is parallel to incident ray but laterally shifted; Angle of incidence (i) = Angle of emergence (e).",
-      "conclusion_or_principle": "Light bends towards normal when entering denser glass and away when re-entering air."
+      "observations_or_results": "Magnesium burns with dazzling white flame producing white powder.",
+      "conclusion_or_principle": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Ray Diagram Concave Mirror Object Between F and P",
+        "figure_id_and_title": "Fig 1.6 Electrolysis of Water",
         "labels_and_components": [
-          "Principal axis",
-          "Focus F",
-          "Center of curvature C",
-          "Pole P",
-          "Virtual enlarged image A'B'"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_reading_instructions": "Draw ray parallel to axis reflecting through F and ray through C reflecting back; extend dotted behind mirror.",
-        "structural_or_conceptual_explanation": "Image formed is virtual, erect, magnified behind the mirror."
+        "drawing_or_reading_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "structural_or_conceptual_explanation": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Concave Mirror Image Formation",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Object Position",
-          "Image Position",
-          "Image Size",
-          "Nature"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "At Infinity",
-            "At Focus F",
-            "Highly diminished",
-            "Real & Inverted"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Beyond C",
-            "Between F and C",
-            "Diminished",
-            "Real & Inverted"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "At C",
-            "At C",
-            "Same size",
-            "Real & Inverted"
+            "S",
+            "1",
+            "1"
           ],
           [
-            "Between F and P",
-            "Behind Mirror",
-            "Enlarged",
-            "Virtual & Erect"
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -93,80 +98,89 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Power of a Lens",
-      "definition_or_meaning": "The degree of convergence or divergence of light rays achieved by a lens, defined as reciprocal of focal length in meters: P = 1/f(m).",
-      "si_unit_or_notation": "Dioptre (D)",
-      "example_or_application": "SI unit is Dioptre (D). Convex lens has +P; Concave has -P."
+      "term_or_concept": "Combination Reaction",
+      "definition_or_meaning": "A chemical reaction in which two or more substances combine to form a single product.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CaO(s) + H2O(l) -> Ca(OH)2(aq)"
     },
     {
-      "term_or_concept": "Lens Formula and Magnification",
-      "definition_or_meaning": "1/v - 1/u = 1/f ; m = h'/h = v/u",
-      "si_unit_or_notation": "u = object distance, v = image distance, f = focal length, m = magnification.",
-      "example_or_application": "Calculates image position and size for convex/concave lenses."
+      "term_or_concept": "Redox Reaction",
+      "definition_or_meaning": "A reaction where oxidation and reduction occur simultaneously.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CuO + H2 -> Cu + H2O"
+    },
+    {
+      "term_or_concept": "Law of Conservation of Mass",
+      "definition_or_meaning": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+      "si_unit_or_notation": "Sum of mass of reactants = Sum of mass of products",
+      "example_or_application": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Which material cannot be used to make a lens?",
-        "answer": "Clay is opaque and does not transmit light for refraction. Option (d) Clay is correct."
+        "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "answer": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Focal length of a spherical mirror of radius of curvature 20 cm is?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "10 cm",
-          "20 cm",
-          "40 cm",
-          "5 cm"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "answer": "10 cm",
-        "explanation": "Focal length f = R / 2 = 20 / 2 = 10 cm."
+        "answer": "Displacement",
+        "explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Why do we prefer a convex mirror as a rear-view mirror in vehicles?",
-        "answer": "Convex mirrors always form erect, virtual, and diminished images, providing a much wider field of view compared to a plane mirror, enabling drivers to view large traffic areas behind."
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Light enters from air into glass plate having refractive index 1.50. What is speed of light in glass?",
-        "answer": "v = c / n = (3 x 10^8 m/s) / 1.50 = 2 x 10^8 m/s."
+        "question": "Write the balanced chemical equation for this reaction.",
+        "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "An object 5 cm high is placed 25 cm away from a converging lens of focal length 10 cm. Find position, size, and nature of image with ray diagram.",
-        "answer": "Given: u = -25 cm, f = +10 cm, h = +5 cm. 1/v - 1/u = 1/f => 1/v = 1/10 - 1/25 = (5-2)/50 = 3/50 => v = +16.67 cm. Magnification m = v/u = 16.67 / (-25) = -0.667. Height h' = m x h = -0.667 x 5 = -3.33 cm. Image is real, inverted, diminished, formed 16.67 cm behind lens."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A doctor prescribes a corrective lens of power P = +2.0 D for a patient.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "qa": [
           {
-            "question": "Find focal length and identify whether lens is converging or diverging.",
-            "answer": "f = 1 / P = 1 / +2.0 = +0.5 m = +50 cm. Positive power indicates a Convex (converging) lens."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Using positive u for object distance in lens/mirror formulas.",
-        "correct_fact_or_method": "Always set object distance u as negative (-u) since light travels left to right."
+        "common_error_or_misconception": "Confusing oxidation of a compound with oxidation of its element.",
+        "correct_fact_or_method": "Identify oxidation/reduction strictly based on the reactants."
       }
     ]
   },
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C09"
+  "chapter_id": "G10-SCI-U04-C09",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

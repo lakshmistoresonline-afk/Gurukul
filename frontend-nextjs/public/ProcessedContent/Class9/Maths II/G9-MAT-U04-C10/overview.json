@@ -1,80 +1,88 @@
 {
   "chapter_number": 10,
-  "chapter_title": "How Quantities Combine: Understanding Data",
-  "core_summary": "Focuses on advanced statistical aggregation and multi-category data visualization. Explains why simple arithmetic averages fail when combining groups of unequal size or items with different weights, necessitating the weighted arithmetic mean formula. Introduces cluster-column graphs, stacked bar charts, and 100% stacked bar charts for multi-variable data representation, demonstrating how normalizing bars to 100% isolates relative percentage allocations regardless of total group magnitudes.",
+  "chapter_title": "Propositions and their Converses",
+  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
   "key_concepts": [
-    "Fallacy of Unweighted Group Averages (simple average of subgroup averages distorts overall mean when group sizes differ)",
-    "Weighted Arithmetic Mean (multiplying subgroup values by their respective weights/counts)",
-    "Weight Factors in Assessment and Mixing (assigning relative importance ratios in academic grading or alloy mixtures)",
-    "Data Visualization for Multi-Category Sets (representing multiple categorical variables simultaneously)",
-    "Cluster-Column Charts (placing category bars side by side for direct absolute comparison)",
-    "Standard Stacked Bar Charts (stacking category values to preserve absolute total height alongside components)",
-    "100% Stacked Bar Charts (scaling all stacked bars to 100% to compare relative component percentages across different group sizes)",
-    "Mixture and Concentration Aggregation (calculating combined percentage concentration when mixing batches of different volumes)",
-    "Conservation of Total Mass/Value in Combined Averages (ensuring total combined sum equals sum of component weighted products)"
+    "Declarative Nature of Propositions (must be unambiguously true or false)",
+    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
+    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
+    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
+    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
+    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
+    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
+    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
+    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
   ],
   "key_terms": [
     {
-      "term": "Weighted Mean",
-      "definition": "An average where each data point is multiplied by a weight reflecting its relative frequency, size, or importance."
+      "term": "Proposition",
+      "definition": "A declarative statement that is definitively true or false."
     },
     {
-      "term": "Weight (w_i)",
-      "definition": "A numerical value representing the count, volume, or relative importance of a data component."
+      "term": "Converse",
+      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
     },
     {
-      "term": "Simple Average",
-      "definition": "The sum of values divided by the number of values, valid only when all components have equal weight."
+      "term": "Counterexample",
+      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
     },
     {
-      "term": "Cluster-Column Chart",
-      "definition": "A chart featuring grouped vertical bars comparing distinct categories side by side."
+      "term": "Implication",
+      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
     },
     {
-      "term": "Stacked Bar Chart",
-      "definition": "A chart where visual bars are divided into sub-segments representing individual category components, showing totals."
+      "term": "Premise / Hypothesis",
+      "definition": "The initial condition or assumption P in a conditional statement."
     },
     {
-      "term": "100% Stacked Bar Chart",
-      "definition": "A bar chart normalized to 100% height, displaying relative percentage contributions of each category."
+      "term": "Conclusion / Consequence",
+      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
     },
     {
-      "term": "Subgroup Aggregation",
-      "definition": "The process of combining statistics from distinct sub-populations into a single composite metric."
+      "term": "Equivalence",
+      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
     },
     {
-      "term": "Percentage Concentration",
-      "definition": "The proportion of a specific substance relative to the total mass or volume of a mixture."
+      "term": "Necessary Condition",
+      "definition": "A requirement that must be satisfied for a statement to hold."
+    },
+    {
+      "term": "Sufficient Condition",
+      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
+    },
+    {
+      "term": "Fermat Prime Conjecture",
+      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
     }
   ],
   "key_takeaways": [
-    "Never take a simple average of averages unless all groups have identical sample sizes.",
-    "The weighted mean formula x_bar = sum(w_i * x_i) / sum(w_i) accurately accounts for unequal sample sizes and component weights.",
-    "Use standard stacked bar charts to compare absolute totals; use 100% stacked bar charts to compare relative budget allocations or proportions.",
-    "Percentage concentrations in mixtures follow weighted average principles based on batch masses or volumes."
+    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
+    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
+    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
+    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
   ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U04-C10",
-  "title": "How Quantities Combine: Understanding Data - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v9mat10",
-  "video_title": "How Quantities Combine: Understanding Data Interactive Video Studio",
+  "title": "Propositions and their Converses - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "image_asset": {
-    "title": "How Quantities Combine: Understanding Data Concept Diagram",
-    "asset_url": "/assets/images/ch10_concept_map.png",
-    "url": "/assets/images/ch10_concept_map.png",
-    "filename": "ch10_concept_map.png",
+    "title": "Propositions and their Converses Concept Diagram",
+    "asset_url": "/assets/images/ch09_concept_map.png",
+    "url": "/assets/images/ch09_concept_map.png",
+    "filename": "ch09_concept_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_10_1",
+        "id": "hs_9_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of How Quantities Combine: Understanding Data."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
       },
       {
-        "id": "hs_10_2",
+        "id": "hs_9_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for How Quantities Combine: Understanding Data."
+        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
       }
     ]
   },

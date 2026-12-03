@@ -1,12 +1,12 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadratic Equations",
+  "chapter_title": "Real Numbers",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "What is the standard form of a quadratic equation and its defining condition?",
-      "back_answer": "ax^2 + bx + c = 0, where a, b, c are real numbers and a ≠ 0.",
+      "front_question": "State the Fundamental Theorem of Arithmetic.",
+      "back_answer": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -28,8 +28,8 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "front_question": "Define the discriminant D of a quadratic equation ax^2 + bx + c = 0 and state how it determines the nature of roots.",
-      "back_answer": "Discriminant D = b^2 - 4ac.\n1) If D > 0: two distinct real roots.\n2) If D = 0: two equal real roots.\n3) If D < 0: no real roots.",
+      "front_question": "What is the mathematical relationship between the HCF, LCM, and product of two positive integers a and b?",
+      "back_answer": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -50,9 +50,9 @@
     },
     {
       "card_id": 3,
-      "level": "Basic Recall",
-      "front_question": "State the Sridharacharya Quadratic Formula for solving ax^2 + bx + c = 0.",
-      "back_answer": "x = (-b ± √(b^2 - 4ac)) / (2a), provided b^2 - 4ac ≥ 0.",
+      "level": "Experimental / Observational Insights",
+      "front_question": "If p is a prime number and p divides a^2 (where a is a positive integer), what can be concluded about p and a?",
+      "back_answer": "By Theorem 1.2, if a prime p divides a^2, then p must also divide a.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -73,9 +73,9 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What is the key step in solving ax^2 + bx + c = 0 by splitting the middle term?",
-      "back_answer": "Find two numbers p and q such that their sum p + q = b and their product p × q = a × c, then split bx as px + qx and factor by grouping.",
+      "level": "Scientific Reasoning & Application",
+      "front_question": "Explain why 6^n cannot end with the digit 0 for any natural number n.",
+      "back_answer": "For a number to end in digit 0, its prime factorisation must contain the prime factor 5. Since 6^n = (2 × 3)^n = 2^n × 3^n, its prime factors are only 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 cannot be a factor, so 6^n never ends in 0.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -97,8 +97,8 @@
     {
       "card_id": 5,
       "level": "Scientific Reasoning & Application",
-      "front_question": "A motorboat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than downstream. Write the quadratic equation governing the stream speed x.",
-      "back_answer": "Upstream speed = 18 - x, downstream speed = 18 + x. Time equation: 24/(18-x) - 24/(18+x) = 1 => 48x = 324 - x^2 => x^2 + 48x - 324 = 0.",
+      "front_question": "Outline the proof by contradiction strategy used to prove √2 is irrational.",
+      "back_answer": "Assume √2 is rational, i.e., √2 = a/b where a and b are coprime integers. Squaring gives a^2 = 2b^2, meaning 2 divides a^2 and thus 2 divides a. Writing a = 2c gives 4c^2 = 2b^2 => b^2 = 2c^2, so 2 divides b. This contradicts that a and b are coprime, proving √2 is irrational.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -119,9 +119,9 @@
     },
     {
       "card_id": 6,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Find the value of k for which 2x^2 + kx + 3 = 0 has two equal roots.",
-      "back_answer": "For equal roots, D = k^2 - 4(2)(3) = 0 => k^2 = 24 => k = ±√24 = ±2√6.",
+      "level": "Conceptual Understanding",
+      "front_question": "Find the HCF and LCM of 96 and 404 using the prime factorisation method.",
+      "back_answer": "Prime factorisations: 96 = 2^5 × 3, 404 = 2^2 × 101. HCF is the product of smallest powers of common factors: HCF = 2^2 = 4. LCM = (96 × 404) / 4 = 9696.",
       "ipa_phonetic_guide": "/mæθəˈmætɪks/",
       "visual_icon": "help-circle",
       "mnemonic": "Recall key terms and formulas step-by-step.",
@@ -143,5 +143,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C04"
+  "chapter_id": "G10-MAT-U05-C04",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

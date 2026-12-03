@@ -1,57 +1,72 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Number Play",
+  "chapter_title": "Patterns in Mathematics",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Formula/Definition",
-      "front_question": "What is a Palindromic Number and how is it defined?",
-      "back_answer": "DEFINITION: A number that reads identically forwards and backwards (e.g., 121, 5775, 8448).\nPROPERTY: Reversing its digits yields the exact same numerical value.\nMEMORY TRIGGER: 'Forward = Backward = Palindrome!'\nCONTEXTUAL EXAMPLE: Vehicle registration number 4884 or odometer reading 12321.\nVISUAL GRAPHIC: Number 5775 with reciprocal mirror arrows showing equal digit pairs."
+      "front_question": "What is the general algebraic formula for the sum of the first n consecutive odd numbers starting from 1?",
+      "back_answer": "FORMULA: 1 + 3 + 5 + ... + (2n - 1) = n^2.\nEXPLANATION: The sum of the first n consecutive odd integers is equal to n squared. For example, if n = 5, 1 + 3 + 5 + 7 + 9 = 5^2 = 25.\nMEMORY TRIGGER: 'Count the Odds, Square the Count!'\nCONTEXTUAL EXAMPLE: A tile layer adding L-shaped rows of 1, 3, 5, 7 tiles creates a 4x4 square array of 16 tiles.\nVISUAL GRAPHIC: A square grid partitioned into concentric L-shaped gnomon layers containing 1, 3, 5, and 7 dots."
     },
     {
       "card_id": 2,
-      "level": "Method-Rule",
-      "front_question": "What is the step-by-step Reverse-and-Add Palindrome Algorithm?",
-      "back_answer": "ALGORITHM STEPS:\n1. Choose any positive integer (e.g., 48).\n2. Reverse its digits (48 -> 84).\n3. Add original and reversed numbers (48 + 84 = 132).\n4. If sum is palindromic, STOP. Otherwise, repeat steps 2-3 on the sum (132 + 231 = 363 -> Palindrome!).\nMEMORY TRIGGER: 'Reverse, Add, Check, Repeat!'\nCONTEXTUAL EXAMPLE: 48 becomes palindrome 363 in 2 steps; 57 becomes 363 in 2 steps.\nVISUAL GRAPHIC: Flowchart: Start 48 -> Reverse 84 -> Sum 132 -> Reverse 231 -> Sum 363 (Stop)."
+      "level": "Direct Calculation",
+      "front_question": "What is the sum of the first 15 consecutive odd numbers?",
+      "back_answer": "CALCULATION: Here n = 15 terms. Applying S = n^2 gives S = 15^2 = 225.\nEXPLANATION: Instead of adding 1 + 3 + 5 + ... + 29 one by one, directly compute 15 x 15 = 225.\nMEMORY TRIGGER: 'n terms = n squared!'\nCONTEXTUAL EXAMPLE: Summing odd page numbers from page 1 to 29 yields 225.\nVISUAL GRAPHIC: A 15x15 square grid containing 225 total unit square blocks."
     },
     {
       "card_id": 3,
-      "level": "Method-Rule",
-      "front_question": "What is the transformation rule for generating terms in the Collatz Sequence?",
-      "back_answer": "COLLATZ RULE: Start with any positive integer n.\n- If n is EVEN: Divide by 2 -> n / 2\n- If n is ODD: Multiply by 3 and add 1 -> 3n + 1\nCONJECTURE: Repeating this rule always eventually terminates at 1.\nMEMORY TRIGGER: 'Even -> Half; Odd -> Triple plus One!'\nCONTEXTUAL EXAMPLE: Starting at 5: 5 -> 16 -> 8 -> 4 -> 2 -> 1 (5 steps).\nVISUAL GRAPHIC: Directed graph showing number trajectory bouncing up on odd numbers and dropping on evens."
+      "level": "Formula/Definition",
+      "front_question": "What is a Triangular Number, and what is the formula for the n-th triangular number T_n?",
+      "back_answer": "DEFINITION: A triangular number represents dots arranged in an equilateral triangular pattern.\nFORMULA: T_n = n(n + 1) / 2.\nEXPLANATION: T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15. Each term adds the next integer count.\nMEMORY TRIGGER: 'Triangle = Half a Rectangle of n by (n+1)'.\nCONTEXTUAL EXAMPLE: Bowling pins arranged in 4 rows form T_4 = 1 + 2 + 3 + 4 = 10 pins.\nVISUAL GRAPHIC: A triangular array with 1 dot at top, 2 in second row, 3 in third, and 4 in base row."
     },
     {
       "card_id": 4,
-      "level": "Direct Calculation",
-      "front_question": "How many times does the digit '7' appear in all integers from 1 to 100?",
-      "back_answer": "CALCULATION: 20 times!\n- Units place: 7, 17, 27, 37, 47, 57, 67, 77, 87, 97 (10 times)\n- Tens place: 70, 71, 72, 73, 74, 75, 76, 77, 78, 79 (10 times)\nTOTAL: 10 + 10 = 20 (Note: '77' contributes 2 occurrences).\nMEMORY TRIGGER: '10 in units + 10 in tens = 20 times!'\nCONTEXTUAL EXAMPLE: Counting physical lead numbers needed to print page numbers 1 to 100.\nVISUAL GRAPHIC: 100-grid highlighting the 19 numbers containing digit 7, with 77 highlighted double."
+      "level": "Formula/Definition",
+      "front_question": "What sequence identity is formed when you add two consecutive triangular numbers T_n and T_{n-1}?",
+      "back_answer": "IDENTITY: T_n + T_{n-1} = n^2 (a Square Number).\nEXPLANATION: Adding adjacent triangular numbers yields a square number. E.g., T_3 + T_4 = 6 + 10 = 16 = 4^2.\nMEMORY TRIGGER: 'Two Consecutive Triangles Fit Into One Square!'\nCONTEXTUAL EXAMPLE: Combining a 3-dot triangle and 6-dot triangle forms a 3x3 square of 9 dots.\nVISUAL GRAPHIC: Two complementary triangular dot arrays joining along a diagonal line to form a square grid."
     },
     {
       "card_id": 5,
-      "level": "Formula/Definition",
-      "front_question": "What is the formula for the total count of N-digit numbers in place value arithmetic?",
-      "back_answer": "FORMULA: Count of N-digit numbers = 9 x 10^(N-1).\nEXPLANATION:\n- 1-digit numbers (1-9): 9 x 10^0 = 9\n- 2-digit numbers (10-99): 9 x 10^1 = 90\n- 3-digit numbers (100-999): 9 x 10^2 = 900\nMEMORY TRIGGER: '9 followed by (N-1) zeroes!'\nCONTEXTUAL EXAMPLE: Total possible 3-digit combination lock codes from 100 to 999 = 900.\nVISUAL GRAPHIC: Number line blocks showing 9 single-digit, 90 two-digit, and 900 three-digit numbers."
+      "level": "Method-Rule",
+      "front_question": "What is the recurrence rule for the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13, 21...)?",
+      "back_answer": "RECURRENCE RULE: V_1 = 1, V_2 = 2, and V_n = V_{n-1} + V_{n-2} for n >= 3.\nEXPLANATION: Every term after the first two is the exact sum of the immediately preceding two terms. 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21.\nMEMORY TRIGGER: 'Add the Last Two to Get the Next!'\nCONTEXTUAL EXAMPLE: Historical Sanskrit prosody analysis by Acharya Virahānka counting short and long poetic syllables.\nVISUAL GRAPHIC: A spiral composed of expanding quarter-circle arcs drawn inside squares of side lengths 1, 2, 3, 5, 8, 13."
     },
     {
       "card_id": 6,
-      "level": "Application",
-      "front_question": "What is the winning strategy for Player 1 in the Nim Game of 21?",
-      "back_answer": "STRATEGY: Claim control numbers that leave multiples of 4 remaining.\nCONTROL NUMBERS: 1, 5, 9, 13, 17, and 21.\nRULE: Player 1 starts by saying 1. Whenever Player 2 adds x (1, 2, or 3), Player 1 adds (4 - x) to reach the next control number.\nMEMORY TRIGGER: 'Control numbers step by 4: 1, 5, 9, 13, 17, 21!'\nCONTEXTUAL EXAMPLE: Mathematical game theory strategy guaranteeing victory.\nVISUAL GRAPHIC: Stepping stone ladder showing highlighted safe control rungs at 1, 5, 9, 13, 17, 21."
+      "level": "Direct Calculation",
+      "front_question": "Evaluate mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+      "back_answer": "CALCULATION: Symmetrical up-and-down sum rule = Peak^2. Central peak n = 7. Sum = 7^2 = 49.\nEXPLANATION: A sequence that counts up sequentially from 1 to n and back down to 1 always sums to n^2.\nMEMORY TRIGGER: 'Peak Squared!'\nCONTEXTUAL EXAMPLE: Walking up 7 steps and back down 7 steps totals 49 step units of effort.\nVISUAL GRAPHIC: A pyramid histogram rising from 1 block to 7 blocks at center and declining back to 1."
     },
     {
       "card_id": 7,
-      "level": "Direct Calculation",
-      "front_question": "Trace the Collatz sequence starting at n = 6.",
-      "back_answer": "TRAJECTORY: 6 (even) -> 3 -> 10 (odd: 3x3+1) -> 5 -> 16 -> 8 -> 4 -> 2 -> 1.\nSTEPS: Takes 8 steps to reach 1.\nMEMORY TRIGGER: '6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1'.\nCONTEXTUAL EXAMPLE: Testing Collatz conjecture step lengths for even starting values.\nVISUAL GRAPHIC: Number sequence chain showing 6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1."
+      "level": "Formula/Definition",
+      "front_question": "How are term rules expressed for even numbers, odd numbers, powers of 2, and powers of 3?",
+      "back_answer": "RULES:\n- Even Numbers: T_n = 2n (2, 4, 6, 8...)\n- Odd Numbers: T_n = 2n - 1 (1, 3, 5, 7...)\n- Powers of 2: P_n = 2^(n-1) (1, 2, 4, 8, 16...)\n- Powers of 3: P_n = 3^(n-1) (1, 3, 9, 27, 81...)\nEXPLANATION: These rules express the n-th term directly as a function of its position n.\nMEMORY TRIGGER: 'Even = 2n, Odd = 2n-1, Power = Base^(n-1)'.\nCONTEXTUAL EXAMPLE: Cell division doubles population every generation following powers of 2.\nVISUAL GRAPHIC: A table linking position n = 1, 2, 3, 4 to corresponding terms across all four sequences."
     },
     {
       "card_id": 8,
+      "level": "Application",
+      "front_question": "How many total handshakes occur if n people meet at a conference and everyone shakes hands with everyone else once?",
+      "back_answer": "FORMULA: Total Handshakes = T_{n-1} = (n - 1)n / 2.\nEXPLANATION: Handshake counts form the triangular number sequence. For 6 people, handshakes = T_5 = 15.\nMEMORY TRIGGER: 'n People = (n-1)-th Triangular Number!'\nCONTEXTUAL EXAMPLE: 8 chess players in a tournament play every opponent once: T_7 = 28 total games.\nVISUAL GRAPHIC: A regular hexagon with lines connecting every vertex pair, forming 15 internal line segments."
+    },
+    {
+      "card_id": 9,
       "level": "Method-Rule",
-      "front_question": "What is Kaprekar's Routine for 2-digit numbers?",
-      "back_answer": "ROUTINE STEPS:\n1. Pick a 2-digit number with distinct digits (e.g. 37).\n2. Arrange digits descending (73) and ascending (37).\n3. Subtract smaller from larger: 73 - 37 = 36.\n4. Repeat on result (63 - 36 = 27; 72 - 27 = 45; 54 - 45 = 09; 90 - 09 = 81; 81 - 18 = 63...).\nRESULT: Always enters a digital difference loop containing the magic number 9.\nMEMORY TRIGGER: 'Descending minus Ascending leads to 9!'\nCONTEXTUAL EXAMPLE: Discovery by Indian mathematician D.R. Kaprekar.\nVISUAL GRAPHIC: Cyclic number wheel showing 2-digit differences looping through 9."
+      "front_question": "What is an L-shaped Gnomon and how does it explain square numbers?",
+      "back_answer": "DEFINITION: A gnomon is an L-shaped layer added to a k x k square grid to enlarge it to a (k+1) x (k+1) square.\nRULE: The k-th gnomon contains (2k + 1) dots.\nEXPLANATION: Starting with 1 dot (1x1), adding 3 dots forms 2x2 (4), adding 5 forms 3x3 (9), adding 7 forms 4x4 (16).\nMEMORY TRIGGER: 'Gnomon L-shape adds the next odd number!'\nCONTEXTUAL EXAMPLE: Expanding a square courtyard by adding a row and column of border tiles.\nVISUAL GRAPHIC: Nested L-shaped colored strips surrounding a central single square block."
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "What rule governs the Koch Snowflake fractal sequence of shapes?",
+      "back_answer": "FRACTAL RULE: Start with an equilateral triangle. Replace the middle third of every line segment with an outward equilateral triangular point. Repeat infinitely.\nPROPERTIES: Perimeter grows by 4/3 at each iteration while area remains bounded.\nMEMORY TRIGGER: 'Triangles on Triangles to Infinite Perimeter!'\nCONTEXTUAL EXAMPLE: Natural snowflake ice crystal growth patterns in atmospheric physics.\nVISUAL GRAPHIC: Iteration 0 (triangle) -> Iteration 1 (6-pointed star) -> Iteration 2 (snowflake crystal)."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C03"
+  "chapter_id": "G6-MAT-U05-C03",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

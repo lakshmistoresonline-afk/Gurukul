@@ -1,59 +1,68 @@
 {
   "chapter_number": 7,
-  "chapter_title": "The Mathematics of Maybe: Introduction to Probability",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "image_asset": {
-    "title": "Tree diagram for 2-coin tosses and geometric probability target board.",
-    "local_url": "/assets/images/ch7_probability_tree.png",
+    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4).",
+    "local_url": "/assets/images/ch1_cartesian_coordinates.png",
     "hotspots": [
       {
-        "id": "hs_tree_branches",
-        "label": "Coin Tree Branches",
-        "x_percent": 30.0,
-        "y_percent": 45.0,
-        "w_percent": 20.0,
-        "h_percent": 20.0,
-        "tooltip": "Branching paths representing sample space outcomes {HH, HT, TH, TT}."
+        "id": "hs_origin",
+        "label": "Origin O(0,0)",
+        "x_percent": 50.0,
+        "y_percent": 50.0,
+        "w_percent": 6.0,
+        "h_percent": 6.0,
+        "tooltip": "Point of perpendicular intersection of x and y axes."
       },
       {
-        "id": "hs_target_circle",
-        "label": "Geometric Target Ring",
+        "id": "hs_q1",
+        "label": "Quadrant I (+,+)",
         "x_percent": 75.0,
-        "y_percent": 45.0,
-        "w_percent": 18.0,
-        "h_percent": 18.0,
-        "tooltip": "Ratio of target circle area to enclosing square board area."
+        "y_percent": 25.0,
+        "w_percent": 20.0,
+        "h_percent": 20.0,
+        "tooltip": "Region where both abscissa x > 0 and ordinate y > 0."
+      },
+      {
+        "id": "hs_q3",
+        "label": "Quadrant III (-,-)",
+        "x_percent": 25.0,
+        "y_percent": 75.0,
+        "w_percent": 20.0,
+        "h_percent": 20.0,
+        "tooltip": "Region where both abscissa x < 0 and ordinate y < 0."
       }
     ]
   },
   "sections": [
     {
-      "section_number_and_title": "7.1 Quantifying Uncertainty & Probability Axioms",
-      "content": "A random experiment has known possible outcomes, but individual trial results are unpredictable. Probability P(E) lies strictly between 0 and 1: 0 <= P(E) <= 1. P(Impossible) = 0; P(Certain) = 1. Complementary events: P(E) + P(not E) = 1.",
+      "section_number_and_title": "1.1 Historical Origins & Orthogonal Grids",
+      "content": "Urban layouts in the Sindhu-Sarasvatī Civilisation (Harappa and Mohenjo-daro) featured planned grid systems with streets intersecting at right angles. Baudhāyana's Śhulbasūtras (c. 800 BCE) defined perpendicular reference lines—Prāchī (east-west axis) and Tiryak (north-south axis)—to construct Vedic altars (Vedis). René Descartes later formalized two-dimensional coordinate geometry.",
       "key_takeaways": [
-        "0 <= P(E) <= 1.",
-        "P(not E) = 1 - P(E)."
+        "Prāchī and Tiryak were ancient Indian orthogonal reference lines.",
+        "Orthogonal grids allow unambiguous spatial positioning."
       ]
     },
     {
-      "section_number_and_title": "7.2 Experimental vs Theoretical Probability & Law of Large Numbers",
-      "content": "Empirical probability P_exp(E) = (favorable trials) / (total trials). Theoretical probability P_th(E) = n(E) / n(S) assuming equally likely outcomes. Law of Large Numbers: relative frequency converges to theoretical probability as trial count n -> infinity (e.g. Karl Pearson's 24,000 coin flips).",
+      "section_number_and_title": "1.2 Two-Dimensional Cartesian Coordinate System",
+      "content": "A 2D Cartesian plane is defined by two perpendicular axes: the horizontal x-axis and vertical y-axis intersecting at Origin O(0,0). Every point P is defined by an ordered pair (x, y), where x is the abscissa (distance from y-axis) and y is the ordinate (distance from x-axis). The axes divide the plane into 4 quadrants: QI (+,+), QII (-,+), QIII (-,-), and QIV (+,-).",
       "key_takeaways": [
-        "Empirical probability relies on trial data.",
-        "Law of Large Numbers guarantees convergence as n increases."
+        "Points on x-axis have y = 0, expressed as (x, 0).",
+        "Points on y-axis have x = 0, expressed as (0, y)."
       ]
     },
     {
-      "section_number_and_title": "7.3 Multi-Stage Compound Events & Geometric Probability",
-      "content": "Tree diagrams and coordinate matrices organize multi-stage sample spaces (2 coins: 4 outcomes; 2 dice: 36 outcomes). Geometric Probability = (Target Region Area) / (Total Enclosing Area).",
+      "section_number_and_title": "1.3 Distance Formula, Midpoint & Spatial Transformations",
+      "content": "The distance between P1(x1, y1) and P2(x2, y2) is derived using the Baudhāyana-Pythagoras theorem: d = sqrt((x2 - x1)^2 + (y2 - y1)^2). The distance from origin O(0,0) is d = sqrt(x^2 + y^2). Midpoint M is M = ((x1+x2)/2, (y1+y2)/2). Reflecting (x, y) across x-axis gives (x, -y); across y-axis gives (-x, y).",
       "key_takeaways": [
-        "n(S) for 2 dice = 36.",
-        "Geometric probability evaluates area ratios."
+        "Distance d is always non-negative.",
+        "Section and trisection formulas divide line segments in given ratios."
       ]
     }
   ],
   "comparison_tables": [
     {
-      "table_title": "Key Conceptual Comparison - Ch 7",
+      "table_title": "Key Conceptual Comparison - Ch 1",
       "headers": [
         "Concept A",
         "Concept B",
@@ -70,13 +79,13 @@
   ],
   "scripted_dialogues": [
     {
-      "dialogue_id": "d_ch7_01",
+      "dialogue_id": "d_ch1_01",
       "title": "Mastering the Core Insight",
       "exchanges": [
         {
           "speaker": "Aarav (Student)",
           "avatar_role": "Student Explorer",
-          "speech_text": "How do we systematically approach the key concepts of The Mathematics of Maybe: Introduction to Probability?"
+          "speech_text": "How do we systematically approach the key concepts of Orienting Yourself: The Use of Coordinates?"
         },
         {
           "speaker": "Dr. Sharma (Master Educator)",
@@ -88,8 +97,8 @@
   ],
   "stem_lab_drawers": [
     {
-      "drawer_id": "lab_ch7",
-      "experiment_title": "STEM Visual Verification - Ch 7",
+      "drawer_id": "lab_ch1",
+      "experiment_title": "STEM Visual Verification - Ch 1",
       "apparatus": [
         "Graph Paper",
         "Ruler",
@@ -112,8 +121,8 @@
   ],
   "formula_calculators": [
     {
-      "calc_id": "calc_ch7",
-      "formula_name": "Core Formula Evaluator Ch 7",
+      "calc_id": "calc_ch1",
+      "formula_name": "Core Formula Evaluator Ch 1",
       "expression": "Result = f(Inputs)",
       "variables": [
         {
@@ -133,5 +142,8 @@
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C07"
+  "chapter_id": "G9-MAT-U02-C07",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

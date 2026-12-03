@@ -1,131 +1,159 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Pair of Linear Equations in Two Variables",
+  "chapter_title": "Real Numbers",
   "mind_map": {
-    "root_topic": "Pair of Linear Equations in Two Variables",
+    "root_topic": "Real Numbers",
     "branches": [
       {
-        "theme": "Graphical Interpretation & Consistency",
+        "theme": "The Fundamental Theorem of Arithmetic",
         "sub_branches": [
           {
-            "concept": "Coefficient Ratio Conditions",
+            "concept": "Unique Prime Factorisation",
             "details": [
-              "Standard form system: a1 x + b1 y + c1 = 0 and a2 x + b2 y + c2 = 0.",
-              "Intersecting lines (Unique solution / Consistent): a1/a2 != b1/b2",
-              "Coincident lines (Infinitely many solutions / Dependent Consistent): a1/a2 = b1/b2 = c1/c2",
-              "Parallel lines (No solution / Inconsistent): a1/a2 = b1/b2 != c1/c2"
+              "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+              "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
             ],
             "evidence_or_examples": [
-              "5x - 4y + 8 = 0 and 7x + 6y - 9 = 0 -> 5/7 != -4/6 => Intersecting at unique point.",
-              "3x + 2ky = 2 and 2x + 5y + 1 = 0 parallel => 3/2 = 2k/5 => k = 15/4."
+              "140 = 2^2 * 5 * 7",
+              "96 = 2^5 * 3 and 404 = 2^2 * 101"
             ],
             "key_terms": [
-              "Consistent System",
-              "Inconsistent System",
-              "Coincident Lines",
-              "Parallel Lines"
+              "Composite Number",
+              "Prime Factor",
+              "Factor Tree",
+              "Uniqueness Theorem"
+            ]
+          },
+          {
+            "concept": "HCF and LCM Relationships",
+            "details": [
+              "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+              "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+              "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
+            ],
+            "evidence_or_examples": [
+              "For 96 and 404: HCF = 2^2 = 4, LCM = (96 * 404) / 4 = 9696.",
+              "Relation HCF * LCM = a * b holds ONLY for two positive integers, not three."
+            ],
+            "key_terms": [
+              "HCF",
+              "LCM",
+              "Product Formula"
             ]
           }
         ]
       },
       {
-        "theme": "Algebraic Methods of Solution",
+        "theme": "Revisiting Irrational Numbers & Divisibility Properties",
         "sub_branches": [
           {
-            "concept": "Substitution Method",
+            "concept": "Theorem on Prime Divisibility",
             "details": [
-              "Express one variable in terms of the other from one equation.",
-              "Substitute this value into the second equation to obtain a single-variable linear equation."
+              "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
             ],
             "evidence_or_examples": [
-              "x + y = 14 and x - y = 4 => x = 14 - y => (14 - y) - y = 4 => y = 5, x = 9."
+              "If 2 divides a^2, then 2 divides a; used as key lemma in irrationality proofs."
             ],
             "key_terms": [
-              "Substitution",
-              "Single-variable Reduction"
+              "Theorem 1.2",
+              "Divisibility Lemma"
             ]
           },
           {
-            "concept": "Elimination Method",
+            "concept": "Proof of Irrationality by Contradiction",
             "details": [
-              "Multiply one or both equations by non-zero constants to equalize coefficients of one variable.",
-              "Add or subtract equations to eliminate that variable."
+              "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+              "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
             ],
             "evidence_or_examples": [
-              "9x - 4y = 2000 and 7x - 3y = 2000 => Multiply Eq1 by 3, Eq2 by 4 => 27x - 12y = 6000, 28x - 12y = 8000 => x = 2000, y = 4000."
+              "Proof that √2 is irrational",
+              "Proof that √3, √5, and 3 + 2√5 are irrational"
             ],
             "key_terms": [
-              "Coefficient Equalization",
-              "Variable Elimination"
+              "Proof by Contradiction",
+              "Coprime Integers",
+              "Irrational Number"
             ]
           }
         ]
       }
     ],
     "d3_react_flow_tree": {
-      "id": "node_3_root",
-      "label": "Pair of Linear Equations in Two Variables",
+      "id": "node_1_root",
+      "label": "Real Numbers",
       "node_color": "#0284c7",
       "icon": "book-open",
       "children": [
         {
-          "id": "node_3_b1",
-          "label": "Graphical Interpretation & Consistency",
+          "id": "node_1_b1",
+          "label": "The Fundamental Theorem of Arithmetic",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Graphical Interpretation & Consistency",
+          "hover_popover": "Main Theme: The Fundamental Theorem of Arithmetic",
           "children": [
             {
-              "id": "node_3_c2",
-              "label": "Coefficient Ratio Conditions",
+              "id": "node_1_c2",
+              "label": "Unique Prime Factorisation",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Coefficient Ratio Conditions",
+              "hover_popover": "Concept: Unique Prime Factorisation",
               "details": [
-                "Standard form system: a1 x + b1 y + c1 = 0 and a2 x + b2 y + c2 = 0.",
-                "Intersecting lines (Unique solution / Consistent): a1/a2 != b1/b2",
-                "Coincident lines (Infinitely many solutions / Dependent Consistent): a1/a2 = b1/b2 = c1/c2",
-                "Parallel lines (No solution / Inconsistent): a1/a2 = b1/b2 != c1/c2"
+                "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
+                "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
+              ]
+            },
+            {
+              "id": "node_1_c3",
+              "label": "HCF and LCM Relationships",
+              "node_color": "#818cf8",
+              "icon": "cpu",
+              "hover_popover": "Concept: HCF and LCM Relationships",
+              "details": [
+                "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
+                "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
+                "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
               ]
             }
           ]
         },
         {
-          "id": "node_3_b3",
-          "label": "Algebraic Methods of Solution",
+          "id": "node_1_b4",
+          "label": "Revisiting Irrational Numbers & Divisibility Properties",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Algebraic Methods of Solution",
+          "hover_popover": "Main Theme: Revisiting Irrational Numbers & Divisibility Properties",
           "children": [
             {
-              "id": "node_3_c4",
-              "label": "Substitution Method",
+              "id": "node_1_c5",
+              "label": "Theorem on Prime Divisibility",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Substitution Method",
+              "hover_popover": "Concept: Theorem on Prime Divisibility",
               "details": [
-                "Express one variable in terms of the other from one equation.",
-                "Substitute this value into the second equation to obtain a single-variable linear equation."
+                "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
               ]
             },
             {
-              "id": "node_3_c5",
-              "label": "Elimination Method",
+              "id": "node_1_c6",
+              "label": "Proof of Irrationality by Contradiction",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Elimination Method",
+              "hover_popover": "Concept: Proof of Irrationality by Contradiction",
               "details": [
-                "Multiply one or both equations by non-zero constants to equalize coefficients of one variable.",
-                "Add or subtract equations to eliminate that variable."
+                "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
+                "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
               ]
             }
           ]
         }
       ]
     },
-    "mermaid_syntax": "graph TD\n  Root[Pair of Linear Equations in Two Variables]\n  Root --> B_2[Graphical Interpretation & Consistency]\n  B_2 --> C_3[Coefficient Ratio Conditions]\n  Root --> B_4[Algebraic Methods of Solution]\n  B_4 --> C_5[Substitution Method]\n  B_5 --> C_6[Elimination Method]"
+    "mermaid_syntax": "graph TD\n  Root[Real Numbers]\n  Root --> B_2[The Fundamental Theorem of Arithmetic]\n  B_2 --> C_3[Unique Prime Factorisation]\n  B_3 --> C_4[HCF and LCM Relationships]\n  Root --> B_5[Revisiting Irrational Numbers & Divisibility Properties]\n  B_5 --> C_6[Theorem on Prime Divisibility]\n  B_6 --> C_7[Proof of Irrationality by Contradiction]"
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C03"
+  "chapter_id": "G10-MAT-U02-C03",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

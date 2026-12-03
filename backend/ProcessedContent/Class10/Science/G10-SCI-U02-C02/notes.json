@@ -1,18 +1,29 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Acids, Bases and Salts",
+  "chapter_title": "Chemical Reactions and Equations",
   "unit_or_theme": "Chemical Substances - Nature and Behaviour",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Explores properties of acids (H+ ions) and bases (OH- ions), indicators, neutralisation, and the pH scale (0-14). Details everyday pH applications and key industrial chemicals derived from sodium chloride.",
+    "chapter_executive_summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "2.1 Chemical Properties of Acids and Bases",
-        "full_explanation": "Acids turn blue litmus red; bases turn red litmus blue. Acids react with metals releasing H2 gas, with metal carbonates forming salt, CO2, and H2O, and with bases undergoing neutralisation.",
+        "section_number_title": "1.1 Chemical Equations",
+        "full_explanation": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Indicator Note",
-            "box_title": "Litmus Source",
-            "full_content": "Litmus is extracted from lichen (division Thallophyta) and has a purple color in neutral solution."
+            "box_type": "Important Note",
+            "box_title": "State Symbols",
+            "full_content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_title": "1.2 Types of Chemical Reactions",
+        "full_explanation": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_boxes_and_in_text_notes": [
+          {
+            "box_type": "Daily Life Note",
+            "box_title": "Respiration as Exothermic",
+            "full_content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -21,82 +32,90 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "pH Scale",
-        "definition": "A scale measuring hydrogen ion concentration ranging from 0 (highly acidic) to 14 (highly basic), with 7 being neutral.",
-        "contextual_example_or_usage": "Neutral water has pH = 7.",
-        "associated_units_or_parts_of_speech": "Noun / Scale"
+        "term": "Combination Reaction",
+        "definition": "A chemical reaction in which two or more substances combine to form a single product.",
+        "contextual_example_or_usage": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
+        "associated_units_or_parts_of_speech": "Noun"
+      },
+      {
+        "term": "Redox Reaction",
+        "definition": "A reaction where oxidation and reduction occur simultaneously.",
+        "contextual_example_or_usage": "CuO + H2 -> Cu + H2O",
+        "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Neutralisation Law",
-        "statement_or_expression": "Acid + Base -> Salt + Water",
-        "variable_definitions": "H+(aq) + OH-(aq) -> H2O(l)",
-        "model_application_example": "HCl + NaOH -> NaCl + H2O"
+        "name": "Law of Conservation of Mass",
+        "statement_or_expression": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+        "variable_definitions": "Sum of mass of reactants = Sum of mass of products",
+        "model_application_example": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Activity 2.3: Reaction of Zn with Dilute H2SO4",
-      "objective_or_aim": "To observe metal-acid reaction and test for hydrogen gas.",
+      "activity_or_procedure_title": "Activity 1.1: Burning of Magnesium Ribbon",
+      "objective_or_aim": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Zinc granules",
-        "Dilute H2SO4",
-        "Test tube",
-        "Soap solution",
-        "Candle"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "step_by_step_procedure": [
-        "Add zinc to H2SO4 in test tube.",
-        "Pass evolved gas through soap solution.",
-        "Bring burning candle near soap bubbles."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "expected_observations_or_working": "Bubbles form in soap solution; gas burns with a pop sound.",
-      "scientific_or_logical_conclusion": "Zinc reacts with acid to release flammable hydrogen gas: Zn + H2SO4 -> ZnSO4 + H2."
+      "expected_observations_or_working": "Magnesium burns with dazzling white flame producing white powder.",
+      "scientific_or_logical_conclusion": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Fig 2.6 pH Scale",
+        "figure_title": "Fig 1.6 Electrolysis of Water",
         "labels_to_learn": [
-          "Neutral (7)",
-          "Increasing H+ concentration (<7)",
-          "Increasing OH- concentration (>7)"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_labeling_instructions": "Draw linear scale 0 to 14 highlighting 7 as neutral.",
-        "key_structural_details": "Lower pH indicates higher H+ concentration and stronger acidity."
+        "drawing_or_labeling_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "key_structural_details": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Table 2.1 Color Changes of Indicators",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Indicator",
-          "Acidic Medium",
-          "Basic Medium"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Red Litmus",
-            "Red",
-            "Blue"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Blue Litmus",
-            "Red",
-            "Blue"
+            "H",
+            "2",
+            "2"
           ],
           [
-            "Phenolphthalein",
-            "Colorless",
-            "Pink"
+            "S",
+            "1",
+            "1"
           ],
           [
-            "Methyl Orange",
-            "Red",
-            "Yellow"
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -107,18 +126,18 @@
       {
         "exercise_section": "End of Chapter Exercises",
         "question_number": "Q1",
-        "question_text": "A solution turns red litmus blue, its pH is likely to be?",
-        "complete_step_by_step_solution": "Red litmus turning blue indicates a basic solution (pH > 7). Therefore, option (d) 10 is correct."
+        "question_text": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "complete_step_by_step_solution": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "During chlor-alkali process, electricity passes through aqueous NaCl solution generating three useful products.",
+        "passage_or_source_text": "When quicklime (CaO) is added to water, a large amount of heat is evolved forming slaked lime.",
         "questions_and_answers": [
           {
-            "question": "Name the products formed at anode, cathode, and near cathode.",
-            "answer": "Anode: Chlorine gas (Cl2). Cathode: Hydrogen gas (H2). Near Cathode: Sodium hydroxide (NaOH)."
+            "question": "Write the balanced chemical equation for this reaction.",
+            "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
           }
         ]
       }
@@ -128,40 +147,40 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Which medicine is used to treat indigestion?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Antibiotic",
-          "Analgesic",
-          "Antacid",
-          "Antiseptic"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "correct_answer": "Antacid",
-        "brief_explanation": "Antacids neutralise excess hydrochloric acid in the stomach."
+        "correct_answer": "Displacement",
+        "brief_explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Why should sour substances like curd not be stored in brass vessels?",
-        "model_answer": "Curd contains lactic acid which reacts with copper/brass forming toxic metal compounds that can cause food poisoning.",
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "model_answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly.",
         "key_marking_points": [
-          "Acid present in curd reacts with copper/zinc",
-          "Forms poisonous salt compounds"
+          "Removal of basic magnesium carbonate coating",
+          "Allows direct contact of Mg with oxygen"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "Explain preparation, chemical equation, and two uses of Baking Soda and Plaster of Paris.",
-        "model_answer": "Baking soda (NaHCO3): NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3. Uses: baking powder, antacid. Plaster of Paris (CaSO4.1/2H2O): Heat Gypsum at 373 K. CaSO4.2H2O -> CaSO4.1/2H2O + 1.5H2O. Uses: plastering fractured bones, making decorative molds."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "model_answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A milkman adds a pinch of baking soda to fresh milk.",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "questions_and_answers": [
           {
-            "question": "Why does he shift the pH from 6 to slightly alkaline?",
-            "answer": "To prevent milk from souring quickly due to lactic acid formation during storage."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
@@ -169,12 +188,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Adding water directly to concentrated acid during dilution.",
-      "root_cause": "Not understanding extreme exothermic heat.",
-      "correct_approach": "Always add acid to water dropwise with constant stirring."
+      "frequent_student_error": "Confusing oxidation of a compound with oxidation of its element.",
+      "root_cause": "Misunderstanding reactant vs product roles in redox.",
+      "correct_approach": "Identify oxidation/reduction strictly based on the reactants."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C02"
+  "chapter_id": "G10-SCI-U02-C02",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

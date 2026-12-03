@@ -1,6 +1,6 @@
 {
   "chapter_number": 3,
-  "chapter_title": "A Peek Beyond the Point",
+  "chapter_title": "Large Numbers Around Us",
   "gamified_drills": {
     "combo_multipliers": [
       1.0,
@@ -9,109 +9,113 @@
       3.0
     ],
     "drills_list": [
-      "Convert 45 Paise to Rupees",
-      "Convert 3 mm to cm",
-      "Compare 0.2 vs 0.09",
-      "Subtract 2.4 - 0.9 cm"
+      "Multiply 116 by 5",
+      "Multiply 824 by 25",
+      "Convert 2 Crores to Lakhs",
+      "Find 100th digit position"
     ]
   },
   "scrambled_tile_sets": [
     {
       "tiles": [
-        "0.1 cm",
-        "1 mm",
+        "10^5",
+        "Lakh",
+        "1,00,000",
         "=",
-        "1/10 cm"
+        "100 Thousand"
       ],
       "correct_sequence": [
-        "1 mm",
+        "1 Lakh",
         "=",
-        "1/10 cm",
+        "1,00,000",
         "=",
-        "0.1 cm"
+        "10^5"
       ],
-      "hint": "Millimeters represent tenths of a centimeter"
+      "hint": "Match Indian Lakh to digits and exponential notation"
     }
   ],
   "sorting_matrices": [
     {
       "bins": [
-        "Tenths (0.1)",
-        "Hundredths (0.01)"
+        "Indian System",
+        "International System"
       ],
       "items": [
-        "3 mm = 0.3 cm",
-        "45 Paise = ₹0.45",
-        "0.2",
-        "0.09"
+        "1 Lakh",
+        "1 Million",
+        "1 Crore",
+        "1 Billion"
       ],
       "correct_mapping": {
-        "3 mm = 0.3 cm": "Tenths (0.1)",
-        "0.2": "Tenths (0.1)",
-        "45 Paise = ₹0.45": "Hundredths (0.01)",
-        "0.09": "Hundredths (0.01)"
+        "1 Lakh": "Indian System",
+        "1 Crore": "Indian System",
+        "1 Million": "International System",
+        "1 Billion": "International System"
       }
     }
   ],
   "editing_checkers": [
     {
-      "buggy_expression": "0.2 < 0.09 because 2 < 9",
-      "error_type": "Decimal Place Value Misconception",
-      "corrected_expression": "0.2 > 0.09 because 2 tenths (20 hundredths) > 9 hundredths",
-      "explanation": "Compare place values left to right starting at the tenths position."
+      "buggy_expression": "116 * 5 = 116 / 5 = 23.2",
+      "error_type": "Incorrect Shortcut Application",
+      "corrected_expression": "116 * 5 = (116 / 2) * 10 = 580",
+      "explanation": "To multiply by 5, divide by 2 and multiply by 10, do not divide by 5."
     }
   ],
   "image_asset": {
-    "asset_id": "ch3_decimals_measurement_grid",
-    "chapter_number": 3,
-    "chapter_title": "A Peek Beyond the Point",
-    "title": "Decimals Sub-Unit Measurement & Equivalent Grid Diagram",
-    "file_name": "ch3_decimals_measurement_grid.png",
-    "local_url": "/assets/images/ch3_decimals_measurement_grid.png",
+    "asset_id": "ch1_place_value_shortcuts",
+    "chapter_number": 1,
+    "chapter_title": "Large Numbers Around Us",
+    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "file_name": "ch1_place_value_shortcuts.png",
+    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Ruler millimeter subdivisions, expanded decimal place value grid, unit conversions, and column alignment.",
+    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
     "hotspots": [
       {
-        "hotspot_id": "hs_3_1",
-        "title": "Millimeter Subdivisions",
+        "hotspot_id": "hs_1_1",
+        "title": "Indian Place Value System",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "1 cm = 10 mm => 1 mm = 0.1 cm. Sub-unit subdivisions allow measuring exact fractional lengths."
+        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
       },
       {
-        "hotspot_id": "hs_3_2",
-        "title": "Expanded Decimal Grid",
+        "hotspot_id": "hs_1_2",
+        "title": "International Place Value System",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Place values right of decimal: Tenths (0.1), Hundredths (0.01), Thousandths (0.001)."
+        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
       },
       {
-        "hotspot_id": "hs_3_3",
-        "title": "Currency & Unit Conversions",
+        "hotspot_id": "hs_1_3",
+        "title": "Factor Shortcuts (x5 and x25)",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "1 Rupee = 100 Paise => 1 Paise = ₹0.01 (45 p = ₹0.45). 1 km = 1,000,000 mm."
+        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
       },
       {
-        "hotspot_id": "hs_3_4",
-        "title": "Equivalent Decimals & Alignment",
+        "hotspot_id": "hs_1_4",
+        "title": "Sequential Digit Position Analytics",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Trailing zeros do not alter value: 0.2 = 0.20 = 0.200. Always align decimal points vertically."
+        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U01-C03"
+  "chapter_id": "G7-MAT-U03-C03",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

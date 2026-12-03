@@ -1,28 +1,44 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Connecting the Dots...",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch5",
-    "chapter_number": 5,
-    "title": "Statistical Dot Plot Distribution",
-    "url": "/assets/images/ch5_dotplot_distribution.png",
-    "caption": "Dot plot of student heights showing cluster at mode 115 cm and range spread.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 45,
-        "y_percent": 20,
-        "w_percent": 15,
-        "h_percent": 60,
-        "label": "Cluster / Mode",
-        "popover_text": "Peak at 115 cm represents mode (5 students)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 5,
-        "y_percent": 60,
-        "w_percent": 15,
-        "h_percent": 30,
-        "label": "Minimum Boundary",
-        "popover_text": "Minimum height value = 101 cm."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -30,7 +46,7 @@
   "question_papers": [
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 5 Practice Paper (Arithmetic Mean & Fair-Share Concept)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -39,26 +55,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the formula for Arithmetic Mean?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) Sum of values × Total number",
-                "B) Sum of values / Total number",
-                "C) Max value - Min value",
-                "D) Middle value"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "B) Sum of values / Total number",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the mean of the first five prime numbers (2, 3, 5, 7, 11)?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 5.0",
-                "B) 5.6",
-                "C) 6.0",
-                "D) 6.2"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) 5.6",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -68,15 +84,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why the Arithmetic Mean is conceptualized as a 'fair-share' value.",
-              "marking_scheme_answer": "Mean represents redistributing the total combined quantity equally among all individuals in a group so that everyone receives an equal share.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Find the mean of marks scored by 5 students: 14, 18, 12, 20, 16.",
-              "marking_scheme_answer": "Sum = 14 + 18 + 12 + 20 + 16 = 80. Mean = 80 / 5 = 16.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -85,8 +101,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "The mean mark of 6 students in a test is 18. If one student who scored 8 marks is excluded, calculate the new mean of the remaining 5 students.",
-              "marking_scheme_answer": "Original total marks = 18 × 6 = 108. New total after excluding 8 = 108 - 8 = 100. New mean = 100 / 5 = 20.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -96,8 +112,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Daily rainfall in mm for a week: 5.6, 8.0, 3.0, 12.0, 6.5, 12.1, 11.2. (a) Find maximum and minimum rainfall. (b) Find range. (c) Calculate mean daily rainfall.",
-              "marking_scheme_answer": "(a) Max = 12.1 mm, Min = 3.0 mm. (b) Range = 12.1 - 3.0 = 9.1 mm. (c) Sum = 58.4 mm. Mean = 58.4 / 7 = 8.34 mm.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -106,7 +122,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 5 Practice Paper (Median Calculation & Ordered Datasets)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -115,26 +131,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the median of the dataset: 7, 2, 9, 4, 5?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) 2",
-                "B) 4",
-                "C) 5",
-                "D) 7"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "C) 5",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "How is median calculated when dataset has an even number N of observations?",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) N/2 position",
-                "B) Average of N/2 and (N/2)+1 positions",
-                "C) (N+1)/2 position",
-                "D) Max value - Min value"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) Average of N/2 and (N/2)+1 positions",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -144,15 +160,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find the median of heights (in cm): 142, 138, 145, 140, 144, 139.",
-              "marking_scheme_answer": "Sort data: 138, 139, 140, 142, 144, 145. N = 6 (even). Middle values = 140 and 142. Median = (140 + 142)/2 = 141 cm.",
-              "marks": 3
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
+              "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Is the median always one of the numbers given in the raw dataset? Explain.",
-              "marking_scheme_answer": "No. When N is even, median is the average of two central values, which may yield a decimal/value not present in raw data.",
-              "marks": 2
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
+              "marks": 3
             }
           ]
         },
@@ -161,8 +177,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Heights of 17 students (cm): 106, 110, 123, 125, 117, 120, 112, 115, 110, 120, 115, 102, 115, 115, 109, 115, 101. (a) Sort data. (b) Find median height. (c) Divide into 2 equal groups above/below median.",
-              "marking_scheme_answer": "(a) Sorted: 101, 102, 106, 109, 110, 110, 112, 115, 115, 115, 115, 115, 117, 120, 120, 123, 125. (b) N=17 (odd), Median = 9th value = 115 cm. (c) Group 1: 8 students < 115 cm; Group 2: 8 students > 115 cm.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -172,8 +188,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Scores of 9 students in a quiz: 12, 15, 11, 18, 20, 15, 14, 15, 16. (a) Find mean score. (b) Find median score. (c) Find mode score.",
-              "marking_scheme_answer": "(a) Sum = 136, Mean = 136/9 = 15.11. (b) Sorted: 11, 12, 14, 15, 15, 15, 16, 18, 20. Median = 5th value = 15. (c) Mode = 15 (appears 3 times).",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -182,7 +198,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 5 Practice Paper (Dot Plots & Outlier Sensitivity)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -191,26 +207,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is an outlier in a statistical dataset?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) The average value",
-                "B) An extreme value far removed from the main cluster",
-                "C) The most frequent value",
-                "D) The median value"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "B) An extreme value far removed from the main cluster",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which measure of central tendency is heavily distorted/pulled by extreme outliers?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) Median",
-                "B) Mode",
-                "C) Arithmetic Mean",
-                "D) Range"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "C) Arithmetic Mean",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -220,14 +236,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe the structure and purpose of a Dot Plot.",
-              "marking_scheme_answer": "A Dot Plot displays discrete data values as stacked dots above a number line, revealing data distribution, clusters, gaps, range, and outliers.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Dataset: {10, 12, 11, 13, 12, 11, 85}. Identify outlier and explain its effect on mean vs median.",
-              "marking_scheme_answer": "Outlier = 85. Mean with outlier = 150/7 = 21.4 (heavily inflated). Median = 12. Removing 85: Mean = 69/6 = 11.5; Median = 11.5. Median is stable while mean is heavily distorted.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -237,8 +253,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Poovizhi collected storybooks read by 7 students: 3, 4, 3, 5, 4, 3, 28. (a) Calculate mean with outlier 28. (b) Calculate median. (c) Remove outlier 28 and recalculate mean and median. (d) State conclusion.",
-              "marking_scheme_answer": "(a) Mean = 50 / 7 = 7.14 books. (b) Sorted: 3, 3, 3, 4, 4, 5, 28. Median = 4 books. (c) Without 28: Mean = 22 / 6 = 3.67 books; Median = 3.5 books. (d) Outlier inflates mean by ~3.5 books while median changes by only 0.5 books.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -248,8 +264,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Number of letters in names of 10 students: 4, 5, 6, 4, 5, 7, 4, 5, 6, 14. (a) Identify clusters and outlier. (b) Find median name length. (c) Find mean name length.",
-              "marking_scheme_answer": "(a) Cluster = 4-7 letters; Outlier = 14 letters. (b) Sorted: 4, 4, 4, 5, 5, 5, 6, 6, 7, 14. Median = (5+5)/2 = 5 letters. (c) Mean = 60 / 10 = 6 letters.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -258,7 +274,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 5 Practice Paper (Clustered Bar Graphs & Axis Cropping)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -267,26 +283,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Why is a cropped vertical axis (starting above 0) used on bar graphs?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) To reduce graph width",
-                "B) To zoom in and highlight small differences in large values",
-                "C) To hide data errors",
-                "D) To change data values"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) To zoom in and highlight small differences in large values",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What type of graph places twin vertical bars side-by-side for each category to compare two groups?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) Pie Chart",
-                "B) Line Graph",
-                "C) Clustered (Double) Column Graph",
-                "D) Histogram"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "C) Clustered (Double) Column Graph",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -296,15 +312,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain when a double bar graph is preferred over a single bar graph.",
-              "marking_scheme_answer": "A double bar graph is preferred when comparing two sets of related data simultaneously across the same categories (e.g., marks of boys vs girls, or prices in two different towns).",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Onion prices (₹/kg) in Yahapur vs Wahapur over 3 months: Jan (30 vs 35), Feb (40 vs 42), Mar (50 vs 45). Calculate mean price in each town.",
-              "marking_scheme_answer": "Yahapur mean = (30+40+50)/3 = ₹40/kg. Wahapur mean = (35+42+45)/3 = ₹40.67/kg.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -313,8 +329,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Pocket counts survey: Boys: {2, 3, 4, 4, 5, 5, 5, 6, 7}; Girls: {0, 1, 2, 2, 2, 3, 4}. (a) Calculate median pocket count for boys and girls. (b) Calculate mean pocket count for boys and girls. (c) Compare data distributions.",
-              "marking_scheme_answer": "(a) Boys median = 5, Girls median = 2. (b) Boys mean = 41 / 9 = 4.56; Girls mean = 14 / 7 = 2.0. (c) Boys' garments have significantly higher pocket counts (center around 4-5) compared to girls' garments (center around 2).",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -324,8 +340,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A school sports day recorded jump distances (m) for two houses: Ruby: {1.2, 1.4, 1.5, 1.8, 2.1}; Emerald: {1.3, 1.5, 1.6, 1.7, 1.9}. (a) Find median jump distance for Ruby and Emerald. (b) Which house had higher overall performance?",
-              "marking_scheme_answer": "(a) Ruby median = 1.5 m; Emerald median = 1.6 m. (b) Emerald mean = 8.0 / 5 = 1.6 m; Ruby mean = 8.0 / 5 = 1.6 m. Both have equal mean performance, but Emerald has a higher median.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -334,7 +350,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 5 Practice Paper (Comprehensive Data Interpretation)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -343,26 +359,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which measure of central tendency can never be greater than the maximum data value?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Mean",
-                "B) Median",
-                "C) Mode",
-                "D) All of the above"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "D) All of the above",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the mode of dataset: 5, 8, 5, 3, 5, 8, 9?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 3",
-                "B) 5",
-                "C) 8",
-                "D) 9"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "B) 5",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -372,15 +388,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Can mean or median lie outside the minimum and maximum boundaries of a dataset? Explain.",
-              "marking_scheme_answer": "No. Both mean and median must lie strictly within the closed interval [min, max] of the dataset.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Find mean, median, and mode for data: 12, 15, 12, 18, 20, 12, 17.",
-              "marking_scheme_answer": "Sum = 106, Mean = 106/7 = 15.14. Sorted: 12, 12, 12, 15, 17, 18, 20. Median = 15. Mode = 12.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -389,8 +405,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "The average weight of 10 students is 42 kg. When the weight of a teacher is added, average weight increases to 44 kg. Calculate teacher's weight.",
-              "marking_scheme_answer": "Original total weight = 10 × 42 = 420 kg. New total weight with teacher (11 persons) = 11 × 44 = 484 kg. Teacher's weight = 484 - 420 = 64 kg.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -400,8 +416,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Data of hours spent studying by 8 students: 2, 3, 1, 4, 2, 5, 2, 9. (a) Calculate mean. (b) Calculate median. (c) Identify outlier. (d) Which measure better represents typical study hours?",
-              "marking_scheme_answer": "(a) Mean = 28 / 8 = 3.5 hours. (b) Sorted: 1, 2, 2, 2, 3, 4, 5, 9. Median = (2+3)/2 = 2.5 hours. (c) Outlier = 9 hours. (d) Median (2.5 hrs) better represents typical study time because mean is inflated by the outlier 9.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -410,7 +426,7 @@
     },
     {
       "paper_id": 1,
-      "paper_title": "Set 1 - Chapter 5 Practice Paper (Arithmetic Mean & Fair-Share Concept)",
+      "paper_title": "Set 1 - Chapter 1 Practice Paper (SSS & SAS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -419,26 +435,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the formula for Arithmetic Mean?",
+              "question_text": "If two triangles ΔABC and ΔXYZ satisfy AB = XY, BC = YZ, and AC = XZ, which congruence condition guarantees their congruence?",
               "options": [
-                "A) Sum of values × Total number",
-                "B) Sum of values / Total number",
-                "C) Max value - Min value",
-                "D) Middle value"
+                "A) SSS Criterion",
+                "B) SAS Criterion",
+                "C) ASA Criterion",
+                "D) RHS Criterion"
               ],
-              "correct_answer": "B) Sum of values / Total number",
+              "correct_answer": "A) SSS Criterion",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the mean of the first five prime numbers (2, 3, 5, 7, 11)?",
+              "question_text": "In ΔPQR and ΔDEF, PQ = DE, QR = EF, and ∠Q = ∠E. Which criterion proves ΔPQR ≅ ΔDEF?",
               "options": [
-                "A) 5.0",
-                "B) 5.6",
-                "C) 6.0",
-                "D) 6.2"
+                "A) SSS",
+                "B) SAS",
+                "C) AAA",
+                "D) SSA"
               ],
-              "correct_answer": "B) 5.6",
+              "correct_answer": "B) SAS",
               "marks": 1
             }
           ]
@@ -448,15 +464,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain why the Arithmetic Mean is conceptualized as a 'fair-share' value.",
-              "marking_scheme_answer": "Mean represents redistributing the total combined quantity equally among all individuals in a group so that everyone receives an equal share.",
-              "marks": 2
+              "question_text": "If ΔHEN ≅ ΔBIG, list all 3 pairs of equal corresponding sides and all 3 pairs of equal corresponding angles.",
+              "marking_scheme_answer": "Corresponding sides: HE = BI, EN = IG, HN = BG. Corresponding angles: ∠H = ∠B, ∠E = ∠I, ∠N = ∠G.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Find the mean of marks scored by 5 students: 14, 18, 12, 20, 16.",
-              "marking_scheme_answer": "Sum = 14 + 18 + 12 + 20 + 16 = 80. Mean = 80 / 5 = 16.",
-              "marks": 3
+              "question_text": "Why does Side-Side-Angle (SSA) fail to guarantee triangle congruence in general non-right triangles?",
+              "marking_scheme_answer": "In general non-right triangles, a non-included angle allows two different triangular shapes (one acute, one obtuse) to be constructed with the same two side lengths.",
+              "marks": 2
             }
           ]
         },
@@ -465,8 +481,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "The mean mark of 6 students in a test is 18. If one student who scored 8 marks is excluded, calculate the new mean of the remaining 5 students.",
-              "marking_scheme_answer": "Original total marks = 18 × 6 = 108. New total after excluding 8 = 108 - 8 = 100. New mean = 100 / 5 = 20.",
+              "question_text": "In quadrilateral ABCD, side AB = AD and side CB = CD. Prove that diagonal AC bisects ∠BAD and ∠BCD.",
+              "marking_scheme_answer": "In ΔABC and ΔADC: 1) AB = AD (Given), 2) CB = CD (Given), 3) AC = AC (Common side). By SSS, ΔABC ≅ ΔADC. By CPCT, ∠BAC = ∠DAC (so AC bisects ∠BAD) and ∠BCA = ∠DCA (so AC bisects ∠BCD).",
               "marks": 5
             }
           ]
@@ -476,8 +492,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Daily rainfall in mm for a week: 5.6, 8.0, 3.0, 12.0, 6.5, 12.1, 11.2. (a) Find maximum and minimum rainfall. (b) Find range. (c) Calculate mean daily rainfall.",
-              "marking_scheme_answer": "(a) Max = 12.1 mm, Min = 3.0 mm. (b) Range = 12.1 - 3.0 = 9.1 mm. (c) Sum = 58.4 mm. Mean = 58.4 / 7 = 8.34 mm.",
+              "question_text": "An architectural bridge truss features two symmetric triangular frames ΔPQS and ΔRQS joined at vertical beam QS. Given PQ = RQ = 12 m and ∠PQS = ∠RQS = 40°. (a) Prove ΔPQS ≅ ΔRQS. (b) If PS = 8 m, find length RS.",
+              "marking_scheme_answer": "(a) In ΔPQS and ΔRQS: PQ = RQ = 12m, ∠PQS = ∠RQS = 40°, QS = QS. By SAS, ΔPQS ≅ ΔRQS. (b) By CPCT, RS = PS = 8 m.",
               "marks": 5
             }
           ]
@@ -486,7 +502,7 @@
     },
     {
       "paper_id": 2,
-      "paper_title": "Set 2 - Chapter 5 Practice Paper (Median Calculation & Ordered Datasets)",
+      "paper_title": "Set 2 - Chapter 1 Practice Paper (ASA, AAS & RHS Focus)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -495,26 +511,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is the median of the dataset: 7, 2, 9, 4, 5?",
+              "question_text": "In right-angled ΔABC (∠B=90°) and ΔDEF (∠E=90°), hypotenuse AC = DF and side BC = EF. Which criterion establishes ΔABC ≅ ΔDEF?",
               "options": [
-                "A) 2",
-                "B) 4",
-                "C) 5",
-                "D) 7"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) ASA"
               ],
-              "correct_answer": "C) 5",
+              "correct_answer": "C) RHS",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "How is median calculated when dataset has an even number N of observations?",
+              "question_text": "Which condition guarantees similarity but NOT congruence between two triangles?",
               "options": [
-                "A) N/2 position",
-                "B) Average of N/2 and (N/2)+1 positions",
-                "C) (N+1)/2 position",
-                "D) Max value - Min value"
+                "A) SSS",
+                "B) SAS",
+                "C) RHS",
+                "D) AAA"
               ],
-              "correct_answer": "B) Average of N/2 and (N/2)+1 positions",
+              "correct_answer": "D) AAA",
               "marks": 1
             }
           ]
@@ -524,15 +540,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Find the median of heights (in cm): 142, 138, 145, 140, 144, 139.",
-              "marking_scheme_answer": "Sort data: 138, 139, 140, 142, 144, 145. N = 6 (even). Middle values = 140 and 142. Median = (140 + 142)/2 = 141 cm.",
-              "marks": 3
+              "question_text": "In ΔABC and ΔPQR, ∠A = ∠P = 50°, ∠B = ∠Q = 60°, and included side AB = PQ = 7 cm. Are the triangles congruent? State the criterion.",
+              "marking_scheme_answer": "Yes, ΔABC ≅ ΔPQR by ASA (Angle-Side-Angle) criterion because two angles and the included side are equal.",
+              "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Is the median always one of the numbers given in the raw dataset? Explain.",
-              "marking_scheme_answer": "No. When N is even, median is the average of two central values, which may yield a decimal/value not present in raw data.",
-              "marks": 2
+              "question_text": "State the full form and definition of the RHS congruence criterion.",
+              "marking_scheme_answer": "RHS stands for Right-Hypotenuse-Side. If in two right-angled triangles, the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other, the triangles are congruent.",
+              "marks": 3
             }
           ]
         },
@@ -541,8 +557,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Heights of 17 students (cm): 106, 110, 123, 125, 117, 120, 112, 115, 110, 120, 115, 102, 115, 115, 109, 115, 101. (a) Sort data. (b) Find median height. (c) Divide into 2 equal groups above/below median.",
-              "marking_scheme_answer": "(a) Sorted: 101, 102, 106, 109, 110, 110, 112, 115, 115, 115, 115, 115, 117, 120, 120, 123, 125. (b) N=17 (odd), Median = 9th value = 115 cm. (c) Group 1: 8 students < 115 cm; Group 2: 8 students > 115 cm.",
+              "question_text": "In right-angled ΔABC (∠B = 90°) and right-angled ΔPQR (∠Q = 90°), hypotenuse AC = 10 cm, leg BC = 6 cm, hypotenuse PR = 10 cm, and leg QR = 6 cm. Prove ΔABC ≅ ΔPQR and find side AB if PQ = 8 cm.",
+              "marking_scheme_answer": "1) In right ΔABC and ΔPQR, ∠B = ∠Q = 90°, AC = PR = 10 cm (Hypotenuse), BC = QR = 6 cm (Leg). By RHS criterion, ΔABC ≅ ΔPQR. 2) By CPCT, AB = PQ = 8 cm.",
               "marks": 5
             }
           ]
@@ -552,8 +568,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Scores of 9 students in a quiz: 12, 15, 11, 18, 20, 15, 14, 15, 16. (a) Find mean score. (b) Find median score. (c) Find mode score.",
-              "marking_scheme_answer": "(a) Sum = 136, Mean = 136/9 = 15.11. (b) Sorted: 11, 12, 14, 15, 15, 15, 16, 18, 20. Median = 5th value = 15. (c) Mode = 15 (appears 3 times).",
+              "question_text": "A surveyor measures two right-triangular land plots ΔLMN (∠M=90°) and ΔXYZ (∠Y=90°). He finds LN = XZ = 25 m and MN = YZ = 15 m. (a) State why ΔLMN ≅ ΔXYZ. (b) If LM = 20 m, calculate XY. (c) Find area of plot LMN.",
+              "marking_scheme_answer": "(a) ΔLMN ≅ ΔXYZ by RHS criterion. (b) By CPCT, XY = LM = 20 m. (c) Area = 1/2 × base × height = 1/2 × 15 × 20 = 150 sq meters.",
               "marks": 5
             }
           ]
@@ -562,7 +578,7 @@
     },
     {
       "paper_id": 3,
-      "paper_title": "Set 3 - Chapter 5 Practice Paper (Dot Plots & Outlier Sensitivity)",
+      "paper_title": "Set 3 - Chapter 1 Practice Paper (Isosceles & Equilateral Properties)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -571,26 +587,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "What is an outlier in a statistical dataset?",
+              "question_text": "In ΔABC, if side AB = AC and ∠A = 40°, what is the measure of ∠B?",
               "options": [
-                "A) The average value",
-                "B) An extreme value far removed from the main cluster",
-                "C) The most frequent value",
-                "D) The median value"
+                "A) 40°",
+                "B) 70°",
+                "C) 100°",
+                "D) 140°"
               ],
-              "correct_answer": "B) An extreme value far removed from the main cluster",
+              "correct_answer": "B) 70°",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "Which measure of central tendency is heavily distorted/pulled by extreme outliers?",
+              "question_text": "What is the measure of each interior angle in an equilateral triangle?",
               "options": [
-                "A) Median",
-                "B) Mode",
-                "C) Arithmetic Mean",
-                "D) Range"
+                "A) 45°",
+                "B) 60°",
+                "C) 90°",
+                "D) 120°"
               ],
-              "correct_answer": "C) Arithmetic Mean",
+              "correct_answer": "B) 60°",
               "marks": 1
             }
           ]
@@ -600,14 +616,14 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Describe the structure and purpose of a Dot Plot.",
-              "marking_scheme_answer": "A Dot Plot displays discrete data values as stacked dots above a number line, revealing data distribution, clusters, gaps, range, and outliers.",
+              "question_text": "State the Isosceles Triangle Theorem regarding angles opposite to equal sides.",
+              "marking_scheme_answer": "In any triangle, angles opposite to equal sides are equal in measure. If AB = AC in ΔABC, then ∠B = ∠C.",
               "marks": 2
             },
             {
               "question_number": 2,
-              "question_text": "Dataset: {10, 12, 11, 13, 12, 11, 85}. Identify outlier and explain its effect on mean vs median.",
-              "marking_scheme_answer": "Outlier = 85. Mean with outlier = 150/7 = 21.4 (heavily inflated). Median = 12. Removing 85: Mean = 69/6 = 11.5; Median = 11.5. Median is stable while mean is heavily distorted.",
+              "question_text": "In ΔPQR, PQ = PR and ∠Q = 65°. Find the measures of ∠R and ∠P.",
+              "marking_scheme_answer": "Since PQ = PR, ∠R = ∠Q = 65°. Sum of angles = 180° ⇒ ∠P = 180° - (65° + 65°) = 180° - 130° = 50°.",
               "marks": 3
             }
           ]
@@ -617,8 +633,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Poovizhi collected storybooks read by 7 students: 3, 4, 3, 5, 4, 3, 28. (a) Calculate mean with outlier 28. (b) Calculate median. (c) Remove outlier 28 and recalculate mean and median. (d) State conclusion.",
-              "marking_scheme_answer": "(a) Mean = 50 / 7 = 7.14 books. (b) Sorted: 3, 3, 3, 4, 4, 5, 28. Median = 4 books. (c) Without 28: Mean = 22 / 6 = 3.67 books; Median = 3.5 books. (d) Outlier inflates mean by ~3.5 books while median changes by only 0.5 books.",
+              "question_text": "In ΔABC, line segment AD is the perpendicular bisector of BC. Prove that ΔABC is an isosceles triangle with AB = AC.",
+              "marking_scheme_answer": "In ΔABD and ΔACD: 1) BD = CD (AD bisects BC), 2) ∠ADB = ∠ADC = 90° (AD ⊥ BC), 3) AD = AD (Common). By SAS criterion, ΔABD ≅ ΔACD. By CPCT, AB = AC. Thus ΔABC is isosceles.",
               "marks": 5
             }
           ]
@@ -628,8 +644,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Number of letters in names of 10 students: 4, 5, 6, 4, 5, 7, 4, 5, 6, 14. (a) Identify clusters and outlier. (b) Find median name length. (c) Find mean name length.",
-              "marking_scheme_answer": "(a) Cluster = 4-7 letters; Outlier = 14 letters. (b) Sorted: 4, 4, 4, 5, 5, 5, 6, 6, 7, 14. Median = (5+5)/2 = 5 letters. (c) Mean = 60 / 10 = 6 letters.",
+              "question_text": "A craft worker makes an isosceles triangular pennant ΔXYZ where XY = XZ. The vertex angle ∠X measures 50°. (a) Find base angles ∠Y and ∠Z. (b) If she cuts an identical pennant ΔX'Y'Z', verify if ΔXYZ ≅ ΔX'Y'Z' when YZ = Y'Z' = 6 cm.",
+              "marking_scheme_answer": "(a) ∠Y = ∠Z = (180° - 50°)/2 = 65°. (b) In ΔXYZ and ΔX'Y'Z', ∠Y = ∠Y' = 65°, YZ = Y'Z' = 6 cm, ∠Z = ∠Z' = 65°. By ASA criterion, the two pennants are congruent.",
               "marks": 5
             }
           ]
@@ -638,7 +654,7 @@
     },
     {
       "paper_id": 4,
-      "paper_title": "Set 4 - Chapter 5 Practice Paper (Clustered Bar Graphs & Axis Cropping)",
+      "paper_title": "Set 4 - Chapter 1 Practice Paper (Notation & Proof Applications)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -647,26 +663,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Why is a cropped vertical axis (starting above 0) used on bar graphs?",
+              "question_text": "If ΔABC ≅ ΔFDG, which of the following is a true statement of equality?",
               "options": [
-                "A) To reduce graph width",
-                "B) To zoom in and highlight small differences in large values",
-                "C) To hide data errors",
-                "D) To change data values"
+                "A) AB = FD",
+                "B) BC = FG",
+                "C) AC = FG",
+                "D) ∠A = ∠G"
               ],
-              "correct_answer": "B) To zoom in and highlight small differences in large values",
+              "correct_answer": "A) AB = FD",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What type of graph places twin vertical bars side-by-side for each category to compare two groups?",
+              "question_text": "If ΔPQR ≅ ΔXYZ, which angle corresponds to ∠R?",
               "options": [
-                "A) Pie Chart",
-                "B) Line Graph",
-                "C) Clustered (Double) Column Graph",
-                "D) Histogram"
+                "A) ∠X",
+                "B) ∠Y",
+                "C) ∠Z",
+                "D) ∠P"
               ],
-              "correct_answer": "C) Clustered (Double) Column Graph",
+              "correct_answer": "C) ∠Z",
               "marks": 1
             }
           ]
@@ -676,15 +692,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Explain when a double bar graph is preferred over a single bar graph.",
-              "marking_scheme_answer": "A double bar graph is preferred when comparing two sets of related data simultaneously across the same categories (e.g., marks of boys vs girls, or prices in two different towns).",
-              "marks": 2
+              "question_text": "If ΔCAT ≅ ΔDOG, list all valid permutations of expressing this congruence statement.",
+              "marking_scheme_answer": "ΔCAT ≅ ΔDOG, ΔCTA ≅ ΔDGO, ΔACT ≅ ΔODG, ΔATC ≅ ΔOGD, ΔTCA ≅ ΔGOD, ΔTAC ≅ ΔGDO.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Onion prices (₹/kg) in Yahapur vs Wahapur over 3 months: Jan (30 vs 35), Feb (40 vs 42), Mar (50 vs 45). Calculate mean price in each town.",
-              "marking_scheme_answer": "Yahapur mean = (30+40+50)/3 = ₹40/kg. Wahapur mean = (35+42+45)/3 = ₹40.67/kg.",
-              "marks": 3
+              "question_text": "What does CPCT stand for in triangle geometry?",
+              "marking_scheme_answer": "CPCT stands for 'Corresponding Parts of Congruent Triangles' (which are always equal).",
+              "marks": 2
             }
           ]
         },
@@ -693,8 +709,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Pocket counts survey: Boys: {2, 3, 4, 4, 5, 5, 5, 6, 7}; Girls: {0, 1, 2, 2, 2, 3, 4}. (a) Calculate median pocket count for boys and girls. (b) Calculate mean pocket count for boys and girls. (c) Compare data distributions.",
-              "marking_scheme_answer": "(a) Boys median = 5, Girls median = 2. (b) Boys mean = 41 / 9 = 4.56; Girls mean = 14 / 7 = 2.0. (c) Boys' garments have significantly higher pocket counts (center around 4-5) compared to girls' garments (center around 2).",
+              "question_text": "Lines AB and CD bisect each other at O. Prove that: (i) ΔAOC ≅ ΔBOD, (ii) AC || BD.",
+              "marking_scheme_answer": "(i) In ΔAOC and ΔBOD: AO = BO (O bisects AB), CO = DO (O bisects CD), ∠AOC = ∠BOD (Vertically opposite angles). By SAS, ΔAOC ≅ ΔBOD. (ii) By CPCT, ∠OAC = ∠OBD. Since alternate interior angles are equal, AC || BD.",
               "marks": 5
             }
           ]
@@ -704,8 +720,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "A school sports day recorded jump distances (m) for two houses: Ruby: {1.2, 1.4, 1.5, 1.8, 2.1}; Emerald: {1.3, 1.5, 1.6, 1.7, 1.9}. (a) Find median jump distance for Ruby and Emerald. (b) Which house had higher overall performance?",
-              "marking_scheme_answer": "(a) Ruby median = 1.5 m; Emerald median = 1.6 m. (b) Emerald mean = 8.0 / 5 = 1.6 m; Ruby mean = 8.0 / 5 = 1.6 m. Both have equal mean performance, but Emerald has a higher median.",
+              "question_text": "A teacher draws two triangles on the board: ΔABC with AB=5cm, BC=6cm, AC=7cm and ΔDEF with DE=5cm, EF=6cm, DF=7cm. (a) Express the congruence using correct vertex order. (b) Find ∠E if ∠B = 78°.",
+              "marking_scheme_answer": "(a) ΔABC ≅ ΔDEF (since AB=DE, BC=EF, AC=DF). (b) By CPCT, ∠E = ∠B = 78°.",
               "marks": 5
             }
           ]
@@ -714,7 +730,7 @@
     },
     {
       "paper_id": 5,
-      "paper_title": "Set 5 - Chapter 5 Practice Paper (Comprehensive Data Interpretation)",
+      "paper_title": "Set 5 - Chapter 1 Practice Paper (Rigid Transformations & Superimposition)",
       "total_marks": 25,
       "time_allowed_minutes": 45,
       "sections": [
@@ -723,26 +739,26 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Which measure of central tendency can never be greater than the maximum data value?",
+              "question_text": "Which transformation slides a figure without flipping or turning it?",
               "options": [
-                "A) Mean",
-                "B) Median",
-                "C) Mode",
-                "D) All of the above"
+                "A) Reflection",
+                "B) Translation",
+                "C) Rotation",
+                "D) Dilation"
               ],
-              "correct_answer": "D) All of the above",
+              "correct_answer": "B) Translation",
               "marks": 1
             },
             {
               "question_number": 2,
-              "question_text": "What is the mode of dataset: 5, 8, 5, 3, 5, 8, 9?",
+              "question_text": "Why are translation, rotation, and reflection called rigid motions?",
               "options": [
-                "A) 3",
-                "B) 5",
-                "C) 8",
-                "D) 9"
+                "A) They change size only",
+                "B) They preserve distances and angles",
+                "C) They change shape only",
+                "D) They double the perimeter"
               ],
-              "correct_answer": "B) 5",
+              "correct_answer": "B) They preserve distances and angles",
               "marks": 1
             }
           ]
@@ -752,15 +768,15 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Can mean or median lie outside the minimum and maximum boundaries of a dataset? Explain.",
-              "marking_scheme_answer": "No. Both mean and median must lie strictly within the closed interval [min, max] of the dataset.",
-              "marks": 2
+              "question_text": "Explain how superimposition is used to test whether two plane figures are congruent.",
+              "marking_scheme_answer": "Trace one figure on tracing paper and place it over the second figure. If it covers the second figure exactly without gaps or overlaps, the figures are congruent.",
+              "marks": 3
             },
             {
               "question_number": 2,
-              "question_text": "Find mean, median, and mode for data: 12, 15, 12, 18, 20, 12, 17.",
-              "marking_scheme_answer": "Sum = 106, Mean = 106/7 = 15.14. Sorted: 12, 12, 12, 15, 17, 18, 20. Median = 15. Mode = 12.",
-              "marks": 3
+              "question_text": "Are any two squares with side length 5 cm congruent? Explain.",
+              "marking_scheme_answer": "Yes, because all squares have equal 90° angles (same shape) and equal side lengths 5 cm (same size), so one superimposes perfectly onto the other.",
+              "marks": 2
             }
           ]
         },
@@ -769,8 +785,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "The average weight of 10 students is 42 kg. When the weight of a teacher is added, average weight increases to 44 kg. Calculate teacher's weight.",
-              "marking_scheme_answer": "Original total weight = 10 × 42 = 420 kg. New total weight with teacher (11 persons) = 11 × 44 = 484 kg. Teacher's weight = 484 - 420 = 64 kg.",
+              "question_text": "In figure ABCD with AB || CD and AD || BC (a parallelogram), prove that diagonal AC divides it into two congruent triangles ΔABC ≅ ΔCDA.",
+              "marking_scheme_answer": "In ΔABC and ΔCDA: 1) ∠BAC = ∠DCA (Alternate interior angles as AB || CD), 2) AC = CA (Common side), 3) ∠BCA = ∠DAC (Alternate interior angles as AD || BC). By ASA criterion, ΔABC ≅ ΔCDA.",
               "marks": 5
             }
           ]
@@ -780,8 +796,8 @@
           "questions": [
             {
               "question_number": 1,
-              "question_text": "Data of hours spent studying by 8 students: 2, 3, 1, 4, 2, 5, 2, 9. (a) Calculate mean. (b) Calculate median. (c) Identify outlier. (d) Which measure better represents typical study hours?",
-              "marking_scheme_answer": "(a) Mean = 28 / 8 = 3.5 hours. (b) Sorted: 1, 2, 2, 2, 3, 4, 5, 9. Median = (2+3)/2 = 2.5 hours. (c) Outlier = 9 hours. (d) Median (2.5 hrs) better represents typical study time because mean is inflated by the outlier 9.",
+              "question_text": "A graphic designer creates a logo using two overlapping congruent triangles ΔPQR and ΔSTU. Given PQ = ST = 8 cm, QR = TU = 10 cm, and PR = SU = 12 cm. (a) Identify the congruence condition. (b) If ∠P = 55°, find ∠S. (c) What rigid motion maps ΔPQR onto ΔSTU?",
+              "marking_scheme_answer": "(a) SSS Criterion. (b) By CPCT, ∠S = ∠P = 55°. (c) A combination of translation and rotation (rigid motion).",
               "marks": 5
             }
           ]
@@ -791,5 +807,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C05"
+  "chapter_id": "G7-MAT-U03-C05",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

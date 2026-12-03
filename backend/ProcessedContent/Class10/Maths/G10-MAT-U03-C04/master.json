@@ -1,28 +1,28 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadratic Equations",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Covers second-degree equations ax^2 + bx + c = 0 (a != 0), standard form, solving by factorization and quadratic formula, and analyzing nature of roots via discriminant D = b^2 - 4ac.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "4.1 Standard Form & Factorization",
-        "full_explanation": "Quadratic equation standard form: ax^2 + bx + c = 0. Factorization splits middle term bx into two terms whose product is a*c.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Definition",
-            "title": "Standard Form",
-            "content": "ax^2 + bx + c = 0 where a != 0."
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "4.2 Quadratic Formula & Discriminant",
-        "full_explanation": "Roots x = (-b ± √(b^2 - 4ac)) / (2a). Discriminant D = b^2 - 4ac: D > 0 (2 distinct real roots), D = 0 (2 equal real roots), D < 0 (no real roots).",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Formula Box",
-            "title": "Nature of Roots",
-            "content": "D > 0: 2 distinct roots; D = 0: equal roots; D < 0: no real roots."
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,57 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-401",
-      "aim_or_objective": "Solve 2x^2 - 5x + 3 = 0 using Quadratic Formula.",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Quadratic formula"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "a = 2, b = -5, c = 3",
-        "D = b^2 - 4ac = 25 - 24 = 1",
-        "x = (5 ± √1) / 4 = (5 ± 1) / 4",
-        "x = 6/4 = 3/2 or x = 4/4 = 1"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "Two distinct real roots: x = 3/2 and x = 1.",
-      "conclusion_or_principle": "D = 1 > 0 confirms two distinct real roots."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 4.1 Discriminant Curves",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "D > 0 (Two Crossings)",
-          "D = 0 (Touches Axis)",
-          "D < 0 (No Crossing)"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Observe vertical position of parabola relative to horizontal axis.",
-        "structural_or_conceptual_explanation": "Graphical proof of discriminant nature of roots."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Discriminant & Nature of Roots Table",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Discriminant (D)",
-          "Nature of Roots",
-          "Formula for Roots"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "D > 0",
-            "Two distinct real roots",
-            "(-b ± √D) / (2a)"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "D = 0",
-            "Two equal real roots",
-            "-b / (2a)"
-          ],
-          [
-            "D < 0",
-            "No real roots",
-            "N/A in R"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -88,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Quadratic Formula",
-      "definition_or_meaning": "Universal algebraic formula to compute roots of ax^2 + bx + c = 0.",
-      "si_unit_or_notation": "x = (-b ± √(b^2 - 4ac)) / (2a)",
-      "example_or_application": "For x^2 - 4x + 4 = 0: x = (4 ± 0)/2 = 2"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 4.3 Q1(i)",
-        "question": "Find nature of roots of 2x^2 - 3x + 5 = 0.",
-        "answer": "D = (-3)^2 - 4(2)(5) = 9 - 40 = -31 < 0. No real roots."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Value of k for which 2x^2 + kx + 3 = 0 has equal roots:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) ±2√6",
-          "B) ±√6",
-          "C) ±3√2",
-          "D) ±6"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
         "answer": "A",
-        "explanation": "D = k^2 - 4(2)(3) = 0 => k^2 = 24 => k = ±2√6."
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Find roots of 2x^2 - 5x + 3 = 0 by factorization.",
-        "answer": "2x^2 - 2x - 3x + 3 = 0 => 2x(x-1) - 3(x-1) = 0 => (2x-3)(x-1) = 0 => x = 3/2 or x = 1."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Find two consecutive odd positive integers whose sum of squares is 290.",
-        "answer": "Let integers be x and x+2. x^2 + (x+2)^2 = 290 => 2x^2 + 4x + 4 = 290 => 2x^2 + 4x - 286 = 0 => x^2 + 2x - 143 = 0 => (x+13)(x-11) = 0. Since positive, x = 11. Integers are 11 and 13."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "A motorboat speed is 18 km/h in still water. Takes 1 hr more to go 24 km upstream than downstream. Find speed of stream.",
-        "answer": "Let stream speed = x km/h. Upstream = 18-x, Downstream = 18+x. 24/(18-x) - 24/(18+x) = 1 => 24(18+x - 18+x)/(324 - x^2) = 1 => 48x = 324 - x^2 => x^2 + 48x - 324 = 0 => (x+54)(x-6) = 0. Speed cannot be negative => x = 6 km/h."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A rectangular garden of perimeter 80 m and area 400 m^2 is designed.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Is it possible to design such a park? If so find dimensions.",
-            "answer": "2(x+y)=80 => y=40-x. x(40-x)=400 => x^2 - 40x + 400 = 0 => (x-20)^2 = 0 => x=20, y=20. Yes, square of side 20 m."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Forgetting to place denominator (2a) under both -b and the root term in quadratic formula.",
-        "correct_fact_or_method": "The entire expression (-b ± √D) is divided by 2a."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C04"
+  "chapter_id": "G10-MAT-U03-C04",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

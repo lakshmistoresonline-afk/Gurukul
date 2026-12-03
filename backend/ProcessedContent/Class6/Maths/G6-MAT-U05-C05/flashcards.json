@@ -1,57 +1,72 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Prime Time",
+  "chapter_title": "Patterns in Mathematics",
   "flashcards": [
     {
       "card_id": 1,
       "level": "Formula/Definition",
-      "front_question": "How are Prime, Composite, and Co-prime numbers defined and distinguished?",
-      "back_answer": "DEFINITIONS:\n- Prime Number: Integer > 1 having EXACTLY 2 distinct factors (1 and itself). E.g., 2, 3, 5, 7, 11.\n- Composite Number: Integer > 1 having MORE THAN 2 factors. E.g., 4, 6, 8, 9, 12.\n- Co-prime Numbers: Pair of numbers with HCF = 1 (no common factor except 1). E.g., (8, 9).\nCRITICAL NOTE: 1 is NEITHER prime nor composite.\nMEMORY TRIGGER: 'Prime = 2 factors, Composite = >2 factors, Co-prime = Shared HCF 1!'\nCONTEXTUAL EXAMPLE: 2 is the smallest prime number and the ONLY even prime.\nVISUAL GRAPHIC: Venn diagram categorizing 1 (alone), Prime numbers, and Composite numbers."
+      "front_question": "What is the general algebraic formula for the sum of the first n consecutive odd numbers starting from 1?",
+      "back_answer": "FORMULA: 1 + 3 + 5 + ... + (2n - 1) = n^2.\nEXPLANATION: The sum of the first n consecutive odd integers is equal to n squared. For example, if n = 5, 1 + 3 + 5 + 7 + 9 = 5^2 = 25.\nMEMORY TRIGGER: 'Count the Odds, Square the Count!'\nCONTEXTUAL EXAMPLE: A tile layer adding L-shaped rows of 1, 3, 5, 7 tiles creates a 4x4 square array of 16 tiles.\nVISUAL GRAPHIC: A square grid partitioned into concentric L-shaped gnomon layers containing 1, 3, 5, and 7 dots."
     },
     {
       "card_id": 2,
-      "level": "Formula/Definition",
-      "front_question": "What is the fundamental algebraic formula connecting HCF and LCM of two numbers a and b?",
-      "back_answer": "FORMULA: HCF(a, b) x LCM(a, b) = a x b.\nEXPLANATION: The product of Highest Common Factor and Lowest Common Multiple of two numbers equals the product of the numbers themselves.\nMEMORY TRIGGER: 'HCF x LCM = Product of Numbers!'\nCONTEXTUAL EXAMPLE: For a = 12, b = 18: HCF = 6, LCM = 36 -> 6 x 36 = 216 = 12 x 18.\nVISUAL GRAPHIC: Balance scale showing HCF x LCM on left pan and a x b on right pan."
+      "level": "Direct Calculation",
+      "front_question": "What is the sum of the first 15 consecutive odd numbers?",
+      "back_answer": "CALCULATION: Here n = 15 terms. Applying S = n^2 gives S = 15^2 = 225.\nEXPLANATION: Instead of adding 1 + 3 + 5 + ... + 29 one by one, directly compute 15 x 15 = 225.\nMEMORY TRIGGER: 'n terms = n squared!'\nCONTEXTUAL EXAMPLE: Summing odd page numbers from page 1 to 29 yields 225.\nVISUAL GRAPHIC: A 15x15 square grid containing 225 total unit square blocks."
     },
     {
       "card_id": 3,
-      "level": "Method-Rule",
-      "front_question": "What are the divisibility rules for 2, 3, 4, 5, 8, 9, and 10?",
-      "back_answer": "RULES:\n- By 2: Last digit is even (0, 2, 4, 6, 8).\n- By 3: Sum of digits is divisible by 3.\n- By 4: Last 2 digits form a number divisible by 4.\n- By 5: Last digit is 0 or 5.\n- By 8: Last 3 digits form a number divisible by 8.\n- By 9: Sum of digits is divisible by 9.\n- By 10: Last digit is 0.\nMEMORY TRIGGER: '2/5/10 check ends; 3/9 check digit sum; 4/8 check last 2/3 digits!'\nCONTEXTUAL EXAMPLE: Testing 572: ends in 2 (div by 2); 5+7+2=14 (not div by 3); last two digits 72 div by 4 (div by 4).\nVISUAL GRAPHIC: Quick-reference decision flowchart for checking divisibility."
+      "level": "Formula/Definition",
+      "front_question": "What is a Triangular Number, and what is the formula for the n-th triangular number T_n?",
+      "back_answer": "DEFINITION: A triangular number represents dots arranged in an equilateral triangular pattern.\nFORMULA: T_n = n(n + 1) / 2.\nEXPLANATION: T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15. Each term adds the next integer count.\nMEMORY TRIGGER: 'Triangle = Half a Rectangle of n by (n+1)'.\nCONTEXTUAL EXAMPLE: Bowling pins arranged in 4 rows form T_4 = 1 + 2 + 3 + 4 = 10 pins.\nVISUAL GRAPHIC: A triangular array with 1 dot at top, 2 in second row, 3 in third, and 4 in base row."
     },
     {
       "card_id": 4,
-      "level": "Direct Calculation",
-      "front_question": "Find the HCF and LCM of 24 and 36 using prime factorisation.",
-      "back_answer": "PRIME FACTORISATION:\n24 = 2^3 x 3^1\n36 = 2^2 x 3^2\nHCF = Product of lowest powers = 2^2 x 3^1 = 4 x 3 = 12.\nLCM = Product of highest powers = 2^3 x 3^2 = 8 x 9 = 72.\nCHECK: 12 x 72 = 864 = 24 x 36.\nMEMORY TRIGGER: 'HCF = Lowest Powers; LCM = Highest Powers!'\nCONTEXTUAL EXAMPLE: Dividing 24 apples and 36 oranges into maximum equal gift bags (12 bags).\nVISUAL GRAPHIC: Factor trees of 24 and 36 highlighting overlapping prime factor pairs."
+      "level": "Formula/Definition",
+      "front_question": "What sequence identity is formed when you add two consecutive triangular numbers T_n and T_{n-1}?",
+      "back_answer": "IDENTITY: T_n + T_{n-1} = n^2 (a Square Number).\nEXPLANATION: Adding adjacent triangular numbers yields a square number. E.g., T_3 + T_4 = 6 + 10 = 16 = 4^2.\nMEMORY TRIGGER: 'Two Consecutive Triangles Fit Into One Square!'\nCONTEXTUAL EXAMPLE: Combining a 3-dot triangle and 6-dot triangle forms a 3x3 square of 9 dots.\nVISUAL GRAPHIC: Two complementary triangular dot arrays joining along a diagonal line to form a square grid."
     },
     {
       "card_id": 5,
       "level": "Method-Rule",
-      "front_question": "What is the Sieve of Eratosthenes and how does it find prime numbers?",
-      "back_answer": "ALGORITHM STEPS:\n1. Write numbers 1 to N. Cross out 1 (neither prime nor composite).\n2. Circle 2 (prime), cross out all multiples of 2.\n3. Circle next uncrossed number 3 (prime), cross out all multiples of 3.\n4. Repeat for 5, 7... up to sqrt(N).\nRESULT: All remaining uncrossed numbers are Primes.\nMEMORY TRIGGER: 'Circle Next Prime, Cross Its Multiples!'\nCONTEXTUAL EXAMPLE: Finding all prime numbers up to 100 (25 primes found).\nVISUAL GRAPHIC: 100-number grid showing circled prime numbers and crossed composite multiples."
+      "front_question": "What is the recurrence rule for the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13, 21...)?",
+      "back_answer": "RECURRENCE RULE: V_1 = 1, V_2 = 2, and V_n = V_{n-1} + V_{n-2} for n >= 3.\nEXPLANATION: Every term after the first two is the exact sum of the immediately preceding two terms. 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21.\nMEMORY TRIGGER: 'Add the Last Two to Get the Next!'\nCONTEXTUAL EXAMPLE: Historical Sanskrit prosody analysis by Acharya Virahānka counting short and long poetic syllables.\nVISUAL GRAPHIC: A spiral composed of expanding quarter-circle arcs drawn inside squares of side lengths 1, 2, 3, 5, 8, 13."
     },
     {
       "card_id": 6,
-      "level": "Application",
-      "front_question": "Three traffic lights change every 48, 72, and 108 seconds. If they change together at 8:00 AM, when will they change together next?",
-      "back_answer": "CALCULATION:\nFind LCM(48, 72, 108).\n48 = 2^4 x 3; 72 = 2^3 x 3^2; 108 = 2^2 x 3^3.\nLCM = 2^4 x 3^3 = 16 x 27 = 432 seconds.\nConvert to minutes: 432 / 60 = 7 minutes 12 seconds.\nNEXT CHANGE: 8:07:12 AM.\nMEMORY TRIGGER: 'Simultaneous recurring events = Find LCM!'\nCONTEXTUAL EXAMPLE: Synchronizing automated assembly line timers.\nVISUAL GRAPHIC: Timeline showing recurring light pulses aligning at 432 seconds."
+      "level": "Direct Calculation",
+      "front_question": "Evaluate mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
+      "back_answer": "CALCULATION: Symmetrical up-and-down sum rule = Peak^2. Central peak n = 7. Sum = 7^2 = 49.\nEXPLANATION: A sequence that counts up sequentially from 1 to n and back down to 1 always sums to n^2.\nMEMORY TRIGGER: 'Peak Squared!'\nCONTEXTUAL EXAMPLE: Walking up 7 steps and back down 7 steps totals 49 step units of effort.\nVISUAL GRAPHIC: A pyramid histogram rising from 1 block to 7 blocks at center and declining back to 1."
     },
     {
       "card_id": 7,
       "level": "Formula/Definition",
-      "front_question": "What is Factor Bounds Property?",
-      "back_answer": "PROPERTY: For any positive integer N:\n1 <= Every Factor <= N.\n- Every factor of N is less than or equal to N.\n- The smallest factor of N is 1.\n- The largest factor of N is N itself.\n- The number of factors of N is FINITE.\nMEMORY TRIGGER: 'Factors lie between 1 and N inclusive!'\nCONTEXTUAL EXAMPLE: Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24 (all between 1 and 24).\nVISUAL GRAPHIC: Number line bracket bounded at 1 and N enclosing all factor ticks."
+      "front_question": "How are term rules expressed for even numbers, odd numbers, powers of 2, and powers of 3?",
+      "back_answer": "RULES:\n- Even Numbers: T_n = 2n (2, 4, 6, 8...)\n- Odd Numbers: T_n = 2n - 1 (1, 3, 5, 7...)\n- Powers of 2: P_n = 2^(n-1) (1, 2, 4, 8, 16...)\n- Powers of 3: P_n = 3^(n-1) (1, 3, 9, 27, 81...)\nEXPLANATION: These rules express the n-th term directly as a function of its position n.\nMEMORY TRIGGER: 'Even = 2n, Odd = 2n-1, Power = Base^(n-1)'.\nCONTEXTUAL EXAMPLE: Cell division doubles population every generation following powers of 2.\nVISUAL GRAPHIC: A table linking position n = 1, 2, 3, 4 to corresponding terms across all four sequences."
     },
     {
       "card_id": 8,
       "level": "Application",
-      "front_question": "Why are any two consecutive integers always co-prime?",
-      "back_answer": "PROOF: Let two consecutive integers be n and n+1. Any common factor d must divide their difference (n+1) - n = 1. Since the only positive factor of 1 is 1, HCF(n, n+1) = 1. Thus, consecutive integers are ALWAYS co-prime.\nEXAMPLES: (8, 9), (14, 15), (99, 100).\nMEMORY TRIGGER: 'Consecutive numbers share no factors except 1!'\nCONTEXTUAL EXAMPLE: Simplifying fractions with consecutive numerator/denominator."
+      "front_question": "How many total handshakes occur if n people meet at a conference and everyone shakes hands with everyone else once?",
+      "back_answer": "FORMULA: Total Handshakes = T_{n-1} = (n - 1)n / 2.\nEXPLANATION: Handshake counts form the triangular number sequence. For 6 people, handshakes = T_5 = 15.\nMEMORY TRIGGER: 'n People = (n-1)-th Triangular Number!'\nCONTEXTUAL EXAMPLE: 8 chess players in a tournament play every opponent once: T_7 = 28 total games.\nVISUAL GRAPHIC: A regular hexagon with lines connecting every vertex pair, forming 15 internal line segments."
+    },
+    {
+      "card_id": 9,
+      "level": "Method-Rule",
+      "front_question": "What is an L-shaped Gnomon and how does it explain square numbers?",
+      "back_answer": "DEFINITION: A gnomon is an L-shaped layer added to a k x k square grid to enlarge it to a (k+1) x (k+1) square.\nRULE: The k-th gnomon contains (2k + 1) dots.\nEXPLANATION: Starting with 1 dot (1x1), adding 3 dots forms 2x2 (4), adding 5 forms 3x3 (9), adding 7 forms 4x4 (16).\nMEMORY TRIGGER: 'Gnomon L-shape adds the next odd number!'\nCONTEXTUAL EXAMPLE: Expanding a square courtyard by adding a row and column of border tiles.\nVISUAL GRAPHIC: Nested L-shaped colored strips surrounding a central single square block."
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "What rule governs the Koch Snowflake fractal sequence of shapes?",
+      "back_answer": "FRACTAL RULE: Start with an equilateral triangle. Replace the middle third of every line segment with an outward equilateral triangular point. Repeat infinitely.\nPROPERTIES: Perimeter grows by 4/3 at each iteration while area remains bounded.\nMEMORY TRIGGER: 'Triangles on Triangles to Infinite Perimeter!'\nCONTEXTUAL EXAMPLE: Natural snowflake ice crystal growth patterns in atmospheric physics.\nVISUAL GRAPHIC: Iteration 0 (triangle) -> Iteration 1 (6-pointed star) -> Iteration 2 (snowflake crystal)."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C05"
+  "chapter_id": "G6-MAT-U05-C05",
+  "unit": "U05",
+  "unit_number": 5,
+  "unit_title": "Unit 5"
 }

@@ -1,109 +1,112 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Playing with Constructions",
+  "chapter_title": "Patterns in Mathematics",
   "quizzes": [
     {
       "question_id": 1,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "What is the diameter of a circle drawn with a compass opening set to 4.5 cm?",
+      "question_text": "What is the sum of the first 15 consecutive odd numbers starting from 1?",
       "options": [
-        "A. 4.5 cm",
-        "B. 9.0 cm",
-        "C. 13.5 cm",
-        "D. 18.0 cm"
+        "A. 150",
+        "B. 225",
+        "C. 300",
+        "D. 215"
       ],
-      "correct_answer": "B. 9.0 cm",
-      "step_by_step_solution": "Compass opening equals the radius r = 4.5 cm. Diameter d = 2 x r = 2 x 4.5 = 9.0 cm."
+      "correct_answer": "B. 225",
+      "step_by_step_solution": "The sum of the first n consecutive odd numbers starting from 1 is given by the formula S = n^2. Here, n = 15, so S = 15^2 = 15 x 15 = 225."
     },
     {
       "question_id": 2,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "Circles drawn with different radii sharing the exact same center point O are called ____ circles.",
+      "question_text": "The sum of two adjacent triangular numbers T_n and T_{n-1} always equals a ____ number.",
       "options": [],
-      "correct_answer": "Concentric",
-      "step_by_step_solution": "Concentric circles share a common central point but possess different radius lengths."
+      "correct_answer": "Square",
+      "step_by_step_solution": "By geometric dot representation, combining two adjacent triangular dot arrays forms a square array. Mathematically, T_n + T_{n-1} = n(n+1)/2 + (n-1)n/2 = n^2, which is a square number."
     },
     {
       "question_id": 3,
       "level": "Medium (Level 2)",
       "question_type": "Operational",
-      "question_text": "Write the 3-step method to construct a circle of radius 3.5 cm.",
+      "question_text": "Evaluate the symmetrical counting sum mentally: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1.",
       "options": [],
-      "correct_answer": "1. Mark center O. 2. Set compass span 3.5 cm on ruler. 3. Fix needle at O and rotate pencil 360°.",
-      "step_by_step_solution": "1. Mark center point O on paper. 2. Align compass needle with 0 on ruler and open pencil leg to 3.5 cm. 3. Pivot compass smoothly around center O."
+      "correct_answer": "64",
+      "step_by_step_solution": "For a symmetrical up-and-down counting sequence 1 + 2 + ... + n + ... + 2 + 1, the total sum is given by n^2, where n is the central peak number. Here, peak n = 8, so Sum = 8^2 = 64."
     },
     {
       "question_id": 4,
       "level": "Medium (Level 2)",
       "question_type": "Word Problem",
-      "question_text": "Which geometric tool is best suited for transferring exact segment lengths accurately without ruler mark parallax errors?",
+      "question_text": "Find the 7th term of the Virahānka (Fibonacci) number sequence (1, 2, 3, 5, 8, 13...).",
       "options": [],
-      "correct_answer": "Compass (or Divider)",
-      "step_by_step_solution": "A compass locks an exact physical distance between its needle and pencil tip, preventing measurement errors caused by ruler tick marks."
+      "correct_answer": "21",
+      "step_by_step_solution": "The Virahānka sequence rule is V_n = V_{n-1} + V_{n-2} for n >= 3, with V_1 = 1, V_2 = 2. Terms: V_1=1, V_2=2, V_3=3, V_4=5, V_5=8, V_6=13, V_7 = 8 + 13 = 21."
     },
     {
       "question_id": 5,
       "level": "Hard (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "A student constructs a regular hexagon inside a circle of radius 4 cm using compass radius steps. What is the total perimeter of the inscribed hexagon?",
+      "question_text": "A school hall floor is decorated with square tiles arranged in concentric square rings around a central tile. Layer 1 has 1 tile, Layer 2 has 3 tiles, Layer 3 has 5 tiles, and so on. (a) How many tiles are in the 12th outer layer? (b) How many total tiles are required for all 12 layers?",
       "options": [],
-      "correct_answer": "24 cm",
-      "step_by_step_solution": "Stepping the compass radius (4 cm) around the circle boundary creates 6 equal side segments of length 4 cm each. Perimeter of regular hexagon = 6 x 4 cm = 24 cm."
+      "correct_answer": "(a) 23 tiles, (b) 144 total tiles",
+      "step_by_step_solution": "(a) The layer tile counts form the odd number sequence T_n = 2n - 1. For the 12th layer (n=12), count = 2(12) - 1 = 23 tiles. (b) The total sum of tiles across 12 layers is the sum of the first 12 odd numbers = n^2 = 12^2 = 144 tiles."
     },
     {
       "question_id": 6,
       "level": "Easy (Level 1)",
       "question_type": "MCQ",
-      "question_text": "What is the angle formed between the two legs of a set-square used for drawing perpendicular lines?",
+      "question_text": "What is the 5th term in the sequence of powers of 2 starting at 1 (1, 2, 4, 8, ...)?",
       "options": [
-        "A. 45°",
-        "B. 60°",
-        "C. 90°",
-        "D. 180°"
+        "A. 10",
+        "B. 12",
+        "C. 16",
+        "D. 32"
       ],
-      "correct_answer": "C. 90°",
-      "step_by_step_solution": "A set-square is a right-angled triangular drawing tool possessing one exact 90° corner."
+      "correct_answer": "C. 16",
+      "step_by_step_solution": "The sequence of powers of 2 starts as 2^0 = 1, 2^1 = 2, 2^2 = 4, 2^3 = 8, 2^4 = 16. The 5th term is 2^4 = 16."
     },
     {
       "question_id": 7,
       "level": "Easy (Level 1)",
       "question_type": "Fill in the Blanks",
-      "question_text": "The locus of all points in a plane that are at a constant fixed distance r from a central point P forms a ____.",
+      "question_text": "The algebraic formula for the n-th triangular number T_n is ____.",
       "options": [],
-      "correct_answer": "Circle",
-      "step_by_step_solution": "By definition, a circle is the set of all planar points equidistant from a center point."
+      "correct_answer": "n(n + 1) / 2",
+      "step_by_step_solution": "The n-th triangular number is the sum of the first n natural numbers: 1 + 2 + 3 + ... + n = n(n + 1) / 2."
     },
     {
       "question_id": 8,
       "level": "Medium (Level 2)",
       "question_type": "Short Practice Drill",
-      "question_text": "Match geometric drawing tools to primary functions: (1) Compass, (2) Set-square, (3) Divider.",
+      "question_text": "Match the term position n to its triangular number T_n value: (1) n=3, (2) n=4, (3) n=5.",
       "options": [],
-      "correct_answer": "(1) Drawing circles & arcs, (2) Constructing 90° perpendiculars, (3) Comparing segment lengths",
-      "step_by_step_solution": "(1) Compass: locks radius to trace circles/arcs. (2) Set-square: aligns 90° corners. (3) Divider: transfers two-point distances."
+      "correct_answer": "(1) T_3 = 6, (2) T_4 = 10, (3) T_5 = 15",
+      "step_by_step_solution": "Using T_n = n(n+1)/2: T_3 = 3(4)/2 = 6; T_4 = 4(5)/2 = 10; T_5 = 5(6)/2 = 15."
     },
     {
       "question_id": 9,
       "level": "HOTS (Level 3)",
       "question_type": "Word Problem",
-      "question_text": "Intersecting Circles Geometry: Two circles of radii 3 cm and 4 cm have centers O_1 and O_2 separated by 5 cm. Show that the triangle formed by O_1, O_2, and an intersection point P is a right-angled triangle.",
+      "question_text": "At a conference of 8 mathematicians, every person shakes hands with every other person exactly once. How many total handshakes occur?",
       "options": [],
-      "correct_answer": "Pythagorean Theorem holds: 3^2 + 4^2 = 5^2 (9 + 16 = 25)",
-      "step_by_step_solution": "In triangle O_1 P O_2, side lengths are O_1 P = 3 cm, O_2 P = 4 cm, and O_1 O_2 = 5 cm. Since 3^2 + 4^2 = 9 + 16 = 25 = 5^2, by the Converse Pythagorean Theorem, angle O_1 P O_2 = 90°."
+      "correct_answer": "28 handshakes",
+      "step_by_step_solution": "For n people, the total number of handshakes is given by the (n-1)-th triangular number T_{n-1} = (n-1)n / 2. For n = 8 people: T_7 = (7 x 8) / 2 = 28 handshakes."
     },
     {
       "question_id": 10,
       "level": "HOTS (Level 3)",
       "question_type": "Case-Study",
-      "question_text": "Paper Folding Perpendicular Bisector: A line segment AB of length 8 cm is drawn on paper. The paper is folded so that endpoint A lies precisely on top of endpoint B. (a) What angle does the fold line make with AB? (b) At what distance from A does the fold line cross AB?",
+      "question_text": "Koch Snowflake Fractal: An initial equilateral triangle has 3 sides. In the 1st iteration, an equilateral triangle is added to the middle third of each side, turning 1 segment into 4 segments. (a) How many total segments does the shape have after 1 iteration? (b) After 2 iterations?",
       "options": [],
-      "correct_answer": "(a) 90° (Perpendicular), (b) 4 cm from A (Midpoint)",
-      "step_by_step_solution": "(a) Folding A onto B creates a perpendicular crease line at 90° to AB. (b) The crease line bisects AB, crossing at 8 / 2 = 4 cm from A."
+      "correct_answer": "(a) 12 segments, (b) 48 segments",
+      "step_by_step_solution": "(a) Initial sides = 3. Each side becomes 4 segments: 3 x 4 = 12 segments. (b) After 2nd iteration, each of the 12 segments becomes 4 segments: 12 x 4 = 48 segments."
     }
   ],
   "grade": "6",
   "subject": "Maths",
-  "chapter_id": "G6-MAT-U01-C08"
+  "chapter_id": "G6-MAT-U03-C08",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

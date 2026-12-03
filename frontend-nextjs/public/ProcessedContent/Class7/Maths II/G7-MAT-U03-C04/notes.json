@@ -1,74 +1,79 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Another Peek Beyond the Point",
+  "chapter_title": "Geometric Twins",
   "sections": [
     {
-      "section_title": "4.1 Place Value and Decimal Fraction Recap",
-      "notes_body": "A decimal like 27.53 consists of 2 Tens + 7 Units + 5 Tenths (5/10) + 3 Hundredths (3/100). Converting fractions to decimals involves creating an equivalent fraction with denominator 10, 100, or 1000. E.g., 29/4 = (29 × 25) / (4 × 25) = 725/100 = 7.25.",
+      "section_title": "1.1 Concept of Congruence and Superimposition",
+      "notes_body": "Two geometric figures are congruent if they possess both the same shape and the same size. Testing for congruence involves superimposition—placing one figure over another. During superimposition, figures can be moved, rotated, or flipped (reflected). If two figures fit perfectly without gaps or overhangs, they are congruent, denoted by the symbol '≅'.",
       "margin_callouts": [
         {
-          "type": "Key Rule",
-          "title": "Converting Denominators",
-          "content": "To convert a fraction to a decimal, multiply numerator and denominator by a factor that turns the denominator into 10, 100, 1000..."
+          "type": "Did You Know?",
+          "title": "Rigid Motions",
+          "content": "Translations, rotations, and reflections are called rigid motions because they preserve distance and angle measures, leaving the size and shape unchanged."
         }
       ]
     },
     {
-      "section_title": "4.2 Decimal Multiplication Procedure",
-      "notes_body": "To multiply decimals (e.g. 15.6 × 1.2):\n1. Ignore decimal points and multiply as whole numbers: 156 × 12 = 1872.\n2. Count total decimal places in factors: 15.6 has 1, 1.2 has 1. Total = 2 places.\n3. Place decimal point 2 places from the right in the product: 18.72.",
+      "section_title": "1.2 Vertex Correspondence and Congruence Notation",
+      "notes_body": "When expressing congruence between two triangles, vertex order matters strictly. Writing ΔABC ≅ ΔXYZ implies that vertex A corresponds to X, B to Y, and C to Z. Corresponding sides (AB = XY, BC = YZ, AC = XZ) and corresponding angles (∠A = ∠X, ∠B = ∠Y, ∠C = ∠Z) are inherently equal.",
       "margin_callouts": [
         {
-          "type": "Rule",
-          "title": "Decimal Placement",
-          "content": "Decimal places in product = (Decimal places in factor 1) + (Decimal places in factor 2)."
+          "type": "Try These",
+          "title": "Expressing Congruence Correctly",
+          "content": "If ΔHEN ≅ ΔBIG, list all other valid statements of congruence: ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
         }
       ]
     },
     {
-      "section_title": "4.3 Decimal Division Procedure",
-      "notes_body": "To divide decimals (e.g. 18.72 ÷ 1.2):\nMethod 1 (Fraction conversion): (1872/100) ÷ (12/10) = (1872/100) × (10/12) = 156/10 = 15.6.\nMethod 2 (Shift decimal point): Multiply both dividend and divisor by 10 to make divisor a whole number: 187.2 ÷ 12 = 15.6.",
+      "section_title": "1.3 Minimal Conditions for Triangle Congruence",
+      "notes_body": "To prove two triangles congruent, it is not necessary to measure all three sides and all three angles. Minimal sufficient conditions are:\n1. SSS (Side-Side-Side): Three sides of one triangle are equal to three sides of another.\n2. SAS (Side-Angle-Side): Two sides and the included angle of one triangle are equal to two sides and the included angle of another.\n3. ASA (Angle-Side-Angle) & AAS (Angle-Angle-Side): Two angles and one side (included or non-included) are equal.\n4. RHS (Right-Hypotenuse-Side): In right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of another.\nNote: SSA (Side-Side-Angle) does NOT guarantee congruence in general.",
       "margin_callouts": [
         {
-          "type": "Historical Note",
-          "title": "Patiganita Problem",
-          "content": "Sridharacharya's Patiganita contains ancient division problems convertible into modern decimal operations."
+          "type": "Caution",
+          "title": "Non-Congruence Conditions",
+          "content": "AAA (Angle-Angle-Angle) guarantees same shape (similarity) but NOT same size. SSA (Side-Side-Angle) can result in two non-congruent triangles."
         }
       ]
     }
   ],
   "comparison_tables": [
     {
-      "table_title": "Fraction to Decimal Conversion Table",
+      "table_title": "Triangle Congruence Criteria Summary",
       "headers": [
-        "Fraction",
-        "Multiplier for Denominator",
-        "Equivalent Fraction",
-        "Decimal Form"
+        "Criterion",
+        "Required Equal Parts",
+        "Guarantees Congruence?"
       ],
       "rows": [
         [
-          "2/5",
-          "2",
-          "4/10",
-          "0.4"
+          "SSS",
+          "3 Sides",
+          "Yes"
         ],
         [
-          "13/4",
-          "25",
-          "325/100",
-          "3.25"
+          "SAS",
+          "2 Sides + Included Angle",
+          "Yes"
         ],
         [
-          "4/50",
-          "2",
-          "8/100",
-          "0.08"
+          "ASA / AAS",
+          "2 Angles + 1 Side",
+          "Yes"
         ],
         [
-          "5/8",
-          "125",
-          "625/1000",
-          "0.625"
+          "RHS",
+          "Right Angle + Hypotenuse + 1 Leg",
+          "Yes"
+        ],
+        [
+          "SSA",
+          "2 Sides + Non-included Angle",
+          "No (General case)"
+        ],
+        [
+          "AAA",
+          "3 Angles",
+          "No (Guarantees similarity only)"
         ]
       ]
     }
@@ -76,7 +81,7 @@
   "scripted_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome to Chapter 4: Another Peek Beyond the Point. What is the central mathematical goal here?"
+      "speech_text": "Welcome to Chapter 1: Geometric Twins. What is the central mathematical goal here?"
     },
     {
       "speaker": "Student",
@@ -89,24 +94,26 @@
   ],
   "stem_lab_drawers": [
     {
-      "activity_or_method_id": "ACT-4.1",
-      "aim_or_objective": "Divide 29 meters of ribbon equally among 4 friends using equivalent fraction decimal division.",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verify whether two plane figures are congruent.",
       "materials_or_prerequisites": [
-        "Measuring tape",
-        "Ribbon"
+        "Tracing paper",
+        "Scissors",
+        "Ruler",
+        "Protractor"
       ],
       "procedure_or_steps": [
-        "1. Express problem as fraction: 29 / 4.",
-        "2. Find factor to turn 4 into 100: 4 × 25 = 100.",
-        "3. Multiply numerator and denominator by 25: (29 × 25) / (4 × 25) = 725 / 100.",
-        "4. Convert to decimal: 7.25 meters."
+        "1. Trace the given figure onto tracing paper.",
+        "2. Cut out the traced figure.",
+        "3. Place the cutout over the target figure.",
+        "4. Rotate or flip the cutout if necessary to test complete coverage."
       ],
-      "observations_or_results": "Each friend receives exactly 7.25 meters of ribbon.",
-      "conclusion_or_principle": "Proven Principle: Ribbon Sharing Measurement holds true."
+      "observations_or_results": "If the cutout overlaps the target figure exactly along all boundaries, the two figures are congruent.",
+      "conclusion_or_principle": "Proven Principle: Paper Cut-out Superimposition Test holds true."
     }
   ],
   "formula_calculators": {
-    "calculator_name": "Interactive Another Peek Beyond the Point Calculator",
+    "calculator_name": "Interactive Geometric Twins Calculator",
     "formula": "Systematic Algorithm",
     "inputs": [
       "Value A",
@@ -115,71 +122,79 @@
     "step_by_step_logic": "Performs exact NCERT verification algorithm on user inputs."
   },
   "image_asset": {
-    "asset_id": "img_ch4",
-    "chapter_number": 4,
-    "title": "Decimal Place Value Chart",
-    "url": "/assets/images/ch4_decimal_place_value.png",
-    "caption": "Place value representation for 27.53 showing Tens, Ones, Tenths, and Hundredths.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
         "x_percent": 10,
-        "y_percent": 30,
-        "w_percent": 32,
-        "h_percent": 50,
-        "label": "Whole Units",
-        "popover_text": "2 Tens (20) + 7 Ones (7)."
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 45,
-        "y_percent": 30,
-        "w_percent": 12,
-        "h_percent": 50,
-        "label": "Decimal Separator",
-        "popover_text": "Decimal point separates whole numbers from fractional parts."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
       },
       {
-        "x_percent": 60,
-        "y_percent": 30,
-        "w_percent": 32,
-        "h_percent": 50,
-        "label": "Fractional Parts",
-        "popover_text": "5 Tenths (5/10) + 3 Hundredths (3/100)."
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "m1_zero_omission_notes": {
-    "summary": "This chapter extends place-value concepts to decimal arithmetic (multiplication and division). Decimals represent decimal fractions with denominators 10, 100, 1000. The chapter teaches decimal multiplication by multiplying numbers as integers and placing the decimal point according to the sum of decimal places in the factors. For division, it presents methods including converting fractions to equivalent fractions with power-of-10 denominators, and shifting decimal points in both dividend and divisor. Practical unit conversions (cm to m, g to kg, ml to l) are thoroughly addressed.",
+    "summary": "This chapter introduces the concept of geometric congruence in plane figures, focusing specifically on triangles. Figures are defined as congruent if they have identical shape and size, meaning one can be superimposed onto another through translation, rotation, or reflection to fit exactly. The chapter systematically builds criteria for triangle congruence: SSS (Side-Side-Side), SAS (Side-Angle-Side), ASA (Angle-Side-Angle) / AAS (Angle-Angle-Side), and RHS (Right-Hypotenuse-Side) for right-angled triangles. It emphasizes vertex correspondence (order of vertices in congruence notation like ΔABC ≅ ΔXYZ) and explores properties such as equal angles opposite to equal sides in isosceles triangles and 60° angles in equilateral triangles.",
     "detailed_sections": [
       {
-        "section": "4.1 Place Value and Decimal Fraction Recap",
-        "full_notes": "A decimal like 27.53 consists of 2 Tens + 7 Units + 5 Tenths (5/10) + 3 Hundredths (3/100). Converting fractions to decimals involves creating an equivalent fraction with denominator 10, 100, or 1000. E.g., 29/4 = (29 × 25) / (4 × 25) = 725/100 = 7.25.",
+        "section": "1.1 Concept of Congruence and Superimposition",
+        "full_notes": "Two geometric figures are congruent if they possess both the same shape and the same size. Testing for congruence involves superimposition—placing one figure over another. During superimposition, figures can be moved, rotated, or flipped (reflected). If two figures fit perfectly without gaps or overhangs, they are congruent, denoted by the symbol '≅'.",
         "margin_notes": [
           {
-            "type": "Key Rule",
-            "title": "Converting Denominators",
-            "content": "To convert a fraction to a decimal, multiply numerator and denominator by a factor that turns the denominator into 10, 100, 1000..."
+            "type": "Did You Know?",
+            "title": "Rigid Motions",
+            "content": "Translations, rotations, and reflections are called rigid motions because they preserve distance and angle measures, leaving the size and shape unchanged."
           }
         ]
       },
       {
-        "section": "4.2 Decimal Multiplication Procedure",
-        "full_notes": "To multiply decimals (e.g. 15.6 × 1.2):\n1. Ignore decimal points and multiply as whole numbers: 156 × 12 = 1872.\n2. Count total decimal places in factors: 15.6 has 1, 1.2 has 1. Total = 2 places.\n3. Place decimal point 2 places from the right in the product: 18.72.",
+        "section": "1.2 Vertex Correspondence and Congruence Notation",
+        "full_notes": "When expressing congruence between two triangles, vertex order matters strictly. Writing ΔABC ≅ ΔXYZ implies that vertex A corresponds to X, B to Y, and C to Z. Corresponding sides (AB = XY, BC = YZ, AC = XZ) and corresponding angles (∠A = ∠X, ∠B = ∠Y, ∠C = ∠Z) are inherently equal.",
         "margin_notes": [
           {
-            "type": "Rule",
-            "title": "Decimal Placement",
-            "content": "Decimal places in product = (Decimal places in factor 1) + (Decimal places in factor 2)."
+            "type": "Try These",
+            "title": "Expressing Congruence Correctly",
+            "content": "If ΔHEN ≅ ΔBIG, list all other valid statements of congruence: ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
           }
         ]
       },
       {
-        "section": "4.3 Decimal Division Procedure",
-        "full_notes": "To divide decimals (e.g. 18.72 ÷ 1.2):\nMethod 1 (Fraction conversion): (1872/100) ÷ (12/10) = (1872/100) × (10/12) = 156/10 = 15.6.\nMethod 2 (Shift decimal point): Multiply both dividend and divisor by 10 to make divisor a whole number: 187.2 ÷ 12 = 15.6.",
+        "section": "1.3 Minimal Conditions for Triangle Congruence",
+        "full_notes": "To prove two triangles congruent, it is not necessary to measure all three sides and all three angles. Minimal sufficient conditions are:\n1. SSS (Side-Side-Side): Three sides of one triangle are equal to three sides of another.\n2. SAS (Side-Angle-Side): Two sides and the included angle of one triangle are equal to two sides and the included angle of another.\n3. ASA (Angle-Side-Angle) & AAS (Angle-Angle-Side): Two angles and one side (included or non-included) are equal.\n4. RHS (Right-Hypotenuse-Side): In right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of another.\nNote: SSA (Side-Side-Angle) does NOT guarantee congruence in general.",
         "margin_notes": [
           {
-            "type": "Historical Note",
-            "title": "Patiganita Problem",
-            "content": "Sridharacharya's Patiganita contains ancient division problems convertible into modern decimal operations."
+            "type": "Caution",
+            "title": "Non-Congruence Conditions",
+            "content": "AAA (Angle-Angle-Angle) guarantees same shape (similarity) but NOT same size. SSA (Side-Side-Angle) can result in two non-congruent triangles."
           }
         ]
       }
@@ -187,63 +202,75 @@
   },
   "m2_key_terms_formulas_and_rules": [
     {
-      "term_or_rule": "Decimal Fraction",
-      "definition_or_expression": "A fraction whose denominator is a power of 10 (10, 100, 1000...).",
-      "example_or_unit": "5/10 = 0.5; 3/100 = 0.03"
+      "term_or_rule": "Congruence (≅)",
+      "definition_or_expression": "Relation between two figures having the exact same shape and exact same size.",
+      "example_or_unit": "Two identical 5-rupee coins placed on top of each other."
     },
     {
-      "term_or_rule": "Metric Conversion: Length",
-      "definition_or_expression": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm",
-      "example_or_unit": "35 cm = 0.35 m; 14.5 cm = 145 mm"
+      "term_or_rule": "SSS Criterion",
+      "definition_or_expression": "If three sides of one triangle equal three sides of another, Δ1 ≅ Δ2.",
+      "example_or_unit": "Triangles with side lengths 3 cm, 4 cm, 5 cm."
     },
     {
-      "term_or_rule": "Metric Conversion: Mass & Volume",
-      "definition_or_expression": "1 kg = 1000 g; 1 g = 1000 mg; 1 L = 1000 mL",
-      "example_or_unit": "68 g = 0.068 kg; 125.5 mL = 0.1255 L"
+      "term_or_rule": "SAS Criterion",
+      "definition_or_expression": "If two sides and the included angle equal two sides and the included angle, Δ1 ≅ Δ2.",
+      "example_or_unit": "Sides 5 cm, 7 cm with included angle 47°."
+    },
+    {
+      "term_or_rule": "ASA / AAS Criterion",
+      "definition_or_expression": "If two angles and one side equal two angles and the corresponding side, Δ1 ≅ Δ2.",
+      "example_or_unit": "Angles 50°, 60° with a side of 6 cm."
+    },
+    {
+      "term_or_rule": "RHS Criterion",
+      "definition_or_expression": "In right triangles, if Hypotenuse and one Leg are equal, Δ1 ≅ Δ2.",
+      "example_or_unit": "Right triangles with hypotenuse 5 cm and leg 4 cm."
+    },
+    {
+      "term_or_rule": "Isosceles Triangle Angle Rule",
+      "definition_or_expression": "In a triangle, angles opposite to equal sides are equal.",
+      "example_or_unit": "If AB = AC in ΔABC, then ∠B = ∠C."
     }
   ],
   "m3_practical_activities_and_procedures": [
     {
-      "activity_title": "Ribbon Sharing Measurement",
-      "aim": "Divide 29 meters of ribbon equally among 4 friends using equivalent fraction decimal division.",
+      "activity_title": "Paper Cut-out Superimposition Test",
+      "aim": "Verify whether two plane figures are congruent.",
       "materials": [
-        "Measuring tape",
-        "Ribbon"
+        "Tracing paper",
+        "Scissors",
+        "Ruler",
+        "Protractor"
       ],
       "procedure": [
-        "1. Express problem as fraction: 29 / 4.",
-        "2. Find factor to turn 4 into 100: 4 × 25 = 100.",
-        "3. Multiply numerator and denominator by 25: (29 × 25) / (4 × 25) = 725 / 100.",
-        "4. Convert to decimal: 7.25 meters."
+        "1. Trace the given figure onto tracing paper.",
+        "2. Cut out the traced figure.",
+        "3. Place the cutout over the target figure.",
+        "4. Rotate or flip the cutout if necessary to test complete coverage."
       ],
-      "observation_and_conclusion": "Each friend receives exactly 7.25 meters of ribbon."
+      "observation_and_conclusion": "If the cutout overlaps the target figure exactly along all boundaries, the two figures are congruent."
     }
   ],
   "m5_textbook_solutions_and_extracts": {
     "end_exercises": [
       {
         "q_no": "Q1",
-        "question": "Express in decimal form: (a) 2/5 (b) 13/4 (c) 4/50 (d) 5/8",
-        "answer": "(a) 2/5 = 4/10 = 0.4.\n(b) 13/4 = 325/100 = 3.25.\n(c) 4/50 = 8/100 = 0.08.\n(d) 5/8 = 625/1000 = 0.625."
+        "question": "Suppose ΔHEN is congruent to ΔBIG. List all the other correct ways of expressing this congruence.",
+        "answer": "The corresponding vertices are H↔B, E↔I, N↔G. The 6 valid permutations maintaining correspondence are: ΔHEN ≅ ΔBIG, ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
       },
       {
-        "q_no": "Q3",
-        "question": "Given 156 × 12 = 1872, evaluate: (a) 15.6 × 1.2 (b) 187.2 ÷ 1.2 (c) 18.72 ÷ 15.6 (d) 0.156 × 0.12",
-        "answer": "(a) 15.6 × 1.2 = 18.72 (2 decimal places).\n(b) 187.2 ÷ 1.2 = 1872 ÷ 12 = 156.\n(c) 18.72 ÷ 15.6 = 187.2 ÷ 156 = 1.2.\n(d) 0.156 × 0.12 = 0.01872 (3 + 2 = 5 decimal places)."
-      },
-      {
-        "q_no": "Q5",
-        "question": "Convert: 5.5 km to m; 35 cm to m; 68 g to kg; 125.5 ml to L.",
-        "answer": "- 5.5 km = 5.5 × 1000 = 5500 m.\n- 35 cm = 35 / 100 = 0.35 m.\n- 68 g = 68 / 1000 = 0.068 kg.\n- 125.5 ml = 125.5 / 1000 = 0.1255 L."
+        "q_no": "Q2",
+        "question": "In a figure with AB = AD and CB = CD, identify congruent triangles and check if AC bisects ∠BAD and ∠BCD.",
+        "answer": "In ΔABC and ΔADC: AB = AD (Given), CB = CD (Given), AC = AC (Common side). By SSS criterion, ΔABC ≅ ΔADC. Since corresponding angles are equal (CPCT), ∠BAC = ∠DAC and ∠BCA = ∠DCA. Therefore, AC bisects both ∠BAD and ∠BCD."
       }
     ],
     "extract_based": [
       {
-        "extract_text": "27.53 refers to a quantity that has 2 Tens, 7 Units (Ones), 5 Tenths, and 3 Hundredths.",
+        "extract_text": "When two triangles have the same sidelengths, we say that the SSS condition is satisfied. The SSS condition guarantees congruence.",
         "qa": [
           {
-            "question": "What is the place value of digit 3 in 27.53?",
-            "answer": "The digit 3 is in the hundredths place, representing 3/100 or 0.03."
+            "question": "What does SSS stand for and what does it ensure?",
+            "answer": "SSS stands for Side-Side-Side condition. It ensures that two triangles with identical side lengths are completely congruent."
           }
         ]
       }
@@ -251,5 +278,8 @@
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C04"
+  "chapter_id": "G7-MAT-U03-C04",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

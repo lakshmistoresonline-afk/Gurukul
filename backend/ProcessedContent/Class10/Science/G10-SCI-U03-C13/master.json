@@ -1,17 +1,28 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Our Environment",
+  "chapter_title": "Chemical Reactions and Equations",
   "zero_omission_notes": {
-    "summary": "Analyzes ecosystem structure (biotic/abiotic), food chains, food webs, Lindeman's 10% energy flow law across trophic levels, biological magnification of pesticides, CFC-induced stratospheric ozone depletion, and solid waste management.",
+    "summary": "This chapter introduces chemical equations as symbolic representations of chemical reactions. It outlines the law of conservation of mass, demonstrating why equations must be balanced. Five primary types of reactions—combination, decomposition, displacement, double displacement, and redox—are systematically analyzed alongside daily-life oxidation processes like corrosion and rancidity.",
     "detailed_sections": [
       {
-        "section_number_and_title": "13.1 Ecosystem & Food Chains",
-        "full_notes": "An ecosystem comprises biotic organisms (producers, consumers, decomposers) interacting with abiotic environment (temperature, soil, water). Energy flows unidirectionally through trophic levels.",
+        "section_number_and_title": "1.1 Chemical Equations",
+        "full_notes": "A chemical equation represents a chemical reaction using chemical formulas of reactants and products. The hit-and-trial method balances atom counts of each element on both reactant (LHS) and product (RHS) sides to satisfy conservation of mass.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Environmental Note",
-            "title": "Ozone Shield",
-            "content": "Ozone (O3) in stratosphere shields Earth from harmful UV radiation. Depleted by Chlorofluorocarbons (CFCs)."
+            "type": "Important Note",
+            "title": "State Symbols",
+            "content": "Physical states are denoted by (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution. Reaction conditions like temperature or pressure are written above/below the arrow."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Types of Chemical Reactions",
+        "full_notes": "Reactions involve bond breaking and forming. Combination forms 1 product; decomposition breaks 1 reactant; displacement exchanges elements based on reactivity; double displacement exchanges ions forming precipitates; redox involves loss/gain of oxygen or hydrogen.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Daily Life Note",
+            "title": "Respiration as Exothermic",
+            "content": "Glucose oxidises with oxygen in cells releasing energy, making respiration an exothermic reaction."
           }
         ]
       }
@@ -19,57 +30,67 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "Activity 13.5: Waste Biodegradability Study",
-      "aim_or_objective": "To observe decomposition rates of biodegradable vs non-biodegradable waste.",
+      "activity_or_method_id": "Activity 1.1: Burning of Magnesium Ribbon",
+      "aim_or_objective": "To observe the chemical combination of magnesium with atmospheric oxygen.",
       "materials_or_prerequisites": [
-        "Fruit peels, paper",
-        "Plastic bags, glass bottles",
-        "Potted soil / garden pit"
+        "Magnesium ribbon (3-4 cm)",
+        "Sandpaper",
+        "Tongs",
+        "Burner",
+        "Watch glass"
       ],
       "procedure_or_steps": [
-        "Bury organic peels/paper in Pit A and plastic/glass in Pit B.",
-        "Moisten soil and leave covered for 3 weeks.",
-        "Uncover and inspect structural changes."
+        "Clean magnesium ribbon with sandpaper to remove protective oxide layer.",
+        "Hold ribbon with tongs and burn over spirit lamp.",
+        "Collect white ash in watch glass."
       ],
-      "observations_or_results": "Organic peels in Pit A decomposed completely into dark soil; plastics in Pit B remain totally unchanged.",
-      "conclusion_or_principle": "Decomposers possess enzymes to break down natural organic matter but lack enzymes for synthetic polymers."
+      "observations_or_results": "Magnesium burns with dazzling white flame producing white powder.",
+      "conclusion_or_principle": "Magnesium reacts with oxygen to form magnesium oxide (MgO): 2Mg + O2 -> 2MgO."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 13.4 Trophic Levels Energy Pyramid",
+        "figure_id_and_title": "Fig 1.6 Electrolysis of Water",
         "labels_and_components": [
-          "Producers (First Trophic Level)",
-          "Primary Consumers / Herbivores (Second)",
-          "Secondary Consumers (Third)",
-          "Tertiary Consumers (Fourth)"
+          "Anode (+)",
+          "Cathode (-)",
+          "Oxygen gas",
+          "Hydrogen gas",
+          "Graphite rods"
         ],
-        "drawing_or_reading_instructions": "Draw upright pyramid with 4 broad horizontal steps shrinking upward.",
-        "structural_or_conceptual_explanation": "Pyramid shrinks upward because available energy decreases by 90% at each step."
+        "drawing_or_reading_instructions": "Draw plastic mug with carbon rods; label 2:1 volume ratio of H2 to O2.",
+        "structural_or_conceptual_explanation": "Hydrogen volume collected at cathode is double the oxygen volume collected at anode."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Waste Classification Table",
+        "table_title": "Table 1.1 Balancing Zinc and Sulphuric Acid Reaction",
         "headers": [
-          "Type",
-          "Examples",
-          "Decomposition Mechanism",
-          "Environmental Impact"
+          "Element",
+          "LHS (Reactants)",
+          "RHS (Products)"
         ],
         "rows": [
           [
-            "Biodegradable",
-            "Vegetable peels, paper, cow dung, cotton",
-            "Broken down by bacterial/fungal enzymes",
-            "Eco-friendly compost"
+            "Zn",
+            "1",
+            "1"
           ],
           [
-            "Non-Biodegradable",
-            "Plastics, DDT, glass, heavy metals",
-            "Persist indefinitely without enzymatic breakdown",
-            "Pollution & Biomagnification"
+            "H",
+            "2",
+            "2"
+          ],
+          [
+            "S",
+            "1",
+            "1"
+          ],
+          [
+            "O",
+            "4",
+            "4"
           ]
         ]
       }
@@ -77,80 +98,89 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Biological Magnification",
-      "definition_or_meaning": "The phenomenon where non-biodegradable chemicals (like DDT) accumulate in progressively higher concentrations at successive trophic levels of a food chain.",
+      "term_or_concept": "Combination Reaction",
+      "definition_or_meaning": "A chemical reaction in which two or more substances combine to form a single product.",
       "si_unit_or_notation": "Noun",
-      "example_or_application": "Top carnivores (humans/birds) exhibit maximum toxin concentration."
+      "example_or_application": "CaO(s) + H2O(l) -> Ca(OH)2(aq)"
     },
     {
-      "term_or_concept": "10 Percent Energy Law",
-      "definition_or_meaning": "Only 10% of the energy available at a trophic level is transferred to the next higher trophic level; 90% is lost as heat/metabolism.",
-      "si_unit_or_notation": "Producers (10,000 J) -> Herbivores (1000 J) -> Primary Carnivores (100 J) -> Top Carnivores (10 J).",
-      "example_or_application": "Limits food chain length to 3-4 steps."
+      "term_or_concept": "Redox Reaction",
+      "definition_or_meaning": "A reaction where oxidation and reduction occur simultaneously.",
+      "si_unit_or_notation": "Noun",
+      "example_or_application": "CuO + H2 -> Cu + H2O"
+    },
+    {
+      "term_or_concept": "Law of Conservation of Mass",
+      "definition_or_meaning": "Mass can neither be created nor destroyed in a chemical reaction; total mass of reactants equals total mass of products.",
+      "si_unit_or_notation": "Sum of mass of reactants = Sum of mass of products",
+      "example_or_application": "Balancing 2Mg + O2 -> 2MgO ensures atom count equality on both sides."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Which of the following groups contain only biodegradable items?",
-        "answer": "(a) Grass, flowers, leather and (d) Cake, wood, grass. Both contain exclusively biodegradable materials."
+        "question": "Which of the statements about the reaction 2PbO(s) + C(s) -> 2Pb(s) + CO2(g) are incorrect?",
+        "answer": "Lead oxide is reduced to lead, carbon is oxidised to CO2. Thus statements (a) Lead is reduced and (b) CO2 is oxidised are incorrect. Correct answer: (i) (a) and (b)."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "In a food chain, maximum energy is available at which level?",
+        "question": "What type of reaction is Fe2O3 + 2Al -> Al2O3 + 2Fe?",
         "options": [
-          "Producers",
-          "Primary Consumers",
-          "Secondary Consumers",
-          "Decomposers"
+          "Combination",
+          "Double displacement",
+          "Decomposition",
+          "Displacement"
         ],
-        "answer": "Producers",
-        "explanation": "Producers capture solar energy directly; energy diminishes by 90% at each subsequent level."
+        "answer": "Displacement",
+        "explanation": "More reactive Aluminium displaces less reactive Iron from its oxide."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "What are decomposers and what is their role in an ecosystem?",
-        "answer": "Decomposers are microorganisms (bacteria and fungi) that break down complex organic remains of dead plants and animals into simple inorganic nutrients. Role: 1. Clean environment by recycling nutrients back to soil. 2. Prevent natural waste accumulation."
+        "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "answer": "Magnesium ribbon forms a protective coating of basic magnesium carbonate on its surface when exposed to moist air. Sandpaper removes this layer so that magnesium burns cleanly."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "What international agreement froze CFC production to protect ozone layer?",
-        "answer": "UNEP (United Nations Environment Programme) agreement in 1987 to freeze CFC production at 1986 levels."
+        "question": "Write the balanced chemical equation for this reaction.",
+        "answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat"
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Explain Biological Magnification with an example and explain why food chains generally have only 3 to 4 steps.",
-        "answer": "Biological Magnification: Non-biodegradable chemicals like DDT sprayed on crops enter food chain (Plankton -> Small Fish -> Large Fish -> Birds/Humans). Since these chemicals cannot be metabolized or excreted, their concentration increases at each successive trophic level, reaching maximum in top carnivores. Food chain step limit: According to 10% energy law, only 10% energy is transferred to next level. After 3-4 steps, remaining energy is too miniscule to support higher trophic populations."
+        "question": "Differentiate between displacement and double displacement reactions with balanced equations.",
+        "answer": "In displacement, a more reactive element displaces a less reactive element from its compound: Fe + CuSO4 -> FeSO4 + Cu. In double displacement, two compounds exchange ions to form two new compounds including a precipitate: Na2SO4 + BaCl2 -> BaSO4(s) + 2NaCl."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A city municipality introduces mandatory 2-bin waste segregation (Green for wet, Blue for dry).",
+        "case_scenario": "A student heats green ferrous sulphate crystals in a dry test tube and observes a color change from green to white, then brown, along with pungent fumes.",
         "qa": [
           {
-            "question": "Why is waste segregation prior to disposal scientifically critical?",
-            "answer": "Segregating wet biodegradable waste allows composting/biogas generation, while dry non-biodegradable waste (plastics/glass) can be recycled, reducing landfill burden."
+            "question": "Identify the brown solid and the gases evolved.",
+            "answer": "Brown solid is Ferric oxide (Fe2O3). Gases are Sulphur dioxide (SO2) and Sulphur trioxide (SO3)."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Believing energy flow in an ecosystem is cyclical.",
-        "correct_fact_or_method": "Emphasize that energy flow is strictly unidirectional (Sun -> Producers -> Consumers) and lost as unrecoverable heat."
+        "common_error_or_misconception": "Confusing oxidation of a compound with oxidation of its element.",
+        "correct_fact_or_method": "Identify oxidation/reduction strictly based on the reactants."
       }
     ]
   },
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U01-C13"
+  "chapter_id": "G10-SCI-U03-C13",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

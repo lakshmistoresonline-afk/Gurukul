@@ -1,104 +1,104 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Data Handling and Presentation",
-  "core_summary": "This chapter teaches the complete statistical lifecycle: data collection, organization, representation, interpretation, and inference. Students progress from unorganized raw data observations to structured tally mark frequency tables, visually engaging pictographs with declared unit scale keys, and mathematically accurate bar graphs with uniform column widths, equal gap spacing, and non-truncated zero baselines. Practical classroom surveys—such as favorite sports, transport modes, flower counts, and traffic statistics—illustrate how data transforms into actionable insight. The chapter emphasizes critical evaluation of graphs, identifying visual distortions caused by improper scaling or truncated axes, establishing foundational statistical literacy.",
+  "chapter_title": "Patterns in Mathematics",
+  "core_summary": "This foundational chapter establishes mathematics as the creative search for patterns, structural regularities, and the logical reasons behind why relationships occur, aligning with NEP 2020 pedagogical principles and the vision of Fields Medalist Prof. Manjul Bhargava. It introduces students to natural number sequences—including counting numbers (1, 2, 3, ...), even numbers (2, 4, 6, ...), odd numbers (1, 3, 5, ...), square numbers (1, 4, 9, ...), cube numbers (1, 8, 27, ...), powers of 2 (1, 2, 4, 8, 16, ...) and powers of 3 (1, 3, 9, 27, 81, ...), as well as the historic Virahānka (Fibonacci) numbers (1, 2, 3, 5, 8, 13, 21, ...). Beyond pure arithmetic, the chapter emphasizes visual representation using dot arrays (triangular, square, 3D cubic, and hexagonal arrays) to visually prove algebraic identities. Key identities include: (1) The sum of the first n consecutive odd numbers starting from 1 equals n^2, demonstrated geometrically through concentric L-shaped gnomon partitions; (2) Symmetrical up-and-down counting sums (1 + 2 + ... + n + ... + 2 + 1) equal n^2; and (3) Summing consecutive triangular numbers yields square numbers (T_n + T_{n-1} = n^2). The chapter further explores geometric shape patterns—such as regular polygon line counts, complete graph handshake connections, stacked shape arrays, and Koch snowflake fractal iterations—connecting mathematics to prosody (Pingala's matra counting), Indian classical music rhythms, nature's leaf arrangements, and architectural tilings. Students progress from concrete pattern observation to abstract algebraic formulation, establishing key prerequisite skills for middle school algebra and geometry.",
   "key_concepts": [
-    "The Data Lifecycle: Statistics involves collecting raw observations, organizing them into structured frequency tables, representing them visually through charts, analyzing patterns, and drawing valid inferences.",
-    "Raw Data vs. Organized Data: Raw data consists of unsorted initial facts or measurements. Organizing data into categories and tally counts converts chaotic lists into meaningful distributions.",
-    "Tally Mark Grouping and Frequency Counting: Tally marks record individual occurrences as vertical strokes ('|'). Every fifth count is marked by a diagonal slash across four vertical strokes ('||||/'), enabling rapid skip-counting in 5s.",
-    "Frequency Definition: Frequency is the total integer count of how many times a specific observation or category occurs in a dataset.",
-    "Pictograph Construction and Scale Keys: A pictograph represents categorical data using picture symbols. A declared key specifies the exact numerical quantity represented by 1 full symbol (or half symbol), calculating total quantity = symbol count x key scale.",
-    "Bar Graph Structural Rules: A bar graph uses parallel rectangular bars of uniform width whose heights (or lengths) are proportional to category frequencies. Three essential rules: (1) Uniform bar width, (2) Equal spacing gaps between adjacent bars, and (3) Vertical scale starting at 0.",
-    "Scale Selection for Bar Graphs: Choosing an appropriate vertical scale unit (e.g., 1 cm = 5 units, 10 units, or 100 units) ensures bar heights fit cleanly on graph paper while accurately reflecting frequency proportions: Bar Height = Frequency / Scale Unit.",
-    "Axis Labeling and Baseline Integrity: The horizontal axis (X-axis) lists categories, while the vertical axis (Y-axis) displays frequency. The vertical axis must start at 0 to maintain true visual height ratios.",
-    "Identifying Misleading Graphs: Truncating the vertical axis (starting above 0) or using non-uniform bar widths visually distorts bar height ratios, misleading viewers about relative category differences.",
-    "Data Interpretation and Comparative Analysis: Analyzing bar graph heights or pictograph symbol counts allows quick identification of the most popular category (mode), least popular category, total survey size, and category ratios.",
-    "Categorical vs. Numerical Data: Data can represent non-numerical categories (colors, sports, transport modes) or discrete numerical values (marks, shoe sizes, family members).",
-    "Real-World Applications in Decision Making: Statistical presentation powers real-world decision making in urban planning, school resource allocation, business inventory, and public health."
+    "Mathematical Sequences and Term Rules: A sequence is an ordered list of numbers governed by a specific term-to-term or position-to-term rule. For counting numbers T_n = n; for even numbers T_n = 2n; for odd numbers T_n = 2n - 1; for powers of 2 P_n = 2^(n-1); and for powers of 3 P_n = 3^(n-1). Recognizing these functional rules allows students to predict distant terms without exhaustive manual generation.",
+    "Virahānka (Fibonacci) Recurrence Relation: Named after the ancient Indian linguist and mathematician Virahānka (c. 600 CE), this sequence begins with V_1 = 1 and V_2 = 2 (or 1, 1), where every subsequent term is the sum of the preceding two terms: V_n = V_{n-1} + V_{n-2} for n >= 3. It models poetic meters (short and long syllables), spiraling growth in sunflower seeds, and pinecone scale geometries.",
+    "Triangular Numbers and Formula: Triangular numbers (1, 3, 6, 10, 15, 21, ...) represent dots arranged in equilateral triangle arrays. The n-th triangular number T_n equals the sum of the first n natural numbers: T_n = 1 + 2 + 3 + ... + n = n(n + 1) / 2. They model complete graph connections and handshakes among n+1 individuals.",
+    "Square Numbers and L-Shaped Gnomon Decomposition: Square numbers (1, 4, 9, 16, 25, ...) represent n x n square dot grids. Adding an L-shaped boundary layer (gnomon) containing (2n - 1) dots to an (n-1) x (n-1) grid enlarges it to an n x n grid, providing a visual proof that 1 + 3 + 5 + ... + (2n - 1) = n^2.",
+    "Symmetrical Up-and-Down Sum Identity: Any symmetrical counting sequence that ascends from 1 to a central peak integer n and descends back to 1 (1 + 2 + ... + n + ... + 2 + 1) sums directly to n^2. Visually, two staircases of dots fit together around a central column to form a perfect n x n square array.",
+    "Sum of Consecutive Triangular Numbers: Combining any two adjacent triangular numbers T_n and T_{n-1} forms the square number n^2. Graphically, placing an upside-down triangular dot array of size T_{n-1} along the diagonal of a T_n triangular array creates an n x n square.",
+    "Hexagonal Numbers and Concentric Rings: Hexagonal numbers (1, 7, 19, 37, 61, ...) represent nested regular hexagonal dot rings. The number of dots added in the n-th ring is 6(n - 1), demonstrating how radial geometric expansion links to arithmetic progressions.",
+    "3D Cube Numbers and Spatial Arrays: Cube numbers (1, 8, 27, 64, 125, ...) represent three-dimensional n x n x n cubic arrays of spheres or blocks. The growth rate of 3D cubic structures foundationally links volume measurement to algebraic exponentiation.",
+    "Complete Graphs and Handshake Problems: In a complete graph of n vertices where every vertex is connected to every other vertex, the total number of connecting edges (or handshakes among n people) equals the (n-1)-th triangular number T_{n-1} = n(n - 1) / 2.",
+    "Fractal Iterations and Koch Snowflake: Iterative geometric transformations—such as replacing the middle third of each line segment with an equilateral triangle point—generate fractal patterns like the Koch Snowflake, where perimeter increases infinitely while area remains bounded.",
+    "Pattern Discovery as Art and Science: Mathematics integrates aesthetic symmetry with logical rigor. Discovering sequence rules allows mathematicians to formulate conjectures, test general hypotheses, and construct rigorous proofs.",
+    "Cross-Disciplinary Connections in Prosody and Music: Ancient Sanskrit prosodists (Pingala, Virahānka, Hemachandra) analyzed combinations of short (1 beat) and long (2 beats) syllables, discovering that the number of distinct rhythmic structures of duration n beats follows the Virahānka sequence."
   ],
   "key_terms": [
     {
-      "term": "Data",
-      "definition": "A systematic collection of facts, numbers, measurements, or observations gathered to answer specific questions."
+      "term": "Pattern",
+      "definition": "A discernible regularity, structural repetition, or logical arrangement in numbers, spatial shapes, or events governed by a consistent rule."
     },
     {
-      "term": "Raw Data",
-      "definition": "Unorganized, initial facts or observations collected directly from a survey or experiment."
+      "term": "Sequence",
+      "definition": "An ordered list of numbers generated sequentially according to a defined mathematical rule or function."
     },
     {
-      "term": "Tally Marks",
-      "definition": "A system of counting using vertical strokes grouped in bundles of five with a diagonal slash ('||||/')."
+      "term": "Virahānka (Fibonacci) Sequence",
+      "definition": "A famous number sequence starting 1, 2, 3, 5, 8, 13, 21... where each term after the first two is the sum of the preceding two terms."
     },
     {
-      "term": "Frequency",
-      "definition": "The total number of times a specific observation or value occurs in a dataset."
+      "term": "Triangular Number",
+      "definition": "A number that can be arranged as an equilateral triangular pattern of dots, calculated as T_n = n(n + 1) / 2."
     },
     {
-      "term": "Frequency Table",
-      "definition": "A tabular summary displaying categories, tally marks, and corresponding total frequency counts."
+      "term": "Square Number",
+      "definition": "An integer formed by multiplying an integer by itself (n^2), representable as a square grid array of dots."
     },
     {
-      "term": "Pictograph",
-      "definition": "A visual data representation using picture symbols with a declared key scale representing fixed quantities."
+      "term": "Cube Number",
+      "definition": "A number formed by multiplying an integer by itself twice (n^3), representable as a 3D cubic array of blocks or dots."
     },
     {
-      "term": "Bar Graph",
-      "definition": "A visual display using parallel rectangular bars of uniform width and proportional heights to display categorical frequency data."
+      "term": "Gnomon",
+      "definition": "An L-shaped geometric layer added to a square grid array to enlarge it to the next larger square size."
     },
     {
-      "term": "Scale",
-      "definition": "The fixed ratio or key defining the numerical quantity represented by 1 cm unit length or 1 picture symbol."
+      "term": "Symmetrical Counting Sum",
+      "definition": "A sequence of numbers increasing from 1 up to a peak integer n and decreasing back to 1, whose total sum equals n^2."
     },
     {
-      "term": "Axis",
-      "definition": "One of two perpendicular baseline reference lines on a graph (horizontal X-axis and vertical Y-axis)."
+      "term": "Hexagonal Number",
+      "definition": "A number representing dots arranged in concentric regular hexagonal rings, following the sequence 1, 7, 19, 37, 61..."
     },
     {
-      "term": "Key",
-      "definition": "An explanatory note on a pictograph or map defining the numerical value of each symbol."
+      "term": "Complete Graph",
+      "definition": "A geometric network of n vertices where every pair of distinct vertices is connected by a unique edge, containing n(n-1)/2 total edges."
     },
     {
-      "term": "Interpretation",
-      "definition": "The process of analyzing graphical or tabular data to draw meaningful conclusions, comparisons, and inferences."
+      "term": "Fractal",
+      "definition": "A complex geometric shape exhibiting self-similarity across different scales generated through repeating iterative rules."
     },
     {
-      "term": "Mode",
-      "definition": "The category or observation value that occurs with the highest frequency in a dataset."
+      "term": "Term-to-Term Rule",
+      "definition": "A mathematical rule that explains how to calculate the next term in a sequence from the current term."
     }
   ],
   "key_takeaways": [
-    "Tally marks group observations in bundles of 5 ('||||/') for quick skip-counting.",
-    "Frequency represents the total integer count of occurrences in a category.",
-    "Pictographs rely on a declared key scale specifying the quantity represented per picture icon.",
-    "Bar graphs must maintain uniform bar widths, equal spacing gaps, and a vertical scale starting at 0.",
-    "Bar height equals Category Frequency divided by the Scale Unit per cm.",
-    "Truncating the vertical axis distorts visual proportions and creates misleading graphs.",
-    "Bar graphs allow immediate visual comparison of modal (highest) and minimum categories.",
-    "Total survey size equals the sum of all individual category frequencies.",
-    "Data handling transforms raw observations into organized formats for decision making.",
-    "Critical evaluation of charts protects against misleading visual statistics in real-world media."
+    "Mathematics is foundationally the systematic study of patterns and the investigation of their underlying logical proofs.",
+    "The sum of the first n consecutive odd numbers starting from 1 is always equal to n^2 (e.g., 1 + 3 + 5 + 7 + 9 = 5^2 = 25).",
+    "Symmetrical up-and-down counting sums peaking at n (1 + 2 + ... + n + ... + 2 + 1) equal n^2.",
+    "Summing two adjacent triangular numbers T_n and T_{n-1} always yields the square number n^2.",
+    "The n-th triangular number formula T_n = n(n + 1) / 2 counts total handshakes among n + 1 people.",
+    "The Virahānka sequence (1, 2, 3, 5, 8, 13...) originates from poetic meter analysis and describes natural spiral growth patterns.",
+    "Geometric dot arrays provide visual intuition and tangible proofs for algebraic expressions.",
+    "Recognizing sequence rules empowers students to solve complex numerical problems mentally without manual counting.",
+    "Cross-disciplinary connections link mathematical sequences to classical Indian music, poetry, art, architecture, and biology.",
+    "Decomposing square arrays into L-shaped gnomons demonstrates how geometric structure reflects arithmetic summation."
   ],
   "image_asset": {
-    "title": "Data Handling and Presentation Concept Diagram",
-    "asset_url": "/assets/images/15-ch4_variables_matchstick_grid.png",
-    "url": "/assets/images/15-ch4_variables_matchstick_grid.png",
-    "filename": "15-ch4_variables_matchstick_grid.png",
+    "title": "Patterns in Mathematics Concept Diagram",
+    "asset_url": "/assets/images/23-ch1_matribhumi_map.png",
+    "url": "/assets/images/23-ch1_matribhumi_map.png",
+    "filename": "23-ch1_matribhumi_map.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_4_1",
+        "id": "hs_1_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Data Handling and Presentation."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Patterns in Mathematics."
       },
       {
-        "id": "hs_4_2",
+        "id": "hs_1_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Data Handling and Presentation."
+        "tooltip_explanation": "Real-world application and exam synthesis for Patterns in Mathematics."
       }
     ]
   },
   "storyboard": {
-    "scene_1": "Introduction to Data Handling and Presentation through real-world observation.",
+    "scene_1": "Introduction to Patterns in Mathematics through real-world observation.",
     "scene_2": "Interactive exploration of mathematical patterns and definitions.",
     "scene_3": "Hands-on problem solving and pattern verification.",
     "scene_4": "Synthesis of key takeaways and real-world applications."
@@ -106,9 +106,9 @@
   "grade": "6",
   "subject": "Maths",
   "chapter_id": "G6-MAT-U05-C04",
-  "title": "Data Handling and Presentation - Chapter Overview",
-  "video_url": "https://notebooklm.link.google/v6mat04",
-  "video_title": "Data Handling and Presentation Interactive Video Studio",
+  "title": "Patterns in Mathematics - Chapter Overview",
+  "video_url": "",
+  "video_title": "",
   "unit": "U05",
   "unit_number": 5,
   "unit_title": "Unit 5"

@@ -1,75 +1,88 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Racing Seconds",
-  "source_file": "eemm112.pdf",
-  "theme": "Sexagesimal Time Systems & Duration",
+  "chapter_title": "Travelling, Now and Then",
+  "source_file": "eemm101.pdf",
+  "theme": "5-Digit Numbers, Place Value & Rounding",
   "conceptual_foundation": {
-    "introduction": "This chapter examines precision time measurement, focusing on seconds and minutes in athletic sprints, school routines, and transit schedules. It introduces the base-60 sexagesimal time system (1 min = 60 sec, 1 hr = 60 min = 3,600 sec), 12-hour AM/PM to 24-hour railway clock translations, elapsed duration calculations, and digital stopwatch split-second precision.",
+    "introduction": "This chapter traces the historical evolution of human travel from traditional foot journeys and primitive log boats to high-speed trains, modern automobiles, and aircraft. It leverages logistical travel data—such as vehicle odometer readings, long-distance highway logs, and passenger transport statistics—to establish a deep mastery of 5-digit numbers up to 99,999. Students explore how large quantities are structured, written, compared, and rounded using the Indian Place Value System. The chapter integrates social studies and historical travel contexts with core mathematical principles, enabling learners to build spatial and quantitative intuition for large numbers while solving practical travel and logistical problems.",
     "core_concepts": [
       {
-        "concept": "Base-60 Sexagesimal Time Unit Conversions",
-        "explanation": "Time operates on a base-60 scale: 1 minute = 60 seconds; 1 hour = 60 minutes = 3,600 seconds. Converting minutes to seconds requires multiplying by 60; seconds to minutes requires dividing by 60.\n\n[Instructional Dialogue Simulation]\nTeacher: 'Convert 4 minutes 15 seconds into total seconds.'\nRaman: '(4 x 60) + 15 = 240 + 15 = 255 seconds!'\nTeacher: 'Convert 300 seconds to minutes.'\nSheela: '300 / 60 = 5 minutes!'",
-        "example": "Conversions:\n• 4 min 15 sec = 255 sec.\n• 300 sec = 5 min."
+        "concept": "Indian Place Value System (5-Digit Numbers)",
+        "explanation": "Extends place value understanding beyond Thousands to Ten Thousands (TTh). The five positional columns from right to left are: Ones (O), Tens (T), Hundreds (H), Thousands (Th), and Ten Thousands (TTh). Each column to the left represents a quantity 10 times greater than the position immediately to its right.\n\n[Instructional Dialogue Simulation]\nTeacher: 'Class, imagine an odometer on a highway bus reading 9,999 km. What happens when the bus travels 1 more kilometre?'\nRaman: 'The ones digit turns to 0, carrying over across tens, hundreds, and thousands!'\nTeacher: 'Exactly! 9,999 + 1 creates a brand new 5-digit number: 10,000, which we call Ten Thousand. In 67,543, what is the value of digit 6?'\nSheela: 'It is in the Ten Thousands place, so its positional value is 6 x 10,000 = 60,000!'",
+        "example": "Analytical Breakdown for 67,543:\n• Position Analysis: 6 Ten Thousands (60,000) + 7 Thousands (7,000) + 5 Hundreds (500) + 4 Tens (40) + 3 Ones (3).\n• Expanded Notation: 67,543 = 60,000 + 7,000 + 500 + 40 + 3.\n• Word Name: Sixty-seven thousand five hundred forty-three."
       },
       {
-        "concept": "12-Hour AM/PM vs 24-Hour Railway Clock Systems",
-        "explanation": "12-hour clock uses AM (Midnight to Noon) and PM (Noon to Midnight). 24-hour clock runs continuously from 00:00 (Midnight) to 23:59. For PM times, add 12 to the 12-hour digit (e.g., 2:30 PM -> 14:30).\n\n[Instructional Dialogue Simulation]\nTeacher: 'A train leaves at 21:45. What time is that on a standard 12-hour clock?'\nAnish: '21:45 is past 12:00. Subtract 12: 21:45 - 12:00 = 9:45 PM!'",
-        "example": "Clock Conversion:\n• 2:30 PM -> 2:30 + 12:00 = 14:30 hours.\n• 21:45 hours -> 21:45 - 12:00 = 9:45 PM."
+        "concept": "Expanded Form Notation & Number Decomposition",
+        "explanation": "Expressing a 5-digit number as the sum of the positional values of its individual digits. Decomposing numbers reveals the additive structure of the number system and reinforces place value comprehension.\n\n[Instructional Dialogue Simulation]\nTeacher: 'Sheela, why do we write numbers in expanded form?'\nSheela: 'Because it breaks the big number into its true values! For 84,209, the 8 isn't just 8—it's 80,000!'\nTeacher: 'Spot on. What about the 0 in the tens place?'\nRaman: '0 x 10 = 0, so it holds the position without adding value: 80,000 + 4,000 + 200 + 0 + 9.'",
+        "example": "Deconstruct 84,209:\n• Step 1: Identify place values: 8x10,000, 4x1,000, 2x100, 0x10, 9x1.\n• Step 2: Write sum: 80,000 + 4,000 + 200 + 0 + 9 = 84,209.\n• Key Rule: Zero acts as a essential placeholder."
       },
       {
-        "concept": "Elapsed Duration Arithmetic",
-        "explanation": "Calculating total time passed: Elapsed Time = End Time - Start Time. Operations regroup across hours and minutes using base-60 (1 hr = 60 min).\n\n[Instructional Dialogue Simulation]\nTeacher: 'A movie starts at 3:30 PM and lasts 2 hours 45 minutes. What time does it end?'\nSheela: '3:30 + 2h = 5:30 PM. 5:30 + 45 min = 5:30 + 30 min (6:00 PM) + 15 min = 6:15 PM!'",
-        "example": "3:30 PM + 2h 45m = 6:15 PM."
+        "concept": "Comparing & Ordering 5-Digit Numbers",
+        "explanation": "To compare two 5-digit quantities, place values are aligned and compared systematically from left to right starting at the highest period (Ten Thousands). If the digits in the highest place value are identical, the comparison shifts sequentially to Thousands, Hundreds, Tens, and Ones.\n\n[Instructional Dialogue Simulation]\nGracy: 'How do we know if Bus A covering 45,620 km traveled further than Bus B covering 45,260 km?'\nTeacher: 'Let's compare left to right. Ten thousands: both have 4 (40,000). Thousands: both have 5 (5,000). Hundreds: Bus A has 6 (600), Bus B has 2 (200).'\nGracy: '600 is greater than 200! So 45,620 > 45,260.'",
+        "example": "Order 34,100; 34,010; 34,101 in Ascending Order:\n• Step 1: Compare Ten Thousands and Thousands: All share 34,000.\n• Step 2: Compare Hundreds: 34,010 has 0 hundreds (smallest). 34,100 and 34,101 both have 1 hundred.\n• Step 3: Compare Ones for 34,100 vs 34,101: 0 < 1.\n• Final Ascending Sequence: 34,010 < 34,100 < 34,101."
       },
       {
-        "concept": "Digital Stopwatch Split-Second Precision",
-        "explanation": "Digital stopwatches measure split seconds in hundredths of a second (0.01 sec) for precise athletic sprint timing.\n\n[Instructional Dialogue Simulation]\nTeacher: 'Runner A finishes in 12.45 sec, Runner B in 12.38 sec. Who won?'\nRaman: 'Runner B! 12.38 is smaller than 12.45 by 0.07 seconds!'",
-        "example": "12.38 sec < 12.45 sec (Runner B wins by 0.07 sec)."
+        "concept": "Digit Swapping & Extreme Number Formation",
+        "explanation": "Constructing the greatest possible number by arranging a set of digits in descending order, and constructing the smallest possible number by arranging them in ascending order (ensuring zero cannot be the leading digit for a valid 5-digit number).\n\n[Instructional Dialogue Simulation]\nTeacher: 'Form the greatest and smallest 5-digit numbers using digits 3, 0, 8, 5, 2 without repetition.'\nRaman: 'For greatest, put largest digits first: 8, 5, 3, 2, 0 -> 85,320!'\nSheela: 'For smallest, if I start with 0, I get 02,358 which is only a 4-digit number! So I put 2 first: 20,358!'",
+        "example": "Given Digits: {4, 0, 9, 1, 7}\n• Greatest Number: Arrange descending -> 97,410.\n• Smallest 5-Digit Number: Arrange ascending with smallest non-zero digit first -> 10,479."
       },
       {
-        "concept": "Time Schedule & Timetable Planning",
-        "explanation": "Analyzing transportation timetables (bus/railway) to calculate transit durations, waiting layovers, and arrival estimations.\n\n[Instructional Dialogue Simulation]\nTeacher: 'Bus departs at 8:15 AM and arrives at 11:00 AM. Travel duration?'\nAnish: '8:15 to 9:00 = 45 min. 9:00 to 11:00 = 2 hours. Total = 2 hours 45 minutes!'",
-        "example": "8:15 AM to 11:00 AM = 2 hours 45 minutes."
+        "concept": "Rounding Off & Odometer Delta Estimation",
+        "explanation": "Approximating large numbers to the nearest 10, 100, or 1,000 using midpoint benchmarks. If the target digit to the right is 5 or greater, round up; if less than 5, round down. Used with vehicle odometer readings (Final Reading - Initial Reading) for trip estimation.\n\n[Instructional Dialogue Simulation]\nTeacher: 'A taxi odometer started at 12,450 km and ended at 12,892 km. Estimate distance traveled to nearest hundred.'\nAnish: 'Actual difference = 12,892 - 12,450 = 442 km.'\nTeacher: 'Rounded to nearest hundred: 442 has tens digit 4 (< 5), so round down to 400 km!'",
+        "example": "Rounding Benchmark Rules for 8,374:\n• Nearest 10: Tens digit 7, ones digit 4 (<5) -> Round down to 8,370.\n• Nearest 100: Hundreds digit 3, tens digit 7 (>=5) -> Round up to 8,400.\n• Nearest 1,000: Thousands digit 8, hundreds digit 3 (<5) -> Round down to 8,000."
       }
     ]
   },
   "key_formulas_and_rules": [
-    "1 Minute = 60 Seconds",
-    "1 Hour = 60 Minutes = 3,600 Seconds",
-    "PM to 24-Hour Rule: 24H_Hour = 12H_Hour + 12 (for PM after 12:59)",
-    "24-Hour to PM Rule: 12H_Hour = 24H_Hour - 12 (for Hours > 12)",
-    "Elapsed Time = End Time - Start Time",
-    "Base-60 Regrouping Rule: 60 minutes = 1 hour carryover",
-    "Cross-Midnight Duration Method: Total Elapsed Time = (24:00 - Departure Time) + Arrival Time Next Morning."
+    "Place Value = Digit x Positional Value (e.g., in 74,520, 7 x 10,000 = 70,000)",
+    "Face Value = The intrinsic value of the digit itself regardless of position",
+    "Predecessor = Given Number - 1 (e.g., Predecessor of 10,000 = 9,999)",
+    "Successor = Given Number + 1 (e.g., Successor of 99,999 = 1,00,000)",
+    "Odometer Distance Delta = Final Odometer Reading - Initial Odometer Reading",
+    "Rounding Benchmark Rule: Look at the digit to the right of the rounding place. If >= 5, add 1 to rounding digit and zero all digits to the right; if < 5, keep rounding digit and zero all digits to the right."
   ],
-  "real_world_applications": "Athletic track sprint timing, railway and flight timetable reading, school class period scheduling, and cooking timers.",
+  "real_world_applications": "Tracking automotive odometer mileage, calculating inter-city highway distances, managing state transport passenger capacities, estimating long-distance fuel budgets, and historical transport speed logging.",
   "image_asset": {
-    "chapter_number": 12,
-    "image_id": "ch12_stopwatch_clocks",
-    "file_name": "ch12_stopwatch_clocks.png",
-    "local_url": "/assets/images/ch12_stopwatch_clocks.png",
+    "chapter_number": 1,
+    "image_id": "ch01_travel_odometer",
+    "file_name": "ch01_travel_odometer.png",
+    "local_url": "/assets/images/ch01_travel_odometer.png",
     "aspect_ratio": "16:9",
-    "title": "Base-60 Time System & Athletic Digital Stopwatch",
-    "description": "Digital stopwatch with split seconds and 12-hour AM/PM to 24-hour railway clock translation.",
+    "title": "5-Digit Place Value & Vehicle Odometer Gauge",
+    "description": "Visual representation of 5-digit number place value columns (TTh, Th, H, T, O) and odometer distance delta calculation.",
     "hotspots": [
       {
-        "label": "Minutes Display",
-        "x_percent": 35.0,
-        "y_percent": 40.0,
+        "label": "Ten Thousands (TTh)",
+        "x_percent": 18.5,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       },
       {
-        "label": "Seconds Display",
+        "label": "Thousands (Th)",
+        "x_percent": 34.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Hundreds (H)",
         "x_percent": 50.0,
-        "y_percent": 40.0,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       },
       {
-        "label": "Split-Second Precision Display",
-        "x_percent": 65.0,
-        "y_percent": 40.0,
+        "label": "Tens (T)",
+        "x_percent": 66.0,
+        "y_percent": 45.0,
+        "w_percent": 12.0,
+        "h_percent": 15.0
+      },
+      {
+        "label": "Ones (O)",
+        "x_percent": 82.0,
+        "y_percent": 45.0,
         "w_percent": 12.0,
         "h_percent": 15.0
       }
@@ -77,5 +90,8 @@
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C12"
+  "chapter_id": "G5-MAT-U04-C12",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

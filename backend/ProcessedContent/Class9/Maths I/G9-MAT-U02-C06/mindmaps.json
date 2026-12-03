@@ -1,108 +1,110 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Measuring Space: Perimeter and Area",
+  "chapter_title": "Orienting Yourself: The Use of Coordinates",
   "image_asset": {
-    "title": "Mensuration overview displaying circular sector, segment, and concentric stadium running track.",
-    "local_url": "/assets/images/ch6_sector_segment_track.png"
+    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4).",
+    "local_url": "/assets/images/ch1_cartesian_coordinates.png"
   },
   "mind_map": {
-    "root_topic": "Measuring Space: Perimeter and Area",
-    "node_color": "#ec4899",
+    "root_topic": "Orienting Yourself: The Use of Coordinates",
+    "node_color": "#3b82f6",
     "icon": "root",
     "branches": [
       {
-        "theme": "6.1 Area Derivations for Polygons & Quadrilaterals",
-        "node_color": "#ec4899",
+        "theme": "1.1 Historical Context & Grid Systems",
+        "node_color": "#3b82f6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Polygon Area Formulas",
-            "node_color": "#ec4899",
+            "concept": "Ancient Urban Orthogonal Layouts",
+            "node_color": "#3b82f6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "Parallelogram Area = base * height; Triangle Area = 1/2 * base * height.",
-              "Trapezium Area = 1/2 * (sum of parallel sides) * perpendicular distance.",
-              "Brahmagupta's Formula for cyclic quadrilateral area = sqrt((s-a)(s-b)(s-c)(s-d))."
+              "Harappa and Mohenjo-daro (Sindhu-Sarasvatī Civilisation) utilized planned grid networks with streets intersecting at right angles.",
+              "Baudhāyana's Śhulbasūtras (c. 800 BCE) defined orthogonal reference axes to construct Vedic altars (Vedis)."
             ],
             "evidence_or_examples": [
-              "Trapezium park with parallel sides 25m, 10m and non-parallel 14m, 13m has area 196 sq m."
+              "Baudhāyana used Prāchī (East-West reference line) and Tiryak (North-South reference line) for altar alignment."
             ],
             "key_terms": [
-              "Parallelogram Area",
-              "Trapezium Area",
-              "Brahmagupta's Formula"
+              "Prāchī",
+              "Tiryak",
+              "Śhulbasūtras",
+              "Orthogonal Grid"
             ],
             "tooltip_popover": {
-              "header": "Polygon Area Formulas",
-              "body": "Parallelogram Area = base * height; Triangle Area = 1/2 * base * height. Trapezium Area = 1/2 * (sum of parallel sides) * perpendicular distance. Brahmagupta's Formula for cyclic quadrilateral area = sqrt((s-a)(s-b)(s-c)(s-d)).",
-              "key_takeaway": "Trapezium park with parallel sides 25m, 10m and non-parallel 14m, 13m has area 196 sq m."
+              "header": "Ancient Urban Orthogonal Layouts",
+              "body": "Harappa and Mohenjo-daro (Sindhu-Sarasvatī Civilisation) utilized planned grid networks with streets intersecting at right angles. Baudhāyana's Śhulbasūtras (c. 800 BCE) defined orthogonal reference axes to construct Vedic altars (Vedis).",
+              "key_takeaway": "Baudhāyana used Prāchī (East-West reference line) and Tiryak (North-South reference line) for altar alignment."
             }
           }
         ]
       },
       {
-        "theme": "6.2 Heron's Formula for Arbitrary Triangles",
-        "node_color": "#ec4899",
+        "theme": "1.2 The Cartesian Plane and Quadrant Structure",
+        "node_color": "#3b82f6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Semi-Perimeter Triangulation",
-            "node_color": "#ec4899",
+            "concept": "Two-Dimensional Coordinate Axes & Origin",
+            "node_color": "#3b82f6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "Heron's Formula: Area = sqrt(s(s-a)(s-b)(s-c)), where s = (a+b+c)/2.",
-              "Equilateral triangle area = (sqrt(3)/4) * a^2."
+              "The horizontal reference line is the x-axis, and vertical reference line is the y-axis.",
+              "Axes intersect perpendicularly at Origin O(0,0).",
+              "Plane is divided into 4 counter-clockwise quadrants: QI (+,+), QII (-,+), QIII (-,-), QIV (+,-)."
             ],
             "evidence_or_examples": [
-              "Triangle with sides 13m, 14m, 15m: s = 21m, Area = sqrt(21 * 8 * 7 * 6) = 84 sq m."
+              "Point P(3, -4) lies in Quadrant IV with positive abscissa and negative ordinate.",
+              "Points on x-axis take form (x, 0); points on y-axis take form (0, y)."
             ],
             "key_terms": [
-              "Heron's Formula",
-              "Semi-perimeter (s)",
-              "Triangulation"
+              "Abscissa (x-coordinate)",
+              "Ordinate (y-coordinate)",
+              "Origin O(0,0)",
+              "Cartesian Plane",
+              "Quadrants I-IV"
             ],
             "tooltip_popover": {
-              "header": "Semi-Perimeter Triangulation",
-              "body": "Heron's Formula: Area = sqrt(s(s-a)(s-b)(s-c)), where s = (a+b+c)/2. Equilateral triangle area = (sqrt(3)/4) * a^2.",
-              "key_takeaway": "Triangle with sides 13m, 14m, 15m: s = 21m, Area = sqrt(21 * 8 * 7 * 6) = 84 sq m."
+              "header": "Two-Dimensional Coordinate Axes & Origin",
+              "body": "The horizontal reference line is the x-axis, and vertical reference line is the y-axis. Axes intersect perpendicularly at Origin O(0,0). Plane is divided into 4 counter-clockwise quadrants: QI (+,+), QII (-,+), QIII (-,-), QIV (+,-).",
+              "key_takeaway": "Point P(3, -4) lies in Quadrant IV with positive abscissa and negative ordinate. Points on x-axis take form (x, 0); points on y-axis take form (0, y)."
             }
           }
         ]
       },
       {
-        "theme": "6.3 Circular Regions: Sectors, Segments & Track Geometry",
-        "node_color": "#ec4899",
+        "theme": "1.3 Distance, Midpoint & Segment Transformations",
+        "node_color": "#3b82f6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Curved Boundary Measurements",
-            "node_color": "#ec4899",
+            "concept": "Baudhāyana-Pythagoras Distance Formula",
+            "node_color": "#3b82f6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "Circumference C = 2*pi*r; Circle Area = pi*r^2.",
-              "Arc Length L = (theta/360) * 2*pi*r; Sector Area = (theta/360) * pi*r^2.",
-              "Minor Segment Area = Sector Area - Triangle Area.",
-              "Running track ring area between outer R and inner r = pi*(R^2 - r^2)."
+              "Distance between P1(x1, y1) and P2(x2, y2) is d = sqrt((x2 - x1)^2 + (y2 - y1)^2).",
+              "Distance from origin O(0,0) to P(x, y) is d = sqrt(x^2 + y^2).",
+              "Horizontal distance = |x2 - x1| when y1 = y2; Vertical distance = |y2 - y1| when x1 = x2."
             ],
             "evidence_or_examples": [
-              "Clock minute hand of 14 cm sweeping 5 mins (30 deg) covers area 154/3 = 51.33 sq cm."
+              "Distance between A(-3, 4) and B(3, -4) is sqrt(6^2 + (-8)^2) = sqrt(100) = 10 units."
             ],
             "key_terms": [
-              "Sector Area",
-              "Segment Area",
-              "Arc Length",
-              "Running Track Stagger"
+              "Distance Formula",
+              "Midpoint M = ((x1+x2)/2, (y1+y2)/2)",
+              "Reflection Across Axes"
             ],
             "tooltip_popover": {
-              "header": "Curved Boundary Measurements",
-              "body": "Circumference C = 2*pi*r; Circle Area = pi*r^2. Arc Length L = (theta/360) * 2*pi*r; Sector Area = (theta/360) * pi*r^2. Minor Segment Area = Sector Area - Triangle Area. Running track ring area between outer R and inner r = pi*(R^2 - r^2).",
-              "key_takeaway": "Clock minute hand of 14 cm sweeping 5 mins (30 deg) covers area 154/3 = 51.33 sq cm."
+              "header": "Baudhāyana-Pythagoras Distance Formula",
+              "body": "Distance between P1(x1, y1) and P2(x2, y2) is d = sqrt((x2 - x1)^2 + (y2 - y1)^2). Distance from origin O(0,0) to P(x, y) is d = sqrt(x^2 + y^2). Horizontal distance = |x2 - x1| when y1 = y2; Vertical distance = |y2 - y1| when x1 = x2.",
+              "key_takeaway": "Distance between A(-3, 4) and B(3, -4) is sqrt(6^2 + (-8)^2) = sqrt(100) = 10 units."
             }
           }
         ]
@@ -111,5 +113,8 @@
   },
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U01-C06"
+  "chapter_id": "G9-MAT-U02-C06",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

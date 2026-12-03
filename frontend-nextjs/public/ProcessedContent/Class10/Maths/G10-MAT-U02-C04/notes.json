@@ -1,29 +1,29 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Quadratic Equations",
-  "unit_or_theme": "Algebra",
+  "chapter_title": "Real Numbers",
+  "unit_or_theme": "Number Systems",
   "m1_zero_omission_notes": {
-    "chapter_executive_summary": "Covers second-degree equations ax^2 + bx + c = 0, solving via factorization and quadratic formula, and determining the nature of roots using the discriminant D = b^2 - 4ac.",
+    "chapter_executive_summary": "Explores the fundamental properties of real numbers, including prime factorization, HCF and LCM relationships, the Fundamental Theorem of Arithmetic, and formal proofs of irrationality for numbers like √2, √3, and √5.",
     "detailed_section_hierarchy": [
       {
-        "section_number_title": "4.1 Standard Form & Factorization",
-        "full_explanation": "Standard form: ax^2 + bx + c = 0 (a != 0). Roots are values of x satisfying the equation, found by splitting middle term.",
+        "section_number_title": "1.1 Introduction & The Fundamental Theorem of Arithmetic",
+        "full_explanation": "Every composite number can be expressed (factored) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Definition",
-            "box_title": "Quadratic Form",
-            "full_content": "Degree must be 2. If a = 0, it reduces to a linear equation."
+            "box_type": "Theorem",
+            "box_title": "Fundamental Theorem of Arithmetic",
+            "full_content": "Every composite number can be factorised as a product of primes uniquely up to order."
           }
         ]
       },
       {
-        "section_number_title": "4.2 Quadratic Formula & Discriminant",
-        "full_explanation": "Roots given by x = (-b ± √(b^2 - 4ac)) / (2a). Discriminant D = b^2 - 4ac determines root characteristics.",
+        "section_number_title": "1.2 Revisiting Irrational Numbers",
+        "full_explanation": "A number is irrational if it cannot be written in the form p/q where p and q are integers and q != 0. Proof by contradiction is used: if p^2 is divisible by a prime p, then p divides a.",
         "margin_boxes_and_in_text_notes": [
           {
-            "box_type": "Formula",
-            "box_title": "Nature of Roots",
-            "full_content": "D > 0: two distinct real roots; D = 0: two equal real roots; D < 0: no real roots."
+            "box_type": "Proof Technique",
+            "box_title": "Proof by Contradiction",
+            "full_content": "Assume √2 is rational (p/q in lowest terms), deduce 2 divides p and q, contradicting coprime assumption."
           }
         ]
       }
@@ -32,79 +32,71 @@
   "m2_key_definitions_formulas_and_vocabulary": {
     "glossary_and_key_terms": [
       {
-        "term": "Discriminant",
-        "definition": "The expression D = b^2 - 4ac used to determine the nature of quadratic roots.",
-        "contextual_example_or_usage": "For x^2 - 4x + 4 = 0, D = 16 - 16 = 0.",
+        "term": "Prime Factorization",
+        "definition": "Breaking down a composite number into a product of prime numbers.",
+        "contextual_example_or_usage": "60 = 2^2 * 3 * 5",
         "associated_units_or_parts_of_speech": "Noun"
       },
       {
-        "term": "Roots of Quadratic Equation",
-        "definition": "Values of x that satisfy ax^2 + bx + c = 0.",
-        "contextual_example_or_usage": "Roots of x^2 - 5x + 6 = 0 are x=2 and x=3.",
+        "term": "Irrational Number",
+        "definition": "A real number that cannot be expressed as a ratio of two integers.",
+        "contextual_example_or_usage": "√2, √3, π",
         "associated_units_or_parts_of_speech": "Noun"
       }
     ],
     "formulas_rules_and_laws": [
       {
-        "name": "Quadratic Formula (Sridharacharya Formula)",
-        "statement_or_expression": "x = (-b ± √(b^2 - 4ac)) / (2a)",
-        "variable_definitions": "a,b,c = coefficients (a != 0)",
-        "model_application_example": "For 2x^2 - 7x + 3 = 0: x = (7 ± √(49 - 24))/4 = (7 ± 5)/4 => x=3 or x=1/2."
+        "name": "HCF and LCM Relation",
+        "statement_or_expression": "HCF(a, b) * LCM(a, b) = a * b",
+        "variable_definitions": "a, b = positive integers",
+        "model_application_example": "For 6 and 20: HCF(6,20)=2, LCM(6,20)=60; 2*60 = 120 = 6*20"
       }
     ]
   },
   "m3_practical_activities_lab_and_step_by_step_procedures": [
     {
-      "activity_or_procedure_title": "Determining Nature of Roots using Discriminant",
-      "objective_or_aim": "Find discriminant and nature of roots for 2x^2 - 4x + 3 = 0.",
+      "activity_or_procedure_title": "Finding HCF and LCM using Prime Factorization",
+      "objective_or_aim": "Compute HCF and LCM of 96 and 404.",
       "materials_or_prerequisites": [
-        "Discriminant calculation"
+        "Prime factor trees"
       ],
       "step_by_step_procedure": [
-        "Identify a=2, b=-4, c=3",
-        "Calculate D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8",
-        "Since D < 0, equation has no real roots."
+        "Find 96 = 2^5 * 3",
+        "Find 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "expected_observations_or_working": "Negative value under square root indicates non-real roots.",
-      "scientific_or_logical_conclusion": "No real roots exist."
+      "expected_observations_or_working": "Common lowest powers give HCF; greatest powers of all factors give LCM.",
+      "scientific_or_logical_conclusion": "HCF * LCM equals product of the two numbers."
     }
   ],
   "m4_diagrams_tables_and_visual_data": {
     "diagrams_and_illustrations": [
       {
-        "figure_title": "Discriminant Visual Guide",
+        "figure_title": "Factor Tree for 32760",
         "labels_to_learn": [
-          "D > 0 (2 intercepts)",
-          "D = 0 (1 tangent point)",
-          "D < 0 (no intercept)"
+          "Composite nodes",
+          "Prime leaves"
         ],
-        "drawing_or_labeling_instructions": "Draw three parabolas relative to horizontal axis.",
-        "key_structural_details": "Visual link between discriminant sign and real graph intersections."
+        "drawing_or_labeling_instructions": "Branch 32760 into 2 and 16380, continuing down to prime leaves.",
+        "key_structural_details": "Ends in prime factors 2^3 * 3^2 * 5 * 7 * 13."
       }
     ],
     "tables_and_charts": [
       {
-        "table_title": "Nature of Roots Summary",
+        "table_title": "Comparison of Prime Factor Powers for HCF vs LCM",
         "headers": [
-          "Discriminant Value (D)",
-          "Nature of Roots",
-          "Formula for Roots"
+          "Concept",
+          "Factor Powers Chosen"
         ],
         "rows": [
           [
-            "D > 0",
-            "Two distinct real roots",
-            "(-b ± √D) / 2a"
+            "HCF",
+            "Product of smallest power of each common prime factor"
           ],
           [
-            "D = 0",
-            "Two equal real roots",
-            "-b / 2a"
-          ],
-          [
-            "D < 0",
-            "No real roots",
-            "N/A (in Real domain)"
+            "LCM",
+            "Product of greatest power of each prime factor involved"
           ]
         ]
       }
@@ -113,20 +105,20 @@
   "m5_textbook_solutions_and_extracts": {
     "end_of_chapter_textbook_solutions": [
       {
-        "exercise_section": "Exercise 4.3",
-        "question_number": "Q1(i)",
-        "question_text": "Find nature of roots of 2x^2 - 3x + 5 = 0.",
-        "complete_step_by_step_solution": "D = (-3)^2 - 4(2)(5) = 9 - 40 = -31. D < 0, so no real roots."
+        "exercise_section": "Exercise 1.1",
+        "question_number": "Q1",
+        "question_text": "Express 140 as a product of prime factors.",
+        "complete_step_by_step_solution": "140 / 2 = 70; 70 / 2 = 35; 35 / 5 = 7; 7 / 7 = 1. Prime factors: 2^2 * 5 * 7."
       }
     ],
     "extract_or_passage_based_questions": [
       {
         "extract_id": 1,
-        "passage_or_source_text": "A real number α is called a root of the quadratic equation ax^2 + bx + c = 0 if aα^2 + bα + c = 0...",
+        "passage_or_source_text": "The Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorized into primes...",
         "questions_and_answers": [
           {
-            "question": "What is the relation between zeroes of quadratic polynomial and roots of quadratic equation?",
-            "answer": "They are identical mathematical values."
+            "question": "Is 1 a prime number?",
+            "answer": "No, 1 is neither prime nor composite."
           }
         ]
       }
@@ -136,41 +128,41 @@
     "level_1_objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Value of k for which 2x^2 + kx + 3 = 0 has equal roots:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "±2√6",
-          "±√6",
-          "±3√2",
-          "±6"
+          "22338",
+          "22339",
+          "22330",
+          "22340"
         ],
-        "correct_answer": "±2√6",
-        "brief_explanation": "For equal roots D = 0 => k^2 - 4(2)(3) = 0 => k^2 = 24 => k = ±2√6."
+        "correct_answer": "22338",
+        "brief_explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "level_2_short_answer_questions_2_to_3_marks": [
       {
-        "question": "Find roots of 2x^2 - 5x + 3 = 0 by factorization.",
-        "model_answer": "2x^2 - 2x - 3x + 3 = 0 => 2x(x-1) - 3(x-1) = 0 => (2x-3)(x-1) = 0 => x = 3/2 or x = 1.",
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "model_answer": "Assume 3 + 2√5 = a/b (coprime). Then √5 = (a - 3b)/(2b). Since a,b are integers, (a-3b)/(2b) is rational, contradicting √5 being irrational.",
         "key_marking_points": [
-          "Middle term split",
-          "Factorization step",
-          "Final root values"
+          "Assumption step",
+          "Rearranging for √5",
+          "Contradiction statement"
         ]
       }
     ],
     "level_3_long_answer_and_reasoning_5_marks": [
       {
-        "question": "A motorboat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than downstream. Find speed of stream.",
-        "model_answer": "Let speed of stream = x km/h. Upstream speed = 18-x, Downstream speed = 18+x. Time diff: 24/(18-x) - 24/(18+x) = 1 => 24(18+x - 18+x)/(324 - x^2) = 1 => 48x = 324 - x^2 => x^2 + 48x - 324 = 0 => (x+54)(x-6) = 0. Speed cannot be negative => x = 6 km/h."
+        "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+        "model_answer": "If 6^n ends in 0, prime factorization must contain 2 and 5. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of Fundamental Theorem of Arithmetic, 5 is not a prime factor. Thus 6^n never ends in 0."
       }
     ],
     "level_4_competency_and_case_studies": [
       {
-        "case_scenario": "A rectangular park of perimeter 80 m and area 400 m^2 is to be designed.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Find minimum rooms needed if each room has equal participants of same subject.",
         "questions_and_answers": [
           {
-            "question": "Is it possible to design such a park?",
-            "answer": "Let length=x, breadth=y. 2(x+y)=80 => y=40-x. Area: x(40-x)=400 => x^2-40x+400=0 => (x-20)^2=0 => x=20, y=20. Yes, a square park of 20m x 20m."
+            "question": "What is the max participants per room?",
+            "answer": "HCF(60, 84, 108) = 12."
           }
         ]
       }
@@ -178,15 +170,15 @@
   },
   "m7_common_pitfalls_and_misconceptions": [
     {
-      "frequent_student_error": "Writing roots as x = (-b ± √b^2 - 4ac) / 2a without extending denominator under -b.",
-      "root_cause": "Poor notation formatting.",
-      "correct_approach": "Ensure the fraction line covers BOTH -b and the square root term completely."
+      "frequent_student_error": "Assuming HCF * LCM = a * b * c for three numbers.",
+      "root_cause": "Misapplying two-number property to three numbers.",
+      "correct_approach": "The formula HCF*LCM = product holds strictly for TWO numbers only."
     }
   ],
   "scripted_multi_character_dialogues": [
     {
       "speaker": "Teacher",
-      "speech_text": "Welcome class! Today we examine Chapter 4: Quadratic Equations. Pay attention to how the core formulas interlock."
+      "speech_text": "Welcome class! Today we examine Chapter 1: Real Numbers. Pay attention to how the core formulas interlock."
     },
     {
       "speaker": "Student A",
@@ -199,7 +191,7 @@
   ],
   "stem_concept_lab_drawers": [
     {
-      "drawer_title": "STEM Lab - Chapter 4 Interactive Engine",
+      "drawer_title": "STEM Lab - Chapter 1 Interactive Engine",
       "simulation_type": "algebraic_geometric_visualizer",
       "parameters": {
         "step_size": 1,
@@ -211,7 +203,7 @@
   ],
   "formula_rule_engine": [
     {
-      "formula_name": "Core Identity Chapter 4",
+      "formula_name": "Core Identity Chapter 1",
       "inputs": [
         "parameter_a",
         "parameter_b"
@@ -222,5 +214,8 @@
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C04"
+  "chapter_id": "G10-MAT-U02-C04",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }

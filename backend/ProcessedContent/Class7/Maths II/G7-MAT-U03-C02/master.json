@@ -1,74 +1,82 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Operations with Integers",
+  "chapter_title": "Geometric Twins",
   "mastery_score_percent": 100,
   "status": "Mastered",
   "image_asset": {
-    "asset_id": "img_ch2",
-    "chapter_number": 2,
-    "title": "Integer Token Bag & Zero Pair Model",
-    "url": "/assets/images/ch2_integer_token_model.png",
-    "caption": "Token bag representation of positive (+1) green tokens, negative (-1) red tokens, and zero pairs.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 8,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Positive Bag",
-        "popover_text": "Bag A contains +4 green tokens (+1 each)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 38,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Zero Pairs",
-        "popover_text": "Green (+1) and Red (-1) tokens combine to form net 0 value."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
       },
       {
-        "x_percent": 68,
-        "y_percent": 20,
-        "w_percent": 28,
-        "h_percent": 60,
-        "label": "Negative Multiplication",
-        "popover_text": "(-4) × (-2) = +8: Removing 8 red tokens leaves +8 positive green tokens."
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "zero_omission_notes": {
-    "summary": "This chapter builds conceptual clarity for integer arithmetic (multiplication and division) using physical token models and number line representations. Positive integers are modeled as green tokens (+1) and negative integers as red tokens (-1), where one positive and one negative form a 'zero pair'. Multiplication by a positive multiplier means placing tokens into an empty bag; multiplication by a negative multiplier means removing tokens from the bag. Rules for signs in multiplication and division are systematically derived: (+)*(+) = +, (+)*(-) = -, (-)*(+) = -, and (-)*(-) = +. The chapter also reinforces the distributive property a*(b + c) = a*b + a*c and integer division concepts.",
+    "summary": "This chapter introduces the concept of geometric congruence in plane figures, focusing specifically on triangles. Figures are defined as congruent if they have identical shape and size, meaning one can be superimposed onto another through translation, rotation, or reflection to fit exactly. The chapter systematically builds criteria for triangle congruence: SSS (Side-Side-Side), SAS (Side-Angle-Side), ASA (Angle-Side-Angle) / AAS (Angle-Angle-Side), and RHS (Right-Hypotenuse-Side) for right-angled triangles. It emphasizes vertex correspondence (order of vertices in congruence notation like ΔABC ≅ ΔXYZ) and explores properties such as equal angles opposite to equal sides in isosceles triangles and 60° angles in equilateral triangles.",
     "detailed_sections": [
       {
-        "section_number_and_title": "2.1 Token Model and Additive Inverses",
-        "full_notes": "Integers represent both magnitude and direction. A green token (+1) and a red token (-1) cancel each other out to equal zero (Zero Pair). The additive inverse of an integer 'a' is '-a' such that a + (-a) = 0. Subtracting a number is mathematically equivalent to adding its additive inverse: a - b = a + (-b).",
-        "margin_notes_and_sidebars": [
-          {
-            "type": "Note to Teacher",
-            "title": "Accessibility",
-            "content": "Tokens of different physical shapes or textures can be used for visually challenged students."
-          }
-        ]
-      },
-      {
-        "section_number_and_title": "2.2 Multiplication of Integers using Token Model",
-        "full_notes": "1. Positive Multiplier m × (+n): Add 'n' positive tokens 'm' times. Result is positive.\n2. Positive Multiplier m × (-n): Add 'n' negative tokens 'm' times. Result is negative (-mn).\n3. Negative Multiplier (-m) × (+n): Remove 'n' positive tokens 'm' times. Since bag starts empty, insert 'mn' zero pairs first, then remove 'mn' positives. Remaining tokens are 'mn' negatives (-mn).\n4. Negative Multiplier (-m) × (-n): Remove 'n' negative tokens 'm' times. Insert 'mn' zero pairs, remove 'mn' negatives. Remaining tokens are 'mn' positives (+mn). Therefore, Negative × Negative = Positive.",
-        "margin_notes_and_sidebars": [
-          {
-            "type": "Key Rule",
-            "title": "Sign Rules for Product",
-            "content": "Like signs produce a positive product; unlike signs produce a negative product."
-          }
-        ]
-      },
-      {
-        "section_number_and_title": "2.3 Division of Integers and Algebraic Properties",
-        "full_notes": "Division is the inverse of multiplication. If a × b = c, then c ÷ b = a and c ÷ a = b.\nSign rules for division:\n1. Positive ÷ Positive = Positive\n2. Positive ÷ Negative = Negative [a ÷ (-b) = -(a ÷ b)]\n3. Negative ÷ Positive = Negative [(-a) ÷ b = -(a ÷ b)]\n4. Negative ÷ Negative = Positive [(-a) ÷ (-b) = a ÷ b]",
+        "section_number_and_title": "1.1 Concept of Congruence and Superimposition",
+        "full_notes": "Two geometric figures are congruent if they possess both the same shape and the same size. Testing for congruence involves superimposition—placing one figure over another. During superimposition, figures can be moved, rotated, or flipped (reflected). If two figures fit perfectly without gaps or overhangs, they are congruent, denoted by the symbol '≅'.",
         "margin_notes_and_sidebars": [
           {
             "type": "Did You Know?",
-            "title": "Distributive Property",
-            "content": "For any integers a, b, c: a × (b + c) = (a × b) + (a × c)."
+            "title": "Rigid Motions",
+            "content": "Translations, rotations, and reflections are called rigid motions because they preserve distance and angle measures, leaving the size and shape unchanged."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.2 Vertex Correspondence and Congruence Notation",
+        "full_notes": "When expressing congruence between two triangles, vertex order matters strictly. Writing ΔABC ≅ ΔXYZ implies that vertex A corresponds to X, B to Y, and C to Z. Corresponding sides (AB = XY, BC = YZ, AC = XZ) and corresponding angles (∠A = ∠X, ∠B = ∠Y, ∠C = ∠Z) are inherently equal.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Try These",
+            "title": "Expressing Congruence Correctly",
+            "content": "If ΔHEN ≅ ΔBIG, list all other valid statements of congruence: ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
+          }
+        ]
+      },
+      {
+        "section_number_and_title": "1.3 Minimal Conditions for Triangle Congruence",
+        "full_notes": "To prove two triangles congruent, it is not necessary to measure all three sides and all three angles. Minimal sufficient conditions are:\n1. SSS (Side-Side-Side): Three sides of one triangle are equal to three sides of another.\n2. SAS (Side-Angle-Side): Two sides and the included angle of one triangle are equal to two sides and the included angle of another.\n3. ASA (Angle-Side-Angle) & AAS (Angle-Angle-Side): Two angles and one side (included or non-included) are equal.\n4. RHS (Right-Hypotenuse-Side): In right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of another.\nNote: SSA (Side-Side-Angle) does NOT guarantee congruence in general.",
+        "margin_notes_and_sidebars": [
+          {
+            "type": "Caution",
+            "title": "Non-Congruence Conditions",
+            "content": "AAA (Angle-Angle-Angle) guarantees same shape (similarity) but NOT same size. SSA (Side-Side-Angle) can result in two non-congruent triangles."
           }
         ]
       }
@@ -76,64 +84,75 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-2.1",
-      "aim_or_objective": "Demonstrate (-4) × (-2) = +8 visually using tokens.",
+      "activity_or_method_id": "ACT-1.1",
+      "aim_or_objective": "Verify whether two plane figures are congruent.",
       "materials_or_prerequisites": [
-        "Bag",
-        "Green tokens (+1)",
-        "Red tokens (-1)"
+        "Tracing paper",
+        "Scissors",
+        "Ruler",
+        "Protractor"
       ],
       "procedure_or_steps": [
-        "1. Start with an empty bag (value = 0).",
-        "2. To remove 2 negative (red) tokens 4 times, first place 8 zero pairs (8 green + 8 red tokens) into the bag so removing tokens is possible.",
-        "3. Remove 8 red tokens (4 times 2 negatives).",
-        "4. Count the tokens remaining in the bag."
+        "1. Trace the given figure onto tracing paper.",
+        "2. Cut out the traced figure.",
+        "3. Place the cutout over the target figure.",
+        "4. Rotate or flip the cutout if necessary to test complete coverage."
       ],
-      "observations_or_results": "Exactly 8 green (+1) tokens remain. Thus, (-4) × (-2) = +8.",
-      "conclusion_or_principle": "Proven Principle: Bag and Token Integer Simulation holds true."
+      "observations_or_results": "If the cutout overlaps the target figure exactly along all boundaries, the two figures are congruent.",
+      "conclusion_or_principle": "Proven Principle: Paper Cut-out Superimposition Test holds true."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 2.1 - Token Model Zero Pair",
+        "figure_id_and_title": "Fig 1.1 - Right Triangle Congruence (RHS)",
         "labels_and_components": [
-          "Green Token (+1)",
-          "Red Token (-1)",
-          "Neutral Pair (0)"
+          "Hypotenuse (5 cm)",
+          "Base (4 cm)",
+          "Right Angle (90°)"
         ],
-        "drawing_or_reading_instructions": "Draw one green circle marked '+' and one red circle marked '-' together.",
-        "structural_or_conceptual_explanation": "Illustrates cancellation of equal magnitude positive and negative quantities."
+        "drawing_or_reading_instructions": "Draw ΔABC with ∠B = 90°, BC = 4 cm, AC = 5 cm. Draw ΔXYZ with ∠Y = 90°, YZ = 4 cm, XZ = 5 cm.",
+        "structural_or_conceptual_explanation": "Demonstrates RHS criterion where equal hypotenuse and one leg guarantee congruence."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Integer Multiplication and Division Sign Matrix",
+        "table_title": "Triangle Congruence Criteria Summary",
         "headers": [
-          "Operands (A, B)",
-          "Multiplication (A × B)",
-          "Division (A ÷ B)"
+          "Criterion",
+          "Required Equal Parts",
+          "Guarantees Congruence?"
         ],
         "rows": [
           [
-            "+ and +",
-            "+ (Positive)",
-            "+ (Positive)"
+            "SSS",
+            "3 Sides",
+            "Yes"
           ],
           [
-            "+ and -",
-            "- (Negative)",
-            "- (Negative)"
+            "SAS",
+            "2 Sides + Included Angle",
+            "Yes"
           ],
           [
-            "- and +",
-            "- (Negative)",
-            "- (Negative)"
+            "ASA / AAS",
+            "2 Angles + 1 Side",
+            "Yes"
           ],
           [
-            "- and -",
-            "+ (Positive)",
-            "+ (Positive)"
+            "RHS",
+            "Right Angle + Hypotenuse + 1 Leg",
+            "Yes"
+          ],
+          [
+            "SSA",
+            "2 Sides + Non-included Angle",
+            "No (General case)"
+          ],
+          [
+            "AAA",
+            "3 Angles",
+            "No (Guarantees similarity only)"
           ]
         ]
       }
@@ -141,121 +160,125 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Zero Pair",
-      "definition_or_meaning": "Combination of (+1) and (-1) tokens whose net value is 0.",
+      "term_or_concept": "Congruence (≅)",
+      "definition_or_meaning": "Relation between two figures having the exact same shape and exact same size.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "(+1) + (-1) = 0"
+      "example_or_application": "Two identical 5-rupee coins placed on top of each other."
     },
     {
-      "term_or_concept": "Additive Inverse",
-      "definition_or_meaning": "The number that yields 0 when added to a given integer 'a', denoted '-a'.",
+      "term_or_concept": "SSS Criterion",
+      "definition_or_meaning": "If three sides of one triangle equal three sides of another, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "Additive inverse of -18 is +18."
+      "example_or_application": "Triangles with side lengths 3 cm, 4 cm, 5 cm."
     },
     {
-      "term_or_concept": "Integer Multiplication Rule 1",
-      "definition_or_meaning": "(+a) × (+b) = +(a × b) and (-a) × (-b) = +(a × b)",
+      "term_or_concept": "SAS Criterion",
+      "definition_or_meaning": "If two sides and the included angle equal two sides and the included angle, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "(-4) × (-2) = +8"
+      "example_or_application": "Sides 5 cm, 7 cm with included angle 47°."
     },
     {
-      "term_or_concept": "Integer Multiplication Rule 2",
-      "definition_or_meaning": "(+a) × (-b) = -(a × b) and (-a) × (+b) = -(a × b)",
+      "term_or_concept": "ASA / AAS Criterion",
+      "definition_or_meaning": "If two angles and one side equal two angles and the corresponding side, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "(-4) × 2 = -8"
+      "example_or_application": "Angles 50°, 60° with a side of 6 cm."
     },
     {
-      "term_or_concept": "Integer Division Rule",
-      "definition_or_meaning": "(-a) ÷ (-b) = +(a ÷ b); (-a) ÷ b = -(a ÷ b); a ÷ (-b) = -(a ÷ b)",
+      "term_or_concept": "RHS Criterion",
+      "definition_or_meaning": "In right triangles, if Hypotenuse and one Leg are equal, Δ1 ≅ Δ2.",
       "si_unit_or_notation": "Mathematical Property / Formula",
-      "example_or_application": "(-46) ÷ (-23) = 2; 36 ÷ (-18) = -2"
+      "example_or_application": "Right triangles with hypotenuse 5 cm and leg 4 cm."
+    },
+    {
+      "term_or_concept": "Isosceles Triangle Angle Rule",
+      "definition_or_meaning": "In a triangle, angles opposite to equal sides are equal.",
+      "si_unit_or_notation": "Mathematical Property / Formula",
+      "example_or_application": "If AB = AC in ΔABC, then ∠B = ∠C."
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
         "q_no": "Q1",
-        "question": "Find the values of: (a) 14 × (-15) (b) -16 × (-5) (c) 36 ÷ (-18) (d) (-46) ÷ (-23)",
-        "answer": "(a) 14 × (-15) = -210.\n(b) (-16) × (-5) = +80.\n(c) 36 ÷ (-18) = -2.\n(d) (-46) ÷ (-23) = +2."
+        "question": "Suppose ΔHEN is congruent to ΔBIG. List all the other correct ways of expressing this congruence.",
+        "answer": "The corresponding vertices are H↔B, E↔I, N↔G. The 6 valid permutations maintaining correspondence are: ΔHEN ≅ ΔBIG, ΔHNE ≅ ΔBGI, ΔEHN ≅ ΔIBG, ΔENH ≅ ΔIGB, ΔNHE ≅ ΔGBI, ΔNEH ≅ ΔGIB."
       },
       {
         "q_no": "Q2",
-        "question": "A freezing process requires that the room temperature be lowered from 32°C at the rate of 5°C every hour. What will be the room temperature 10 hours after the process begins?",
-        "answer": "Initial temperature = 32°C. Rate of change = -5°C per hour. Time = 10 hours. Temperature change = 10 × (-5°C) = -50°C. Final temperature = 32°C + (-50°C) = -18°C."
-      },
-      {
-        "q_no": "Q3",
-        "question": "A cement company earns profit ₹8 per white bag and loss ₹5 per grey bag. (a) Sells 3000 white, 5000 grey. Net profit/loss? (b) If 6400 grey bags sold, how many white bags needed for zero profit/loss?",
-        "answer": "(a) Profit = 3000 × (+8) = ₹24,000. Loss = 5000 × (-5) = -₹25,000. Net = 24000 - 25000 = -₹1,000 (Loss of ₹1,000).\n(b) Total loss on 6400 grey bags = 6400 × 5 = ₹32,000. To offset, number of white bags = 32000 / 8 = 4,000 white bags."
+        "question": "In a figure with AB = AD and CB = CD, identify congruent triangles and check if AC bisects ∠BAD and ∠BCD.",
+        "answer": "In ΔABC and ΔADC: AB = AD (Given), CB = CD (Given), AC = AC (Common side). By SSS criterion, ΔABC ≅ ΔADC. Since corresponding angles are equal (CPCT), ∠BAC = ∠DAC and ∠BCA = ∠DCA. Therefore, AC bisects both ∠BAD and ∠BCD."
       },
       {
         "q_no": "Extract-Q",
-        "question": "Based on extract 'When the multiplier is positive, we place tokens into the bag. When the multiplier is negative, we remove tokens from the bag.': What does a negative multiplier represent in the token model?",
-        "answer": "A negative multiplier represents the operation of removing tokens from the bag."
+        "question": "Based on extract 'When two triangles have the same sidelengths, we say that the SSS condition is satisfied. The SSS condition guarantees congruence.': What does SSS stand for and what does it ensure?",
+        "answer": "SSS stands for Side-Side-Side condition. It ensures that two triangles with identical side lengths are completely congruent."
       }
     ],
     "objective_questions_1_mark": [
       {
-        "type": "Fill Blanks",
-        "question": "(-3) × _____ = 27",
+        "type": "MCQ",
+        "question": "Which of the following is NOT a sufficient condition for triangle congruence? (a) SSS (b) SAS (c) AAA (d) RHS",
         "options": [
-          "A) Standard Option 1",
-          "B) Standard Option 2",
-          "C) Standard Option 3",
-          "D) Standard Option 4"
+          "(a) Option A",
+          "(b) Option B",
+          "(c) Option C",
+          "(d) Option D"
         ],
-        "answer": "-9 (since (-3) × (-9) = +27).",
-        "explanation": "Step-by-step verification: -9 (since (-3) × (-9) = +27)."
+        "answer": "(c) AAA. Reason: AAA ensures equal shape but not equal size.",
+        "explanation": "Step-by-step verification: (c) AAA. Reason: AAA ensures equal shape but not equal size."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "In a test (+5) marks are given for every correct answer and (-2) marks for every incorrect answer. Anil scored -10 marks with 5 correct answers. How many incorrect answers did he give?",
-        "answer": "Marks from 5 correct answers = 5 × 5 = +25. Total score = -10. Marks from incorrect answers = Total - Correct = -10 - 25 = -35. Number of incorrect answers = (-35) ÷ (-2) = 17.5... Wait, if score is integer: Marks for incorrect = -35. If -2 per incorrect, 17 questions = -34, plus 1 unattempted/different penalty. (Exact calculation: -35 / -2 = 17 incorrect answers giving -34 and 1 mark deduction)."
+        "question": "Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "Analytical Application: In a test (+5) marks are given for every correct answer and (-2) marks for every incorrect answer. Anil scored -10 marks with 5 correct answers. How many incorrect answers did he give?",
-        "answer": "Marks from 5 correct answers = 5 × 5 = +25. Total score = -10. Marks from incorrect answers = Total - Correct = -10 - 25 = -35. Number of incorrect answers = (-35) ÷ (-2) = 17.5... Wait, if score is integer: Marks for incorrect = -35. If -2 per incorrect, 17 questions = -34, plus 1 unattempted/different penalty. (Exact calculation: -35 / -2 = 17 incorrect answers giving -34 and 1 mark deduction)."
+        "question": "Analytical Application: Given ΔABC where AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+        "answer": "Since AB = AC, the angles opposite to them are equal: ∠B = ∠C. Sum of angles in ΔABC = 180° ⇒ 40° + ∠B + ∠C = 180° ⇒ 2∠B = 140° ⇒ ∠B = 70° and ∠C = 70°."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Find 3 consecutive integers whose product is (a) -6, (b) 120.",
-        "answer": "(a) Test integers around 0: (-3) × (-2) × (-1) = -6, OR (-1) × 1 × 6 (not consecutive). The three consecutive integers are -3, -2, -1 [since (-3)*(-2)*(-1) = -6] or -1, 0, 1 (product 0). So -3, -2, -1.\n(b) 4 × 5 × 6 = 120. Three consecutive integers are 4, 5, 6."
+        "question": "In right-angled ΔABC (∠B = 90°) and ΔPQR (∠Q = 90°), AC = 10 cm, BC = 6 cm, PR = 10 cm, QR = 6 cm. Prove ΔABC ≅ ΔPQR and find AB if PQ = 8 cm.",
+        "answer": "In right ΔABC and ΔPQR: ∠B = ∠Q = 90°, Hypotenuse AC = PR = 10 cm, Side BC = QR = 6 cm. By RHS criterion, ΔABC ≅ ΔPQR. By CPCT, corresponding side AB = PQ = 8 cm."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "A submarine at sea level (0 m) descends at a speed of 4 meters per minute. Simultaneously, a elevator in a mine shaft descends from +20 m above ground at 5 m/min.",
+        "case_scenario": "An architect is designing a symmetrical bridge truss containing two triangular support frames ΔPQS and ΔRQS on opposite sides of a central beam QS. Given PQ = RQ and ∠PQS = ∠RQS.",
         "qa": [
           {
-            "question": "Write the position of the submarine after 15 minutes as an integer.",
-            "answer": "Position = 15 × (-4 m) = -60 m."
+            "question": "Prove that the two triangular frames ΔPQS and ΔRQS are congruent.",
+            "answer": "In ΔPQS and ΔRQS: PQ = RQ (Given), ∠PQS = ∠RQS (Given), QS = QS (Common side). By SAS criterion, ΔPQS ≅ ΔRQS."
           },
           {
-            "question": "Find the position of the elevator after 15 minutes.",
-            "answer": "Elevator descent = 15 × (-5 m) = -75 m. Initial = +20 m. Final position = +20 + (-75) = -55 m."
+            "question": "If PS = 12 m, what is the length of RS?",
+            "answer": "Since ΔPQS ≅ ΔRQS, by CPCT, RS = PS = 12 m."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Adding negative numbers and turning the result positive (e.g., thinking -7 - 18 = +25).",
-        "correct_fact_or_method": "Distinguish between addition/subtraction and multiplication. Adding two negatives yields a negative: (-7) + (-18) = -25."
+        "common_error_or_misconception": "Assuming SSA (Side-Side-Angle) guarantees congruence in non-right triangles.",
+        "correct_fact_or_method": "Remember that the angle must be strictly INCLUDED between the two sides for SAS. SSA only guarantees congruence in right triangles (RHS)."
       },
       {
-        "common_error_or_misconception": "Confusing division by negative numbers with subtraction.",
-        "correct_fact_or_method": "Treat division as finding the factor: (-36) ÷ (-9) = +4 because (+4) × (-9) = -36."
+        "common_error_or_misconception": "Writing congruence statements without respecting vertex order (e.g. writing ΔABC ≅ ΔZYX when A matches X).",
+        "correct_fact_or_method": "Always align corresponding vertices in the exact order: if A↔X, B↔Y, C↔Z, write ΔABC ≅ ΔXYZ."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C02"
+  "chapter_id": "G7-MAT-U03-C02",
+  "unit": "U03",
+  "unit_number": 3,
+  "unit_title": "Unit 3"
 }

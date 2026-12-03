@@ -1,8 +1,8 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Connecting the Dots...",
+  "chapter_title": "Geometric Twins",
   "scrambled_tile_sets": {
-    "activity_title": "Unscramble Connecting the Dots... Procedure Steps",
+    "activity_title": "Unscramble Geometric Twins Procedure Steps",
     "scrambled_tile_sets": [
       "Step 3: Solve equation",
       "Step 1: Identify given quantities",
@@ -29,40 +29,59 @@
   },
   "common_pitfalls_editing_checkers": [
     {
-      "common_error_or_misconception": "Calculating the median without first sorting the data in ascending or descending order.",
-      "correct_fact_or_method": "Always sort the raw data array sequentially BEFORE picking the middle element."
+      "common_error_or_misconception": "Assuming SSA (Side-Side-Angle) guarantees congruence in non-right triangles.",
+      "correct_fact_or_method": "Remember that the angle must be strictly INCLUDED between the two sides for SAS. SSA only guarantees congruence in right triangles (RHS)."
     },
     {
-      "common_error_or_misconception": "Misinterpreting the scale of cropped vertical axes on bar graphs.",
-      "correct_fact_or_method": "Always check the baseline start value of the vertical axis before comparing relative bar heights."
+      "common_error_or_misconception": "Writing congruence statements without respecting vertex order (e.g. writing ΔABC ≅ ΔZYX when A matches X).",
+      "correct_fact_or_method": "Always align corresponding vertices in the exact order: if A↔X, B↔Y, C↔Z, write ΔABC ≅ ΔXYZ."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch5",
-    "chapter_number": 5,
-    "title": "Statistical Dot Plot Distribution",
-    "url": "/assets/images/ch5_dotplot_distribution.png",
-    "caption": "Dot plot of student heights showing cluster at mode 115 cm and range spread.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 45,
-        "y_percent": 20,
-        "w_percent": 15,
-        "h_percent": 60,
-        "label": "Cluster / Mode",
-        "popover_text": "Peak at 115 cm represents mode (5 students)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 5,
-        "y_percent": 60,
-        "w_percent": 15,
-        "h_percent": 30,
-        "label": "Minimum Boundary",
-        "popover_text": "Minimum height value = 101 cm."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C05"
+  "chapter_id": "G7-MAT-U04-C05",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

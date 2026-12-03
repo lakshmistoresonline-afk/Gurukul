@@ -1,28 +1,28 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Introduction to Trigonometry",
+  "chapter_title": "Real Numbers",
   "zero_omission_notes": {
-    "summary": "Covers trigonometric ratios (sin, cos, tan, cosec, sec, cot) for acute angles in right triangles, standard angle values (0°, 30°, 45°, 60°, 90°), and core Pythagorean identities.",
+    "summary": "Chapter 1 covers the Fundamental Theorem of Arithmetic, prime factorization, HCF and LCM calculations and their algebraic relation, and formal proofs of irrationality for square roots of prime numbers using proof by contradiction.",
     "detailed_sections": [
       {
-        "section_number_and_title": "8.1 Trigonometric Ratios",
-        "full_explanation": "For acute angle θ: sin θ = Opp/Hyp, cos θ = Adj/Hyp, tan θ = Opp/Adj. Reciprocals: cosec θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.",
+        "section_number_and_title": "1.1 Fundamental Theorem of Arithmetic",
+        "full_notes": "Every composite number can be expressed uniquely as a product of primes, up to the order of factors. For any two positive integers a and b, HCF(a,b) * LCM(a,b) = a * b.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Mnemonic",
-            "title": "SOH CAH TOA",
-            "content": "Sin=Opp/Hyp, Cos=Adj/Hyp, Tan=Opp/Adj"
+            "type": "Theorem 1.1",
+            "title": "Fundamental Theorem of Arithmetic",
+            "content": "Every composite number can be factorised as a product of primes uniquely."
           }
         ]
       },
       {
-        "section_number_and_title": "8.2 Trigonometric Identities",
-        "full_explanation": "1) sin^2 θ + cos^2 θ = 1; 2) 1 + tan^2 θ = sec^2 θ; 3) 1 + cot^2 θ = cosec^2 θ.",
+        "section_number_and_title": "1.2 Revisiting Irrational Numbers",
+        "full_notes": "Proof by contradiction: Assume √p is rational (p/q in lowest terms). Show p divides both p and q, contradicting coprime assumption.",
         "margin_notes_and_sidebars": [
           {
-            "type": "Identity Box",
-            "title": "Pythagorean Identity",
-            "content": "sin^2 θ + cos^2 θ = 1"
+            "type": "Theorem 1.2",
+            "title": "Prime Divisibility",
+            "content": "Let p be a prime number. If p divides a^2, then p divides a, where a is a positive integer."
           }
         ]
       }
@@ -30,69 +30,48 @@
   },
   "practical_lab_activity_or_methodology_manual": [
     {
-      "activity_or_method_id": "ACT-801",
-      "aim_or_objective": "Prove (cosec θ - cot θ)^2 = (1 - cos θ) / (1 + cos θ).",
+      "activity_or_method_id": "ACT-101",
+      "aim_or_objective": "Determine HCF and LCM of 96 and 404 via Prime Factorization.",
       "materials_or_prerequisites": [
-        "Trigonometric identity rules"
+        "Prime factor trees"
       ],
       "procedure_or_steps": [
-        "LHS = (1/sin θ - cos θ/sin θ)^2 = (1 - cos θ)^2 / sin^2 θ",
-        "Substitute sin^2 θ = 1 - cos^2 θ = (1 - cos θ)(1 + cos θ)",
-        "Cancel common factor (1 - cos θ)",
-        "LHS = (1 - cos θ) / (1 + cos θ) = RHS"
+        "Write 96 = 2^5 * 3",
+        "Write 404 = 2^2 * 101",
+        "HCF = 2^2 = 4",
+        "LCM = (96 * 404) / 4 = 9696"
       ],
-      "observations_or_results": "LHS equals RHS.",
-      "conclusion_or_principle": "Converting to sin and cos proves algebraic trigonometric identity."
+      "observations_or_results": "HCF is product of lowest common powers; LCM is product of highest powers.",
+      "conclusion_or_principle": "HCF(a,b) * LCM(a,b) = a * b is verified."
     }
   ],
   "visuals_diagrams_and_tabular_data": {
     "diagrams_figures_and_maps": [
       {
-        "figure_id_and_title": "Fig 8.1 Right Triangle Ratios",
+        "figure_id_and_title": "Fig 1.1 Prime Factor Tree",
         "labels_and_components": [
-          "Hypotenuse",
-          "Opposite Side",
-          "Adjacent Side"
+          "Composite Root",
+          "Prime Branches"
         ],
-        "drawing_or_reading_instructions": "Identify opposite and adjacent sides relative to angle A.",
-        "structural_or_conceptual_explanation": "Base definition for trigonometric ratios."
+        "drawing_or_reading_instructions": "Decompose number iteratively into prime factors.",
+        "structural_or_conceptual_explanation": "Visual proof of prime factorization uniqueness."
       }
     ],
     "data_tables_and_comparisons": [
       {
-        "table_title": "Standard Trigonometric Values",
+        "table_title": "HCF vs LCM Selection Criteria",
         "headers": [
-          "Ratio / Angle",
-          "0°",
-          "30°",
-          "45°",
-          "60°",
-          "90°"
+          "Measure",
+          "Factor Power Selection"
         ],
         "rows": [
           [
-            "sin θ",
-            "0",
-            "1/2",
-            "1/√2",
-            "√3/2",
-            "1"
+            "HCF",
+            "Smallest power of each common prime factor"
           ],
           [
-            "cos θ",
-            "1",
-            "√3/2",
-            "1/√2",
-            "1/2",
-            "0"
-          ],
-          [
-            "tan θ",
-            "0",
-            "1/√3",
-            "1",
-            "√3",
-            "Undefined"
+            "LCM",
+            "Greatest power of each prime factor involved"
           ]
         ]
       }
@@ -100,74 +79,77 @@
   },
   "master_glossary_units_and_formulas": [
     {
-      "term_or_concept": "Pythagorean Trigonometric Identities",
-      "definition_or_meaning": "Fundamental equations relating square of trigonometric ratios.",
-      "si_unit_or_notation": "sin^2 θ + cos^2 θ = 1, 1 + tan^2 θ = sec^2 θ, 1 + cot^2 θ = cosec^2 θ",
-      "example_or_application": "If sin θ = 3/5, cos θ = √(1 - 9/25) = 4/5"
+      "term_or_concept": "HCF and LCM Identity",
+      "definition_or_meaning": "Product of HCF and LCM equals product of two positive integers.",
+      "si_unit_or_notation": "HCF(a,b) * LCM(a,b) = a * b",
+      "example_or_application": "HCF(6,20)=2, LCM(6,20)=60 -> 2*60 = 120 = 6*20"
     }
   ],
   "exam_question_bank": {
     "textbook_exercises": [
       {
-        "q_no": "Ex 8.1 Q1",
-        "question": "In ΔABC, right-angled at B, AB=24 cm, BC=7 cm. Find sin A, cos A.",
-        "answer": "AC = √(24^2 + 7^2) = √625 = 25. sin A = 7/25, cos A = 24/25."
+        "q_no": "Ex 1.1 Q1",
+        "question": "Express 140 as product of prime factors.",
+        "answer": "140 = 2^2 * 5 * 7."
       }
     ],
     "objective_questions_1_mark": [
       {
         "type": "MCQ",
-        "question": "Value of (sin 30° + cos 30°) - (sin 60° + cos 60°) is:",
+        "question": "If HCF(306, 657) = 9, LCM is:",
         "options": [
-          "A) 0",
-          "B) 1",
-          "C) 2",
-          "D) -1"
+          "A) 22338",
+          "B) 22339",
+          "C) 22330",
+          "D) 22340"
         ],
         "answer": "A",
-        "explanation": "(1/2 + √3/2) - (√3/2 + 1/2) = 0."
+        "explanation": "LCM = (306 * 657) / 9 = 22338."
       }
     ],
     "short_answer_questions": [
       {
         "marks": 2,
-        "question": "Evaluate 2 tan^2 45° + cos^2 30° - sin^2 60°.",
-        "answer": "2(1)^2 + (√3/2)^2 - (√3/2)^2 = 2 + 3/4 - 3/4 = 2."
+        "question": "Prove that 3 + 2√5 is irrational.",
+        "answer": "Assume 3 + 2√5 = a/b (rational). Then √5 = (a - 3b)/(2b). Left side is irrational while right side is rational, contradiction!"
       }
     ],
     "analytical_reasoning_questions": [
       {
         "marks": 3,
-        "question": "If sin (A - B) = 1/2 and cos (A + B) = 1/2, find A and B.",
-        "answer": "A - B = 30°, A + B = 60°. Adding: 2A = 90° => A = 45°. B = 15°."
+        "question": "Check whether 6^n can end with digit 0 for any natural number n.",
+        "answer": "If 6^n ends in 0, 5 must be in its prime factorization. But 6^n = (2*3)^n = 2^n * 3^n. By uniqueness of FTA, 5 is not a factor. Hence 6^n never ends in 0."
       }
     ],
     "comprehensive_long_answers": [
       {
         "marks": 5,
-        "question": "Prove that sin A (1 + tan A) + cos A (1 + cot A) = sec A + cosec A.",
-        "answer": "LHS = sin A + sin^2 A/cos A + cos A + cos^2 A/sin A = (sin A cos A + sin^2 A)/cos A + (sin A cos A + cos^2 A)/sin A = (sin A + cos A)[sin^2 A + cos^2 A]/(sin A cos A) = (sin A + cos A)/(sin A cos A) = 1/cos A + 1/sin A = sec A + cosec A."
+        "question": "Prove that √2 is irrational using proof by contradiction.",
+        "answer": "Let √2 = a/b where a,b are coprime integers. 2 = a^2/b^2 => a^2 = 2b^2. Thus 2 divides a^2 => 2 divides a. Let a = 2c. Then 4c^2 = 2b^2 => b^2 = 2c^2 => 2 divides b. Thus 2 divides both a and b, contradicting that a and b are coprime. Hence √2 is irrational."
       }
     ],
     "competency_and_case_studies": [
       {
-        "case_scenario": "In right triangle setup, tan θ = 4/3.",
+        "case_scenario": "A seminar has 60 participants in Hindi, 84 in English, and 108 in Mathematics. Rooms must seat equal participants of same subject.",
         "qa": [
           {
-            "question": "Find sin θ and cos θ.",
-            "answer": "Opp = 4, Adj = 3 => Hyp = 5. sin θ = 4/5, cos θ = 3/5."
+            "question": "Find minimum number of rooms needed.",
+            "answer": "Max per room = HCF(60, 84, 108) = 12. Rooms needed = (60/12) + (84/12) + (108/12) = 5 + 7 + 9 = 21 rooms."
           }
         ]
       }
     ],
     "common_misconceptions_and_pitfalls": [
       {
-        "common_error_or_misconception": "Treating sin(A + B) as sin A + sin B.",
-        "correct_fact_or_method": "Trigonometric functions do NOT distribute algebraically over addition."
+        "common_error_or_misconception": "Applying HCF * LCM = a * b * c for three numbers.",
+        "correct_fact_or_method": "The product relation HCF(a,b)*LCM(a,b) = a*b holds ONLY for two numbers."
       }
     ]
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U01-C08"
+  "chapter_id": "G10-MAT-U04-C08",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

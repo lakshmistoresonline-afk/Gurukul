@@ -1,28 +1,44 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Connecting the Dots...",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch5",
-    "chapter_number": 5,
-    "title": "Statistical Dot Plot Distribution",
-    "url": "/assets/images/ch5_dotplot_distribution.png",
-    "caption": "Dot plot of student heights showing cluster at mode 115 cm and range spread.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
-        "x_percent": 45,
-        "y_percent": 20,
-        "w_percent": 15,
-        "h_percent": 60,
-        "label": "Cluster / Mode",
-        "popover_text": "Peak at 115 cm represents mode (5 students)."
+        "x_percent": 10,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 5,
-        "y_percent": 60,
-        "w_percent": 15,
-        "h_percent": 30,
-        "label": "Minimum Boundary",
-        "popover_text": "Minimum height value = 101 cm."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
+      },
+      {
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -31,22 +47,22 @@
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question_text": "What is the mean of the first five prime numbers?",
+      "question_text": "Which of the following is NOT a sufficient condition for guaranteeing triangle congruence?",
       "options": [
-        "A) 5.0",
-        "B) 5.6",
-        "C) 6.2",
-        "D) 7.0"
+        "A) SSS (Side-Side-Side)",
+        "B) SAS (Side-Angle-Side)",
+        "C) AAA (Angle-Angle-Angle)",
+        "D) RHS (Right-Hypotenuse-Side)"
       ],
-      "correct_answer": "B) 5.6",
+      "correct_answer": "C) AAA (Angle-Angle-Angle)",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "The first five prime numbers are 2, 3, 5, 7, 11. Sum = 2 + 3 + 5 + 7 + 11 = 28. Arithmetic Mean = 28 / 5 = 5.6.",
-        "step3_final_answer": "B) 5.6"
+        "step2_calculation": "AAA guarantees that two triangles have the exact same shape (similarity), but it does not guarantee that they have the same size. For example, an equilateral triangle with side length 2 cm and another with side length 10 cm both have angles of 60°, but they are not congruent.",
+        "step3_final_answer": "C) AAA (Angle-Angle-Angle)"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
@@ -54,17 +70,17 @@
       "question_id": 2,
       "level": "Level 1 (Easy)",
       "question_type": "Fill-in-the-Blanks",
-      "question_text": "To find the median of a dataset with an even number N of values, sort the data and take the average of values at positions _____ and _____.",
+      "question_text": "If ΔHEN ≅ ΔBIG, then vertex H corresponds to vertex _____, and side EN corresponds to side _____.",
       "options": [],
-      "correct_answer": "N/2; (N/2) + 1",
+      "correct_answer": "vertex B; side IG",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "For an even number of observations N, there are two central values located at index N/2 and (N/2)+1. The median is defined as the arithmetic mean of these two middle terms.",
-        "step3_final_answer": "N/2; (N/2) + 1"
+        "step2_calculation": "In congruence notation ΔHEN ≅ ΔBIG, the order of letters specifies exact vertex correspondence: H↔B, E↔I, N↔G. Therefore, side EN corresponds to side IG.",
+        "step3_final_answer": "vertex B; side IG"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
@@ -72,17 +88,17 @@
       "question_id": 3,
       "level": "Level 1 (Easy)",
       "question_type": "True/False with Justification",
-      "question_text": "True or False: The median of a dataset is always one of the original numbers present in the raw data.",
+      "question_text": "True or False: Any two equilateral triangles are always congruent to each other.",
       "options": [],
       "correct_answer": "False",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "False. When N is even, the median is the average of two middle numbers, which may be a decimal or value not present in the original dataset (e.g., median of {2, 4} is 3).",
+        "step2_calculation": "False. While all equilateral triangles have equal angles measuring 60° (satisfying AAA), their side lengths can differ. Congruence requires both identical shape and identical size.",
         "step3_final_answer": "False"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
@@ -90,35 +106,35 @@
       "question_id": 4,
       "level": "Level 2 (Medium)",
       "question_type": "Short Answer",
-      "question_text": "The mean mark of 6 students in a test is 18. If one student who scored 8 marks is excluded, calculate the new mean of the remaining 5 students.",
+      "question_text": "In an isosceles triangle ΔABC, side AB = AC and vertex angle ∠A = 40°. Calculate the measures of base angles ∠B and ∠C.",
       "options": [],
-      "correct_answer": "20",
+      "correct_answer": "∠B = 70° and ∠C = 70°",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "Original total marks = 18 × 6 = 108. Total marks after excluding 8 = 108 - 8 = 100. New mean = 100 / 5 = 20.",
-        "step3_final_answer": "20"
+        "step2_calculation": "In ΔABC, since AB = AC, the angles opposite to them are equal, so ∠B = ∠C. The sum of interior angles in a triangle is 180°. Therefore, ∠A + ∠B + ∠C = 180° ⇒ 40° + 2(∠B) = 180° ⇒ 2(∠B) = 140° ⇒ ∠B = 70° and ∠C = 70°.",
+        "step3_final_answer": "∠B = 70° and ∠C = 70°"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
     {
       "question_id": 5,
       "level": "Level 2 (Medium)",
-      "question_type": "Diagram / Graph Analysis",
-      "question_text": "Explain the visual features of a Dot Plot and explain why a cropped scale (starting above 0) is used on vertical axes of clustered bar graphs.",
+      "question_type": "Structural Analysis",
+      "question_text": "In quadrilateral ABCD, diagonal AC bisects ∠BAD and AB = AD. Prove that ΔABC ≅ ΔADC using a suitable congruence criterion.",
       "options": [],
-      "correct_answer": "Dot plot displays data frequency via stacked dots; cropped scale zooms in to show small differences.",
+      "correct_answer": "ΔABC ≅ ΔADC by SAS Criterion",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "A dot plot stacks dots above a number line, revealing clusters, gaps, range, and outliers visually. A cropped vertical scale starts above zero to zoom in on small differences among large values that would otherwise look nearly identical on a 0-baseline axis.",
-        "step3_final_answer": "Dot plot displays data frequency via stacked dots; cropped scale zooms in to show small differences."
+        "step2_calculation": "In ΔABC and ΔADC: 1) AB = AD (Given). 2) ∠BAC = ∠DAC (Since AC bisects ∠BAD). 3) AC = AC (Common side). By the SAS (Side-Angle-Side) criterion, two sides and the included angle of ΔABC equal two sides and the included angle of ΔADC, so ΔABC ≅ ΔADC.",
+        "step3_final_answer": "ΔABC ≅ ΔADC by SAS Criterion"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
@@ -126,17 +142,17 @@
       "question_id": 6,
       "level": "Level 3 (Hard)",
       "question_type": "Give Reasons / Critical Thinking",
-      "question_text": "Differentiate between how an extreme outlier value affects the Arithmetic Mean versus the Median of a dataset.",
+      "question_text": "Explain why the SSA (Side-Side-Angle) condition is generally invalid for proving triangle congruence, and identify the special case where SSA does guarantee congruence.",
       "options": [],
-      "correct_answer": "Outliers significantly distort/pull the mean, while median remains virtually unchanged.",
+      "correct_answer": "SSA allows two non-congruent triangles with same 2 sides and non-included angle; RHS is the special right-angled case.",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "Because the arithmetic mean includes every value in its summation ((∑ x)/N), a single extreme outlier heavily inflates or deflates the sum and mean. In contrast, the median depends only on positional ordering; extreme values at either tail do not alter the middle position value.",
-        "step3_final_answer": "Outliers significantly distort/pull the mean, while median remains virtually unchanged."
+        "step2_calculation": "In general, given two sides and a non-included angle, a compass arc can intersect the third side at two distinct points, creating two non-congruent triangles (one acute and one obtuse). The special exception occurs in right-angled triangles where the non-included angle is 90°; here, by Pythagoras Theorem, the third side is fixed uniquely, establishing the RHS criterion.",
+        "step3_final_answer": "SSA allows two non-congruent triangles with same 2 sides and non-included angle; RHS is the special right-angled case."
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     },
@@ -144,22 +160,25 @@
       "question_id": 7,
       "level": "Level 3 (Hard)",
       "question_type": "Case-Study Scenario",
-      "question_text": "A clothing store surveyed pocket counts on garments: Boys' clothes: {2, 3, 4, 4, 5, 5, 5, 6, 7}; Girls' clothes: {0, 1, 2, 2, 2, 3, 4}. (a) Calculate median pocket count for boys and girls. (b) Compare data variability between the two groups.",
+      "question_text": "An engineer designs a bridge truss containing two triangular support frames ΔPQS and ΔRQS on opposite sides of a central vertical beam QS. Given that PQ = RQ = 15 m, ∠PQS = ∠RQS = 35°, and PS = 12 m. (a) Prove that ΔPQS ≅ ΔRQS. (b) Determine the exact length of frame segment RS.",
       "options": [],
-      "correct_answer": "(a) Boys median = 5, Girls median = 2; (b) Boys range = 5, Girls range = 4 (Boys data shifted higher)",
+      "correct_answer": "(a) ΔPQS ≅ ΔRQS by SAS; (b) RS = 12 m",
       "hint": "Refer to core chapter definitions and rules.",
       "solution_key": {
         "step1_concept": "Identify the relevant NCERT mathematical rule.",
-        "step2_calculation": "(a) Boys (N=9, odd): 5th value = 5 pockets. Girls (N=7, odd): 4th value = 2 pockets. (b) Boys range = 7 - 2 = 5; Girls range = 4 - 0 = 4. Boys' clothing centers around significantly higher pocket counts with slightly higher spread.",
-        "step3_final_answer": "(a) Boys median = 5, Girls median = 2; (b) Boys range = 5, Girls range = 4 (Boys data shifted higher)"
+        "step2_calculation": "(a) In ΔPQS and ΔRQS: PQ = RQ = 15 m (Given), ∠PQS = ∠RQS = 35° (Given), and QS = QS (Common side). By SAS criterion, ΔPQS ≅ ΔRQS. (b) Since corresponding parts of congruent triangles (CPCT) are equal, RS = PS = 12 m.",
+        "step3_final_answer": "(a) ΔPQS ≅ ΔRQS by SAS; (b) RS = 12 m"
       },
       "hotspot_choice": {
-        "asset_ref": "img_ch5",
+        "asset_ref": "img_ch1",
         "target_region": "main"
       }
     }
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C05"
+  "chapter_id": "G7-MAT-U04-C05",
+  "unit": "U04",
+  "unit_number": 4,
+  "unit_title": "Unit 4"
 }

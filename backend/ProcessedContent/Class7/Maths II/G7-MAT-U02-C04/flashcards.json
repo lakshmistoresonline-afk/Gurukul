@@ -1,36 +1,44 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Another Peek Beyond the Point",
+  "chapter_title": "Geometric Twins",
   "image_asset": {
-    "asset_id": "img_ch4",
-    "chapter_number": 4,
-    "title": "Decimal Place Value Chart",
-    "url": "/assets/images/ch4_decimal_place_value.png",
-    "caption": "Place value representation for 27.53 showing Tens, Ones, Tenths, and Hundredths.",
+    "asset_id": "img_ch1",
+    "chapter_number": 1,
+    "title": "Triangle Congruence Criteria Diagram",
+    "url": "/assets/images/ch1_triangle_congruence.png",
+    "caption": "Visual breakdown of SSS, SAS, ASA, and RHS triangle congruence conditions.",
     "hotspots": [
       {
         "x_percent": 10,
-        "y_percent": 30,
-        "w_percent": 32,
-        "h_percent": 50,
-        "label": "Whole Units",
-        "popover_text": "2 Tens (20) + 7 Ones (7)."
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SSS Criterion",
+        "popover_text": "Side-Side-Side: Equal 3 side lengths guarantee congruence."
       },
       {
-        "x_percent": 45,
-        "y_percent": 30,
-        "w_percent": 12,
-        "h_percent": 50,
-        "label": "Decimal Separator",
-        "popover_text": "Decimal point separates whole numbers from fractional parts."
+        "x_percent": 55,
+        "y_percent": 10,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "SAS Criterion",
+        "popover_text": "Side-Angle-Side: Angle MUST be strictly included between equal sides."
       },
       {
-        "x_percent": 60,
-        "y_percent": 30,
-        "w_percent": 32,
-        "h_percent": 50,
-        "label": "Fractional Parts",
-        "popover_text": "5 Tenths (5/10) + 3 Hundredths (3/100)."
+        "x_percent": 10,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "ASA Criterion",
+        "popover_text": "Angle-Side-Angle: Two angles and included side align."
+      },
+      {
+        "x_percent": 55,
+        "y_percent": 55,
+        "w_percent": 40,
+        "h_percent": 40,
+        "label": "RHS Criterion",
+        "popover_text": "Right-Hypotenuse-Side: Right angle + Hypotenuse + 1 leg equal."
       }
     ]
   },
@@ -38,9 +46,9 @@
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "phonetic_guide": "[Phonetic Guide: What is a decimal fr...]",
-      "front_question": "What is a decimal fraction and how does the base-ten place value chart extend beyond the decimal point?",
-      "back_answer": "A decimal fraction is a fraction whose denominator is a power of 10 (10, 100, 1000). Moving right past the decimal point, place values represent Tenths (1/10), Hundredths (1/100), Thousandths (1/1000), etc.",
+      "phonetic_guide": "[Phonetic Guide: What is the mathemat...]",
+      "front_question": "What is the mathematical definition of geometric congruence between two plane figures?",
+      "back_answer": "Two plane figures are congruent if they have the exact same shape and the exact same size, so that one can be superimposed onto the other to fit perfectly without gaps or overlaps.",
       "graphic_description": "Visual diagram representing key concept for card 1",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -52,9 +60,9 @@
     {
       "card_id": 2,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: How do you convert a...]",
-      "front_question": "How do you convert a fraction like 13/4 into decimal form using equivalent fractions?",
-      "back_answer": "Multiply both numerator and denominator by a factor that turns the denominator into a power of 10. For 13/4, multiply by 25: (13 × 25) / (4 × 25) = 325 / 100 = 3.25.",
+      "phonetic_guide": "[Phonetic Guide: Why does the order o...]",
+      "front_question": "Why does the order of vertices matter when writing a triangle congruence statement like ΔABC ≅ ΔXYZ?",
+      "back_answer": "The vertex order strictly specifies correspondence between matching vertices (A↔X, B↔Y, C↔Z), matching sides (AB=XY, BC=YZ, AC=XZ), and matching angles (∠A=∠X, ∠B=∠Y, ∠C=∠Z).",
       "graphic_description": "Visual diagram representing key concept for card 2",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -66,9 +74,9 @@
     {
       "card_id": 3,
       "level": "Conceptual Understanding",
-      "phonetic_guide": "[Phonetic Guide: State the rule for d...]",
-      "front_question": "State the rule for determining the decimal point position when multiplying two decimal numbers.",
-      "back_answer": "Multiply the numbers as if they were whole integers, then place the decimal point in the product so that the number of decimal places equals the SUM of the decimal places in the factors.",
+      "phonetic_guide": "[Phonetic Guide: State the SSS (Side-...]",
+      "front_question": "State the SSS (Side-Side-Side) congruence criterion for triangles.",
+      "back_answer": "If three sides of one triangle are respectively equal to three sides of another triangle, then the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 3",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -79,10 +87,10 @@
     },
     {
       "card_id": 4,
-      "level": "Experimental / Observational Insights",
-      "phonetic_guide": "[Phonetic Guide: Describe the decimal...]",
-      "front_question": "Describe the decimal shift method for evaluating 18.72 ÷ 1.2.",
-      "back_answer": "Multiply both dividend (18.72) and divisor (1.2) by 10 to make the divisor a whole integer: 187.2 ÷ 12. Performing integer division yields 15.6.",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: What is the key requ...]",
+      "front_question": "What is the key requirement regarding the angle position in the SAS congruence criterion?",
+      "back_answer": "The angle must be the INCLUDED angle—strictly located between the two known equal sides. Side-Side-Angle (SSA) does not guarantee congruence.",
       "graphic_description": "Visual diagram representing key concept for card 4",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -93,10 +101,10 @@
     },
     {
       "card_id": 5,
-      "level": "Basic Recall",
-      "phonetic_guide": "[Phonetic Guide: State the conversion...]",
-      "front_question": "State the conversion factors for: (a) cm to m, (b) g to kg, and (c) mL to L.",
-      "back_answer": "(a) 1 cm = 0.01 m (divide cm by 100).\n(b) 1 g = 0.001 kg (divide g by 1000).\n(c) 1 mL = 0.001 L (divide mL by 1000).",
+      "level": "Conceptual Understanding",
+      "phonetic_guide": "[Phonetic Guide: State the RHS (Right...]",
+      "front_question": "State the RHS (Right-Hypotenuse-Side) congruence criterion.",
+      "back_answer": "If in two right-angled triangles, the hypotenuse and one leg of one triangle are equal to the hypotenuse and one leg of the other triangle, the two triangles are congruent.",
       "graphic_description": "Visual diagram representing key concept for card 5",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
@@ -108,10 +116,38 @@
     {
       "card_id": 6,
       "level": "Scientific Reasoning & Application",
-      "phonetic_guide": "[Phonetic Guide: A vehicle covers 43....]",
-      "front_question": "A vehicle covers 43.2 km on 2.4 liters of petrol. Calculate the distance covered per liter of petrol.",
-      "back_answer": "Distance per liter = 43.2 ÷ 2.4. Multiply dividend and divisor by 10: 432 ÷ 24 = 18 km per liter.",
+      "phonetic_guide": "[Phonetic Guide: Why does the AAA (An...]",
+      "front_question": "Why does the AAA (Angle-Angle-Angle) condition fail to establish congruence between two triangles?",
+      "back_answer": "AAA guarantees that two triangles have the same shape (similarity), but it does not guarantee that they have the same size (e.g., an equilateral triangle with 1 cm sides and another with 10 cm sides both have 60° angles but are not congruent).",
       "graphic_description": "Visual diagram representing key concept for card 6",
+      "mnemonic": "Key Rule Memory Anchor",
+      "sm2_ratings": {
+        "easy": "Repeat in 4 days",
+        "medium": "Repeat in 2 days",
+        "hard": "Repeat today"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Experimental / Observational Insights",
+      "phonetic_guide": "[Phonetic Guide: In a paper cut-out s...]",
+      "front_question": "In a paper cut-out superimposition test, what rigid motions are permitted to align two figures?",
+      "back_answer": "Translation (sliding), Rotation (turning), and Reflection (flipping) are permitted because rigid motions preserve distance and angle measures without altering size or shape.",
+      "graphic_description": "Visual diagram representing key concept for card 7",
+      "mnemonic": "Key Rule Memory Anchor",
+      "sm2_ratings": {
+        "easy": "Repeat in 4 days",
+        "medium": "Repeat in 2 days",
+        "hard": "Repeat today"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Scientific Reasoning & Application",
+      "phonetic_guide": "[Phonetic Guide: In ΔABC, if side AB ...]",
+      "front_question": "In ΔABC, if side AB = AC and ∠A = 50°, calculate the measure of ∠B and ∠C.",
+      "back_answer": "Since AB = AC, angles opposite to equal sides are equal (∠B = ∠C). Angle sum = 180° ⇒ 50° + 2(∠B) = 180° ⇒ 2(∠B) = 130° ⇒ ∠B = 65° and ∠C = 65°.",
+      "graphic_description": "Visual diagram representing key concept for card 8",
       "mnemonic": "Key Rule Memory Anchor",
       "sm2_ratings": {
         "easy": "Repeat in 4 days",
@@ -122,5 +158,8 @@
   ],
   "grade": "7",
   "subject": "Maths II",
-  "chapter_id": "G7-MAT-U01-C04"
+  "chapter_id": "G7-MAT-U02-C04",
+  "unit": "U02",
+  "unit_number": 2,
+  "unit_title": "Unit 2"
 }
