@@ -330,7 +330,7 @@ export default function CatchAllChapterClient({ segments }: Props) {
           unitChapters = [foundChapter];
         }
 
-        const realTitle = foundChapter.chapter_title || foundChapter.chapterTitle || chapterId;
+        const realTitle = activeContentRes?.data?.chapter_title || foundChapter?.chapter_title || foundChapter?.chapterTitle || chapterId;
         setChapterTitle(realTitle);
 
         // Previous and Next Chapter Links

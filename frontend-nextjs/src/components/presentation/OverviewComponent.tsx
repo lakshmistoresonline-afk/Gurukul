@@ -33,8 +33,8 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   }
 
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
-  const summary = chData.summary || chData.overview || chData.core_summary || chData.description || chData.storyboard_narrative || data.summary || data.overview || '';
-  const theme = chData.centralTheme || chData.central_theme || chData.theme_and_moral || data.centralTheme || (summary ? summary.slice(0, 120) + '...' : chapterTitle) || 'Chapter Core Concept';
+  const summary = chData.executive_summary || chData.core_summary || chData.summary || chData.overview || chData.description || chData.storyboard_narrative || data.summary || data.overview || '';
+  const theme = chData.centralTheme || chData.central_theme || chData.theme_and_moral || data.centralTheme || (summary ? (summary.length > 200 ? summary.slice(0, 200) + '...' : summary) : chapterTitle) || 'Chapter Core Concept';
   const objectives = chData.learningObjectives || chData.pedagogical_objectives || chData.key_concepts || data.learningObjectives || [];
   const takeaways = chData.importantTakeaways || chData.key_takeaways || data.importantTakeaways || [];
   const terms = chData.key_terms || chData.keyTerminology || chData.vocabulary || data.keyTerminology || [];

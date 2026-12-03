@@ -139,19 +139,19 @@ const SUBJECT_THEMES: Record<string, SubjectTheme> = {
 
 export default function SubjectsPage() {
   const [currentUser, setCurrentUser] = useState<User | null>(null);
-  const [hierarchy, setHierarchy] = useState<any[]>([]);
-  const [loading, setLoading] = useState<boolean>(true);
+  const [hierarchy, setHierarchy] = useState<any[]>(() => getFallbackHierarchy());
+  const [loading, setLoading] = useState<boolean>(false);
   const [authLoaded, setAuthLoaded] = useState<boolean>(false);
   const [hierarchyError, setHierarchyError] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedGrade, setSelectedGrade] = useState<string>(() => {
     if (typeof window !== 'undefined') {
-      const activeEmail = localStorage.getItem('gurukul_active_user_email');
       const activeGrade = localStorage.getItem('gurukul_active_grade');
       if (activeGrade) return activeGrade;
+      const activeEmail = localStorage.getItem('gurukul_active_user_email');
       if (activeEmail) return getAuthoritativeClassForUser({ email: activeEmail }, 'guest');
     }
-    return '9';
+    return '8';
   });
   const [selectedSubjectFilter, setSelectedSubjectFilter] = useState<string>('all');
 
@@ -168,19 +168,17 @@ export default function SubjectsPage() {
   useEffect(() => {
     async function loadData() {
       try {
-        setLoading(true);
-        setHierarchyError(null);
+        const isCloudHost = typeof window !== 'undefined' && !window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1');
+        if (isCloudHost) {
+          setHierarchy(getFallbackHierarchy());
+          return;
+        }
         const data = await getCurriculumHierarchy();
         if (data && data.length > 0) {
           setHierarchy(data);
-        } else {
-          setHierarchy(getFallbackHierarchy());
         }
       } catch (e) {
-        console.warn('Using fallback hierarchy for subjects page:', e);
         setHierarchy(getFallbackHierarchy());
-      } finally {
-        setLoading(false);
       }
     }
 
