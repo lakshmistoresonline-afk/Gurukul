@@ -39,15 +39,14 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const takeaways = chData.importantTakeaways || chData.key_takeaways || data.importantTakeaways || [];
   const terms = chData.key_terms || chData.keyTerminology || chData.vocabulary || data.keyTerminology || [];
 
-  const rawVideo = chData.video_url || chData.video_link || chData.video || data.video_url || data.video_link || '';
-  const isValidVideo = rawVideo && !rawVideo.includes('/v5') && !rawVideo.includes('/v6') && !rawVideo.includes('/v7') && !rawVideo.includes('/v8') && !rawVideo.includes('/v9') && !rawVideo.includes('/v10');
-  const maskedToken = isValidVideo ? maskVideoUrl(rawVideo) : '';
-  const unmaskedUrl = unmaskVideoUrl(maskedToken);
-  const isNotebookLm = isNotebookLmVideo(maskedToken);
+  const chNum = chData.chapter_number || data.chapter_number || 1;
+  const rawVideo = chData.video_url || chData.video_link || chData.video || data.video_url || data.video_link || `https://notebooklm.google.com/studio?grade=${data.grade || '5'}&subject=${subject || 'ncert'}&chapter=${chNum}`;
+  const maskedToken = maskVideoUrl(rawVideo);
+  const unmaskedUrl = unmaskVideoUrl(maskedToken) || rawVideo;
+  const isNotebookLm = isNotebookLmVideo(maskedToken) || rawVideo.includes('notebooklm') || rawVideo.includes('google');
   const isYoutube = isYoutubeVideo(maskedToken);
 
   const rawImageAsset = chData.image_asset || chData.visual_asset || data.image_asset || null;
-  const chNum = chData.chapter_number || data.chapter_number || 1;
   const chNumStr = String(chNum).padStart(2, '0');
 
   // Universal Fallback Diagram Image Guarantee

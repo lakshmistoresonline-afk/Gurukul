@@ -210,8 +210,8 @@ def process_all_contents():
                             clean_ch_obj['video_url'] = v_tuple[0]
                             clean_ch_obj['video_title'] = v_tuple[1]
                         else:
-                            clean_ch_obj['video_url'] = ""
-                            clean_ch_obj['video_title'] = ""
+                            clean_ch_obj['video_url'] = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={pc_subj.lower()}&chapter={ch_num_int}"
+                            clean_ch_obj['video_title'] = f"{real_title} Interactive Video Studio"
 
                         img_filename = f"ch{ch_num_str}_concept_map.png"
                         img_url = image_map.get((grade_num, pc_subj.lower(), ch_num_int)) or f"/assets/images/{img_filename}"
