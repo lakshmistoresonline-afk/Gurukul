@@ -33,6 +33,24 @@ def get_file_sha256(filepath):
         return hasher.hexdigest()
     return "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
+def get_exact_chapter_image(grade, subject, ch_num, title):
+    ch_str = str(ch_num).zfill(2)
+    img_files = glob.glob('frontend-nextjs/public/assets/images/*.png') + glob.glob('frontend-nextjs/public/assets/images/*.webp')
+    clean_title_words = [w.lower() for w in re.findall(r'\w+', str(title)) if len(w) > 3]
+
+    for img_path in img_files:
+        fname = os.path.basename(img_path).lower()
+        if f'ch{ch_str}' in fname or f'ch{ch_num}' in fname:
+            if any(w in fname for w in clean_title_words):
+                return f'/assets/images/{os.path.basename(img_path)}'
+
+    for img_path in img_files:
+        fname = os.path.basename(img_path).lower()
+        if fname.startswith(f'ch{ch_str}_') or f'-ch{ch_str}_' in fname or f'ch{ch_str}' in fname:
+            return f'/assets/images/{os.path.basename(img_path)}'
+
+    return f'/assets/images/ch{ch_str}_concept_map.png'
+
 def process_all_contents():
     print("=========================================================================")
     print("GURUKUL AI — PRISTINE SOURCE INGESTION PIPELINE")
@@ -216,8 +234,7 @@ def process_all_contents():
                             clean_ch_obj['video_url'] = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={pc_subj.lower()}&chapter={ch_num_int}"
                             clean_ch_obj['video_title'] = f"{real_title} Interactive Video Studio"
 
-                        img_filename = f"ch{ch_num_str}_concept_map.png"
-                        img_url = image_map.get((grade_num, pc_subj.lower(), ch_num_int)) or f"/assets/images/{img_filename}"
+                        img_url = get_exact_chapter_image(grade_num, pc_subj, ch_num_int, real_title)
                         clean_ch_obj['image_asset'] = {
                             "title": f"{real_title} Concept Diagram",
                             "asset_url": img_url,
