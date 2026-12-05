@@ -69,6 +69,9 @@ def process_all_contents():
             raw_txt = re.sub(r'"video_link":\s*(https?://[^\s,"]+)', r'"video_link": "\1"', raw_txt)
             data = json.loads(raw_txt, strict=False)
 
+            if isinstance(data, dict) and 'source_data' in data and isinstance(data['source_data'], (dict, list)):
+                data = data['source_data']
+
             chs = data.get('chapters') if isinstance(data, dict) else data
             if isinstance(chs, list):
                 for ch in chs:
