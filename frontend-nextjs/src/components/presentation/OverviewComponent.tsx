@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { renderSafeText } from './safeRender';
-import { maskVideoUrl, unmaskVideoUrl, isNotebookLmVideo, isYoutubeVideo } from '../../lib/videoSecurity';
+import { maskVideoUrl, unmaskVideoUrl, isNotebookLmVideo, isYoutubeVideo, isSpecificNotebookLmShareLink } from '../../lib/videoSecurity';
 
 interface OverviewProps {
   data: any;
@@ -164,7 +164,7 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
               </div>
 
               <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
-                {isNotebookLm || unmaskedUrl.includes('notebooklm') || unmaskedUrl.includes('google') ? (
+                {isSpecificNotebookLmShareLink(unmaskedUrl) ? (
                   <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
                     <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
                       🎥
@@ -195,18 +195,36 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                     allowFullScreen
                   />
                 ) : (
-                  <video
-                    controls
-                    controlsList="nodownload"
-                    onContextMenu={(e) => e.preventDefault()}
-                    onError={() => setVideoLoadError(true)}
-                    preload="metadata"
-                    className="w-full h-full object-contain rounded-2xl"
-                    poster="/illustrations/chapter_overview.svg"
-                  >
-                    <source src={unmaskedUrl} type="video/mp4" />
-                    Your browser does not support HTML5 video playback.
-                  </video>
+                  <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
+                    <div className="w-16 h-16 rounded-2xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-3xl shadow-lg border border-indigo-400/30">
+                      🎧
+                    </div>
+                    <div className="space-y-1.5 max-w-lg">
+                      <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
+                        {data.video_title || chapterTitle || 'NCERT Interactive Studio Audio & Video Lesson'}
+                      </h4>
+                      <p className="text-xs text-indigo-200/90 font-medium leading-relaxed">
+                        In-App Interactive Studio Audio &amp; Video Lesson for {chapterTitle || 'this chapter'}
+                      </p>
+                    </div>
+                    {/* Embedded Audio Reader Stream Player */}
+                    <div className="w-full max-w-md p-3 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-md flex items-center justify-between gap-3">
+                      <span className="text-xs font-bold text-teal-300">🔊 Interactive Audio Stream</span>
+                      <button
+                        onClick={() => {
+                          if ('speechSynthesis' in window) {
+                            window.speechSynthesis.cancel();
+                            const utterance = new SpeechSynthesisUtterance(`${chapterTitle}. ${summary}`);
+                            utterance.rate = 0.95;
+                            window.speechSynthesis.speak(utterance);
+                          }
+                        }}
+                        className="px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-black text-xs shadow-md transition-all cursor-pointer"
+                      >
+                        ▶ Listen In-App
+                      </button>
+                    </div>
+                  </div>
                 )}
               </div>
             </div>

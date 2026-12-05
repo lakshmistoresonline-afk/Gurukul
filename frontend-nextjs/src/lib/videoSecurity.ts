@@ -47,6 +47,17 @@ export function unmaskVideoUrl(tokenOrUrl: string): string {
 }
 
 /**
+ * Checks if a video URL is an exact, specific Google NotebookLM share token link (e.g. notebooklm.link.google/xuwPsSdatrpV).
+ */
+export function isSpecificNotebookLmShareLink(url: string): boolean {
+  if (!url) return false;
+  const unmasked = unmaskVideoUrl(url);
+  if (!unmasked.includes('notebooklm.link.google/')) return false;
+  const token = unmasked.split('notebooklm.link.google/')[1] || '';
+  return token.trim().length >= 8 && !token.includes('studio') && !token.includes('?');
+}
+
+/**
  * Checks if a video URL is a Google NotebookLM studio link.
  */
 export function isNotebookLmVideo(url: string): boolean {
