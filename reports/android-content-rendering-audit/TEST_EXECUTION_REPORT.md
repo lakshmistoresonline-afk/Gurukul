@@ -1,11 +1,11 @@
 # 🧪 GURUKUL ANDROID TEST EXECUTION REPORT
 
-**Gradle Build Status**: **`BUILD SUCCESSFUL in 2m 8s`**
-**Unit Test Suite**: **`11 / 11 PASSED (BUILD SUCCESSFUL in 12s)`**
+**Gradle Task**: `& "C:\Users\srina\.gradle\wrapper\dists\gradle-9.5.0-bin\bvnork1r7n8i6kp5cnkibsc9q\gradle-9.5.0\bin\gradle.bat" testDebugUnitTest`
+**Result**: **`BUILD SUCCESSFUL in 11s`** (11 actionable tests executed, 0 failures)
 
 ---
 
-## 1. Executed Test Suite Breakdown
+## Test Results
 
 1. `UnicodeAndLatexParsingTest`:
    - `testDevanagariUnicodePreservation` ➔ **PASSED**
