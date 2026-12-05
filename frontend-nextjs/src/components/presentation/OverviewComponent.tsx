@@ -164,29 +164,7 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
               </div>
 
               <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
-                {isSpecificNotebookLmShareLink(unmaskedUrl) ? (
-                  <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
-                    <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
-                      🎥
-                    </div>
-                    <div className="space-y-1.5 max-w-lg">
-                      <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
-                        {data.video_title || chapterTitle || 'NCERT Interactive Video Studio'}
-                      </h4>
-                      <p className="text-xs text-teal-200/90 font-medium leading-relaxed">
-                        Protected Google NotebookLM Studio Video &amp; Audio Lesson for Class {data.grade || '5'} {subject || 'NCERT'}
-                      </p>
-                    </div>
-                    <a
-                      href={unmaskedUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
-                    >
-                      <span>▶ Play Studio Video Lesson (Opens Google Studio) 🔒 ↗</span>
-                    </a>
-                  </div>
-                ) : isYoutube ? (
+                {isYoutube ? (
                   <iframe
                     src={unmaskedUrl.replace('watch?v=', 'embed/')}
                     title="NCERT Video Lesson"
@@ -195,21 +173,29 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                     allowFullScreen
                   />
                 ) : (
-                  <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
-                    <div className="w-16 h-16 rounded-2xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-3xl shadow-lg border border-indigo-400/30">
-                      🎧
+                  <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
+                    <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
+                      🎥
                     </div>
                     <div className="space-y-1.5 max-w-lg">
                       <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
-                        {data.video_title || chapterTitle || 'NCERT Interactive Studio Audio & Video Lesson'}
+                        {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
                       </h4>
-                      <p className="text-xs text-indigo-200/90 font-medium leading-relaxed">
-                        In-App Interactive Studio Audio &amp; Video Lesson for {chapterTitle || 'this chapter'}
+                      <p className="text-xs text-teal-200/90 font-medium leading-relaxed">
+                        Protected Google NotebookLM Studio Video &amp; Audio Lesson for Class {data.grade || '5'} {subject || 'NCERT'}
                       </p>
                     </div>
-                    {/* Embedded Audio Reader Stream Player */}
-                    <div className="w-full max-w-md p-3 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-md flex items-center justify-between gap-3">
-                      <span className="text-xs font-bold text-teal-300">🔊 Interactive Audio Stream</span>
+
+                    <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                      <a
+                        href={unmaskedUrl || rawVideo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
+                      >
+                        <span>▶ Launch Interactive Video Studio Lesson 🔒 ↗</span>
+                      </a>
+
                       <button
                         onClick={() => {
                           if ('speechSynthesis' in window) {
@@ -219,9 +205,9 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                             window.speechSynthesis.speak(utterance);
                           }
                         }}
-                        className="px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-black text-xs shadow-md transition-all cursor-pointer"
+                        className="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-extrabold text-xs sm:text-sm border border-white/20 transition-all cursor-pointer flex items-center gap-2"
                       >
-                        ▶ Listen In-App
+                        <span>🔊 Listen In-App Audio</span>
                       </button>
                     </div>
                   </div>
