@@ -250,78 +250,99 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                 </div>
               </div>
 
-              {/* Full-Width High-Resolution Interactive Diagram Canvas */}
-              <div className="relative w-full rounded-3xl border border-indigo-200/80 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 p-6 sm:p-10 text-white shadow-xl overflow-hidden min-h-[420px] flex flex-col justify-between select-none">
-                {/* Background Grid Pattern & Atmospheric Glow */}
-                <div className="absolute inset-0 bg-[radial-gradient(#6366f1_1px,transparent_1px)] [background-size:24px_24px] opacity-20 pointer-events-none" />
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
-
-                {/* Central Root Node Card */}
-                <div className="relative z-10 w-full max-w-xl mx-auto p-6 bg-gradient-to-r from-teal-500 via-indigo-600 to-purple-600 rounded-3xl text-center text-white shadow-2xl border border-white/30 transform hover:scale-[1.02] transition-all duration-300">
-                  <span className="text-[10px] font-mono font-black uppercase tracking-widest text-teal-100 bg-black/20 px-3 py-1 rounded-full border border-white/20">
-                    CENTRAL CONCEPT ARCHITECTURE
-                  </span>
-                  <h3 className="text-xl sm:text-2xl font-black text-white tracking-tight mt-2">
-                    {chapterTitle || 'Chapter Core Concept'}
-                  </h3>
-                  <p className="text-xs text-indigo-100/90 font-medium mt-1 leading-relaxed">
-                    NCERT Class {data.grade || '5'} {subject || 'Curriculum'} Systematic Concept Map
-                  </p>
+              {/* Render Chapter Diagram Image Directly */}
+              {(imageAsset.asset_url || imageAsset.url || imageAsset.filename) && !imageFailed && (
+                <div
+                  onClick={() => setShowLightboxModal(true)}
+                  className="relative w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex items-center justify-center p-3 sm:p-4 shadow-md group cursor-zoom-in transition-all hover:border-indigo-400 select-none"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={imageAsset.asset_url || imageAsset.url || `/assets/images/${imageAsset.filename}`}
+                    alt={imageAsset.alt_text || imageAsset.title || 'Chapter Diagram'}
+                    className="w-full max-h-[520px] object-contain rounded-xl shadow-xs"
+                    onError={() => setImageFailed(true)}
+                  />
+                  <div className="absolute bottom-4 right-4 px-3 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-bold backdrop-blur-md opacity-0 group-hover:opacity-100 transition-all flex items-center gap-1.5 shadow-lg">
+                    🔍 Click to Enlarge HD Diagram
+                  </div>
                 </div>
+              )}
 
-                {/* Interactive Branch Hotspot Nodes */}
-                <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
-                  {Array.isArray(imageAsset.hotspots) && imageAsset.hotspots.length > 0 ? (
-                    imageAsset.hotspots.map((hs: any, idx: number) => {
-                      const hsTitle = hs.label || hs.title || hs.name || `Concept Pin #${idx + 1}`;
-                      const hsDesc = hs.tooltip_explanation || hs.tooltip || hs.description || hs.info || '';
-                      return (
-                        <div
-                          key={idx}
-                          className="p-5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md transition-all duration-200 shadow-lg space-y-2 group cursor-pointer"
-                        >
-                          <div className="flex items-center justify-between">
-                            <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest bg-teal-900/50 px-2.5 py-0.5 rounded-md border border-teal-500/30">
-                              Hotspot Pin #{idx + 1}
-                            </span>
-                            <span className="w-2 h-2 rounded-full bg-teal-400 animate-ping" />
+              {/* Full-Width High-Resolution Interactive Diagram Canvas Fallback */}
+              {imageFailed && (
+                <div className="relative w-full rounded-3xl border border-indigo-200/80 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 p-6 sm:p-10 text-white shadow-xl overflow-hidden min-h-[380px] flex flex-col justify-between select-none">
+                  {/* Background Grid Pattern & Atmospheric Glow */}
+                  <div className="absolute inset-0 bg-[radial-gradient(#6366f1_1px,transparent_1px)] [background-size:24px_24px] opacity-20 pointer-events-none" />
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
+
+                  {/* Central Root Node Card */}
+                  <div className="relative z-10 w-full max-w-xl mx-auto p-6 bg-gradient-to-r from-teal-500 via-indigo-600 to-purple-600 rounded-3xl text-center text-white shadow-2xl border border-white/30 transform hover:scale-[1.02] transition-all duration-300">
+                    <span className="text-[10px] font-mono font-black uppercase tracking-widest text-teal-100 bg-black/20 px-3 py-1 rounded-full border border-white/20">
+                      CENTRAL CONCEPT ARCHITECTURE
+                    </span>
+                    <h3 className="text-xl sm:text-2xl font-black text-white tracking-tight mt-2">
+                      {chapterTitle || 'Chapter Core Concept'}
+                    </h3>
+                    <p className="text-xs text-indigo-100/90 font-medium mt-1 leading-relaxed">
+                      NCERT Class {data.grade || '5'} {subject || 'Curriculum'} Systematic Concept Map
+                    </p>
+                  </div>
+
+                  {/* Interactive Branch Hotspot Nodes */}
+                  <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                    {Array.isArray(imageAsset.hotspots) && imageAsset.hotspots.length > 0 ? (
+                      imageAsset.hotspots.map((hs: any, idx: number) => {
+                        const hsTitle = hs.label || hs.title || hs.name || `Concept Pin #${idx + 1}`;
+                        const hsDesc = hs.tooltip_explanation || hs.tooltip || hs.description || hs.info || '';
+                        return (
+                          <div
+                            key={idx}
+                            className="p-5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md transition-all duration-200 shadow-lg space-y-2 group cursor-pointer"
+                          >
+                            <div className="flex items-center justify-between">
+                              <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest bg-teal-900/50 px-2.5 py-0.5 rounded-md border border-teal-500/30">
+                                Hotspot Pin #{idx + 1}
+                              </span>
+                              <span className="w-2 h-2 rounded-full bg-teal-400 animate-ping" />
+                            </div>
+                            <h4 className="text-sm font-black text-white group-hover:text-teal-200 transition-colors">
+                              {hsTitle}
+                            </h4>
+                            {hsDesc && (
+                              <p className="text-xs text-slate-200 font-medium leading-relaxed">
+                                {hsDesc}
+                              </p>
+                            )}
                           </div>
-                          <h4 className="text-sm font-black text-white group-hover:text-teal-200 transition-colors">
-                            {hsTitle}
-                          </h4>
-                          {hsDesc && (
-                            <p className="text-xs text-slate-200 font-medium leading-relaxed">
-                              {hsDesc}
-                            </p>
-                          )}
+                        );
+                      })
+                    ) : (
+                      <>
+                        <div className="p-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md space-y-1.5">
+                          <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest">
+                            Core Principle
+                          </span>
+                          <h4 className="text-sm font-black text-white">Systematic Foundational Framework</h4>
+                          <p className="text-xs text-slate-200 font-medium leading-relaxed">
+                            Detailed analytical framework and core terminology mapping for {chapterTitle}.
+                          </p>
                         </div>
-                      );
-                    })
-                  ) : (
-                    <>
-                      <div className="p-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md space-y-1.5">
-                        <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest">
-                          Core Principle
-                        </span>
-                        <h4 className="text-sm font-black text-white">Systematic Foundational Framework</h4>
-                        <p className="text-xs text-slate-200 font-medium leading-relaxed">
-                          Detailed analytical framework and core terminology mapping for {chapterTitle}.
-                        </p>
-                      </div>
 
-                      <div className="p-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md space-y-1.5">
-                        <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest">
-                          Practical Application
-                        </span>
-                        <h4 className="text-sm font-black text-white">Exam Synthesis &amp; Application</h4>
-                        <p className="text-xs text-slate-200 font-medium leading-relaxed">
-                          Step-by-step reasoning and real-world problem-solving applications.
-                        </p>
-                      </div>
-                    </>
-                  )}
+                        <div className="p-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md space-y-1.5">
+                          <span className="text-[10px] font-mono font-black text-teal-300 uppercase tracking-widest">
+                            Practical Application
+                          </span>
+                          <h4 className="text-sm font-black text-white">Exam Synthesis &amp; Application</h4>
+                          <p className="text-xs text-slate-200 font-medium leading-relaxed">
+                            Step-by-step reasoning and real-world problem-solving applications.
+                          </p>
+                        </div>
+                      </>
+                    )}
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
           )}
 
