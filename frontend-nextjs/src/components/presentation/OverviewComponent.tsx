@@ -289,22 +289,71 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                 </div>
               </div>
 
-              {/* Render Chapter Diagram Image Directly */}
+              {/* Render Chapter Diagram Image Directly with Superimposed Text Overlays */}
               {(imageAsset.asset_url || imageAsset.url || imageAsset.filename) && !imageFailed && (
                 <div
                   onClick={() => setShowLightboxModal(true)}
-                  className="relative w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex items-center justify-center p-3 sm:p-4 shadow-md group cursor-zoom-in transition-all hover:border-indigo-400 select-none"
+                  className="relative w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 flex items-center justify-center p-2 sm:p-4 shadow-md group cursor-zoom-in transition-all hover:border-indigo-400 select-none min-h-[380px]"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={imageAsset.asset_url || imageAsset.url || `/assets/images/${imageAsset.filename}`}
                     alt={imageAsset.alt_text || imageAsset.title || 'Chapter Diagram'}
-                    className="w-full max-h-[520px] object-contain rounded-xl shadow-xs"
+                    className="w-full max-h-[520px] object-contain rounded-xl shadow-xs opacity-90"
                     onError={() => setImageFailed(true)}
                   />
-                  <div className="absolute bottom-4 right-4 px-3 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-bold backdrop-blur-md opacity-0 group-hover:opacity-100 transition-all flex items-center gap-1.5 shadow-lg">
+
+                  {/* Superimposed High-Contrast Text Overlay Cards Mapped Over Image Canvas */}
+                  <div className="absolute inset-0 p-4 pointer-events-none flex flex-col justify-between items-center z-10">
+                    {/* Center Node Box Text */}
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-2.5 bg-gradient-to-r from-teal-600 via-indigo-600 to-purple-600 text-white rounded-2xl shadow-2xl text-center border border-white/50 max-w-[220px] sm:max-w-[320px]">
+                      <div className="text-[9px] font-mono uppercase font-black tracking-widest text-teal-200">CENTRAL CONCEPT</div>
+                      <div className="text-xs sm:text-sm font-black tracking-tight leading-snug line-clamp-2">{renderSafeText(chapterTitle || 'Core Chapter Concept')}</div>
+                    </div>
+
+                    {/* Top Node Box Text */}
+                    <div className="absolute top-[8%] left-1/2 -translate-x-1/2 px-3 py-1.5 bg-slate-900/90 text-white rounded-xl shadow-lg text-center border border-indigo-400/50 max-w-[180px] sm:max-w-[260px]">
+                      <div className="text-[10px] sm:text-xs font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[0]?.label || 'Core Mechanism')}</div>
+                    </div>
+
+                    {/* Bottom Node Box Text */}
+                    <div className="absolute bottom-[8%] left-1/2 -translate-x-1/2 px-3 py-1.5 bg-slate-900/90 text-white rounded-xl shadow-lg text-center border border-purple-400/50 max-w-[180px] sm:max-w-[260px]">
+                      <div className="text-[10px] sm:text-xs font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[1]?.label || 'Practical Application')}</div>
+                    </div>
+
+                    {/* Left Node Box Text */}
+                    <div className="absolute top-1/2 left-[4%] -translate-y-1/2 px-3 py-1.5 bg-slate-900/90 text-white rounded-xl shadow-lg text-center border border-amber-400/50 max-w-[140px] sm:max-w-[200px]">
+                      <div className="text-[10px] sm:text-xs font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[2]?.label || 'Key Definition')}</div>
+                    </div>
+
+                    {/* Right Node Box Text */}
+                    <div className="absolute top-1/2 right-[4%] -translate-y-1/2 px-3 py-1.5 bg-slate-900/90 text-white rounded-xl shadow-lg text-center border border-emerald-400/50 max-w-[140px] sm:max-w-[200px]">
+                      <div className="text-[10px] sm:text-xs font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[3]?.label || 'Exam Synthesis')}</div>
+                    </div>
+                  </div>
+
+                  <div className="absolute bottom-4 right-4 z-20 px-3 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-bold backdrop-blur-md opacity-0 group-hover:opacity-100 transition-all flex items-center gap-1.5 shadow-lg">
                     🔍 Click to Enlarge HD Diagram
                   </div>
+                </div>
+              )}
+
+              {/* Hotspot Concept Detail Cards Grid Below Image */}
+              {Array.isArray(imageAsset.hotspots) && imageAsset.hotspots.length > 0 && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+                  {imageAsset.hotspots.map((hs: any, idx: number) => {
+                    const hsTitle = hs.label || hs.title || hs.name || `Hotspot #${idx + 1}`;
+                    const hsDesc = hs.tooltip_explanation || hs.tooltip || hs.description || hs.info || '';
+                    return (
+                      <div key={idx} className="p-4 bg-slate-50 border border-slate-200 rounded-2xl space-y-1.5 shadow-2xs">
+                        <div className="text-xs font-black text-indigo-700 flex items-center gap-1.5">
+                          <span className="w-2 h-2 rounded-full bg-teal-500" />
+                          <span>{renderSafeText(hsTitle)}</span>
+                        </div>
+                        {hsDesc && <p className="text-xs text-slate-600 leading-relaxed font-medium">{renderSafeText(hsDesc)}</p>}
+                      </div>
+                    );
+                  })}
                 </div>
               )}
 
