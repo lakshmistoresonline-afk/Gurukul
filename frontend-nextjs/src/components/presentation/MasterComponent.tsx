@@ -1,30 +1,5 @@
 import React, { useState, useEffect } from 'react';
-
-function renderSafeText(val: any): React.ReactNode {
-  if (val === null || val === undefined) return '';
-  if (typeof val === 'string' || typeof val === 'number') return val;
-  if (Array.isArray(val)) {
-    return val.map((item, idx) => (
-      <div key={idx} className="my-1">{renderSafeText(item)}</div>
-    ));
-  }
-  if (typeof val === 'object') {
-    return (
-      <div className="space-y-2 text-xs">
-        {val.statement && <div className="font-bold text-indigo-900">{val.statement}</div>}
-        {val.rule && <div className="text-slate-700 bg-indigo-50/50 p-2.5 rounded-xl border border-indigo-100"><strong>Rule:</strong> {val.rule}</div>}
-        {val.formula && <div className="font-mono bg-slate-100 p-2 rounded-lg text-slate-800"><strong>Formula:</strong> {val.formula}</div>}
-        {val.explanation && <div className="text-slate-600">{val.explanation}</div>}
-        {!val.statement && !val.rule && !val.formula && Object.entries(val).map(([k, v], idx) => (
-          <div key={idx} className="space-y-0.5">
-            <strong className="capitalize text-indigo-700">{k.replace(/_/g, ' ')}:</strong> {renderSafeText(v)}
-          </div>
-        ))}
-      </div>
-    );
-  }
-  return String(val);
-}
+import { renderSafeText, SafeStructuredCard } from './safeRender';
 
 function shuffleOptions(options: string[]) {
   const arr = [...options];
@@ -377,13 +352,44 @@ export default function MasterComponent({ data }: MasterProps) {
 
       {/* Universal Fallback when no sub-tab keys match */}
       {availableSubTabs.length === 0 && (
-        <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4 animate-in fade-in duration-200">
-          <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">
-            {data?.title || data?.chapter_title || data?.chapterTitle || 'Master Reference Guide'}
-          </h3>
-          <div className="p-4 bg-slate-50 border border-slate-100 rounded-2xl text-xs text-slate-700 leading-relaxed font-medium">
-            {renderSafeText(data?.content || data?.master || data?.notes || data?.summary || data)}
+        <div className="space-y-6 animate-in fade-in duration-200">
+          <div className="p-6 sm:p-8 bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 text-white rounded-3xl shadow-xl space-y-3">
+            <span className="px-3 py-1 bg-indigo-500/30 border border-indigo-400/30 text-indigo-200 text-[10px] font-mono font-black uppercase tracking-wider rounded-full">
+              NCERT MASTER GUIDE &amp; REFERENCE
+            </span>
+            <h3 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
+              {chData?.title || chData?.chapter_title || chData?.chapterTitle || 'Master Reference Guide'}
+            </h3>
+            {(chData?.overview || chData?.executive_summary) && (
+              <p className="text-indigo-100 text-sm sm:text-base leading-relaxed font-medium pt-2 border-t border-indigo-500/30">
+                {renderSafeText(chData.overview || chData.executive_summary)}
+              </p>
+            )}
           </div>
+
+          {/* Key Requirements / Rules / Formulas */}
+          {(chData?.keyRequirements || chData?.key_requirements || chData?.rules || chData?.formulas || chData?.key_concepts) && (
+            <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
+              <h4 className="text-xs font-black uppercase tracking-widest text-indigo-600">Key Rules, Formulas &amp; Requirements</h4>
+              <SafeStructuredCard item={chData.keyRequirements || chData.key_requirements || chData.rules || chData.formulas || chData.key_concepts} />
+            </div>
+          )}
+
+          {/* Master Question Bank */}
+          {(chData?.questionBank || chData?.question_bank || chData?.questions || chData?.objective_questions) && (
+            <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
+              <h4 className="text-xs font-black uppercase tracking-widest text-indigo-600">Master Question Bank &amp; Step-by-Step Solutions</h4>
+              <SafeStructuredCard item={chData.questionBank || chData.question_bank || chData.questions || chData.objective_questions} />
+            </div>
+          )}
+
+          {/* Practical Activities / Lab Manual / Supplemental Content */}
+          {(chData?.supplemental_mastery_content || chData?.practical_activities || chData?.lab_manual || chData?.importantTakeaways) && (
+            <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
+              <h4 className="text-xs font-black uppercase tracking-widest text-indigo-600">Supplemental Mastery &amp; Practical Procedures</h4>
+              <SafeStructuredCard item={chData.supplemental_mastery_content || chData.practical_activities || chData.lab_manual || chData.importantTakeaways} />
+            </div>
+          )}
         </div>
       )}
     </div>
