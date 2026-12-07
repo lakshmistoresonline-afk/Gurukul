@@ -159,80 +159,80 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
           </div>
 
           {/* Chapter Video Lesson Player Card (Compact Entry with Full Player Preservation & Security) */}
-          {maskedToken && (
-            <div className="p-4 sm:p-6 bg-white rounded-3xl border border-slate-200 shadow-sm space-y-4 select-none" onContextMenu={(e) => e.preventDefault()}>
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-lg shrink-0 border border-teal-200">
-                    🎥
-                  </div>
-                  <div>
-                    <h3 className="text-xs font-black tracking-widest text-indigo-600 uppercase flex items-center gap-2">
-                      <span>🔒 NCERT {isNotebookLm || videoLoadError ? 'Protected NotebookLM Studio Lesson' : 'Protected Video Lesson'}</span>
-                    </h3>
-                    <h4 className="text-sm font-black text-slate-900 leading-snug">
-                      {data.video_title || chapterTitle || 'Interactive Video Lesson'}
-                    </h4>
-                  </div>
+          <div className="p-4 sm:p-6 bg-white rounded-3xl border border-slate-200 shadow-sm space-y-4 select-none" onContextMenu={(e) => e.preventDefault()}>
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-lg shrink-0 border border-teal-200">
+                  🎥
                 </div>
-
-                <span className="text-[10px] font-mono text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full font-bold border border-teal-200 shrink-0">
-                  {isNotebookLm || videoLoadError ? '✨ Encrypted Studio Stream' : 'Protected HD Lesson'}
-                </span>
+                <div>
+                  <h3 className="text-xs font-black tracking-widest text-indigo-600 uppercase flex items-center gap-2">
+                    <span>🔒 NCERT Protected Interactive Video &amp; Studio Lesson</span>
+                  </h3>
+                  <h4 className="text-sm font-black text-slate-900 leading-snug">
+                    {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
+                  </h4>
+                </div>
               </div>
 
-              <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
-                {isYoutube ? (
-                  <iframe
-                    src={unmaskedUrl.replace('watch?v=', 'embed/')}
-                    title="NCERT Video Lesson"
-                    className="w-full h-full border-0 rounded-2xl"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  />
-                ) : (
-                  <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
-                    <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
-                      🎥
-                    </div>
-                    <div className="space-y-1.5 max-w-lg">
-                      <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
-                        {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
-                      </h4>
-                      <p className="text-xs text-teal-200/90 font-medium leading-relaxed">
-                        Protected Google NotebookLM Studio Video &amp; Audio Lesson for Class {data.grade || '5'} {subject || 'NCERT'}
-                      </p>
-                    </div>
+              <span className="text-[10px] font-mono text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full font-bold border border-teal-200 shrink-0">
+                ✨ Encrypted Studio Stream
+              </span>
+            </div>
 
-                    <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
+              {isYoutube ? (
+                <iframe
+                  src={unmaskedUrl.replace('watch?v=', 'embed/')}
+                  title="NCERT Video Lesson"
+                  className="w-full h-full border-0 rounded-2xl"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              ) : (
+                <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
+                  <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
+                    🎥
+                  </div>
+                  <div className="space-y-1.5 max-w-lg">
+                    <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
+                      {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
+                    </h4>
+                    <p className="text-xs text-teal-200/90 font-medium leading-relaxed">
+                      Protected NCERT Interactive Video &amp; Audio Studio Lesson for Class {data.grade || '5'} {subject || 'NCERT'}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    {unmaskedUrl && isSpecificNotebookLmShareLink(unmaskedUrl) ? (
                       <a
-                        href={unmaskedUrl || rawVideo}
+                        href={unmaskedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
                       >
                         <span>▶ Launch Interactive Video Studio Lesson 🔒 ↗</span>
                       </a>
+                    ) : null}
 
-                      <button
-                        onClick={() => {
-                          if ('speechSynthesis' in window) {
-                            window.speechSynthesis.cancel();
-                            const utterance = new SpeechSynthesisUtterance(`${chapterTitle}. ${summary}`);
-                            utterance.rate = 0.95;
-                            window.speechSynthesis.speak(utterance);
-                          }
-                        }}
-                        className="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-extrabold text-xs sm:text-sm border border-white/20 transition-all cursor-pointer flex items-center gap-2"
-                      >
-                        <span>🔊 Listen In-App Audio</span>
-                      </button>
-                    </div>
+                    <button
+                      onClick={() => {
+                        if ('speechSynthesis' in window) {
+                          window.speechSynthesis.cancel();
+                          const utterance = new SpeechSynthesisUtterance(`${chapterTitle}. ${summary}`);
+                          utterance.rate = 0.95;
+                          window.speechSynthesis.speak(utterance);
+                        }
+                      }}
+                      className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
+                    >
+                      <span>▶ Play Interactive Studio Lesson Audio Stream 🔊</span>
+                    </button>
                   </div>
-                )}
-              </div>
+                </div>
+              )}
             </div>
-          )}
+          </div>
 
           {theme && (
             <div className="p-6 sm:p-8 bg-white rounded-3xl border border-slate-200 shadow-sm space-y-3">
