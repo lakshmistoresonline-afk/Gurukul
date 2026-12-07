@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 
 interface QuizProps {
   quiz: any[];
@@ -48,8 +48,8 @@ export default function QuizComponent({ quiz }: QuizProps) {
     quizList = rawList.filter((item: any) => item && (item.question || item.question_text || item.prompt));
   }
 
-  // Dynamically shuffle options for each question on initialization (User Request)
-  const [shuffledOptionsMap] = useState<Record<number, string[]>>(() => {
+  // Dynamically shuffle options for each question after quizList is extracted
+  const shuffledOptionsMap = useMemo(() => {
     const newMap: Record<number, string[]> = {};
     quizList.forEach((q: any, idx: number) => {
       let optionsArr: string[] = [];
@@ -59,15 +59,24 @@ export default function QuizComponent({ quiz }: QuizProps) {
         optionsArr = Object.entries(q.options).map(([k, v]) => `${k}) ${v}`);
       }
 
+      const seedStr = (q.question || q.question_text || '') + idx;
+      let seed = 0;
+      for (let i = 0; i < seedStr.length; i++) {
+        seed = (seed << 5) - seed + seedStr.charCodeAt(i);
+        seed |= 0;
+      }
+
       const shuffled = [...optionsArr];
       for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
+        seed = (seed * 9301 + 49297) % 233280;
+        const rnd = Math.abs(seed) / 233280;
+        const j = Math.floor(rnd * (i + 1));
         [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
       }
       newMap[idx] = shuffled;
     });
     return newMap;
-  });
+  }, [quizList]);
 
   if (!Array.isArray(quizList) || quizList.length === 0) {
     return <div className="p-8 text-center text-slate-500">No quiz items available.</div>;
