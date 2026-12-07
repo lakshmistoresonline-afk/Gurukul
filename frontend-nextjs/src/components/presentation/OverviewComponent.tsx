@@ -49,11 +49,16 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
 
   const masterLink = (masterVideoLinks as Record<string, string>)[lookupKey] || (masterVideoLinks as Record<string, string>)[`G${gNum}-${subjCode}-${chData.unit || 'U01'}-C${chNumStr}`] || '';
 
-  const rawVideo = (chData.video_url && chData.video_url.includes('notebooklm.link.google'))
+  let rawVideo = (chData.video_url && chData.video_url.includes('notebooklm.link.google'))
     ? chData.video_url
     : (chData.video_link && chData.video_link.includes('notebooklm.link.google'))
     ? chData.video_link
-    : masterLink || chData.video_url || chData.video_link || '';
+    : masterLink;
+
+  // Filter out any generic homepage / studio template links completely
+  if (rawVideo.includes('studio?') || rawVideo.includes('?grade=') || rawVideo.includes('notebook.google.com')) {
+    rawVideo = masterLink.includes('notebooklm.link.google/') ? masterLink : '';
+  }
 
   const maskedToken = maskVideoUrl(rawVideo);
   const unmaskedUrl = unmaskVideoUrl(maskedToken) || rawVideo;
