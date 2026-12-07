@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { renderSafeText } from './safeRender';
 import { maskVideoUrl, unmaskVideoUrl, isNotebookLmVideo, isYoutubeVideo, isSpecificNotebookLmShareLink } from '../../lib/videoSecurity';
+import masterVideoLinks from '../../lib/masterVideoLinks.json';
 
 interface OverviewProps {
   data: any;
@@ -8,31 +9,6 @@ interface OverviewProps {
   unitTitle?: string;
   subject?: string;
 }
-
-const NCERT_VIDEO_LINKS_MAP: Record<string, string> = {
-  // Class 5 English (Santoor)
-  "G5-ENG-U01-C01": "https://notebooklm.link.google/xuwPsSdatrpV",
-  "G5-ENG-U01-C02": "https://notebooklm.link.google/j7Fk83DdifHc",
-  "G5-ENG-U01-C03": "https://notebooklm.link.google/P3henFHwWIF8",
-  "G5-ENG-U01-C04": "https://notebooklm.link.google/6SeMywlF4gao",
-  "G5-ENG-U01-C05": "https://notebooklm.link.google/lmP6AcGF3m3P",
-  "G5-ENG-U01-C06": "https://notebooklm.link.google/I20H2BCtonHg",
-  "G5-ENG-U01-C07": "https://notebooklm.link.google/hLdLK4ZhbJCZ",
-  "G5-ENG-U01-C08": "https://notebooklm.link.google/kM2zKneZPUeZ",
-  "G5-ENG-U01-C09": "https://notebooklm.link.google/kM2zKneZPUeZ",
-  "G5-ENG-U01-C10": "https://notebooklm.link.google/R73pO3jgbU5j",
-
-  // Class 7 Maths II
-  "G7-MAT-U01-C06": "https://notebooklm.link.google/WQzZbucpKkCQ",
-  "G7-MAT-U02-C06": "https://notebooklm.link.google/WQzZbucpKkCQ",
-
-  // Class 8 English
-  "G8-ENG-U01-C01": "https://notebooklm.link.google/NepxlREfseuZ",
-  "G8-ENG-U01-C02": "https://notebooklm.link.google/NepxlREfseuZ",
-
-  // Class 5 Maths
-  "G5-MAT-U01-C01": "https://notebooklm.link.google/aMiHu1AYmVtT",
-};
 
 export default React.memo(function OverviewComponent({ data, chapterTitle, unitTitle, subject }: OverviewProps) {
   const [activeSubTab, setActiveSubTab] = useState<string>('summary');
@@ -71,11 +47,13 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const subjCode = subjStr.includes('ENG') ? 'ENG' : subjStr.includes('HIN') ? 'HIN' : subjStr.includes('MAT') ? 'MAT' : subjStr.includes('SCI') ? 'SCI' : 'SOC';
   const lookupKey = `G${gNum}-${subjCode}-U01-C${chNumStr}`;
 
+  const masterLink = (masterVideoLinks as Record<string, string>)[lookupKey] || (masterVideoLinks as Record<string, string>)[`G${gNum}-${subjCode}-${chData.unit || 'U01'}-C${chNumStr}`] || '';
+
   const rawVideo = (chData.video_url && chData.video_url.includes('notebooklm.link.google'))
     ? chData.video_url
     : (chData.video_link && chData.video_link.includes('notebooklm.link.google'))
     ? chData.video_link
-    : NCERT_VIDEO_LINKS_MAP[lookupKey] || chData.video_url || chData.video_link || '';
+    : masterLink || chData.video_url || chData.video_link || '';
 
   const maskedToken = maskVideoUrl(rawVideo);
   const unmaskedUrl = unmaskVideoUrl(maskedToken) || rawVideo;
