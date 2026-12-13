@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from '../../lib/firebase';
-import { Bot, Send, Sparkles, BookOpen, Lightbulb, Loader2, Copy, Volume2, VolumeX, RotateCcw, ThumbsUp, ThumbsDown, Check, Globe, GraduationCap, Calculator, Mic, MicOff, ShieldCheck } from 'lucide-react';
+import { Bot, Send, Sparkles, BookOpen, Lightbulb, Loader2, Globe, GraduationCap, Calculator, Mic, MicOff, ShieldCheck, Volume2, VolumeX } from 'lucide-react';
 import { getCurriculumHierarchy } from '../../lib/curriculumClient';
 import { sendHybridTutorChat } from '../../lib/webLlmClient';
 import { getStudentProgress, syncStudentProgressFromFirestore, getAuthoritativeClassForUser } from '../../lib/studentProgressStore';
@@ -40,8 +40,6 @@ export default function AiTutorPage() {
   const [question, setQuestion] = useState('');
   const [loading, setLoading] = useState(false);
   const [isListening, setIsListening] = useState(false);
-  const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [isSocraticMode, setIsSocraticMode] = useState<boolean>(true);
   const [autoSpeak, setAutoSpeak] = useState<boolean>(false);
 
@@ -315,10 +313,6 @@ export default function AiTutorPage() {
       } else {
         setWorldChatHistory(prev => [...prev, aiMsg]);
       }
-
-      if (autoSpeak && response.response) {
-        handleSpeechToggle(aiMsgId, response.response);
-      }
     } catch (err: any) {
       const isOllamaDown = (err?.message || '').includes('404') || (err?.message || '').includes('starting') || (err?.message || '').includes('unavailable');
 
@@ -376,43 +370,6 @@ export default function AiTutorPage() {
       }
     } finally {
       setLoading(false);
-    }
-  };
-
-  const handleRetryMessage = (msg: ChatMessage) => {
-    if (!msg.question || loading) return;
-    handleSendQuery(msg.question, msg.subject, msg.chapter_id);
-  };
-
-  const handleCopyText = (id: string, text: string) => {
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(text);
-      setCopiedId(id);
-      setTimeout(() => setCopiedId(null), 2000);
-    }
-  };
-
-  const handleSpeechToggle = (id: string, text: string) => {
-    if (!('speechSynthesis' in window)) return;
-    if (speakingId === id) {
-      window.speechSynthesis.cancel();
-      setSpeakingId(null);
-    } else {
-      window.speechSynthesis.cancel();
-      const cleanText = text.replace(/[*#_`]/g, '');
-      const utterance = new SpeechSynthesisUtterance(cleanText);
-      utterance.onend = () => setSpeakingId(null);
-      utterance.onerror = () => setSpeakingId(null);
-      window.speechSynthesis.speak(utterance);
-      setSpeakingId(id);
-    }
-  };
-
-  const handleRating = (id: string, rating: 'up' | 'down') => {
-    if (engineMode === 'NCERT') {
-      setNcertChatHistory(prev => prev.map(m => m.id === id ? { ...m, rating } : m));
-    } else {
-      setWorldChatHistory(prev => prev.map(m => m.id === id ? { ...m, rating } : m));
     }
   };
 
@@ -488,53 +445,6 @@ export default function AiTutorPage() {
             </div>
           </div>
         )}
-
-        {/* Message Action Toolbar */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 text-xs text-slate-600">
-          <div className="flex items-center gap-2">
-            <button
-              onClick={() => handleCopyText(msg.id, msg.text)}
-              className="p-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition-all flex items-center gap-1 font-bold cursor-pointer"
-              title="Copy Answer"
-            >
-              {copiedId === msg.id ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5 text-slate-500" />}
-              <span>{copiedId === msg.id ? 'Copied' : 'Copy'}</span>
-            </button>
-
-            <button
-              onClick={() => handleSpeechToggle(msg.id, msg.text)}
-              className="p-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition-all flex items-center gap-1 font-bold cursor-pointer"
-              title="Read Aloud"
-            >
-              {speakingId === msg.id ? <VolumeX className="w-3.5 h-3.5 text-rose-600" /> : <Volume2 className="w-3.5 h-3.5 text-slate-500" />}
-              <span>{speakingId === msg.id ? 'Stop' : 'Read'}</span>
-            </button>
-
-            <button
-              onClick={() => handleRetryMessage(msg)}
-              className="p-1.5 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition-all flex items-center gap-1 font-bold cursor-pointer"
-              title="Retry Question"
-            >
-              <RotateCcw className="w-3.5 h-3.5 text-slate-500" />
-              <span>Retry</span>
-            </button>
-          </div>
-
-          <div className="flex items-center gap-1">
-            <button
-              onClick={() => handleRating(msg.id, 'up')}
-              className={`p-1.5 rounded-lg transition-all cursor-pointer ${msg.rating === 'up' ? 'text-teal-700 bg-teal-100' : 'hover:bg-slate-100 text-slate-500'}`}
-            >
-              <ThumbsUp className="w-3.5 h-3.5" />
-            </button>
-            <button
-              onClick={() => handleRating(msg.id, 'down')}
-              className={`p-1.5 rounded-lg transition-all cursor-pointer ${msg.rating === 'down' ? 'text-rose-700 bg-rose-100' : 'hover:bg-slate-100 text-slate-500'}`}
-            >
-              <ThumbsDown className="w-3.5 h-3.5" />
-            </button>
-          </div>
-        </div>
       </div>
     );
   };
