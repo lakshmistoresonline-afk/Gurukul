@@ -1,3 +1,5 @@
+import { getCachedChapterJson, setCachedChapterJson } from './indexedDbCache';
+
 export interface CurriculumIdentity {
   grade: string;
   subject: string;
@@ -161,6 +163,12 @@ export class CurriculumApiClient {
       return contentCacheMap.get(cacheKey)!;
     }
 
+    const idbCached = await getCachedChapterJson<ChapterContentResponse>(cacheKey);
+    if (idbCached) {
+      contentCacheMap.set(cacheKey, idbCached);
+      return idbCached;
+    }
+
     const isCloudHost = typeof window !== 'undefined' && !window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1');
 
     // 1. Try Static ProcessedContent Asset Candidates FIRST for 0ms load speed
@@ -179,6 +187,7 @@ export class CurriculumApiClient {
                 data: staticData
               };
               contentCacheMap.set(cacheKey, response);
+              setCachedChapterJson(cacheKey, response);
               return response;
             }
           }
