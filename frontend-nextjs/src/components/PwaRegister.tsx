@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { Download, CheckCircle2, Wifi, WifiOff } from 'lucide-react';
+import { Download, WifiOff } from 'lucide-react';
 
 export default function PwaRegister() {
   const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
@@ -12,6 +12,8 @@ export default function PwaRegister() {
   useEffect(() => {
     if (typeof window !== 'undefined') {
       setIsOnline(navigator.onLine);
+
+      const isDismissed = localStorage.getItem('pwa_banner_dismissed') === 'true';
 
       const handleOnline = () => setIsOnline(true);
       const handleOffline = () => setIsOnline(false);
@@ -35,34 +37,62 @@ export default function PwaRegister() {
       const handleBeforeInstall = (e: any) => {
         e.preventDefault();
         setDeferredPrompt(e);
-        setShowBanner(true);
+        (window as any).__pwa_deferred_prompt = e;
+        window.dispatchEvent(new CustomEvent('pwaInstallAvailable'));
+        if (!isDismissed) {
+          setShowBanner(true);
+        }
+      };
+
+      const handleHeaderInstallTrigger = () => {
+        const prompt = (window as any).__pwa_deferred_prompt || deferredPrompt;
+        if (prompt) {
+          prompt.prompt();
+          prompt.userChoice.then((choiceResult: any) => {
+            if (choiceResult.outcome === 'accepted') {
+              setIsInstalled(true);
+              setShowBanner(false);
+            }
+          });
+        }
       };
 
       window.addEventListener('beforeinstallprompt', handleBeforeInstall);
+      window.addEventListener('triggerPwaInstall', handleHeaderInstallTrigger);
 
       window.addEventListener('appinstalled', () => {
         setIsInstalled(true);
         setShowBanner(false);
         setDeferredPrompt(null);
+        delete (window as any).__pwa_deferred_prompt;
       });
 
       return () => {
         window.removeEventListener('online', handleOnline);
         window.removeEventListener('offline', handleOffline);
         window.removeEventListener('beforeinstallprompt', handleBeforeInstall);
+        window.removeEventListener('triggerPwaInstall', handleHeaderInstallTrigger);
       };
     }
-  }, []);
+  }, [deferredPrompt]);
 
   const handleInstallClick = async () => {
-    if (!deferredPrompt) return;
-    deferredPrompt.prompt();
-    const { outcome } = await deferredPrompt.userChoice;
+    const prompt = (window as any).__pwa_deferred_prompt || deferredPrompt;
+    if (!prompt) return;
+    prompt.prompt();
+    const { outcome } = await prompt.userChoice;
     if (outcome === 'accepted') {
       setIsInstalled(true);
       setShowBanner(false);
     }
     setDeferredPrompt(null);
+  };
+
+  const handleDismissBanner = () => {
+    setShowBanner(false);
+    if (typeof window !== 'undefined') {
+      localStorage.setItem('pwa_banner_dismissed', 'true');
+    }
   };
 
   return (
@@ -75,7 +105,7 @@ export default function PwaRegister() {
         </div>
       )}
 
-      {/* PWA Install Banner */}
+      {/* PWA Install Banner with Permanent Dismissal Memory */}
       {showBanner && !isInstalled && (
         <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-4 z-50 max-w-md bg-gradient-to-r from-indigo-900 via-slate-900 to-indigo-950 text-white p-4 rounded-3xl border border-indigo-400/40 shadow-2xl flex items-center justify-between gap-4 animate-in slide-in-from-bottom duration-300">
           <div className="space-y-0.5">
@@ -95,8 +125,9 @@ export default function PwaRegister() {
               <span>Install</span>
             </button>
             <button
-              onClick={() => setShowBanner(false)}
-              className="p-1.5 rounded-lg hover:bg-white/10 text-slate-400 hover:text-white text-xs"
+              onClick={handleDismissBanner}
+              className="p-1.5 rounded-lg hover:bg-white/10 text-slate-400 hover:text-white text-xs cursor-pointer"
+              title="Dismiss Popup"
             >
               ✕
             </button>

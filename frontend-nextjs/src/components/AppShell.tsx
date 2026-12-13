@@ -6,18 +6,9 @@ import { auth } from '../lib/firebase';
 import { StudentNavigation, MobileBottomNavigation } from './StudentNavigation';
 import LoginScreen from './LoginScreen';
 import {
-  Search,
-  Sparkles,
-  Flame,
-  Star,
   GraduationCap,
-  User as UserIcon,
   LogOut,
-  Bell,
-  BarChart3,
-  X,
-  TrendingUp,
-  Award
+  Download
 } from 'lucide-react';
 import {
   getStudentProgress,
@@ -43,12 +34,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     }
     return '5';
   });
-  const [streakDays, setStreakDays] = useState<number>(0);
-  const [xpPoints, setXpPoints] = useState<number>(0);
-  const [showAnalyticsModal, setShowAnalyticsModal] = useState<boolean>(false);
-  const [showLevelUpModal, setShowLevelUpModal] = useState<boolean>(false);
+  const [canInstallPwa, setCanInstallPwa] = useState<boolean>(false);
 
-  const academicLevel = xpPoints >= 1000 ? 'Level 3: Master Scholar 🎓' : xpPoints >= 300 ? 'Level 2: Curious Explorer 🏆' : 'Level 1: Novice Scholar ⭐';
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const handlePwaAvailable = () => setCanInstallPwa(true);
+      window.addEventListener('pwaInstallAvailable', handlePwaAvailable);
+      if ((window as any).__pwa_deferred_prompt) setCanInstallPwa(true);
+      return () => window.removeEventListener('pwaInstallAvailable', handlePwaAvailable);
+    }
+  }, []);
+
+  const handlePwaInstallHeaderClick = () => {
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('triggerPwaInstall'));
+    }
+  };
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (user) => {
@@ -59,9 +60,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         syncStudentProgressFromFirestore(user.uid).then((synced) => {
           const authGrade = synced.selectedGrade || getAuthoritativeClassForUser(user, user.uid);
           setSelectedGrade(authGrade);
-          setStreakDays(synced.streakDays || 0);
-          const realXp = (synced.completedChapters.length * 100) + (synced.quizScores.length * 50) + ((synced.eventsLedger || []).length * 20);
-          setXpPoints(realXp);
         }).catch(() => {
           const authGrade = getAuthoritativeClassForUser(user, user.uid);
           setSelectedGrade(authGrade);
@@ -72,8 +70,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         const local = getStudentProgress('guest');
         const authGrade = local.selectedGrade || (mockUser ? getAuthoritativeClassForUser(mockUser, 'guest') : '5');
         setSelectedGrade(authGrade);
-        setStreakDays(local.streakDays || 0);
-        setXpPoints((local.completedChapters.length * 100) + (local.quizScores.length * 50));
       }
     });
 
@@ -148,6 +144,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <GraduationCap className="w-3.5 h-3.5 text-teal-600" />
               <span>NCERT Class {selectedGrade}</span>
             </span>
+
+            {/* PWA Install Action Pinned to Top Header Bar */}
+            {canInstallPwa && (
+              <button
+                onClick={handlePwaInstallHeaderClick}
+                className="px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-300 text-xs font-black transition-all flex items-center gap-1 cursor-pointer shadow-2xs"
+                title="Install Gurukul AI App"
+              >
+                <Download className="w-3.5 h-3.5 text-teal-700" />
+                <span>📲 Install App</span>
+              </button>
+            )}
           </div>
 
           <div className="flex items-center gap-2">
