@@ -100,9 +100,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
   const [isBookmarked, setIsBookmarked] = useState<boolean>(false);
   const [isNeedPractice, setIsNeedPractice] = useState<boolean>(false);
 
-  // Dyslexia & Font Sizing Accessibility State
-  const [fontSize, setFontSize] = useState<'sm' | 'base' | 'lg' | 'xl'>('base');
-  const [isDyslexicFont, setIsDyslexicFont] = useState<boolean>(false);
   const [scrollProgress, setScrollProgress] = useState<number>(0);
   const [showDiagramLightbox, setShowDiagramLightbox] = useState<boolean>(false);
   const [diagramZoom, setDiagramZoom] = useState<number>(1);
@@ -716,32 +713,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
                 <Printer className="w-3.5 h-3.5" /> Printable PDF
               </button>
 
-              {/* Font Sizing Toolbar */}
-              <div className="flex items-center gap-1 bg-white p-1 rounded-xl border border-slate-200 font-bold">
-                <button
-                  onClick={() => setFontSize(prev => prev === 'xl' ? 'lg' : prev === 'lg' ? 'base' : 'sm')}
-                  className="px-2 py-0.5 hover:bg-slate-100 rounded text-slate-700 font-extrabold cursor-pointer"
-                  title="Smaller Font"
-                >
-                  A-
-                </button>
-                <button
-                  onClick={() => setFontSize(prev => prev === 'sm' ? 'base' : prev === 'base' ? 'lg' : 'xl')}
-                  className="px-2 py-0.5 hover:bg-slate-100 rounded text-slate-700 font-extrabold cursor-pointer"
-                  title="Larger Font"
-                >
-                  A+
-                </button>
-                <button
-                  onClick={() => setIsDyslexicFont(!isDyslexicFont)}
-                  className={`px-2 py-0.5 rounded text-[10px] font-black transition-all cursor-pointer ${
-                    isDyslexicFont ? 'bg-teal-600 text-white' : 'hover:bg-slate-100 text-slate-700'
-                  }`}
-                >
-                  {isDyslexicFont ? 'Dyslexic ON' : 'Dyslexia'}
-                </button>
-              </div>
-
               {/* Bookmark & Practice Buttons */}
               <div className="flex items-center gap-2">
                 <button
@@ -842,7 +813,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
               textToRead={getReadableText(contentData)}
               subject={subject}
               activeTab={CONTENT_TYPE_LABELS[activeTab] || activeTab}
-              onFontSizeChange={(sz) => setFontSize(sz === 'large' ? 'lg' : sz === 'xlarge' ? 'xl' : 'base')}
             />
           )}
 
@@ -869,10 +839,7 @@ export default function CatchAllChapterClient({ segments }: Props) {
             <div className={`grid grid-cols-1 ${isSplitView ? 'md:grid-cols-2' : 'grid-cols-1'} gap-6`}>
               <div className="space-y-6">
                 {contentData && (
-                  <div
-                    style={{ fontSize: fontSize === 'sm' ? '13px' : fontSize === 'lg' ? '18px' : fontSize === 'xl' ? '22px' : '15px' }}
-                    className={`bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm text-slate-900 leading-relaxed font-medium space-y-6 ${isDyslexicFont ? 'dyslexic-font-active' : ''}`}
-                  >
+                  <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm text-slate-900 leading-relaxed font-medium space-y-6">
                     {RendererRegistry.resolve({
                       grade,
                       subject,

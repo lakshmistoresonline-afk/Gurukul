@@ -12,7 +12,6 @@ interface NotesProps {
 
 export default function NotesComponent({ data, subject }: NotesProps) {
   const [activeSubTab, setActiveSubTab] = useState<string>('summary');
-  const [readerTheme, setReaderTheme] = useState<'light' | 'sepia' | 'dark'>('light');
 
   if (!data) {
     return <div className="p-8 text-center text-slate-500">No notes available.</div>;
@@ -51,12 +50,7 @@ export default function NotesComponent({ data, subject }: NotesProps) {
   const takeaways = data.importantTakeaways || data.key_takeaways || [];
   const stories = data.stories || data.mindmap_outline?.stories || [];
 
-  const themeCardClasses =
-    readerTheme === 'sepia'
-      ? 'bg-[#FBF0D9] text-[#4A3B32] border-[#E8D7B8] shadow-sm'
-      : readerTheme === 'dark'
-      ? 'bg-[#0F172A] text-[#F1F5F9] border-[#1E293B] shadow-sm'
-      : 'bg-white text-slate-900 border-slate-200 shadow-sm';
+  const themeCardClasses = 'bg-white text-slate-900 border-slate-200 shadow-sm';
 
   return (
     <div className={`space-y-6 p-4 rounded-3xl transition-all ${themeCardClasses}`}>
@@ -109,29 +103,6 @@ export default function NotesComponent({ data, subject }: NotesProps) {
               📚 Vocabulary ({combinedVocab.length})
             </button>
           )}
-        </div>
-
-        {/* Comfort Reader Mode Toggle */}
-        <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200 text-xs font-bold shrink-0">
-          <span className="text-[10px] text-slate-500 uppercase font-black px-1.5">Reader:</span>
-          <button
-            onClick={() => setReaderTheme('light')}
-            className={`px-2.5 py-1 rounded-lg transition-all cursor-pointer ${readerTheme === 'light' ? 'bg-white text-slate-900 shadow-2xs font-black' : 'text-slate-600 hover:text-slate-900'}`}
-          >
-            ☀️ Light
-          </button>
-          <button
-            onClick={() => setReaderTheme('sepia')}
-            className={`px-2.5 py-1 rounded-lg transition-all cursor-pointer ${readerTheme === 'sepia' ? 'bg-[#FBF0D9] text-[#4A3B32] shadow-2xs font-black border border-[#E8D7B8]' : 'text-slate-600 hover:text-slate-900'}`}
-          >
-            📜 Sepia
-          </button>
-          <button
-            onClick={() => setReaderTheme('dark')}
-            className={`px-2.5 py-1 rounded-lg transition-all cursor-pointer ${readerTheme === 'dark' ? 'bg-slate-900 text-teal-300 shadow-2xs font-black border border-slate-700' : 'text-slate-600 hover:text-slate-900'}`}
-          >
-            🌙 Dark
-          </button>
         </div>
       </div>
 

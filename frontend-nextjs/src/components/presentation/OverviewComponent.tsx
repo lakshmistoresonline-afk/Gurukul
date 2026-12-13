@@ -12,7 +12,6 @@ interface OverviewProps {
 
 export default React.memo(function OverviewComponent({ data, chapterTitle, unitTitle, subject }: OverviewProps) {
   const [activeSubTab, setActiveSubTab] = useState<string>('summary');
-  const [reflectionAnswer, setReflectionAnswer] = useState<string | null>(null);
   const [showStudioModal, setShowStudioModal] = useState<boolean>(false);
   const [videoLoadError, setVideoLoadError] = useState<boolean>(false);
   const [showLightboxModal, setShowLightboxModal] = useState<boolean>(false);
@@ -446,35 +445,6 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
               </div>
             </div>
           )}
-
-          {/* Interactive Pause & Reflect Checkpoint */}
-          <div className="p-6 sm:p-8 bg-gradient-to-br from-teal-50 to-emerald-50 border border-teal-200/85 rounded-3xl shadow-sm space-y-4">
-            <div className="flex items-center gap-2 text-teal-800 text-xs font-black uppercase tracking-wider">
-              <span>🧠 Pause & Reflect Checkpoint</span>
-            </div>
-            <h4 className="text-sm font-bold text-slate-900">
-              How confident are you in explaining the core theme of &ldquo;{chapterTitle || data.chapter_title || 'this chapter'}&rdquo;?
-            </h4>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <button
-                onClick={() => setReflectionAnswer('High Confidence 🌟')}
-                className={`px-4 py-2 rounded-xl text-xs font-extrabold border transition-all ${reflectionAnswer === 'High Confidence 🌟' ? 'bg-teal-600 text-white border-teal-600 shadow-md' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}
-              >
-                🌟 High Confidence
-              </button>
-              <button
-                onClick={() => setReflectionAnswer('Need Practice 🔍')}
-                className={`px-4 py-2 rounded-xl text-xs font-extrabold border transition-all ${reflectionAnswer === 'Need Practice 🔍' ? 'bg-amber-600 text-white border-amber-600 shadow-md' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}
-              >
-                🔍 Need Practice
-              </button>
-            </div>
-            {reflectionAnswer && (
-              <div className="p-3 bg-white/80 rounded-xl text-xs font-bold text-teal-900 border border-teal-200">
-                Recorded Response: &ldquo;{reflectionAnswer}&rdquo; — Keep up the fantastic curiosity!
-              </div>
-            )}
-          </div>
         </div>
       )}
 
