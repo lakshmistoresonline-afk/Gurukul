@@ -399,38 +399,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
     }
   };
 
-  const handleAiAction = async (action: string) => {
-    setTutorDrawerOpen(true);
-    setTutorLoading(true);
-
-    const actionText = action === 'explain' ? 'Explain this concept simply'
-      : action === 'example' ? 'Give me a real-world example'
-      : action === 'quiz' ? 'Quiz me on this chapter'
-      : 'Help me understand this lesson';
-
-    setTutorMessages(prev => [...prev, { sender: 'user', text: actionText }]);
-
-    try {
-      const response = await sendHybridTutorChat({
-        grade,
-        subject,
-        book,
-        part,
-        unit,
-        chapter_id: chapterId,
-        content_type: activeTab,
-        question: actionText,
-        action
-      });
-
-      setTutorMessages(prev => [...prev, { sender: 'ai', text: response.response, status: response.status }]);
-    } catch (err: any) {
-      setTutorMessages(prev => [...prev, { sender: 'ai', text: `⚠️ Unable to connect to AI Tutor: ${err.message || 'Network timeout.'}`, status: 'OFFLINE' }]);
-    } finally {
-      setTutorLoading(false);
-    }
-  };
-
   const handleSendTutorMessage = async () => {
     if (!tutorQuestion.trim() || tutorLoading) return;
     const msg = tutorQuestion.trim();
@@ -611,24 +579,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
             </div>
           </div>
         )}
-
-        {/* AI Quick Help Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-100 text-xs">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-slate-500 font-black flex items-center gap-1">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" /> AI Help:
-            </span>
-            <button onClick={() => handleAiAction('explain')} className="px-3 py-1 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-900 font-extrabold border border-teal-200 transition-all cursor-pointer">
-              Explain Simply
-            </button>
-            <button onClick={() => handleAiAction('example')} className="px-3 py-1 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-900 font-extrabold border border-indigo-200 transition-all cursor-pointer">
-              Give Example
-            </button>
-            <button onClick={() => handleAiAction('quiz')} className="px-3 py-1 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-900 font-extrabold border border-purple-200 transition-all cursor-pointer">
-              Quiz Me
-            </button>
-          </div>
-        </div>
 
         {/* Content Tabs Bar (Sticky Glassmorphism Header Bar) */}
         <div className="sticky top-0 z-30 backdrop-blur-md bg-white/90 p-2 rounded-2xl border border-slate-200/80 shadow-xs relative flex items-center">
