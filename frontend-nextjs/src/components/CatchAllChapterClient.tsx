@@ -96,33 +96,11 @@ export default function CatchAllChapterClient({ segments }: Props) {
   const [statusCode, setStatusCode] = useState<number | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  // Bookmarks & Need Practice state
-  const [isBookmarked, setIsBookmarked] = useState<boolean>(false);
-  const [isNeedPractice, setIsNeedPractice] = useState<boolean>(false);
-
   const [scrollProgress, setScrollProgress] = useState<number>(0);
   const [showDiagramLightbox, setShowDiagramLightbox] = useState<boolean>(false);
   const [diagramZoom, setDiagramZoom] = useState<number>(1);
-  const [searchQuery, setSearchQuery] = useState<string>('');
-  const [isSplitView, setIsSplitView] = useState<boolean>(false);
   const [isZenFocusMode, setIsZenFocusMode] = useState<boolean>(false);
   const [showToolsDrawer, setShowToolsDrawer] = useState<boolean>(false);
-  const [showCommandPalette, setShowCommandPalette] = useState<boolean>(false);
-
-  // Global Cmd+K / Ctrl+K Command Palette Keyboard Shortcut Listener
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault();
-        setShowCommandPalette(prev => !prev);
-      }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
-  const [splitSideContentType, setSplitSideContentType] = useState<string>('mindmaps');
-  const [splitSideData, setSplitSideData] = useState<any>(null);
-  const [loadingSplitSide, setLoadingSplitSide] = useState<boolean>(false);
 
   useEffect(() => {
     let ticking = false;
@@ -168,40 +146,9 @@ export default function CatchAllChapterClient({ segments }: Props) {
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, async (user) => {
       setCurrentUser(user);
-      const uid = user ? user.uid : 'guest';
-      const userProgress = user ? await syncStudentProgressFromFirestore(user.uid) : getStudentProgress('guest');
-      setIsBookmarked((userProgress.bookmarks || []).includes(canonicalIdentityKey));
-      setIsNeedPractice((userProgress.practiceMarked || []).includes(canonicalIdentityKey));
     });
     return () => unsubscribe();
   }, [canonicalIdentityKey]);
-
-  useEffect(() => {
-    if (isSplitView) {
-      async function loadSplitSide() {
-        try {
-          setLoadingSplitSide(true);
-          const identity = {
-            grade,
-            subject,
-            book,
-            part,
-            unit,
-            chapter_id: chapterId,
-            content_type: splitSideContentType
-          };
-          const res = await CurriculumApiClient.fetchContent(identity);
-          setSplitSideData(res.data);
-        } catch (e) {
-          console.warn('Failed to load split side content:', e);
-          setSplitSideData(null);
-        } finally {
-          setLoadingSplitSide(false);
-        }
-      }
-      loadSplitSide();
-    }
-  }, [isSplitView, splitSideContentType, grade, subject, book, part, unit, chapterId]);
 
   // Extract readable text for Audio Reader Toolbar
   const getReadableText = (data: any): string => {
@@ -432,18 +379,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
     loadContentForTab();
   }, [loadContentForTab]);
 
-  const handleToggleBookmark = async () => {
-    const uid = currentUser?.uid || 'guest';
-    const res = await toggleBookmarkStore(canonicalIdentityKey, uid);
-    setIsBookmarked(res.state.bookmarks.includes(canonicalIdentityKey));
-  };
-
-  const handleToggleNeedPractice = async () => {
-    const uid = currentUser?.uid || 'guest';
-    const res = await togglePracticeMarkedStore(canonicalIdentityKey, uid);
-    setIsNeedPractice(res.state.practiceMarked.includes(canonicalIdentityKey));
-  };
-
   const scrollStageBar = (direction: 'left' | 'right') => {
     const currIdx = availableTabs.findIndex(t => t.tab === activeTab);
     if (direction === 'left' && currIdx > 0) {
@@ -646,54 +581,23 @@ export default function CatchAllChapterClient({ segments }: Props) {
               Next <ArrowRight className="w-3.5 h-3.5" />
             </button>
 
-            {/* Global Cmd+K / Ctrl+K Command HUD Button */}
-            <button
-              onClick={() => setShowCommandPalette(true)}
-              className="px-3 py-1.5 rounded-xl text-xs font-black bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 transition-all flex items-center gap-1.5 cursor-pointer shadow-2xs"
-              title="Open Spotlight Command Palette (Cmd+K)"
-            >
-              <span>⌘K HUD</span>
-            </button>
-
-            {/* Collapsible Tools & Comfort Drawer Toggle */}
+            {/* Collapsible Tools Drawer Toggle */}
             <button
               onClick={() => setShowToolsDrawer(!showToolsDrawer)}
               className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1 ${
                 showToolsDrawer ? 'bg-indigo-600 text-white border-indigo-700' : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
               }`}
-              title="Toggle Tools & Comfort Options"
+              title="Toggle Tools"
             >
               ⚙️ Tools {showToolsDrawer ? '▲' : '▼'}
             </button>
           </div>
         </div>
 
-        {/* Collapsible Tools Drawer (Keeps Main Screen Clean & Space-Maximized) */}
+        {/* Collapsible Tools Drawer */}
         {showToolsDrawer && (
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-2xl space-y-3 animate-in fade-in duration-150">
             <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
-              {/* In-Page Text Search */}
-              <div className="relative w-full sm:w-64">
-                <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-2.5" />
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search in chapter..."
-                  className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500"
-                />
-              </div>
-
-              {/* Split View Toggle */}
-              <button
-                onClick={() => setIsSplitView(!isSplitView)}
-                className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1 ${
-                  isSplitView ? 'bg-indigo-600 text-white border-indigo-700' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
-                }`}
-              >
-                <Columns className="w-3.5 h-3.5" /> {isSplitView ? 'Split View ON' : 'Split View'}
-              </button>
-
               {/* Zen Focus Mode */}
               <button
                 onClick={() => setIsZenFocusMode(!isZenFocusMode)}
@@ -704,37 +608,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
                 {isZenFocusMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
                 {isZenFocusMode ? 'Exit Zen Mode' : 'Zen Focus Mode'}
               </button>
-
-              {/* Printable PDF */}
-              <button
-                onClick={() => window.print()}
-                className="px-3 py-1.5 rounded-xl text-xs font-black bg-white text-indigo-700 border border-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1 cursor-pointer"
-              >
-                <Printer className="w-3.5 h-3.5" /> Printable PDF
-              </button>
-
-              {/* Bookmark & Practice Buttons */}
-              <div className="flex items-center gap-2">
-                <button
-                  onClick={handleToggleBookmark}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer ${
-                    isBookmarked ? 'bg-amber-100 text-amber-900 border-amber-300' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
-                  }`}
-                >
-                  <Bookmark className="w-3.5 h-3.5 inline mr-1" />
-                  {isBookmarked ? 'Bookmarked' : 'Bookmark'}
-                </button>
-
-                <button
-                  onClick={handleToggleNeedPractice}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer ${
-                    isNeedPractice ? 'bg-rose-100 text-rose-900 border-rose-300' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
-                  }`}
-                >
-                  <Target className="w-3.5 h-3.5 inline mr-1" />
-                  {isNeedPractice ? 'Marked Practice' : 'Mark for Practice'}
-                </button>
-              </div>
             </div>
           </div>
         )}
@@ -836,77 +709,17 @@ export default function CatchAllChapterClient({ segments }: Props) {
           )}
 
           {!loading && statusCode === 200 && (
-            <div className={`grid grid-cols-1 ${isSplitView ? 'md:grid-cols-2' : 'grid-cols-1'} gap-6`}>
-              <div className="space-y-6">
-                {contentData && (
-                  <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm text-slate-900 leading-relaxed font-medium space-y-6">
-                    {RendererRegistry.resolve({
-                      grade,
-                      subject,
-                      book,
-                      part,
-                      contentType: activeTab,
-                      data: contentData
-                    })}
-                  </div>
-                )}
-              </div>
-
-              {isSplitView && (
-                <div className="bg-white border border-indigo-200 rounded-3xl p-6 shadow-sm space-y-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-indigo-100 pb-3">
-                    <span className="text-xs font-black text-indigo-900 uppercase font-mono tracking-wider flex items-center gap-1.5">
-                      <Zap className="w-4 h-4 text-amber-500 fill-amber-500" /> Dynamic Reference View
-                    </span>
-                    <div className="flex items-center gap-1 bg-indigo-50 p-1 rounded-xl border border-indigo-200">
-                      {[
-                        { id: 'mindmaps', label: '🧠 Mindmap' },
-                        { id: 'flashcards', label: '⚡ Flashcards' },
-                        { id: 'foundational', label: '🎯 Foundational' },
-                        { id: 'master', label: '🏆 Master' }
-                      ].map((t) => (
-                        <button
-                          key={t.id}
-                          onClick={() => setSplitSideContentType(t.id)}
-                          className={`px-2.5 py-1 rounded-lg text-[10px] font-black transition-all cursor-pointer ${
-                            splitSideContentType === t.id
-                              ? 'bg-indigo-600 text-white shadow-2xs'
-                              : 'text-indigo-700 hover:bg-indigo-100'
-                          }`}
-                        >
-                          {t.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="text-xs font-medium text-slate-700 space-y-3 leading-relaxed min-h-[300px]">
-                    {loadingSplitSide && (
-                      <div className="p-12 text-center text-slate-500 flex flex-col items-center justify-center space-y-2">
-                        <Loader2 className="w-6 h-6 animate-spin text-indigo-600" />
-                        <span className="text-xs font-bold text-slate-600">Loading {splitSideContentType}...</span>
-                      </div>
-                    )}
-
-                    {!loadingSplitSide && splitSideData && (
-                      <div>
-                        {RendererRegistry.resolve({
-                          grade,
-                          subject,
-                          book,
-                          part,
-                          contentType: splitSideContentType,
-                          data: splitSideData
-                        })}
-                      </div>
-                    )}
-
-                    {!loadingSplitSide && !splitSideData && (
-                      <div className="p-8 text-center text-slate-500 font-semibold bg-slate-50 rounded-2xl border border-slate-200">
-                        Reference content currently unavailable for {splitSideContentType}.
-                      </div>
-                    )}
-                  </div>
+            <div className="space-y-6">
+              {contentData && (
+                <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm text-slate-900 leading-relaxed font-medium space-y-6">
+                  {RendererRegistry.resolve({
+                    grade,
+                    subject,
+                    book,
+                    part,
+                    contentType: activeTab,
+                    data: contentData
+                  })}
                 </div>
               )}
             </div>
@@ -1055,61 +868,6 @@ export default function CatchAllChapterClient({ segments }: Props) {
                   unoptimized
                 />
               </div>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Global Glassmorphic Command Palette Modal (Cmd+K / Ctrl+K) */}
-      {showCommandPalette && (
-        <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-start justify-center pt-20 p-4 animate-in fade-in duration-150 select-none">
-          <div className="bg-white rounded-3xl border border-slate-200 shadow-2xl max-w-xl w-full p-5 space-y-4">
-            <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-              <div className="flex items-center gap-2 text-xs font-black text-slate-900">
-                <Sparkles className="w-4 h-4 text-teal-600" />
-                <span>Spotlight Command HUD (Class {grade} {subject})</span>
-              </div>
-              <button
-                onClick={() => setShowCommandPalette(false)}
-                className="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs flex items-center justify-center transition-all cursor-pointer"
-              >
-                ✕
-              </button>
-            </div>
-
-            <div className="relative">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search chapters, concepts, or jump to modules..."
-                autoFocus
-                className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500"
-              />
-            </div>
-
-            <div className="space-y-1.5 pt-1 max-h-64 overflow-y-auto">
-              <div className="text-[10px] font-black uppercase tracking-wider text-slate-400 px-2">Quick Module Workspaces</div>
-              {Object.entries(CONTENT_TYPE_LABELS).map(([tabKey, label]) => (
-                <button
-                  key={tabKey}
-                  onClick={() => {
-                    setActiveTab(tabKey);
-                    setShowCommandPalette(false);
-                  }}
-                  className={`w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-between transition-all cursor-pointer ${
-                    activeTab === tabKey ? 'bg-teal-50 text-teal-900 border border-teal-200 font-extrabold shadow-2xs' : 'hover:bg-slate-100 text-slate-700'
-                  }`}
-                >
-                  <span>{label}</span>
-                  <span className="text-[10px] font-mono text-slate-400 uppercase font-black">Jump →</span>
-                </button>
-              ))}
-            </div>
-
-            <div className="text-center pt-2 text-[10px] text-slate-400 font-medium border-t border-slate-100">
-              Press <strong>ESC</strong> or <strong>⌘K</strong> to close Spotlight HUD
             </div>
           </div>
         </div>
