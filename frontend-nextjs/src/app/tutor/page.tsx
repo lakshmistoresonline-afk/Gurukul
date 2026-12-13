@@ -42,6 +42,8 @@ export default function AiTutorPage() {
   const [isListening, setIsListening] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
+  const [isSocraticMode, setIsSocraticMode] = useState<boolean>(true);
+  const [autoSpeak, setAutoSpeak] = useState<boolean>(false);
 
   const handleVoiceInput = () => {
     if (isListening) {
@@ -274,6 +276,10 @@ export default function AiTutorPage() {
     }
 
     try {
+      const formattedQuestion = isSocraticMode
+        ? `${queryText}\n\n[SOCRATIC_INSTRUCTION: Lead me step-by-step with guiding questions to help me discover the answer independently according to NCERT pedagogy.]`
+        : queryText;
+
       const response = await sendHybridTutorChat({
         grade: selectedGrade,
         subject: reqSubj,
@@ -282,7 +288,7 @@ export default function AiTutorPage() {
         unit: reqUnit,
         chapter_id: reqChId,
         content_type: 'overview',
-        question: queryText,
+        question: formattedQuestion,
         engineMode: engineMode
       });
 
@@ -308,6 +314,10 @@ export default function AiTutorPage() {
         setNcertChatHistory(prev => [...prev, aiMsg]);
       } else {
         setWorldChatHistory(prev => [...prev, aiMsg]);
+      }
+
+      if (autoSpeak && response.response) {
+        handleSpeechToggle(aiMsgId, response.response);
       }
     } catch (err: any) {
       const isOllamaDown = (err?.message || '').includes('404') || (err?.message || '').includes('starting') || (err?.message || '').includes('unavailable');
@@ -546,6 +556,39 @@ export default function AiTutorPage() {
               Ask any question across NCERT Class {selectedGrade} textbooks, step-by-step math, science, coding, or world knowledge!
             </p>
           </div>
+        </div>
+      </div>
+
+      {/* Socratic Mode & Voice Control Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-white p-3 sm:p-4 rounded-2xl border border-slate-200 shadow-xs">
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            onClick={() => setIsSocraticMode(!isSocraticMode)}
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border ${
+              isSocraticMode
+                ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+                : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+            }`}
+          >
+            <span>🤔 Socratic Mode {isSocraticMode ? 'ON (Guiding Questions)' : 'OFF (Direct Answers)'}</span>
+          </button>
+
+          <button
+            onClick={() => setAutoSpeak(!autoSpeak)}
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border ${
+              autoSpeak
+                ? 'bg-teal-600 text-white border-teal-600 shadow-xs'
+                : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+            }`}
+          >
+            {autoSpeak ? <Volume2 className="w-3.5 h-3.5" /> : <VolumeX className="w-3.5 h-3.5" />}
+            <span>Auto Voice Read {autoSpeak ? 'ON' : 'OFF'}</span>
+          </button>
+        </div>
+
+        <div className="text-[11px] font-bold text-slate-500 flex items-center gap-1.5">
+          <ShieldCheck className="w-3.5 h-3.5 text-teal-600" />
+          <span>NCERT Grade {selectedGrade} Aligned Socratic Tutor</span>
         </div>
       </div>
 
