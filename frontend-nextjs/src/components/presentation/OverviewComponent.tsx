@@ -481,7 +481,7 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
             {objectives.map((obj: any, idx: number) => (
               <li key={idx} className="flex items-start gap-3 p-4 bg-slate-50 border border-slate-100 rounded-2xl text-slate-700 text-sm font-medium">
                 <span className="flex-shrink-0 w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center text-xs">✓</span>
-                <span>{typeof obj === 'string' ? obj : obj.title || obj.objective || JSON.stringify(obj)}</span>
+                <span>{renderSafeText(obj)}</span>
               </li>
             ))}
           </ul>
@@ -495,7 +495,7 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
           <div className="space-y-3">
             {takeaways.map((t: any, idx: number) => (
               <div key={idx} className="p-4 bg-amber-50/50 border border-amber-100 rounded-2xl text-slate-800 text-sm leading-relaxed font-medium">
-                {typeof t === 'string' ? t : t.takeaway || t.text || JSON.stringify(t)}
+                {renderSafeText(t)}
               </div>
             ))}
           </div>
