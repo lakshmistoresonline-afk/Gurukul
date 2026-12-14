@@ -35,9 +35,11 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
   const summary = chData.executive_summary || chData.core_summary || chData.summary || chData.overview || chData.description || chData.storyboard_narrative || data.summary || data.overview || '';
   const theme = chData.centralTheme || chData.central_theme || chData.theme_and_moral || data.centralTheme || (summary ? (summary.length > 200 ? summary.slice(0, 200) + '...' : summary) : chapterTitle) || 'Chapter Core Concept';
-  const objectives = chData.learningObjectives || chData.pedagogical_objectives || chData.key_concepts || data.learningObjectives || [];
-  const takeaways = chData.importantTakeaways || chData.key_takeaways || data.importantTakeaways || [];
-  const terms = chData.key_terms || chData.keyTerminology || chData.vocabulary || data.keyTerminology || [];
+
+  const safeArray = (val: any) => Array.isArray(val) ? val : (val && typeof val === 'object') ? Object.values(val) : [];
+  const objectives = safeArray(chData.learningObjectives || chData.pedagogical_objectives || chData.key_concepts || data.learningObjectives || []);
+  const takeaways = safeArray(chData.importantTakeaways || chData.key_takeaways || data.importantTakeaways || []);
+  const terms = safeArray(chData.key_terms || chData.keyTerminology || chData.vocabulary || data.keyTerminology || []);
 
   const chNum = chData.chapter_number || data.chapter_number || 1;
   const chNumStr = String(chNum).padStart(2, '0');

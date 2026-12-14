@@ -16,7 +16,8 @@ export default function MindmapComponent({ data }: MindmapProps) {
 
   const rootNode = renderSafeText(mapData.root_node || mapData.root_topic || mapData.root || mapData.central_node || mapData.chapter_title || chData.chapter_title || data.chapter_title || 'Central Concept');
   const centralTheme = renderSafeText(mapData.central_theme || mapData.central_node || mapData.theme || chData.central_theme || '');
-  const subNodes = mapData.sub_nodes || mapData.branches || mapData.nodes || mapData.main_branches || mapData.sub_branches || [];
+  const rawSubNodes = mapData.sub_nodes || mapData.branches || mapData.nodes || mapData.main_branches || mapData.sub_branches || [];
+  const subNodes = Array.isArray(rawSubNodes) ? rawSubNodes : (rawSubNodes && typeof rawSubNodes === 'object') ? Object.values(rawSubNodes) : [];
 
   return (
     <div className="space-y-8">
