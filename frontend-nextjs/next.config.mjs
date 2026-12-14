@@ -8,6 +8,16 @@ const nextConfig = {
       { protocol: 'https', hostname: 'notebooklm.google.com' },
     ],
   },
+  async headers() {
+    return [
+      {
+        source: '/ProcessedContent/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
+        ],
+      },
+    ];
+  },
   reactStrictMode: true,
   swcMinify: true,
 };

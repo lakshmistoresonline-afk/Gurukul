@@ -11,11 +11,55 @@ const QuizComponent = dynamic(() => import('./QuizComponent'), { ssr: false });
 const QuestionPapersComponent = dynamic(() => import('./QuestionPapersComponent'), { ssr: false });
 
 const HindiNotesComponent = dynamic(() => import('./HindiNotesComponent'), { ssr: false });
+const HindiMasterComponent = dynamic(() => import('./HindiMasterComponent'), { ssr: false });
 const MathsNotesComponent = dynamic(() => import('./MathsNotesComponent'), { ssr: false });
+const MathsMasterComponent = dynamic(() => import('./MathsMasterComponent'), { ssr: false });
+const ScienceMasterComponent = dynamic(() => import('./ScienceMasterComponent'), { ssr: false });
 const Class6MathsMasterComponent = dynamic(() => import('./Class6/Class6MathsMasterComponent'), { ssr: false });
 const Class6MathsMindmapComponent = dynamic(() => import('./Class6/Class6MathsMindmapComponent'), { ssr: false });
 const Class7UniversalNotesComponent = dynamic(() => import('./Class7/Class7UniversalNotesComponent'), { ssr: false });
 const Class7UniversalMasterComponent = dynamic(() => import('./Class7/Class7UniversalMasterComponent'), { ssr: false });
+
+// Dedicated Subject Processing Components
+const EnglishOverviewComponent = dynamic(() => import('./english/EnglishOverviewComponent'), { ssr: false });
+const EnglishNotesComponent = dynamic(() => import('./english/EnglishNotesComponent'), { ssr: false });
+const EnglishFoundationalComponent = dynamic(() => import('./english/EnglishFoundationalComponent'), { ssr: false });
+const EnglishMindmapComponent = dynamic(() => import('./english/EnglishMindmapComponent'), { ssr: false });
+const EnglishFlashcardsComponent = dynamic(() => import('./english/EnglishFlashcardsComponent'), { ssr: false });
+const EnglishQuizComponent = dynamic(() => import('./english/EnglishQuizComponent'), { ssr: false });
+const EnglishMasterComponent = dynamic(() => import('./english/EnglishMasterComponent'), { ssr: false });
+const EnglishQuestionPapersComponent = dynamic(() => import('./english/EnglishQuestionPapersComponent'), { ssr: false });
+
+const HindiOverviewComponent = dynamic(() => import('./hindi/HindiOverviewComponent'), { ssr: false });
+const HindiFoundationalComponent = dynamic(() => import('./hindi/HindiFoundationalComponent'), { ssr: false });
+const HindiMindmapComponent = dynamic(() => import('./hindi/HindiMindmapComponent'), { ssr: false });
+const HindiFlashcardsComponent = dynamic(() => import('./hindi/HindiFlashcardsComponent'), { ssr: false });
+const HindiQuizComponent = dynamic(() => import('./hindi/HindiQuizComponent'), { ssr: false });
+const HindiQuestionPapersComponent = dynamic(() => import('./hindi/HindiQuestionPapersComponent'), { ssr: false });
+
+const MathsOverviewComponent = dynamic(() => import('./maths/MathsOverviewComponent'), { ssr: false });
+const MathsFoundationalComponent = dynamic(() => import('./maths/MathsFoundationalComponent'), { ssr: false });
+const MathsMindmapComponent = dynamic(() => import('./maths/MathsMindmapComponent'), { ssr: false });
+const MathsFlashcardsComponent = dynamic(() => import('./maths/MathsFlashcardsComponent'), { ssr: false });
+const MathsQuizComponent = dynamic(() => import('./maths/MathsQuizComponent'), { ssr: false });
+const MathsQuestionPapersComponent = dynamic(() => import('./maths/MathsQuestionPapersComponent'), { ssr: false });
+
+const ScienceOverviewComponent = dynamic(() => import('./science/ScienceOverviewComponent'), { ssr: false });
+const ScienceNotesComponent = dynamic(() => import('./science/ScienceNotesComponent'), { ssr: false });
+const ScienceFoundationalComponent = dynamic(() => import('./science/ScienceFoundationalComponent'), { ssr: false });
+const ScienceMindmapComponent = dynamic(() => import('./science/ScienceMindmapComponent'), { ssr: false });
+const ScienceFlashcardsComponent = dynamic(() => import('./science/ScienceFlashcardsComponent'), { ssr: false });
+const ScienceQuizComponent = dynamic(() => import('./science/ScienceQuizComponent'), { ssr: false });
+const ScienceQuestionPapersComponent = dynamic(() => import('./science/ScienceQuestionPapersComponent'), { ssr: false });
+
+const SocialOverviewComponent = dynamic(() => import('./social/SocialOverviewComponent'), { ssr: false });
+const SocialNotesComponent = dynamic(() => import('./social/SocialNotesComponent'), { ssr: false });
+const SocialFoundationalComponent = dynamic(() => import('./social/SocialFoundationalComponent'), { ssr: false });
+const SocialMindmapComponent = dynamic(() => import('./social/SocialMindmapComponent'), { ssr: false });
+const SocialFlashcardsComponent = dynamic(() => import('./social/SocialFlashcardsComponent'), { ssr: false });
+const SocialQuizComponent = dynamic(() => import('./social/SocialQuizComponent'), { ssr: false });
+const SocialMasterComponent = dynamic(() => import('./social/SocialMasterComponent'), { ssr: false });
+const SocialQuestionPapersComponent = dynamic(() => import('./social/SocialQuestionPapersComponent'), { ssr: false });
 
 export interface RendererResolutionParams {
   grade: string;
@@ -75,28 +119,76 @@ class RendererRegistry {
 
     let Component = this.get(exactKey);
 
-    // Universal Content Type Fallback
+    // Dedicated Subject Processing Component Fallback
     if (!Component) {
-      if (ct === 'overview') Component = OverviewComponent;
+      if (ct === 'overview') {
+        if (subject === 'english') Component = EnglishOverviewComponent;
+        else if (subject === 'hindi') Component = HindiOverviewComponent;
+        else if (subject === 'mathematics') Component = MathsOverviewComponent;
+        else if (subject === 'science') Component = ScienceOverviewComponent;
+        else if (subject === 'social_science') Component = SocialOverviewComponent;
+        else Component = OverviewComponent;
+      }
       else if (ct === 'notes') {
         if (params.data?.m1_zero_omission_notes || ['7', '8', '9'].includes(grade)) Component = Class7UniversalNotesComponent;
         else if (subject === 'hindi') Component = HindiNotesComponent;
         else if (subject === 'mathematics') Component = MathsNotesComponent;
+        else if (subject === 'english') Component = EnglishNotesComponent;
+        else if (subject === 'science') Component = ScienceNotesComponent;
+        else if (subject === 'social_science') Component = SocialNotesComponent;
         else Component = NotesComponent;
       }
       else if (ct === 'master') {
         if (params.data?.m1_zero_omission_notes || params.data?.zero_omission_notes || ['7', '8', '9'].includes(grade)) Component = Class7UniversalMasterComponent;
         else if (grade === '6' && subject === 'mathematics') Component = Class6MathsMasterComponent;
+        else if (subject === 'english') Component = EnglishMasterComponent;
+        else if (subject === 'hindi') Component = HindiMasterComponent;
+        else if (subject === 'mathematics') Component = MathsMasterComponent;
+        else if (subject === 'science') Component = ScienceMasterComponent;
+        else if (subject === 'social_science') Component = SocialMasterComponent;
         else Component = MasterComponent;
       }
-      else if (ct === 'foundational') Component = FoundationalComponent;
-      else if (ct === 'flashcards') Component = FlashcardsComponent;
+      else if (ct === 'foundational') {
+        if (subject === 'english') Component = EnglishFoundationalComponent;
+        else if (subject === 'hindi') Component = HindiFoundationalComponent;
+        else if (subject === 'mathematics') Component = MathsFoundationalComponent;
+        else if (subject === 'science') Component = ScienceFoundationalComponent;
+        else if (subject === 'social_science') Component = SocialFoundationalComponent;
+        else Component = FoundationalComponent;
+      }
+      else if (ct === 'flashcards') {
+        if (subject === 'english') Component = EnglishFlashcardsComponent;
+        else if (subject === 'hindi') Component = HindiFlashcardsComponent;
+        else if (subject === 'mathematics') Component = MathsFlashcardsComponent;
+        else if (subject === 'science') Component = ScienceFlashcardsComponent;
+        else if (subject === 'social_science') Component = SocialFlashcardsComponent;
+        else Component = FlashcardsComponent;
+      }
       else if (ct === 'mindmaps') {
         if (grade === '6' && subject === 'mathematics') Component = Class6MathsMindmapComponent;
+        else if (subject === 'english') Component = EnglishMindmapComponent;
+        else if (subject === 'hindi') Component = HindiMindmapComponent;
+        else if (subject === 'mathematics') Component = MathsMindmapComponent;
+        else if (subject === 'science') Component = ScienceMindmapComponent;
+        else if (subject === 'social_science') Component = SocialMindmapComponent;
         else Component = MindmapComponent;
       }
-      else if (ct === 'quiz') Component = QuizComponent;
-      else if (ct === 'question_papers') Component = QuestionPapersComponent;
+      else if (ct === 'quiz') {
+        if (subject === 'english') Component = EnglishQuizComponent;
+        else if (subject === 'hindi') Component = HindiQuizComponent;
+        else if (subject === 'mathematics') Component = MathsQuizComponent;
+        else if (subject === 'science') Component = ScienceQuizComponent;
+        else if (subject === 'social_science') Component = SocialQuizComponent;
+        else Component = QuizComponent;
+      }
+      else if (ct === 'question_papers') {
+        if (subject === 'english') Component = EnglishQuestionPapersComponent;
+        else if (subject === 'hindi') Component = HindiQuestionPapersComponent;
+        else if (subject === 'mathematics') Component = MathsQuestionPapersComponent;
+        else if (subject === 'science') Component = ScienceQuestionPapersComponent;
+        else if (subject === 'social_science') Component = SocialQuestionPapersComponent;
+        else Component = QuestionPapersComponent;
+      }
     }
 
     if (!Component) {

@@ -379,6 +379,26 @@ export default function CatchAllChapterClient({ segments }: Props) {
     loadContentForTab();
   }, [loadContentForTab]);
 
+  // Background Pre-Fetcher for 0ms Instant Tab Switching
+  useEffect(() => {
+    if (segments.length < 6 || !grade || !chapterId) return;
+
+    const prefetchTabs = ['overview', 'notes', 'foundational', 'mindmaps', 'flashcards', 'quiz', 'master', 'question_papers'];
+    prefetchTabs.forEach((tab) => {
+      if (tab !== activeTab) {
+        CurriculumApiClient.fetchContent({
+          grade,
+          subject,
+          book,
+          part,
+          unit,
+          chapter_id: chapterId,
+          content_type: tab
+        }).catch(() => {});
+      }
+    });
+  }, [grade, subject, book, part, unit, chapterId, activeTab, segments.length]);
+
   const scrollStageBar = (direction: 'left' | 'right') => {
     const currIdx = availableTabs.findIndex(t => t.tab === activeTab);
     if (direction === 'left' && currIdx > 0) {

@@ -171,28 +171,31 @@ export class CurriculumApiClient {
 
     const isCloudHost = typeof window !== 'undefined' && !window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1');
 
-    // 1. Try Static ProcessedContent Asset Candidates FIRST for 0ms load speed
+    // 1. Try Static ProcessedContent Asset Candidates IN PARALLEL for ~20ms ultra-fast load speed
     if (typeof window !== 'undefined') {
       const candidates = getProcessedContentCandidateUrls(identity);
-      for (const staticUrl of candidates) {
-        try {
-          const staticRes = await fetch(staticUrl);
-          if (staticRes.ok) {
-            const staticData = await staticRes.json();
-            if (staticData) {
-              const response: ChapterContentResponse = {
-                identity,
-                contentType: identity.content_type || 'overview',
-                status: 'PASS',
-                data: staticData
-              };
-              contentCacheMap.set(cacheKey, response);
-              setCachedChapterJson(cacheKey, response);
-              return response;
-            }
+      try {
+        const parallelFetches = candidates.map(async (staticUrl) => {
+          const res = await fetch(staticUrl);
+          if (res.ok) {
+            const data = await res.json();
+            if (data) return data;
           }
-        } catch {}
-      }
+          throw new Error('Static candidate invalid');
+        });
+        const staticData = await Promise.any(parallelFetches);
+        if (staticData) {
+          const response: ChapterContentResponse = {
+            identity,
+            contentType: identity.content_type || 'overview',
+            status: 'PASS',
+            data: staticData
+          };
+          contentCacheMap.set(cacheKey, response);
+          setCachedChapterJson(cacheKey, response);
+          return response;
+        }
+      } catch {}
     }
 
     // 2. Try Authoritative Backend API (Local / Custom Configured API)
