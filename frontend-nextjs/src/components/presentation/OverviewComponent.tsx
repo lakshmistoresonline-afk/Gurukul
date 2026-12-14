@@ -237,10 +237,33 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
 
           {theme && (
             <div className="p-6 sm:p-8 bg-white rounded-3xl border border-slate-200 shadow-sm space-y-3">
-              <h3 className="text-xs font-black tracking-widest text-indigo-600 uppercase">The Big Idea & Theme</h3>
+              <h3 className="text-xs font-black tracking-widest text-indigo-600 uppercase">The Big Idea &amp; Theme</h3>
               <p className="text-slate-800 text-base font-semibold leading-relaxed">
                 {renderSafeText(theme)}
               </p>
+            </div>
+          )}
+
+          {/* Interactive Storyboard & Narrative Arc */}
+          {chData.interactive_storyboard && (
+            <div className="p-6 sm:p-8 bg-white rounded-3xl border border-slate-200 shadow-sm space-y-4">
+              <div className="flex items-center gap-3 border-b border-slate-100 pb-3">
+                <span className="text-xl">📖</span>
+                <div>
+                  <h3 className="text-xs font-black tracking-widest text-indigo-600 uppercase">Interactive Storyboard &amp; Narrative Arc</h3>
+                  <h4 className="text-base font-black text-slate-900">{renderSafeText(chapterTitle || 'Chapter Narrative')}</h4>
+                </div>
+              </div>
+              {Array.isArray(chData.interactive_storyboard.story_arc) && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                  {chData.interactive_storyboard.story_arc.map((arc: any, idx: number) => (
+                    <div key={idx} className="p-4 bg-indigo-50/50 border border-indigo-100 rounded-2xl space-y-1">
+                      <div className="text-[10px] font-black uppercase text-indigo-600">Phase #{idx + 1}</div>
+                      <div className="text-xs font-black text-indigo-950">{renderSafeText(arc)}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           )}
 
