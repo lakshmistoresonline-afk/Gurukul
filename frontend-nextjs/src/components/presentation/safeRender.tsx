@@ -9,6 +9,11 @@ export function renderSafeText(val: any): string {
   }
   if (typeof val === 'object') {
     try {
+      if (typeof val.section_title === 'string' && typeof val.content === 'string') {
+        return `${val.section_title}: ${val.content}`;
+      }
+      if (typeof val.section_title === 'string') return val.section_title;
+      if (typeof val.content === 'string') return val.content;
       if (typeof val.text === 'string') return val.text;
       if (typeof val.summary === 'string') return val.summary;
       if (typeof val.overview === 'string') return val.overview;
@@ -21,23 +26,23 @@ export function renderSafeText(val: any): string {
       if (typeof val.back_content === 'string') return val.back_content;
       if (typeof val.big_idea_summary === 'string') return val.big_idea_summary;
       if ('term' in val && 'definition' in val) {
-        return `${val.term}: ${val.definition}`;
+        return `${renderSafeText(val.term)}: ${renderSafeText(val.definition)}`;
       }
       if ('heading' in val && 'content' in val) {
-        return `${val.heading}: ${val.content}`;
+        return `${renderSafeText(val.heading)}: ${renderSafeText(val.content)}`;
       }
       if ('misconception' in val && 'correction' in val) {
-        return `Misconception: ${val.misconception} | Correction: ${val.correction}`;
+        return `Misconception: ${renderSafeText(val.misconception)} | Correction: ${renderSafeText(val.correction)}`;
       }
 
       const keys = Object.keys(val);
       if (keys.length === 0) return '';
+      const parts: string[] = [];
       for (const k of keys) {
-        if (typeof val[k] === 'string' && val[k].length > 0) {
-          return val[k];
-        }
+        const str = renderSafeText(val[k]);
+        if (str) parts.push(str);
       }
-      return JSON.stringify(val);
+      return parts.join(' | ');
     } catch {
       return '';
     }
@@ -76,7 +81,7 @@ export function SafeStructuredCard({ item }: { item: any }) {
     }
 
     // 2. Special Handling for Terms, Definitions & Vocab Cards
-    const term = item.term || item.word || item.heading || item.title || item.name || '';
+    const term = item.term || item.word || item.heading || item.title || item.name || item.section_title || '';
     const def = item.definition || item.meaning || item.content || item.description || item.summary || item.text || '';
     const example = item.example || item.contextual_importance || item.context || '';
 
@@ -91,7 +96,7 @@ export function SafeStructuredCard({ item }: { item: any }) {
         {/* Deep Recursive Rendering for All Additional Unhandled Keys */}
         {entries.map(([k, v]) => {
           const kLower = k.toLowerCase();
-          if (['term', 'word', 'heading', 'title', 'name', 'definition', 'meaning', 'content', 'description', 'summary', 'text', 'example', 'contextual_importance', 'context'].includes(kLower)) {
+          if (['term', 'word', 'heading', 'title', 'name', 'section_title', 'definition', 'meaning', 'content', 'description', 'summary', 'text', 'example', 'contextual_importance', 'context'].includes(kLower)) {
             return null;
           }
           if (v === null || v === undefined || v === '') return null;
