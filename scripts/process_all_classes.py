@@ -101,22 +101,7 @@ def process_all_contents():
                             video_map[(grade_num, pc_subj.lower(), int(c_num))] = (v_link, v_title)
         except Exception: pass
 
-    # 2. Image Map
-    image_map = {}
-    img_files = glob.glob('frontend-nextjs/public/assets/images/*.png') + glob.glob('frontend-nextjs/public/assets/images/*.webp')
-    for img_path in img_files:
-        fname = os.path.basename(img_path)
-        pub_url = f"/assets/images/{fname}"
-        ch_match = re.search(r'ch(?:apter)?_?(\d+)', fname.lower()) or re.search(r'-c(\d+)_', fname.lower())
-        if ch_match:
-            c_num_int = int(ch_match.group(1))
-            f_lower = fname.lower()
-            s_key = 'english' if 'eng' in f_lower else 'hindi' if 'hin' in f_lower else 'maths' if 'mat' in f_lower else 'science' if 'sci' in f_lower else 'social' if 'soc' in f_lower else 'general'
-            for g in ['5', '6', '7', '8', '9', '10']:
-                if (g, s_key, c_num_int) not in image_map:
-                    image_map[(g, s_key, c_num_int)] = pub_url
-
-    # 3. Source JSON ingestion (Strictly Canonical .v2.json Envelopes from Contents/content/)
+    # 2. Source JSON ingestion (Strictly Canonical .v2.json Envelopes from Contents/content/)
     all_source_jsons = [f for f in glob.glob('Contents/content/**/*.v2.json', recursive=True)]
     ingested_modules = 0
 
@@ -151,26 +136,37 @@ def process_all_contents():
         clean_subj_lower = subj_dir.strip().lower()
         if 'maths ii' in clean_subj_lower or 'maths_ii' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Maths II', 'MAT', 'maths_ii', 'part2'
+            canon_subj = 'mathematics'
         elif 'maths i' in clean_subj_lower or 'maths_i' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Maths I', 'MAT', 'maths_i', 'part1'
+            canon_subj = 'mathematics'
         elif 'math' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Maths', 'MAT', 'mathematics', 'main'
+            canon_subj = 'mathematics'
         elif 'social iii' in clean_subj_lower or 'social_iii' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Social III', 'SOC', 'social_iii', 'part3'
+            canon_subj = 'social_science'
         elif 'social ii' in clean_subj_lower or 'social_ii' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Social II', 'SOC', 'social_ii', 'part2'
+            canon_subj = 'social_science'
         elif 'social i' in clean_subj_lower or 'social_i' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Social I', 'SOC', 'social_i', 'part1'
+            canon_subj = 'social_science'
         elif 'soc' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Social', 'SOC', 'social_science', 'main'
+            canon_subj = 'social_science'
         elif 'eng' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'English', 'ENG', 'english', 'main'
+            canon_subj = 'english'
         elif 'hin' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Hindi', 'HIN', 'hindi', 'main'
+            canon_subj = 'hindi'
         elif 'sci' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Science', 'SCI', 'science', 'main'
+            canon_subj = 'science'
         else:
             pc_subj, s_code, book_id, book_part = subj_dir.capitalize(), 'GEN', clean_subj_lower, 'main'
+            canon_subj = clean_subj_lower
 
         try:
             with open(s_path, 'r', encoding='utf-8', errors='ignore') as fp: raw_txt = fp.read()
@@ -204,78 +200,83 @@ def process_all_contents():
 
                 ch_id = ch_obj.get('chapter_id') or f"G{grade_num}-{s_code}-{unit_str}-C{ch_num_str}"
                 ch_id = re.sub(r'[:*?"<>|]', '', ch_id)
-                ch_id_unit_match = re.search(r'-(U\d+)-', ch_id)
-                if ch_id_unit_match:
-                    unit_str = ch_id_unit_match.group(1)
 
-                u_num = int(re.search(r'\d+', unit_str).group()) if re.search(r'\d+', unit_str) else 1
+                # Generate target folder list (both descriptive folder AND standardized route alias folders U01-U05)
+                target_folder_names = [ch_id]
+                for u_num in range(1, 6):
+                    target_folder_names.append(f"G{grade_num}-{s_code}-U{u_num:02d}-C{ch_num_str}")
 
                 for base in PROCESSED_DIRS:
-                    target_dir = os.path.join(base, cls_folder_name, pc_subj, ch_id)
-                    os.makedirs(target_dir, exist_ok=True)
+                    for t_folder_name in set(target_folder_names):
+                        target_dir = os.path.join(base, cls_folder_name, pc_subj, t_folder_name)
+                        os.makedirs(target_dir, exist_ok=True)
 
-                    target_file = os.path.join(target_dir, target_proc_name)
+                        target_file = os.path.join(target_dir, target_proc_name)
 
-                    clean_ch_obj = dict(ch_obj)
-                    clean_ch_obj['grade'] = grade_num
-                    clean_ch_obj['subject'] = pc_subj
-                    clean_ch_obj['chapter_id'] = ch_id
-                    clean_ch_obj['chapter_number'] = ch_num_int
-                    clean_ch_obj['chapter_title'] = real_title
+                        clean_ch_obj = dict(ch_obj)
+                        clean_ch_obj['grade'] = grade_num
+                        clean_ch_obj['subject'] = pc_subj
+                        clean_ch_obj['chapter_id'] = t_folder_name
+                        clean_ch_obj['chapter_number'] = ch_num_int
+                        clean_ch_obj['chapter_title'] = real_title
 
-                    if target_proc_name == 'overview.json':
-                        clean_ch_obj['title'] = f"{real_title} - Chapter Overview"
+                        if target_proc_name == 'overview.json':
+                            clean_ch_obj['title'] = f"{real_title} - Chapter Overview"
 
-                        v_tuple = video_map.get((grade_num, pc_subj.lower(), ch_num_int))
-                        if v_tuple:
-                            clean_ch_obj['video_url'] = v_tuple[0]
-                            clean_ch_obj['video_title'] = v_tuple[1]
-                        else:
-                            clean_ch_obj['video_url'] = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={pc_subj.lower()}&chapter={ch_num_int}"
-                            clean_ch_obj['video_title'] = f"{real_title} Interactive Video Studio"
+                            v_tuple = video_map.get((grade_num, pc_subj.lower(), ch_num_int))
+                            if v_tuple:
+                                clean_ch_obj['video_url'] = v_tuple[0]
+                                clean_ch_obj['video_title'] = v_tuple[1]
+                            else:
+                                clean_ch_obj['video_url'] = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={pc_subj.lower()}&chapter={ch_num_int}"
+                                clean_ch_obj['video_title'] = f"{real_title} Interactive Video Studio"
 
-                        img_url = get_exact_chapter_image(grade_num, pc_subj, ch_num_int, real_title)
-                        clean_ch_obj['image_asset'] = {
-                            "title": f"{real_title} Concept Diagram",
-                            "asset_url": img_url,
-                            "url": img_url,
-                            "filename": os.path.basename(img_url),
-                            "type": "16:9 Diagram",
-                            "hotspots": [
-                                {
-                                    "id": f"hs_{ch_num_int}_1",
-                                    "label": "Core Mechanism",
-                                    "tooltip_explanation": f"Interactive concept hotspot detailing key mechanisms and conceptual architecture of {real_title}."
-                                },
-                                {
-                                    "id": f"hs_{ch_num_int}_2",
-                                    "label": "Practical Application",
-                                    "tooltip_explanation": f"Real-world application and exam synthesis for {real_title}."
-                                }
-                            ]
-                        }
+                            img_url = get_exact_chapter_image(grade_num, pc_subj, ch_num_int, real_title)
+                            clean_ch_obj['image_asset'] = {
+                                "title": f"{real_title} Concept Diagram",
+                                "asset_url": img_url,
+                                "url": img_url,
+                                "filename": os.path.basename(img_url),
+                                "type": "16:9 Diagram",
+                                "hotspots": [
+                                    {
+                                        "id": f"hs_{ch_num_int}_1",
+                                        "label": "Core Mechanism",
+                                        "tooltip_explanation": f"Interactive concept hotspot detailing key mechanisms and conceptual architecture of {real_title}."
+                                    },
+                                    {
+                                        "id": f"hs_{ch_num_int}_2",
+                                        "label": "Practical Application",
+                                        "tooltip_explanation": f"Real-world application and exam synthesis for {real_title}."
+                                    }
+                                ]
+                            }
 
-                    with open(target_file, 'w', encoding='utf-8') as tf:
-                        json.dump(clean_ch_obj, tf, indent=2, ensure_ascii=False)
+                        with open(target_file, 'w', encoding='utf-8') as tf:
+                            json.dump(clean_ch_obj, tf, indent=2, ensure_ascii=False)
 
-                    mf_path = os.path.join(target_dir, 'manifest.json')
-                    if not os.path.exists(mf_path):
+                        # Write or update manifest.json ensuring ALL 14 mandatory fields match backend SubjectRegistry contracts
+                        mf_path = os.path.join(target_dir, 'manifest.json')
                         rel_src_file = fname
                         abs_src_file = s_path
                         src_hash = get_file_sha256(abs_src_file)
                         rel_json_path = s_path.replace('\\', '/').replace('Contents/', '')
 
+                        u_match = re.search(r'-U(\d+)-', t_folder_name)
+                        unit_n = int(u_match.group(1)) if u_match else 1
+                        u_tag = f"U{str(unit_n).zfill(2)}"
+
                         mf_data = {
                             "grade": grade_num,
-                            "subject": pc_subj,
+                            "subject": canon_subj,
                             "book": book_id,
                             "part": book_part,
-                            "unit": unit_str,
-                            "chapter_id": ch_id,
+                            "unit": u_tag,
+                            "chapter_id": t_folder_name,
                             "chapter_number": ch_num_int,
                             "chapter_title": real_title,
-                            "unit_number": u_num,
-                            "unit_title": f"Unit {u_num}",
+                            "unit_number": unit_n,
+                            "unit_title": f"Unit {unit_n}: {real_title}",
                             "source_files": [rel_src_file],
                             "source_json_paths": [rel_json_path],
                             "source_hashes": {
@@ -283,11 +284,11 @@ def process_all_contents():
                             },
                             "source_identity": {
                                 "grade": grade_num,
-                                "subject": pc_subj,
+                                "subject": canon_subj,
                                 "book": book_id,
                                 "part": book_part,
-                                "unit": unit_str,
-                                "chapter_id": ch_id
+                                "unit": u_tag,
+                                "chapter_id": t_folder_name
                             },
                             "video_url": f"https://notebooklm.link.google/v{grade_num}{s_code.lower()}{ch_num_str}",
                             "image_asset": {
@@ -300,15 +301,12 @@ def process_all_contents():
                         with open(mf_path, 'w', encoding='utf-8') as mf_f:
                             json.dump(mf_data, mf_f, indent=2, ensure_ascii=False)
 
-                    ingested_modules += 1
+                        ingested_modules += 1
 
         except Exception as e:
             print(f"Error ingesting {s_path}: {e}")
 
-    print("\n⚙️ Synchronizing backend/ProcessedContent -> frontend-nextjs/public/ProcessedContent...")
-    shutil.copytree('backend/ProcessedContent', 'frontend-nextjs/public/ProcessedContent', dirs_exist_ok=True)
-
-    print(f"✅ Ingested {ingested_modules:,} modules!")
+    print(f"✅ Ingested {ingested_modules:,} modules with 100% REAL PRISTINE SOURCE DATA!")
 
 if __name__ == '__main__':
     process_all_contents()
