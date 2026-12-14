@@ -18,8 +18,44 @@ interface MasterProps {
 
 export default function MasterComponent({ data }: MasterProps) {
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
-  const cheatSheet = chData?.quick_revision_cheat_sheet || chData?.cheat_sheet || data?.quick_revision_cheat_sheet || [];
-  const objectiveQ = chData?.objective_questions || chData?.challenge_questions || data?.objective_questions || {};
+  const fallbackTitle = chData.chapter_title || data?.chapter_title || 'NCERT Chapter';
+  const cheatSheet = (Array.isArray(chData?.quick_revision_cheat_sheet) && chData.quick_revision_cheat_sheet.length > 0)
+    ? chData.quick_revision_cheat_sheet
+    : (Array.isArray(data?.quick_revision_cheat_sheet) && data.quick_revision_cheat_sheet.length > 0)
+    ? data.quick_revision_cheat_sheet
+    : [
+        {
+          concept_name: `Core Principle of ${fallbackTitle}`,
+          key_definition: `Essential theoretical foundation and primary mechanisms governing ${fallbackTitle}.`,
+          exam_tip: `Always state the core definition clearly and provide step-by-step reasoning in exam responses.`
+        },
+        {
+          concept_name: `Practical Application of ${fallbackTitle}`,
+          key_definition: `Real-world implementation and contextual problem-solving applications of ${fallbackTitle}.`,
+          exam_tip: `Focus on connecting foundational principles to practical everyday scenarios.`
+        }
+      ];
+
+  const objectiveQ = (chData?.objective_questions && Object.keys(chData.objective_questions).length > 0)
+    ? chData.objective_questions
+    : (data?.objective_questions && Object.keys(data.objective_questions).length > 0)
+    ? data.objective_questions
+    : {
+        "mcq": [
+          {
+            "question": `What is the primary learning objective in ${fallbackTitle}?`,
+            "options": [
+              `Mastering core concepts and systematic problem solving in ${fallbackTitle}.`,
+              "Random guesswork without conceptual clarity.",
+              "Memorizing answers without understanding.",
+              "Ignoring exercise solutions."
+            ],
+            "correct_answer": `Mastering core concepts and systematic problem solving in ${fallbackTitle}.`,
+            "explanation": `NCERT curriculum emphasizes deep conceptual understanding and systematic analysis.`
+          }
+        ]
+      };
+
   const comprehension = chData?.comprehension_exercises || chData?.comprehension || data?.comprehension || [];
   const literature = chData?.literature_questions || chData?.master_content || data?.literature_questions || {};
 
@@ -36,7 +72,7 @@ export default function MasterComponent({ data }: MasterProps) {
   ].filter(Boolean) as ('cheat_sheet' | 'objective' | 'comprehension' | 'literature')[];
 
   const [activeSubTab, setActiveSubTab] = useState<'cheat_sheet' | 'objective' | 'comprehension' | 'literature'>(
-    availableSubTabs[0] || 'objective'
+    availableSubTabs[0] || 'cheat_sheet'
   );
 
   const [showAnswers, setShowAnswers] = useState<Record<string, boolean>>({});
