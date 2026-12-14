@@ -119,6 +119,70 @@ export default function MasterComponent({ data }: MasterProps) {
 
   return (
     <div className="space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
+      {/* Portfolio Evaluation Framework & Student Project Logs */}
+      {(data.project_title || data.summary_writeup || data.student_portfolio_logs) && (
+        <div className="p-6 sm:p-8 bg-gradient-to-br from-indigo-950 via-indigo-900 to-slate-900 rounded-3xl text-white shadow-xl space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-indigo-700/60 pb-4">
+            <div>
+              <span className="px-3 py-1 bg-indigo-700/60 text-indigo-200 rounded-full text-xs font-bold uppercase tracking-wider">
+                {renderSafeText(data.project_type || 'Student Portfolio Project')}
+              </span>
+              <h3 className="text-2xl font-black text-white mt-2">
+                {renderSafeText(data.project_title || 'Chapter Portfolio Performance')}
+              </h3>
+            </div>
+            {data.teacher_feedback_rubric?.score && (
+              <div className="p-3 bg-emerald-500/20 border border-emerald-400/40 rounded-2xl text-center">
+                <div className="text-[10px] font-bold uppercase text-emerald-300">Grade / Score</div>
+                <div className="text-2xl font-black text-emerald-400">{renderSafeText(data.teacher_feedback_rubric.score)}</div>
+              </div>
+            )}
+          </div>
+
+          {data.summary_writeup && (
+            <div className="space-y-2">
+              <h4 className="text-xs font-extrabold uppercase text-indigo-300 tracking-wider">Project Summary Writeup</h4>
+              <p className="text-xs text-indigo-100 leading-relaxed font-medium bg-indigo-950/60 p-4 rounded-2xl border border-indigo-800/60">
+                {renderSafeText(data.summary_writeup)}
+              </p>
+            </div>
+          )}
+
+          {Array.isArray(data.skills_demonstrated) && data.skills_demonstrated.length > 0 && (
+            <div className="space-y-2">
+              <h4 className="text-xs font-extrabold uppercase text-indigo-300 tracking-wider">Skills Demonstrated</h4>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {data.skills_demonstrated.map((sk: any, idx: number) => (
+                  <li key={idx} className="p-3 bg-indigo-800/40 rounded-xl text-xs font-bold text-indigo-100 border border-indigo-700/50 flex items-center gap-2">
+                    <span className="text-emerald-400">✓</span> {renderSafeText(sk)}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {data.self_rating && typeof data.self_rating === 'object' && (
+            <div className="space-y-2">
+              <h4 className="text-xs font-extrabold uppercase text-indigo-300 tracking-wider">Self Evaluation Ratings</h4>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                {Object.entries(data.self_rating).map(([k, v]: [string, any]) => (
+                  <div key={k} className="p-3 bg-indigo-950/60 rounded-xl border border-indigo-800/60 text-center">
+                    <div className="text-[10px] font-bold text-indigo-300 uppercase">{renderSafeText(k.replace(/_/g, ' '))}</div>
+                    <div className="text-xs font-black text-white mt-1">{renderSafeText(v)}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {data.reflective_takeaway && (
+            <div className="p-4 bg-emerald-950/40 border border-emerald-500/30 rounded-2xl text-xs text-emerald-200 font-medium">
+              <strong>Reflective Takeaway:</strong> &ldquo;{renderSafeText(data.reflective_takeaway)}&rdquo;
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Sub-tab Navigation */}
       <div className="flex flex-wrap gap-2 border-b border-slate-100 pb-4">
         {hasCheat && (
