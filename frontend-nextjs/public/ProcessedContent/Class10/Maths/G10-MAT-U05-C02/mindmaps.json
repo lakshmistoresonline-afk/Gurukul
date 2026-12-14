@@ -1,159 +1,137 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Real Numbers",
+  "chapter_title": "Polynomials",
   "mind_map": {
-    "root_topic": "Real Numbers",
+    "root_topic": "Polynomials",
     "branches": [
       {
-        "theme": "The Fundamental Theorem of Arithmetic",
+        "theme": "Geometrical Meaning of Zeroes",
         "sub_branches": [
           {
-            "concept": "Unique Prime Factorisation",
+            "concept": "Graphical Intercepts & Degree Bounds",
             "details": [
-              "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
-              "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
+              "The zeroes of a polynomial p(x) are the x-coordinates of the points where y = p(x) intersects the x-axis.",
+              "A polynomial of degree n can have at most n real zeroes.",
+              "Quadratic polynomial y = ax^2 + bx + c forms a parabola opening upwards if a > 0 and downwards if a < 0."
             ],
             "evidence_or_examples": [
-              "140 = 2^2 * 5 * 7",
-              "96 = 2^5 * 3 and 404 = 2^2 * 101"
+              "A parabola intersecting x-axis at (-2, 0) and (4, 0) has zeroes -2 and 4.",
+              "Cubic graph cutting x-axis at 3 distinct points has 3 real zeroes."
             ],
             "key_terms": [
-              "Composite Number",
-              "Prime Factor",
-              "Factor Tree",
-              "Uniqueness Theorem"
-            ]
-          },
-          {
-            "concept": "HCF and LCM Relationships",
-            "details": [
-              "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
-              "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
-              "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
-            ],
-            "evidence_or_examples": [
-              "For 96 and 404: HCF = 2^2 = 4, LCM = (96 * 404) / 4 = 9696.",
-              "Relation HCF * LCM = a * b holds ONLY for two positive integers, not three."
-            ],
-            "key_terms": [
-              "HCF",
-              "LCM",
-              "Product Formula"
+              "Parabola",
+              "x-intercept",
+              "Degree of Polynomial",
+              "Real Zeroes"
             ]
           }
         ]
       },
       {
-        "theme": "Revisiting Irrational Numbers & Divisibility Properties",
+        "theme": "Relationship between Zeroes and Coefficients",
         "sub_branches": [
           {
-            "concept": "Theorem on Prime Divisibility",
+            "concept": "Quadratic Polynomial Relations",
             "details": [
-              "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
+              "For ax^2 + bx + c with zeroes α and β:",
+              "Sum of zeroes: α + β = -b/a = -(coefficient of x) / (coefficient of x^2)",
+              "Product of zeroes: αβ = c/a = (constant term) / (coefficient of x^2)"
             ],
             "evidence_or_examples": [
-              "If 2 divides a^2, then 2 divides a; used as key lemma in irrationality proofs."
+              "For x^2 - 2x - 8, zeroes are 4 and -2: Sum = 2 = -(-2)/1; Product = -8 = -8/1.",
+              "Polynomial formation: p(x) = k[x^2 - (α + β)x + αβ]."
             ],
             "key_terms": [
-              "Theorem 1.2",
-              "Divisibility Lemma"
+              "α and β",
+              "Coefficient Relations",
+              "Quadratic Polynomial Formation"
             ]
           },
           {
-            "concept": "Proof of Irrationality by Contradiction",
+            "concept": "Cubic Polynomial Relations",
             "details": [
-              "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
-              "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
+              "For ax^3 + bx^2 + cx + d with zeroes α, β, γ:",
+              "Sum of zeroes: α + β + γ = -b/a",
+              "Sum of products in pairs: αβ + βγ + γα = c/a",
+              "Product of zeroes: αβγ = -d/a"
             ],
             "evidence_or_examples": [
-              "Proof that √2 is irrational",
-              "Proof that √3, √5, and 3 + 2√5 are irrational"
+              "For x^3 - 3x^2 + x + 1 with zeroes a-b, a, a+b: Sum = 3a = 3 => a = 1; Product = a(a^2 - b^2) = -1 => b = ±√2."
             ],
             "key_terms": [
-              "Proof by Contradiction",
-              "Coprime Integers",
-              "Irrational Number"
+              "Cubic Polynomial",
+              "Triple Zero Relations"
             ]
           }
         ]
       }
     ],
     "d3_react_flow_tree": {
-      "id": "node_1_root",
-      "label": "Real Numbers",
+      "id": "node_2_root",
+      "label": "Polynomials",
       "node_color": "#0284c7",
       "icon": "book-open",
       "children": [
         {
-          "id": "node_1_b1",
-          "label": "The Fundamental Theorem of Arithmetic",
+          "id": "node_2_b1",
+          "label": "Geometrical Meaning of Zeroes",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: The Fundamental Theorem of Arithmetic",
+          "hover_popover": "Main Theme: Geometrical Meaning of Zeroes",
           "children": [
             {
-              "id": "node_1_c2",
-              "label": "Unique Prime Factorisation",
+              "id": "node_2_c2",
+              "label": "Graphical Intercepts & Degree Bounds",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Unique Prime Factorisation",
+              "hover_popover": "Concept: Graphical Intercepts & Degree Bounds",
               "details": [
-                "Every composite number can be expressed uniquely as a product of prime numbers, up to the order of factors.",
-                "Prime factor tree visualization decomposes composite numbers iteratively into prime branches."
-              ]
-            },
-            {
-              "id": "node_1_c3",
-              "label": "HCF and LCM Relationships",
-              "node_color": "#818cf8",
-              "icon": "cpu",
-              "hover_popover": "Concept: HCF and LCM Relationships",
-              "details": [
-                "HCF(a, b) is the product of the smallest power of each common prime factor involved in the numbers.",
-                "LCM(a, b) is the product of the greatest power of each prime factor involved in the numbers.",
-                "For any two positive integers a and b: HCF(a, b) * LCM(a, b) = a * b."
+                "The zeroes of a polynomial p(x) are the x-coordinates of the points where y = p(x) intersects the x-axis.",
+                "A polynomial of degree n can have at most n real zeroes.",
+                "Quadratic polynomial y = ax^2 + bx + c forms a parabola opening upwards if a > 0 and downwards if a < 0."
               ]
             }
           ]
         },
         {
-          "id": "node_1_b4",
-          "label": "Revisiting Irrational Numbers & Divisibility Properties",
+          "id": "node_2_b3",
+          "label": "Relationship between Zeroes and Coefficients",
           "node_color": "#38bdf8",
           "icon": "layers",
-          "hover_popover": "Main Theme: Revisiting Irrational Numbers & Divisibility Properties",
+          "hover_popover": "Main Theme: Relationship between Zeroes and Coefficients",
           "children": [
             {
-              "id": "node_1_c5",
-              "label": "Theorem on Prime Divisibility",
+              "id": "node_2_c4",
+              "label": "Quadratic Polynomial Relations",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Theorem on Prime Divisibility",
+              "hover_popover": "Concept: Quadratic Polynomial Relations",
               "details": [
-                "Let p be a prime number. If p divides a^2 (where a is a positive integer), then p divides a."
+                "For ax^2 + bx + c with zeroes α and β:",
+                "Sum of zeroes: α + β = -b/a = -(coefficient of x) / (coefficient of x^2)",
+                "Product of zeroes: αβ = c/a = (constant term) / (coefficient of x^2)"
               ]
             },
             {
-              "id": "node_1_c6",
-              "label": "Proof of Irrationality by Contradiction",
+              "id": "node_2_c5",
+              "label": "Cubic Polynomial Relations",
               "node_color": "#818cf8",
               "icon": "cpu",
-              "hover_popover": "Concept: Proof of Irrationality by Contradiction",
+              "hover_popover": "Concept: Cubic Polynomial Relations",
               "details": [
-                "Assume the number is rational in lowest terms p/q where p and q are coprime integers (q != 0).",
-                "Derive that the prime factor divides both p and q, contradicting the coprime assumption."
+                "For ax^3 + bx^2 + cx + d with zeroes α, β, γ:",
+                "Sum of zeroes: α + β + γ = -b/a",
+                "Sum of products in pairs: αβ + βγ + γα = c/a",
+                "Product of zeroes: αβγ = -d/a"
               ]
             }
           ]
         }
       ]
     },
-    "mermaid_syntax": "graph TD\n  Root[Real Numbers]\n  Root --> B_2[The Fundamental Theorem of Arithmetic]\n  B_2 --> C_3[Unique Prime Factorisation]\n  B_3 --> C_4[HCF and LCM Relationships]\n  Root --> B_5[Revisiting Irrational Numbers & Divisibility Properties]\n  B_5 --> C_6[Theorem on Prime Divisibility]\n  B_6 --> C_7[Proof of Irrationality by Contradiction]"
+    "mermaid_syntax": "graph TD\n  Root[Polynomials]\n  Root --> B_2[Geometrical Meaning of Zeroes]\n  B_2 --> C_3[Graphical Intercepts & Degree Bounds]\n  Root --> B_4[Relationship between Zeroes and Coefficients]\n  B_4 --> C_5[Quadratic Polynomial Relations]\n  B_5 --> C_6[Cubic Polynomial Relations]"
   },
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U05-C02",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G10-MAT-U01-C02"
 }

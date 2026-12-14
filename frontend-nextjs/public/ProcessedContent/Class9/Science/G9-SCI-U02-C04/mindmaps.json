@@ -1,89 +1,92 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Exploration: Entering the World of Secondary Science",
+  "chapter_title": "Motion: Describing Position and Movement",
   "mind_map": {
-    "root_topic": "Exploration: Entering the World of Secondary Science",
+    "root_topic": "Motion: Describing Position and Movement",
     "branches": [
       {
-        "theme": "Nature of Scientific Inquiry and Modeling",
+        "theme": "Kinematic Quantities: Position, Distance, Displacement",
         "sub_branches": [
           {
-            "concept": "Scientific Inquiry and Idealized Modeling",
+            "concept": "Scalars vs Vectors in Kinematics",
             "details": [
-              "Science is an active, ongoing process of inquiry rather than a static body of facts.",
-              "Scientific models simplify complex physical systems by isolating primary variables and omitting minor background perturbations.",
-              "Models generate testable hypotheses and quantitative predictions that are continually refined against empirical observations."
+              "Motion is described relative to a specified reference frame/origin.",
+              "Distance: Total actual physical path length traveled by an object (scalar, always >= 0).",
+              "Displacement: Shortest straight-line distance vector from initial position to final position along with direction (vector, can be positive, negative, or zero)."
             ],
             "evidence_or_examples": [
-              "Meghnad Saha's simplified thermodynamic model of stellar atmospheres leading to the Saha Ionization Equation.",
-              "Treating planets as point masses in gravitational orbit calculations."
+              "An athlete running one complete lap around a 400 m circular track covers a distance of 400 m but has a displacement of 0 m."
             ],
             "key_terms": [
-              "Scientific Model",
-              "Idealization",
-              "Empirical Verification",
-              "Inquiry-based Learning"
+              "Scalar",
+              "Vector",
+              "Distance",
+              "Displacement",
+              "Reference Frame"
             ],
-            "tooltip_popover": "Scientific Inquiry and Idealized Modeling: Detailed breakdown and evidence."
+            "tooltip_popover": "Scalars vs Vectors in Kinematics: Detailed breakdown and evidence."
           },
           {
-            "concept": "Order-of-Magnitude Estimation",
+            "concept": "Speed, Velocity, and Acceleration",
             "details": [
-              "Rounding physical quantities to the nearest power of 10 for rapid feasibility checks.",
-              "Helps detect gross instrumental zero-errors and verifies physical plausibility of theoretical results."
+              "Average Speed = Total Distance / Total Time (SI unit: m/s).",
+              "Average Velocity = Total Displacement / Total Time (SI unit: m/s vector).",
+              "Acceleration (a) = Rate of change of velocity over time: a = (v - u) / t (SI unit: m/s²).",
+              "Uniform Acceleration: Velocity changes by equal amounts in equal time intervals (e.g., free fall under gravity)."
             ],
             "evidence_or_examples": [
-              "Estimating the number of cells in the human body (~10^13 to 10^14) before conducting high-precision micro-counts."
+              "Converting speed from km/h to m/s by multiplying by 5/18 (e.g., 72 km/h = 20 m/s).",
+              "Activity 4.1: Toy car rolling down an inclined plane measuring accelerated motion."
             ],
             "key_terms": [
-              "Order of Magnitude",
-              "Fermi Estimation",
-              "Powers of Ten",
-              "Plausibility Check"
+              "Speed",
+              "Velocity",
+              "Acceleration",
+              "Uniform Acceleration"
             ],
-            "tooltip_popover": "Order-of-Magnitude Estimation: Detailed breakdown and evidence."
+            "tooltip_popover": "Speed, Velocity, and Acceleration: Detailed breakdown and evidence."
           }
         ],
         "node_color": "#10b981",
         "icon": "concept_branch"
       },
       {
-        "theme": "Measurement, SI Units, and Scientific Communication",
+        "theme": "Graphical Analysis and Equations of Motion",
         "sub_branches": [
           {
-            "concept": "International System of Units (SI)",
+            "concept": "Graphical Kinematic Representations",
             "details": [
-              "Provides a globally standardized, unambiguous language for physical measurements.",
-              "Consists of 7 fundamental SI base units and infinite algebraic combinations forming derived units."
+              "Distance-Time Graph: Slope represents speed. Straight sloping line = uniform speed; curved line = non-uniform speed.",
+              "Velocity-Time Graph: Slope represents acceleration. Geometric area under the velocity-time curve equals displacement."
             ],
             "evidence_or_examples": [
-              "Base Units: Meter (m), Kilogram (kg), Second (s), Kelvin (K), Ampere (A), Mole (mol), Candela (cd).",
-              "Derived Unit: Newton (N = kg·m/s²) for Force, Joule (J = N·m) for Energy."
+              "Calculating displacement by taking the area of a rectangle (ut) plus triangle (0.5at²) under a v-t line."
             ],
             "key_terms": [
-              "SI Base Units",
-              "Derived Units",
-              "Dimensional Homogeneity",
-              "Scientific Notation"
+              "Distance-Time Graph",
+              "Velocity-Time Graph",
+              "Slope",
+              "Area Under Curve"
             ],
-            "tooltip_popover": "International System of Units (SI): Detailed breakdown and evidence."
+            "tooltip_popover": "Graphical Kinematic Representations: Detailed breakdown and evidence."
           },
           {
-            "concept": "Volume Measurement of Irregular Solids",
+            "concept": "Kinematic Equations for Uniform Acceleration",
             "details": [
-              "Determining the physical volume of an insoluble, irregular solid by measuring displaced liquid volume.",
-              "Utilizes a graduated cylinder partially filled with water."
+              "1st Equation of Motion: v = u + at (Velocity-Time relation).",
+              "2nd Equation of Motion: s = ut + 0.5at² (Position-Time relation).",
+              "3rd Equation of Motion: v² - u² = 2as (Position-Velocity relation).",
+              "Uniform Circular Motion: Speed v = (2·π·r) / T. Accelerated motion due to continuous direction change toward center."
             ],
             "evidence_or_examples": [
-              "Activity 1.1: Submerging an irregular stone in a graduated cylinder increases water level from V1 to V2; Stone Volume V = V2 - V1."
+              "A car starting from rest (u=0) accelerating at 2 m/s² for 10 s reaches v = 20 m/s and travels s = 100 m."
             ],
             "key_terms": [
-              "Water Displacement",
-              "Graduated Cylinder",
-              "Meniscus Reading",
-              "Volumetric Analysis"
+              "Equations of Motion",
+              "Centripetal Acceleration",
+              "Uniform Circular Motion"
             ],
-            "tooltip_popover": "Volume Measurement of Irregular Solids: Detailed breakdown and evidence."
+            "tooltip_popover": "Kinematic Equations for Uniform Acceleration: Detailed breakdown and evidence."
           }
         ],
         "node_color": "#10b981",
@@ -92,14 +95,11 @@
     ]
   },
   "image_asset": {
-    "asset_id": "IMG-CH01-01",
-    "title": "Scientific Method, Idealized Modeling & Measurement Units",
-    "url": "/assets/images/ch1_scientific_inquiry.png"
+    "asset_id": "IMG-CH04-01",
+    "title": "Distance-Time & Velocity-Time Graphs",
+    "url": "/assets/images/ch4_motion_graphs.png"
   },
   "grade": "9",
   "subject": "Science",
-  "chapter_id": "G9-SCI-U02-C04",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G9-SCI-U01-C04"
 }
