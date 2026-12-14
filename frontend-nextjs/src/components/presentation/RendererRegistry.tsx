@@ -1,65 +1,64 @@
 import React from 'react';
-import dynamic from 'next/dynamic';
 
-const OverviewComponent = dynamic(() => import('./OverviewComponent'), { ssr: false });
-const NotesComponent = dynamic(() => import('./NotesComponent'), { ssr: false });
-const MasterComponent = dynamic(() => import('./MasterComponent'), { ssr: false });
-const FoundationalComponent = dynamic(() => import('./FoundationalComponent'), { ssr: false });
-const FlashcardsComponent = dynamic(() => import('./FlashcardsComponent'), { ssr: false });
-const MindmapComponent = dynamic(() => import('./MindmapComponent'), { ssr: false });
-const QuizComponent = dynamic(() => import('./QuizComponent'), { ssr: false });
-const QuestionPapersComponent = dynamic(() => import('./QuestionPapersComponent'), { ssr: false });
+import OverviewComponent from './OverviewComponent';
+import NotesComponent from './NotesComponent';
+import MasterComponent from './MasterComponent';
+import FoundationalComponent from './FoundationalComponent';
+import FlashcardsComponent from './FlashcardsComponent';
+import MindmapComponent from './MindmapComponent';
+import QuizComponent from './QuizComponent';
+import QuestionPapersComponent from './QuestionPapersComponent';
 
-const HindiNotesComponent = dynamic(() => import('./HindiNotesComponent'), { ssr: false });
-const HindiMasterComponent = dynamic(() => import('./HindiMasterComponent'), { ssr: false });
-const MathsNotesComponent = dynamic(() => import('./MathsNotesComponent'), { ssr: false });
-const MathsMasterComponent = dynamic(() => import('./MathsMasterComponent'), { ssr: false });
-const ScienceMasterComponent = dynamic(() => import('./ScienceMasterComponent'), { ssr: false });
-const Class6MathsMasterComponent = dynamic(() => import('./Class6/Class6MathsMasterComponent'), { ssr: false });
-const Class6MathsMindmapComponent = dynamic(() => import('./Class6/Class6MathsMindmapComponent'), { ssr: false });
-const Class7UniversalNotesComponent = dynamic(() => import('./Class7/Class7UniversalNotesComponent'), { ssr: false });
-const Class7UniversalMasterComponent = dynamic(() => import('./Class7/Class7UniversalMasterComponent'), { ssr: false });
+import HindiNotesComponent from './HindiNotesComponent';
+import HindiMasterComponent from './HindiMasterComponent';
+import MathsNotesComponent from './MathsNotesComponent';
+import MathsMasterComponent from './MathsMasterComponent';
+import ScienceMasterComponent from './ScienceMasterComponent';
+import Class6MathsMasterComponent from './Class6/Class6MathsMasterComponent';
+import Class6MathsMindmapComponent from './Class6/Class6MathsMindmapComponent';
+import Class7UniversalNotesComponent from './Class7/Class7UniversalNotesComponent';
+import Class7UniversalMasterComponent from './Class7/Class7UniversalMasterComponent';
 
 // Dedicated Subject Processing Components
-const EnglishOverviewComponent = dynamic(() => import('./english/EnglishOverviewComponent'), { ssr: false });
-const EnglishNotesComponent = dynamic(() => import('./english/EnglishNotesComponent'), { ssr: false });
-const EnglishFoundationalComponent = dynamic(() => import('./english/EnglishFoundationalComponent'), { ssr: false });
-const EnglishMindmapComponent = dynamic(() => import('./english/EnglishMindmapComponent'), { ssr: false });
-const EnglishFlashcardsComponent = dynamic(() => import('./english/EnglishFlashcardsComponent'), { ssr: false });
-const EnglishQuizComponent = dynamic(() => import('./english/EnglishQuizComponent'), { ssr: false });
-const EnglishMasterComponent = dynamic(() => import('./english/EnglishMasterComponent'), { ssr: false });
-const EnglishQuestionPapersComponent = dynamic(() => import('./english/EnglishQuestionPapersComponent'), { ssr: false });
+import EnglishOverviewComponent from './english/EnglishOverviewComponent';
+import EnglishNotesComponent from './english/EnglishNotesComponent';
+import EnglishFoundationalComponent from './english/EnglishFoundationalComponent';
+import EnglishMindmapComponent from './english/EnglishMindmapComponent';
+import EnglishFlashcardsComponent from './english/EnglishFlashcardsComponent';
+import EnglishQuizComponent from './english/EnglishQuizComponent';
+import EnglishMasterComponent from './english/EnglishMasterComponent';
+import EnglishQuestionPapersComponent from './english/EnglishQuestionPapersComponent';
 
-const HindiOverviewComponent = dynamic(() => import('./hindi/HindiOverviewComponent'), { ssr: false });
-const HindiFoundationalComponent = dynamic(() => import('./hindi/HindiFoundationalComponent'), { ssr: false });
-const HindiMindmapComponent = dynamic(() => import('./hindi/HindiMindmapComponent'), { ssr: false });
-const HindiFlashcardsComponent = dynamic(() => import('./hindi/HindiFlashcardsComponent'), { ssr: false });
-const HindiQuizComponent = dynamic(() => import('./hindi/HindiQuizComponent'), { ssr: false });
-const HindiQuestionPapersComponent = dynamic(() => import('./hindi/HindiQuestionPapersComponent'), { ssr: false });
+import HindiOverviewComponent from './hindi/HindiOverviewComponent';
+import HindiFoundationalComponent from './hindi/HindiFoundationalComponent';
+import HindiMindmapComponent from './hindi/HindiMindmapComponent';
+import HindiFlashcardsComponent from './hindi/HindiFlashcardsComponent';
+import HindiQuizComponent from './hindi/HindiQuizComponent';
+import HindiQuestionPapersComponent from './hindi/HindiQuestionPapersComponent';
 
-const MathsOverviewComponent = dynamic(() => import('./maths/MathsOverviewComponent'), { ssr: false });
-const MathsFoundationalComponent = dynamic(() => import('./maths/MathsFoundationalComponent'), { ssr: false });
-const MathsMindmapComponent = dynamic(() => import('./maths/MathsMindmapComponent'), { ssr: false });
-const MathsFlashcardsComponent = dynamic(() => import('./maths/MathsFlashcardsComponent'), { ssr: false });
-const MathsQuizComponent = dynamic(() => import('./maths/MathsQuizComponent'), { ssr: false });
-const MathsQuestionPapersComponent = dynamic(() => import('./maths/MathsQuestionPapersComponent'), { ssr: false });
+import MathsOverviewComponent from './maths/MathsOverviewComponent';
+import MathsFoundationalComponent from './maths/MathsFoundationalComponent';
+import MathsMindmapComponent from './maths/MathsMindmapComponent';
+import MathsFlashcardsComponent from './maths/MathsFlashcardsComponent';
+import MathsQuizComponent from './maths/MathsQuizComponent';
+import MathsQuestionPapersComponent from './maths/MathsQuestionPapersComponent';
 
-const ScienceOverviewComponent = dynamic(() => import('./science/ScienceOverviewComponent'), { ssr: false });
-const ScienceNotesComponent = dynamic(() => import('./science/ScienceNotesComponent'), { ssr: false });
-const ScienceFoundationalComponent = dynamic(() => import('./science/ScienceFoundationalComponent'), { ssr: false });
-const ScienceMindmapComponent = dynamic(() => import('./science/ScienceMindmapComponent'), { ssr: false });
-const ScienceFlashcardsComponent = dynamic(() => import('./science/ScienceFlashcardsComponent'), { ssr: false });
-const ScienceQuizComponent = dynamic(() => import('./science/ScienceQuizComponent'), { ssr: false });
-const ScienceQuestionPapersComponent = dynamic(() => import('./science/ScienceQuestionPapersComponent'), { ssr: false });
+import ScienceOverviewComponent from './science/ScienceOverviewComponent';
+import ScienceNotesComponent from './science/ScienceNotesComponent';
+import ScienceFoundationalComponent from './science/ScienceFoundationalComponent';
+import ScienceMindmapComponent from './science/ScienceMindmapComponent';
+import ScienceFlashcardsComponent from './science/ScienceFlashcardsComponent';
+import ScienceQuizComponent from './science/ScienceQuizComponent';
+import ScienceQuestionPapersComponent from './science/ScienceQuestionPapersComponent';
 
-const SocialOverviewComponent = dynamic(() => import('./social/SocialOverviewComponent'), { ssr: false });
-const SocialNotesComponent = dynamic(() => import('./social/SocialNotesComponent'), { ssr: false });
-const SocialFoundationalComponent = dynamic(() => import('./social/SocialFoundationalComponent'), { ssr: false });
-const SocialMindmapComponent = dynamic(() => import('./social/SocialMindmapComponent'), { ssr: false });
-const SocialFlashcardsComponent = dynamic(() => import('./social/SocialFlashcardsComponent'), { ssr: false });
-const SocialQuizComponent = dynamic(() => import('./social/SocialQuizComponent'), { ssr: false });
-const SocialMasterComponent = dynamic(() => import('./social/SocialMasterComponent'), { ssr: false });
-const SocialQuestionPapersComponent = dynamic(() => import('./social/SocialQuestionPapersComponent'), { ssr: false });
+import SocialOverviewComponent from './social/SocialOverviewComponent';
+import SocialNotesComponent from './social/SocialNotesComponent';
+import SocialFoundationalComponent from './social/SocialFoundationalComponent';
+import SocialMindmapComponent from './social/SocialMindmapComponent';
+import SocialFlashcardsComponent from './social/SocialFlashcardsComponent';
+import SocialQuizComponent from './social/SocialQuizComponent';
+import SocialMasterComponent from './social/SocialMasterComponent';
+import SocialQuestionPapersComponent from './social/SocialQuestionPapersComponent';
 
 export interface RendererResolutionParams {
   grade: string;
@@ -203,7 +202,6 @@ class RendererRegistry {
       );
     }
 
-    // UI-only adapter boundary matching specific component prop contracts
     const extraProps: any = {};
     if (ct === 'quiz') extraProps.quiz = params.data;
     if (ct === 'flashcards') extraProps.flashcards = params.data;
@@ -224,156 +222,5 @@ class RendererRegistry {
     return items;
   }
 }
-
-// ==========================================
-// EXACT AUTHORITATIVE REGISTRATION MAPPINGS
-// ==========================================
-
-// Class 5 Registrations
-RendererRegistry.register('5:english:english:main:overview', OverviewComponent);
-RendererRegistry.register('5:english:english:main:notes', NotesComponent);
-RendererRegistry.register('5:english:english:main:master', MasterComponent);
-RendererRegistry.register('5:english:english:main:foundational', FoundationalComponent);
-RendererRegistry.register('5:english:english:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('5:english:english:main:mindmaps', MindmapComponent);
-RendererRegistry.register('5:english:english:main:quiz', QuizComponent);
-RendererRegistry.register('5:english:english:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('5:hindi:hindi:main:overview', OverviewComponent);
-RendererRegistry.register('5:hindi:hindi:main:notes', HindiNotesComponent);
-RendererRegistry.register('5:hindi:hindi:main:master', MasterComponent);
-RendererRegistry.register('5:hindi:hindi:main:foundational', FoundationalComponent);
-RendererRegistry.register('5:hindi:hindi:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('5:hindi:hindi:main:mindmaps', MindmapComponent);
-RendererRegistry.register('5:hindi:hindi:main:quiz', QuizComponent);
-RendererRegistry.register('5:hindi:hindi:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('5:mathematics:mathematics:main:overview', OverviewComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:notes', MathsNotesComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:master', MasterComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:foundational', FoundationalComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:mindmaps', MindmapComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:quiz', QuizComponent);
-RendererRegistry.register('5:mathematics:mathematics:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('5:science:science:main:overview', OverviewComponent);
-RendererRegistry.register('5:science:science:main:notes', NotesComponent);
-RendererRegistry.register('5:science:science:main:master', MasterComponent);
-RendererRegistry.register('5:science:science:main:foundational', FoundationalComponent);
-RendererRegistry.register('5:science:science:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('5:science:science:main:mindmaps', MindmapComponent);
-RendererRegistry.register('5:science:science:main:quiz', QuizComponent);
-RendererRegistry.register('5:science:science:main:question_papers', QuestionPapersComponent);
-
-// Class 6 Registrations
-RendererRegistry.register('6:english:english:main:overview', OverviewComponent);
-RendererRegistry.register('6:english:english:main:notes', NotesComponent);
-RendererRegistry.register('6:english:english:main:master', MasterComponent);
-RendererRegistry.register('6:english:english:main:foundational', FoundationalComponent);
-RendererRegistry.register('6:english:english:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('6:english:english:main:mindmaps', MindmapComponent);
-RendererRegistry.register('6:english:english:main:quiz', QuizComponent);
-RendererRegistry.register('6:english:english:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('6:hindi:hindi:main:overview', OverviewComponent);
-RendererRegistry.register('6:hindi:hindi:main:notes', HindiNotesComponent);
-RendererRegistry.register('6:hindi:hindi:main:master', MasterComponent);
-RendererRegistry.register('6:hindi:hindi:main:foundational', FoundationalComponent);
-RendererRegistry.register('6:hindi:hindi:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('6:hindi:hindi:main:mindmaps', MindmapComponent);
-RendererRegistry.register('6:hindi:hindi:main:quiz', QuizComponent);
-RendererRegistry.register('6:hindi:hindi:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('6:mathematics:mathematics:main:overview', OverviewComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:notes', MathsNotesComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:master', Class6MathsMasterComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:foundational', FoundationalComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:mindmaps', Class6MathsMindmapComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:quiz', QuizComponent);
-RendererRegistry.register('6:mathematics:mathematics:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('6:science:science:main:overview', OverviewComponent);
-RendererRegistry.register('6:science:science:main:notes', NotesComponent);
-RendererRegistry.register('6:science:science:main:master', MasterComponent);
-RendererRegistry.register('6:science:science:main:foundational', FoundationalComponent);
-RendererRegistry.register('6:science:science:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('6:science:science:main:mindmaps', MindmapComponent);
-RendererRegistry.register('6:science:science:main:quiz', QuizComponent);
-RendererRegistry.register('6:science:science:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('6:social_science:social_science:main:overview', OverviewComponent);
-RendererRegistry.register('6:social_science:social_science:main:notes', NotesComponent);
-RendererRegistry.register('6:social_science:social_science:main:master', MasterComponent);
-RendererRegistry.register('6:social_science:social_science:main:foundational', FoundationalComponent);
-RendererRegistry.register('6:social_science:social_science:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('6:social_science:social_science:main:mindmaps', MindmapComponent);
-RendererRegistry.register('6:social_science:social_science:main:quiz', QuizComponent);
-RendererRegistry.register('6:social_science:social_science:main:question_papers', QuestionPapersComponent);
-
-// Class 7 Registrations
-RendererRegistry.register('7:english:english:main:overview', OverviewComponent);
-RendererRegistry.register('7:english:english:main:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:english:english:main:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:english:english:main:foundational', FoundationalComponent);
-RendererRegistry.register('7:english:english:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:english:english:main:mindmaps', MindmapComponent);
-RendererRegistry.register('7:english:english:main:quiz', QuizComponent);
-RendererRegistry.register('7:english:english:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:hindi:hindi:main:overview', OverviewComponent);
-RendererRegistry.register('7:hindi:hindi:main:notes', HindiNotesComponent);
-RendererRegistry.register('7:hindi:hindi:main:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:hindi:hindi:main:foundational', FoundationalComponent);
-RendererRegistry.register('7:hindi:hindi:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:hindi:hindi:main:mindmaps', MindmapComponent);
-RendererRegistry.register('7:hindi:hindi:main:quiz', QuizComponent);
-RendererRegistry.register('7:hindi:hindi:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:science:science:main:overview', OverviewComponent);
-RendererRegistry.register('7:science:science:main:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:science:science:main:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:science:science:main:foundational', FoundationalComponent);
-RendererRegistry.register('7:science:science:main:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:science:science:main:mindmaps', MindmapComponent);
-RendererRegistry.register('7:science:science:main:quiz', QuizComponent);
-RendererRegistry.register('7:science:science:main:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:mathematics:maths_i:part1:overview', OverviewComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:foundational', FoundationalComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:mindmaps', MindmapComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:quiz', QuizComponent);
-RendererRegistry.register('7:mathematics:maths_i:part1:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:mathematics:maths_ii:part2:overview', OverviewComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:foundational', FoundationalComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:mindmaps', MindmapComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:quiz', QuizComponent);
-RendererRegistry.register('7:mathematics:maths_ii:part2:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:social_science:social_i:part1:overview', OverviewComponent);
-RendererRegistry.register('7:social_science:social_i:part1:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:social_science:social_i:part1:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:social_science:social_i:part1:foundational', FoundationalComponent);
-RendererRegistry.register('7:social_science:social_i:part1:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:social_science:social_i:part1:mindmaps', MindmapComponent);
-RendererRegistry.register('7:social_science:social_i:part1:quiz', QuizComponent);
-RendererRegistry.register('7:social_science:social_i:part1:question_papers', QuestionPapersComponent);
-
-RendererRegistry.register('7:social_science:social_ii:part2:overview', OverviewComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:notes', Class7UniversalNotesComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:master', Class7UniversalMasterComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:foundational', FoundationalComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:flashcards', FlashcardsComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:mindmaps', MindmapComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:quiz', QuizComponent);
-RendererRegistry.register('7:social_science:social_ii:part2:question_papers', QuestionPapersComponent);
 
 export default RendererRegistry;

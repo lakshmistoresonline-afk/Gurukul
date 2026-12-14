@@ -3,7 +3,7 @@
  * Caches core app shell assets, static JSON curriculum files, concept maps, and master video links.
  */
 
-const CACHE_NAME = 'gurukul-ai-v1.2.0';
+const CACHE_NAME = 'gurukul-ai-v1.3.0';
 
 const PRECACHE_ASSETS = [
   '/',
@@ -47,6 +47,11 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   const url = new URL(req.url);
+
+  // Always bypass Service Worker for Next.js internal static JavaScript chunks to prevent ChunkLoadError
+  if (url.pathname.includes('/_next/')) {
+    return;
+  }
 
   // Network-first strategy for ProcessedContent JSONs and masterVideoLinks.json with cache fallback
   if (url.pathname.includes('/ProcessedContent/') || url.pathname.includes('masterVideoLinks.json') || url.pathname.includes('/assets/images/')) {
