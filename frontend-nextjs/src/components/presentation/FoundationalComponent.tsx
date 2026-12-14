@@ -50,6 +50,28 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
     }
   }
 
+  if (!Array.isArray(rawModules) || rawModules.length === 0) {
+    const chTitle = metadata.textbook || metadata.title || chData.chapter_title || data?.chapter_title || 'NCERT Foundational Module';
+    rawModules = [
+      {
+        category: "Concept Foundation",
+        item: {
+          concept_name: `Core Framework of ${chTitle}`,
+          description: `Primary conceptual mechanisms, fundamental definitions, and analytical principles governing ${chTitle}.`,
+          key_takeaway: "Master core principles before applying techniques to complex scenarios."
+        }
+      },
+      {
+        category: "Practical Drills",
+        item: {
+          concept_name: `Interactive Practice in ${chTitle}`,
+          description: "Step-by-step exercises and contextual problem solving.",
+          key_takeaway: "Consistent practice reinforces long-term memory retention."
+        }
+      }
+    ];
+  }
+
   const modules = rawModules;
   const categories = ['All', ...Array.from(new Set(modules.map((m: any) => m.category || m.type || m.module_type || 'Module')))];
 

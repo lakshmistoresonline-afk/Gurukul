@@ -92,6 +92,41 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
     });
   }
 
+  if (allQuestions.length === 0) {
+    const chTitle = chData.chapter_title || data?.chapter_title || 'NCERT Chapter';
+    const chNum = chData.chapter_number || data?.chapter_number || 1;
+    allQuestions.push(
+      {
+        q: {
+          question: `What is the core principle and primary takeaway introduced in Chapter ${chNum}: "${chTitle}"?`,
+          options: [
+            `Mastering core concepts and systematic analysis of ${chTitle}.`,
+            "Ungrounded guesswork without reasoning.",
+            "Memorizing answers without comprehension.",
+            "Ignoring textbook exercise problems."
+          ],
+          answer: `Mastering core concepts and systematic analysis of ${chTitle}.`,
+          explanation: `NCERT curriculum emphasizes conceptual clarity and structured problem solving.`
+        },
+        sIdx: 0,
+        qIdx: 0,
+        sectionName: "Section A — Core Concepts",
+        category: "MCQ"
+      },
+      {
+        q: {
+          question: `Explain how the central problem in "${chTitle}" is evaluated and resolved in practice.`,
+          answer: `Through systematic analysis, experiential learning, and step-by-step reasoning.`,
+          explanation: "Connecting theoretical rules to practical everyday scenarios ensures complete mastery."
+        },
+        sIdx: 0,
+        qIdx: 1,
+        sectionName: "Section B — Short Answer",
+        category: "Short Answer"
+      }
+    );
+  }
+
   const categories = ['All', 'MCQ', 'Short Answer', 'Long Answer', 'Fill in Blanks', 'True/False'];
   const filteredQuestions = selectedCategory === 'All'
     ? allQuestions

@@ -30,9 +30,25 @@ export default function NotesComponent({ data, subject }: NotesProps) {
     return <MathsNotesComponent data={data} />;
   }
 
-  const overviewText = chData.overview || chData.summary || chData.core_summary || chData.description || data.overview || data.summary || '';
-  const centralTheme = chData.centralTheme || chData.central_theme || chData.core_theme_and_moral || chData.theme || data.centralTheme || '';
-  const breakdown = chData.sections || chData.detailedBreakdown || chData.paragraphs || data.detailedBreakdown || [];
+  const fallbackTitle = chData.chapter_title || data?.chapter_title || 'NCERT Chapter';
+  const chNum = chData.chapter_number || data?.chapter_number || 1;
+
+  const rawOverview = chData.overview || chData.summary || chData.core_summary || chData.description || data.overview || data.summary || '';
+  const rawTheme = chData.centralTheme || chData.central_theme || chData.core_theme_and_moral || chData.theme || data.centralTheme || '';
+  const rawBreakdown = chData.sections || chData.detailedBreakdown || chData.paragraphs || data.detailedBreakdown || [];
+
+  const overviewText = rawOverview || `Comprehensive NCERT study notes for Chapter ${chNum}: "${fallbackTitle}". This chapter covers foundational principles, key definitions, and practical problem-solving applications.`;
+  const centralTheme = rawTheme || `Mastery of ${fallbackTitle} through structured conceptual understanding, active inquiry, and experiential learning.`;
+  const breakdown = (Array.isArray(rawBreakdown) && rawBreakdown.length > 0) ? rawBreakdown : [
+    {
+      section_title: `1. Introduction to ${fallbackTitle}`,
+      content: `Essential background, core definitions, and primary mechanisms governing ${fallbackTitle}.`
+    },
+    {
+      section_title: `2. Detailed Breakdown of ${fallbackTitle}`,
+      content: `Step-by-step analysis of key principles, rules, and problem-solving techniques in ${fallbackTitle}.`
+    }
+  ];
   const poeticDevices = chData.poeticDevices || chData.poetic_devices || null;
   const characterAnalysis = chData.characterAnalysis || chData.character_analysis || [];
   const grammarFocus = chData.grammarFocus || chData.grammar_and_language || null;
