@@ -1,27 +1,5 @@
 import React, { useState } from 'react';
-
-function renderSafeText(val: any): React.ReactNode {
-  if (val === null || val === undefined) return '';
-  if (typeof val === 'string' || typeof val === 'number') return val;
-  if (Array.isArray(val)) {
-    return val.map((item, idx) => (
-      <div key={idx} className="my-1">{renderSafeText(item)}</div>
-    ));
-  }
-  if (typeof val === 'object') {
-    if (val.text) return val.text;
-    if (val.summary) return val.summary;
-    if (val.definition) return `${val.term || val.word || ''}: ${val.definition}`;
-    if (val.question_text) return val.question_text;
-    if (val.detailed_answer) return val.detailed_answer;
-    return Object.entries(val).map(([k, v], idx) => (
-      <div key={idx} className="text-xs space-y-0.5">
-        <strong className="capitalize text-indigo-700">{k.replace(/_/g, ' ')}:</strong> {renderSafeText(v)}
-      </div>
-    ));
-  }
-  return String(val);
-}
+import { renderSafeText, SafeStructuredCard } from '../safeRender';
 
 function safeArray(val: any): any[] {
   if (!val) return [];

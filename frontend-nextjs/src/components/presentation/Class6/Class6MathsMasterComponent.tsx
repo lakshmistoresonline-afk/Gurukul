@@ -1,39 +1,5 @@
 import React, { useState } from 'react';
-
-function renderSafeText(val: any): React.ReactNode {
-  if (val === null || val === undefined) return '';
-  if (typeof val === 'string' || typeof val === 'number') return val;
-  if (Array.isArray(val)) {
-    return val.map((item, idx) => (
-      <div key={idx} className="my-1">{renderSafeText(item)}</div>
-    ));
-  }
-  if (typeof val === 'object') {
-    return (
-      <div className="space-y-2 text-xs">
-        {val.case_scenario_task && <div className="font-bold text-indigo-900 bg-indigo-50/60 p-3 rounded-xl border border-indigo-100"><strong>Scenario Task:</strong> {val.case_scenario_task}</div>}
-        {val.problem_statement && <div><strong>Problem:</strong> {val.problem_statement}</div>}
-        {val.given_data && <div><strong>Given:</strong> {typeof val.given_data === 'object' ? JSON.stringify(val.given_data) : val.given_data}</div>}
-        {Array.isArray(val.sub_questions) && (
-          <div className="space-y-1.5 pt-1">
-            <strong className="text-indigo-800 uppercase tracking-wide text-[11px]">Sub-Questions:</strong>
-            {val.sub_questions.map((sq: any, sIdx: number) => (
-              <div key={sIdx} className="pl-3 border-l-2 border-indigo-300 py-0.5">{renderSafeText(sq)}</div>
-            ))}
-          </div>
-        )}
-        {val.detailed_solution && <div className="text-emerald-900 bg-emerald-50/80 p-3 rounded-xl border border-emerald-100 mt-1"><strong>Detailed Solution:</strong> {val.detailed_solution}</div>}
-        {val.solution_steps && <div><strong>Steps:</strong> {renderSafeText(val.solution_steps)}</div>}
-        {!val.case_scenario_task && !val.problem_statement && !val.detailed_solution && Object.entries(val).map(([k, v], idx) => (
-          <div key={idx} className="space-y-0.5">
-            <strong className="capitalize text-indigo-700">{k.replace(/_/g, ' ')}:</strong> {renderSafeText(v)}
-          </div>
-        ))}
-      </div>
-    );
-  }
-  return String(val);
-}
+import { renderSafeText, SafeStructuredCard } from '../safeRender';
 
 function shuffleOptions(options: string[]) {
   const arr = [...options];
