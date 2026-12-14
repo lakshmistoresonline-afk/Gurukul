@@ -219,12 +219,24 @@ def process_all_contents():
             if isinstance(s_data, dict) and 'source_data' in s_data and isinstance(s_data['source_data'], (dict, list)):
                 s_data = s_data['source_data']
 
-            chapters = s_data if isinstance(s_data, list) else (s_data.get('chapters') or s_data.get('chapter_notes') or s_data.get('chapters_master_data') or s_data.get('chapter_quizzes') or [s_data])
+            top_self_eval = s_data.get('self_evaluation_criteria') if isinstance(s_data, dict) else None
+
+            chapters = s_data if isinstance(s_data, list) else (
+                s_data.get('chapters') or
+                s_data.get('chapters_master_data') or
+                s_data.get('chapter_notes') or
+                s_data.get('chapter_quizzes') or
+                s_data.get('chapter_flashcards') or
+                s_data.get('mindmaps') or
+                s_data.get('question_papers') or
+                s_data.get('foundational_modules') or
+                [s_data]
+            )
 
             for ch_idx, ch_obj in enumerate(chapters):
                 if not isinstance(ch_obj, dict): continue
 
-                ch_num = ch_obj.get('chapter_number') or ch_obj.get('chapter')
+                ch_num = ch_obj.get('chapter_number') or ch_obj.get('chapter') or ch_obj.get('chapterNumber')
                 if isinstance(ch_num, dict):
                     ch_num = ch_num.get('chapter_number') or ch_num.get('chapter') or (ch_idx + 1)
                 if not ch_num: ch_num = ch_idx + 1
@@ -233,9 +245,9 @@ def process_all_contents():
                 except Exception: ch_num_int = ch_idx + 1
 
                 ch_num_str = str(ch_num_int).zfill(2)
-                real_title = ch_obj.get('chapter_title') or ch_obj.get('title') or MASTER_EXHAUSTIVE_TITLES.get((grade_num, s_code, ch_num_int)) or f"{pc_subj} Chapter {ch_num_int}"
+                real_title = ch_obj.get('chapter_title') or ch_obj.get('title') or ch_obj.get('chapterTitle') or MASTER_EXHAUSTIVE_TITLES.get((grade_num, s_code, ch_num_int)) or f"{pc_subj} Chapter {ch_num_int}"
 
-                unit_str = ch_obj.get('unit') or 'U01'
+                unit_str = ch_obj.get('unit') or ch_obj.get('unitTitle') or 'U01'
                 if isinstance(unit_str, int):
                     unit_str = f"U{str(unit_str).zfill(2)}"
                 unit_str = re.sub(r'[:*?"<>|]', '', str(unit_str))
@@ -261,6 +273,8 @@ def process_all_contents():
                         clean_ch_obj['chapter_id'] = t_folder_name
                         clean_ch_obj['chapter_number'] = ch_num_int
                         clean_ch_obj['chapter_title'] = real_title
+                        if top_self_eval:
+                            clean_ch_obj['self_evaluation_criteria'] = top_self_eval
 
                         if target_proc_name == 'notes.json':
                             raw_ov = clean_ch_obj.get('overview') or clean_ch_obj.get('summary') or ''
