@@ -173,6 +173,36 @@ export default function NotesComponent({ data, subject }: NotesProps) {
             </div>
           )}
 
+          {/* Classroom Role-Play Script & Scene Dialogues */}
+          {Array.isArray(chData.scenes) && chData.scenes.length > 0 && (
+            <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-6">
+              <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">🎭 Classroom Role-Play Script &amp; Scene Dialogues</h3>
+              <div className="space-y-6">
+                {chData.scenes.map((s: any, sIdx: number) => (
+                  <div key={sIdx} className="p-5 bg-indigo-50/40 border border-indigo-100 rounded-2xl space-y-4">
+                    <h4 className="text-sm font-black uppercase text-indigo-900 tracking-wider border-b border-indigo-200/60 pb-2">
+                      {renderSafeText(s.scene_title || `Scene ${sIdx + 1}`)}
+                    </h4>
+                    {Array.isArray(s.dialogues) && s.dialogues.length > 0 && (
+                      <div className="space-y-3">
+                        {s.dialogues.map((d: any, dIdx: number) => (
+                          <div key={dIdx} className="flex gap-3 items-start">
+                            <span className="px-2.5 py-1 bg-indigo-600 text-white font-extrabold text-[10px] rounded-lg tracking-wider shrink-0 uppercase shadow-2xs">
+                              {renderSafeText(d.character || 'Character')}
+                            </span>
+                            <div className="p-3 bg-white rounded-xl border border-indigo-100 text-xs text-slate-800 leading-relaxed font-medium shadow-2xs flex-1">
+                              {renderSafeText(d.dialogue)}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {section3Pitfalls.length > 0 && (
             <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
               <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Misconceptions &amp; Pitfalls</h3>

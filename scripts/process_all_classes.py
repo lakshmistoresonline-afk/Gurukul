@@ -51,6 +51,48 @@ def get_exact_chapter_image(grade, subject, ch_num, title):
 
     return f'/assets/images/ch{ch_str}_concept_map.png'
 
+def parse_notes_text_wall(text):
+    if not isinstance(text, str) or not text:
+        return {}
+
+    parsed = {}
+
+    # Extract Scenes & Role-Play Script
+    if 'CLASSROOM ROLE-PLAY SCRIPT' in text or 'SCENE ' in text:
+        scenes = []
+        scene_blocks = re.split(r'(SCENE\s*\d+[\s\:]*)', text)
+        for i in range(1, len(scene_blocks), 2):
+            s_title = scene_blocks[i].strip()
+            s_body = scene_blocks[i+1].strip() if (i+1) < len(scene_blocks) else ''
+
+            dialogues = []
+            lines = re.split(r'[\r\n]+', s_body)
+            for line in lines:
+                line_str = line.strip()
+                if not line_str: continue
+                if ':' in line_str and not line_str.upper().startswith('SCENE') and not line_str.upper().startswith('CLASSROOM'):
+                    parts = line_str.split(':', 1)
+                    dialogues.append({'character': parts[0].strip(), 'dialogue': parts[1].strip()})
+                else:
+                    dialogues.append({'character': 'Narrator', 'dialogue': line_str})
+
+            scenes.append({'scene_title': s_title, 'dialogues': dialogues, 'raw_text': s_body})
+        if scenes:
+            parsed['scenes'] = scenes
+
+    # Extract Paragraph & Section Breakdowns
+    sections = []
+    sec_blocks = re.split(r'((?:Paragraph/Section|Section\s+[I|V|X\d]+|DETAILED SECTION-BY-SECTION BREAKDOWN|LINE-BY-LINE & SECTIONAL ANALYTICAL BREAKDOWN)[\s\:]*)', text)
+    for i in range(1, len(sec_blocks), 2):
+        sec_title = sec_blocks[i].strip()
+        sec_body = sec_blocks[i+1].strip() if (i+1) < len(sec_blocks) else ''
+        if sec_body:
+            sections.append({'section_title': sec_title, 'content': sec_body})
+    if sections:
+        parsed['sections'] = sections
+
+    return parsed
+
 def process_all_contents():
     print("=========================================================================")
     print("GURUKUL AI — PRISTINE SOURCE INGESTION PIPELINE")
@@ -201,7 +243,7 @@ def process_all_contents():
                 ch_id = ch_obj.get('chapter_id') or f"G{grade_num}-{s_code}-{unit_str}-C{ch_num_str}"
                 ch_id = re.sub(r'[:*?"<>|]', '', ch_id)
 
-                # Generate target folder list (both descriptive folder AND standardized route alias folders U01-U05)
+                # Target folder list (both descriptive folder AND standardized route alias folders U01-U05)
                 target_folder_names = [ch_id]
                 for u_num in range(1, 6):
                     target_folder_names.append(f"G{grade_num}-{s_code}-U{u_num:02d}-C{ch_num_str}")
@@ -219,6 +261,15 @@ def process_all_contents():
                         clean_ch_obj['chapter_id'] = t_folder_name
                         clean_ch_obj['chapter_number'] = ch_num_int
                         clean_ch_obj['chapter_title'] = real_title
+
+                        if target_proc_name == 'notes.json':
+                            raw_ov = clean_ch_obj.get('overview') or clean_ch_obj.get('summary') or ''
+                            if isinstance(raw_ov, str) and len(raw_ov) > 50:
+                                parsed_parts = parse_notes_text_wall(raw_ov)
+                                if parsed_parts.get('sections') and not clean_ch_obj.get('sections'):
+                                    clean_ch_obj['sections'] = parsed_parts['sections']
+                                if parsed_parts.get('scenes') and not clean_ch_obj.get('scenes'):
+                                    clean_ch_obj['scenes'] = parsed_parts['scenes']
 
                         if target_proc_name == 'overview.json':
                             clean_ch_obj['title'] = f"{real_title} - Chapter Overview"
