@@ -72,14 +72,14 @@ export function StudentNavigation() {
   };
 
   return (
-    <aside className="group w-16 hover:w-64 bg-gradient-to-b from-[#1E293B] via-[#0F172A] to-[#1E1B4B] text-white flex flex-col h-screen sticky top-0 z-40 hidden md:flex shadow-2xl shrink-0 border-r border-white/10 rounded-r-3xl my-0 transition-all duration-300 ease-in-out overflow-hidden">
+    <aside className="w-64 bg-gradient-to-b from-[#1E293B] via-[#0F172A] to-[#1E1B4B] text-white flex flex-col h-screen sticky top-0 z-40 hidden md:flex shadow-2xl shrink-0 border-r border-white/10 rounded-r-3xl my-0 overflow-hidden">
       {/* Brand Header */}
-      <div className="p-3 group-hover:p-6 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
+      <div className="p-6 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-600 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-teal-500/20 border border-white/20 shrink-0">
             <BookOpen className="w-5 h-5 text-white" />
           </div>
-          <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap overflow-hidden">
+          <div className="whitespace-nowrap overflow-hidden">
             <h1 className="font-black text-white tracking-wide text-lg flex items-center gap-1.5">
               Gurukul <span className="text-[10px] px-2 py-0.5 rounded-full bg-teal-400/25 text-teal-200 font-mono border border-teal-300/30">AI</span>
             </h1>
@@ -89,14 +89,14 @@ export function StudentNavigation() {
       </div>
 
       {/* Authoritative Student Assigned Class Badge */}
-      <div className="px-3 group-hover:px-5 py-3 border-b border-white/10 bg-black/20 space-y-1.5 shrink-0 overflow-hidden">
+      <div className="px-5 py-3 border-b border-white/10 bg-black/20 space-y-1.5 shrink-0 overflow-hidden">
         <div className="flex items-center justify-between text-[11px] text-slate-300 font-black uppercase tracking-wider whitespace-nowrap">
-          <span className="flex items-center gap-1.5"><GraduationCap className="w-4 h-4 text-teal-400 shrink-0" /> <span className="hidden group-hover:inline">AUTHORITATIVE CLASS:</span></span>
+          <span className="flex items-center gap-1.5"><GraduationCap className="w-4 h-4 text-teal-400 shrink-0" /> <span>AUTHORITATIVE CLASS:</span></span>
           <span className="text-teal-300 font-mono font-black text-xs px-2 py-0.5 bg-teal-500/20 rounded-md border border-teal-400/30">C{selectedGrade}</span>
         </div>
 
         {currentUser?.email?.includes('admin') ? (
-          <div className="hidden group-hover:grid grid-cols-3 gap-1 bg-black/30 p-1 rounded-xl border border-white/10 mt-1">
+          <div className="grid grid-cols-3 gap-1 bg-black/30 p-1 rounded-xl border border-white/10 mt-1">
             {availableGrades.map((g) => (
               <button
                 key={g}
@@ -112,12 +112,12 @@ export function StudentNavigation() {
             ))}
           </div>
         ) : (
-          <p className="hidden group-hover:block text-[10px] text-slate-400 font-medium">Assigned by Firestore Student Profile</p>
+          <p className="text-[10px] text-slate-400 font-medium">Assigned by Firestore Student Profile</p>
         )}
       </div>
 
       {/* Navigation Links */}
-      <nav className="flex-1 p-2 group-hover:p-4 space-y-1.5 overflow-y-auto no-scrollbar">
+      <nav className="flex-1 p-4 space-y-1.5 overflow-y-auto no-scrollbar">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           let isActive = false;
@@ -135,14 +135,14 @@ export function StudentNavigation() {
               key={item.href}
               href={item.href}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex items-center gap-3.5 px-3.5 group-hover:px-4 py-3 rounded-2xl text-xs font-extrabold transition-all cursor-pointer whitespace-nowrap ${
+              className={`flex items-center gap-3.5 px-4 py-3 rounded-2xl text-xs font-extrabold transition-all cursor-pointer whitespace-nowrap ${
                 isActive
                   ? 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white shadow-lg shadow-teal-500/25 border border-teal-300/40'
                   : 'text-slate-300 hover:bg-white/10 hover:text-white'
               }`}
             >
               <Icon className={`w-5 h-5 shrink-0 ${isActive ? 'text-white' : 'text-slate-400'}`} />
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-200">{item.label}</span>
+              <span>{item.label}</span>
             </Link>
           );
         })}
