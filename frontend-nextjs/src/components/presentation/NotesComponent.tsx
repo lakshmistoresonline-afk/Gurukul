@@ -10,6 +10,103 @@ interface NotesProps {
   subject?: string;
 }
 
+export function FormattedNotesText({ text }: { text: string }) {
+  if (!text || typeof text !== 'string') return null;
+
+  // Split by major uppercase section headers ending with a colon
+  const sectionPattern = /([A-Z0-9\s\&\-\:\/\,\(\)]{5,}\:)/g;
+  const rawParts = text.split(sectionPattern).filter(Boolean);
+
+  if (rawParts.length <= 1) {
+    return <p className="text-slate-700 text-sm leading-relaxed">{renderSafeText(text)}</p>;
+  }
+
+  const sections: Array<{ title: string; content: string }> = [];
+  let currentTitle = 'Overview & Synopsis';
+
+  for (let i = 0; i < rawParts.length; i++) {
+    const part = rawParts[i].trim();
+    if (part.endsWith(':') && part.length < 90 && part === part.toUpperCase()) {
+      currentTitle = part.replace(':', '').trim();
+    } else if (part) {
+      sections.push({ title: currentTitle, content: part });
+    }
+  }
+
+  if (sections.length === 0) {
+    return <p className="text-slate-700 text-sm leading-relaxed">{renderSafeText(text)}</p>;
+  }
+
+  return (
+    <div className="space-y-6">
+      {sections.map((sec, idx) => {
+        const isRoleplay = sec.title.includes('ROLE-PLAY') || sec.title.includes('SCENE') || sec.title.includes('SCRIPT');
+        const isBreakdown = sec.title.includes('BREAKDOWN') || sec.title.includes('LINE-BY-LINE') || sec.title.includes('PARAGRAPH');
+        const isAnalysis = sec.title.includes('ANALYSIS') || sec.title.includes('KNOWLEDGE') || sec.title.includes('ECOLOGICAL');
+
+        if (isRoleplay) {
+          const lines = sec.content.split(/(?=[A-Z][a-zA-B0-9\s\-\.\'\(\)]+:)/g).filter(Boolean);
+          return (
+            <div key={idx} className="p-6 bg-indigo-950 text-white rounded-3xl border border-indigo-800 shadow-lg space-y-4">
+              <div className="flex items-center gap-2 border-b border-indigo-800 pb-3">
+                <span className="text-lg">🎭</span>
+                <h4 className="text-sm font-black uppercase text-indigo-300 tracking-wider">{sec.title}</h4>
+              </div>
+              <div className="space-y-3">
+                {lines.map((line, lIdx) => {
+                  const trimmed = line.trim();
+                  if (trimmed.includes(':') && !trimmed.startsWith('SCENE')) {
+                    const colonIdx = trimmed.indexOf(':');
+                    const char = trimmed.slice(0, colonIdx).trim();
+                    const dial = trimmed.slice(colonIdx + 1).trim();
+                    return (
+                      <div key={lIdx} className="flex gap-3 items-start">
+                        <span className="px-2.5 py-1 bg-indigo-600 text-white font-extrabold text-[10px] rounded-lg tracking-wider shrink-0 uppercase shadow-2xs">
+                          {renderSafeText(char)}
+                        </span>
+                        <div className="p-3 bg-indigo-900/80 rounded-xl border border-indigo-700/60 text-xs text-indigo-100 leading-relaxed font-medium flex-1">
+                          {renderSafeText(dial)}
+                        </div>
+                      </div>
+                    );
+                  }
+                  return <p key={lIdx} className="text-xs text-indigo-200 leading-relaxed italic font-medium">{renderSafeText(trimmed)}</p>;
+                })}
+              </div>
+            </div>
+          );
+        }
+
+        if (isBreakdown) {
+          const paragraphs = sec.content.split(/(?=(?:Paragraph\/Section\s*\d+|Stanza\s*\d+|- Section\s+[I|V|X\d]+))/g).filter(Boolean);
+          return (
+            <div key={idx} className="p-6 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
+              <h4 className="text-sm font-black uppercase text-indigo-700 tracking-wider border-b border-slate-100 pb-3 flex items-center gap-2">
+                <span>🔬</span>
+                <span>{sec.title}</span>
+              </h4>
+              <div className="space-y-3">
+                {paragraphs.map((p, pIdx) => (
+                  <div key={pIdx} className="p-4 bg-slate-50 border border-slate-100 rounded-2xl space-y-1">
+                    <p className="text-xs text-slate-700 leading-relaxed font-medium">{renderSafeText(p.trim())}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        }
+
+        return (
+          <div key={idx} className={`p-6 rounded-3xl border shadow-sm space-y-3 ${isAnalysis ? 'bg-gradient-to-br from-teal-950 to-slate-900 text-white border-teal-800' : 'bg-white border-slate-200 text-slate-900'}`}>
+            <h4 className={`text-xs font-black uppercase tracking-wider ${isAnalysis ? 'text-teal-300' : 'text-indigo-600'}`}>{sec.title}</h4>
+            <p className={`text-sm leading-relaxed ${isAnalysis ? 'text-teal-100 font-medium' : 'text-slate-700'}`}>{renderSafeText(sec.content)}</p>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function NotesComponent({ data, subject }: NotesProps) {
   const [activeSubTab, setActiveSubTab] = useState<string>('summary');
 
@@ -43,16 +140,7 @@ export default function NotesComponent({ data, subject }: NotesProps) {
     ? rawBreakdown
     : (rawBreakdown && typeof rawBreakdown === 'object')
     ? Object.values(rawBreakdown)
-    : [
-        {
-          section_title: `1. Introduction to ${fallbackTitle}`,
-          content: `Essential background, core definitions, and primary mechanisms governing ${fallbackTitle}.`
-        },
-        {
-          section_title: `2. Detailed Breakdown of ${fallbackTitle}`,
-          content: `Step-by-step analysis of key principles, rules, and problem-solving techniques in ${fallbackTitle}.`
-        }
-      ];
+    : [];
 
   const poeticDevices = chData.poeticDevices || chData.poetic_devices || null;
   const rawCharacter = chData.characterAnalysis || chData.character_analysis || [];
@@ -139,9 +227,9 @@ export default function NotesComponent({ data, subject }: NotesProps) {
           ) : (
             <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
               <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Chapter Summary &amp; Theme</h3>
-              {overviewText && <p className="text-slate-700 text-sm leading-relaxed">{renderSafeText(overviewText)}</p>}
+              {overviewText && <FormattedNotesText text={overviewText} />}
               {centralTheme && (
-                <div className="p-4 bg-indigo-50/60 border border-indigo-100 rounded-2xl text-indigo-900 text-xs font-bold">
+                <div className="p-4 bg-indigo-50/60 border border-indigo-100 rounded-2xl text-indigo-900 text-xs font-bold mt-4">
                   Central Theme: {renderSafeText(centralTheme)}
                 </div>
               )}
