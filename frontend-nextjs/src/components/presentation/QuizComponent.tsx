@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { renderSafeText } from './safeRender';
 
 interface QuizProps {
   quiz: any[];
@@ -244,39 +245,77 @@ export default function QuizComponent({ quiz }: QuizProps) {
                 </div>
               ) : (
                 <div className="space-y-3 pt-2">
-                  <div className="flex gap-2">
-                    <input
-                      type="text"
-                      placeholder="Type your answer here..."
-                      value={textVal}
-                      onChange={(e) => handleTextChange(idx, e.target.value)}
-                      className="flex-1 px-4 py-3 bg-white border border-slate-200 rounded-2xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 shadow-xs"
-                    />
-                    <button
-                      onClick={() => handleSubmitText(idx)}
-                      className="px-5 py-3 bg-indigo-600 hover:bg-indigo-500 text-white rounded-2xl font-black text-xs shadow-md transition-all"
-                    >
-                      Check Answer
-                    </button>
-                  </div>
+                  {(() => {
+                    const isTextSubmitted = submittedText[idx];
+                    const userClean = (textVal || '').trim().toLowerCase();
+                    const correctClean = String(rawCorrect || '').trim().toLowerCase();
+                    const isTextMatched = userClean.length > 0 && (userClean === correctClean || correctClean.includes(userClean) || userClean.includes(correctClean));
 
-                  {rawCorrect && (
-                    <div className="pt-2">
-                      <button
-                        onClick={() => toggleExplanation(idx)}
-                        className="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors"
-                      >
-                        {isExpanded ? 'Hide Answer & Explanation ▴' : 'Show Answer & Explanation ▾'}
-                      </button>
+                    return (
+                      <div className="space-y-3">
+                        <div className="flex flex-col sm:flex-row gap-2">
+                          <div className="relative flex-1">
+                            <input
+                              type="text"
+                              placeholder="Type your answer here..."
+                              value={textVal}
+                              onChange={(e) => handleTextChange(idx, e.target.value)}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter') {
+                                  handleSubmitText(idx);
+                                }
+                              }}
+                              className={`w-full px-4 py-3 rounded-2xl text-xs sm:text-sm border transition-all focus:outline-none ${
+                                isTextSubmitted
+                                  ? isTextMatched
+                                    ? 'bg-emerald-50 border-emerald-500 text-emerald-900 font-bold'
+                                    : 'bg-rose-50 border-rose-500 text-rose-900 font-bold'
+                                  : 'bg-white border-slate-200 text-slate-800 focus:ring-2 focus:ring-indigo-500'
+                              }`}
+                            />
+                            {isTextSubmitted && (
+                              <span className={`absolute right-3 top-1/2 -translate-y-1/2 text-xs font-black ${isTextMatched ? 'text-emerald-700' : 'text-rose-700'}`}>
+                                {isTextMatched ? '✓ Correct' : '✗ Incorrect'}
+                              </span>
+                            )}
+                          </div>
 
-                      {isExpanded && (
-                        <div className="mt-2 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-900 space-y-1 animate-in fade-in duration-200">
-                          <div><strong>Correct Answer:</strong> {String(rawCorrect)}</div>
-                          {explanation && <div className="text-slate-700 italic"><em>Explanation:</em> {explanation}</div>}
+                          <button
+                            type="button"
+                            onClick={() => handleSubmitText(idx)}
+                            className={`px-6 py-3 rounded-2xl font-black text-xs shadow-md transition-all cursor-pointer ${
+                              isTextSubmitted
+                                ? isTextMatched
+                                  ? 'bg-emerald-600 hover:bg-emerald-500 text-white'
+                                  : 'bg-rose-600 hover:bg-rose-500 text-white'
+                                : 'bg-indigo-600 hover:bg-indigo-500 text-white'
+                            }`}
+                          >
+                            {isTextSubmitted ? (isTextMatched ? '✓ Verified Correct' : 'Retry Answer') : 'Check Answer'}
+                          </button>
                         </div>
-                      )}
-                    </div>
-                  )}
+
+                        {rawCorrect && (
+                          <div className="pt-1">
+                            <button
+                              type="button"
+                              onClick={() => toggleExplanation(idx)}
+                              className="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors cursor-pointer"
+                            >
+                              {isExpanded || isTextSubmitted ? 'Hide Answer & Explanation ▴' : 'Show Answer & Explanation ▾'}
+                            </button>
+
+                            {(isExpanded || isTextSubmitted) && (
+                              <div className="mt-2 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-900 space-y-1.5 animate-in fade-in duration-200">
+                                <div><strong>Correct Answer:</strong> {renderSafeText(rawCorrect)}</div>
+                                {explanation && <div className="text-slate-700 font-medium"><em>Explanation:</em> {renderSafeText(explanation)}</div>}
+                              </div>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
                 </div>
               )}
             </div>
