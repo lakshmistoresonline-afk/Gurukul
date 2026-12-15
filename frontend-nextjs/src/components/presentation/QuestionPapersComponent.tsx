@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { renderSafeText, SafeStructuredCard } from './safeRender';
 
 interface QuestionPapersProps {
   data: any;
@@ -14,7 +15,7 @@ function cleanQuestionText(text: string): string {
 
 function getQuestionCategory(q: any, sectionName: string = ''): string {
   const typeStr = (q.type || q.question_type || sectionName || '').toLowerCase();
-  const hasOptions = Array.isArray(q.options) && q.options.length > 0;
+  const hasOptions = (Array.isArray(q.options) && q.options.length > 0) || (q.options && typeof q.options === 'object' && Object.keys(q.options).length > 0);
   if (hasOptions || typeStr.includes('mcq') || typeStr.includes('multiple choice')) {
     return 'MCQ';
   } else if (typeStr.includes('short') || typeStr.includes('vsa') || typeStr.includes('very short')) {
@@ -92,41 +93,6 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
     });
   }
 
-  if (allQuestions.length === 0) {
-    const chTitle = chData.chapter_title || data?.chapter_title || 'NCERT Chapter';
-    const chNum = chData.chapter_number || data?.chapter_number || 1;
-    allQuestions.push(
-      {
-        q: {
-          question: `What is the core principle and primary takeaway introduced in Chapter ${chNum}: "${chTitle}"?`,
-          options: [
-            `Mastering core concepts and systematic analysis of ${chTitle}.`,
-            "Ungrounded guesswork without reasoning.",
-            "Memorizing answers without comprehension.",
-            "Ignoring textbook exercise problems."
-          ],
-          answer: `Mastering core concepts and systematic analysis of ${chTitle}.`,
-          explanation: `NCERT curriculum emphasizes conceptual clarity and structured problem solving.`
-        },
-        sIdx: 0,
-        qIdx: 0,
-        sectionName: "Section A — Core Concepts",
-        category: "MCQ"
-      },
-      {
-        q: {
-          question: `Explain how the central problem in "${chTitle}" is evaluated and resolved in practice.`,
-          answer: `Through systematic analysis, experiential learning, and step-by-step reasoning.`,
-          explanation: "Connecting theoretical rules to practical everyday scenarios ensures complete mastery."
-        },
-        sIdx: 0,
-        qIdx: 1,
-        sectionName: "Section B — Short Answer",
-        category: "Short Answer"
-      }
-    );
-  }
-
   const categories = ['All', 'MCQ', 'Short Answer', 'Long Answer', 'Fill in Blanks', 'True/False'];
   const filteredQuestions = selectedCategory === 'All'
     ? allQuestions
@@ -147,15 +113,15 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <span className="px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-black uppercase tracking-wider">
-              {currentPaper.paper_title || currentPaper.title || 'Active Assessment Paper'}
+              {currentPaper.paper_title || currentPaper.title || currentPaper.paper_metadata?.title || 'Active Assessment Paper'}
             </span>
             <h3 className="text-2xl font-black text-slate-900 tracking-tight mt-2">
-              {currentPaper.subtitle || currentPaper.description || 'Unified Practice Assessment'}
+              {currentPaper.subtitle || currentPaper.description || currentPaper.genre || 'Unified Practice Assessment'}
             </h3>
           </div>
           <div className="flex items-center gap-3 text-xs font-bold text-slate-500">
-            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Total Marks: {currentPaper.total_marks || 50}</span>
-            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Time: {currentPaper.duration || '90 mins'}</span>
+            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Total Marks: {currentPaper.total_marks || currentPaper.paper_metadata?.total_marks || 50}</span>
+            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Time: {currentPaper.duration || currentPaper.paper_metadata?.duration || '90 mins'}</span>
           </div>
         </div>
       </div>
@@ -179,7 +145,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
+                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-indigo-600 text-white shadow-md'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -198,21 +164,27 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
           filteredQuestions.map(({ q, sIdx, qIdx, sectionName }, index: number) => {
             const qKey = `${activePaperIdx}-${sIdx}-${qIdx}`;
             const isAnswerVisible = showAnswers[qKey];
-            const correctAnswer = q.correct_answer || q.marking_scheme_answer || q.answer || q.step_by_step_solution || q.solution;
-            const markingScheme = q.marking_scheme || q.marking_scheme_solution || '';
-            const stepSolution = q.step_by_step_solution || '';
+
+            const modelAnswer = q.model_answer || q.correct_answer || q.answer || '';
+            const correctOption = q.correct_option || q.correct_answer || '';
+            const explanation = q.explanation || q.marking_scheme || q.marking_scheme_solution || '';
+            const keyMarkingPoints = q.key_marking_points || q.value_points || '';
+            const rubric = q.rubric || null;
+
+            const correctAnswer = modelAnswer || correctOption || explanation || keyMarkingPoints;
             const displayQuestionText = cleanQuestionText(q.question_text || q.question || JSON.stringify(q));
-            const rawOptions = shuffledMap[qKey] || q.options || [];
-            const optionsToRender = (Array.isArray(rawOptions) ? rawOptions : []).filter((opt: any) => {
-              if (!opt) return false;
-              const s = String(opt).toLowerCase();
-              return !s.includes('incorrect distractor') && !s.includes('correct ncert grounded answer') && !s.includes('unrelated assessment') && !s.includes('false option') && !s.includes('option b') && !s.includes('option c');
-            });
+
+            let rawOptions = shuffledMap[qKey] || q.options || [];
+            if (rawOptions && typeof rawOptions === 'object' && !Array.isArray(rawOptions)) {
+              rawOptions = Object.entries(rawOptions).map(([k, v]) => `${k}) ${v}`);
+            }
+
+            const optionsToRender = (Array.isArray(rawOptions) ? rawOptions : []).filter((opt: any) => Boolean(opt));
 
             const isCorrectOption = (opt: string) => {
-              if (opt === correctAnswer || opt.startsWith(`${correctAnswer})`) || opt === String(correctAnswer)) return true;
-              if (correctAnswer && typeof opt === 'string' && opt.toLowerCase().includes(String(correctAnswer).toLowerCase())) {
-                return opt.trim().toLowerCase() === String(correctAnswer).trim().toLowerCase();
+              if (opt === correctOption || opt.startsWith(`${correctOption})`) || opt === String(correctOption)) return true;
+              if (correctOption && typeof opt === 'string' && opt.toLowerCase().includes(String(correctOption).toLowerCase())) {
+                return true;
               }
               return false;
             };
@@ -257,7 +229,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                           onClick={() => handleSelectOption(qKey, opt)}
                           className={`p-3 rounded-xl text-xs font-medium border text-left transition-all flex items-center justify-between ${optStyle}`}
                         >
-                          <span>{opt}</span>
+                          <span>{renderSafeText(opt)}</span>
                           {isAnswerVisible && isCorrect && <span className="text-emerald-600 font-black">✓</span>}
                           {isAnswerVisible && isSelected && !isCorrect && <span className="text-rose-600 font-black">✗</span>}
                         </button>
@@ -267,20 +239,26 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                 )}
 
                 {/* Marking Scheme / Step-by-step Solution Toggle */}
-                {(correctAnswer || markingScheme || stepSolution) && (
+                {(correctAnswer || modelAnswer || explanation || keyMarkingPoints || rubric) && (
                   <div className="pt-2 border-t border-slate-200/60 mt-2">
                     <button
                       onClick={() => toggleAnswer(qKey)}
-                      className="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors"
+                      className="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors cursor-pointer"
                     >
                       {isAnswerVisible ? 'Hide Step-by-Step Solution & Marking Scheme ▴' : 'Show Step-by-Step Solution & Marking Scheme ▾'}
                     </button>
 
                     {isAnswerVisible && (
                       <div className="mt-2 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-900 space-y-2 animate-in fade-in duration-200">
-                        {correctAnswer && <div><strong>Answer / Solution:</strong> {String(correctAnswer)}</div>}
-                        {markingScheme && <div><strong>Marking Scheme:</strong> {String(markingScheme)}</div>}
-                        {stepSolution && <div><strong>Steps:</strong> {String(stepSolution)}</div>}
+                        {modelAnswer && <div><strong>Model Answer:</strong> {renderSafeText(modelAnswer)}</div>}
+                        {explanation && <div><strong>Explanation:</strong> {renderSafeText(explanation)}</div>}
+                        {keyMarkingPoints && <div><strong>Key Marking Points:</strong> {renderSafeText(keyMarkingPoints)}</div>}
+                        {rubric && (
+                          <div className="pt-1 border-t border-emerald-200/60">
+                            <strong>Evaluation Rubric:</strong>
+                            <SafeStructuredCard item={rubric} />
+                          </div>
+                        )}
                       </div>
                     )}
                   </div>
