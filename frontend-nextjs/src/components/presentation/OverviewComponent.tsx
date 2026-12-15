@@ -17,6 +17,27 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const [showLightboxModal, setShowLightboxModal] = useState<boolean>(false);
   const [activeHotspotHover, setActiveHotspotHover] = useState<number | null>(null);
   const [imageFailed, setImageFailed] = useState<boolean>(false);
+  const [isPlayingAudio, setIsPlayingAudio] = useState<boolean>(false);
+
+  const toggleAudioPlayback = () => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+
+    if (isPlayingAudio) {
+      window.speechSynthesis.cancel();
+      setIsPlayingAudio(false);
+    } else {
+      window.speechSynthesis.cancel();
+      const textToSpeak = `${chapterTitle || 'Chapter Overview'}. ${summary}`;
+      const utterance = new SpeechSynthesisUtterance(textToSpeak);
+      utterance.rate = 0.95;
+
+      utterance.onend = () => setIsPlayingAudio(false);
+      utterance.onerror = () => setIsPlayingAudio(false);
+
+      window.speechSynthesis.speak(utterance);
+      setIsPlayingAudio(true);
+    }
+  };
 
   if (!data) {
     return (
@@ -217,17 +238,18 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                     ) : null}
 
                     <button
-                      onClick={() => {
-                        if ('speechSynthesis' in window) {
-                          window.speechSynthesis.cancel();
-                          const utterance = new SpeechSynthesisUtterance(`${chapterTitle}. ${summary}`);
-                          utterance.rate = 0.95;
-                          window.speechSynthesis.speak(utterance);
-                        }
-                      }}
-                      className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
+                      onClick={toggleAudioPlayback}
+                      className={`px-8 py-3.5 rounded-2xl font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30 ${
+                        isPlayingAudio
+                          ? 'bg-rose-600 hover:bg-rose-500 text-white shadow-rose-500/30 animate-pulse'
+                          : 'bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950'
+                      }`}
                     >
-                      <span>▶ Play Interactive Studio Lesson Audio Stream 🔊</span>
+                      {isPlayingAudio ? (
+                        <span>⏹ Stop Interactive Studio Lesson Audio Stream 🔊</span>
+                      ) : (
+                        <span>▶ Play Interactive Studio Lesson Audio Stream 🔊</span>
+                      )}
                     </button>
                   </div>
                 </div>
