@@ -165,8 +165,9 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             const qKey = `${activePaperIdx}-${sIdx}-${qIdx}`;
             const isAnswerVisible = showAnswers[qKey];
 
-            const modelAnswer = q.model_answer || q.correct_answer || q.answer || '';
-            const correctOption = q.correct_option || q.correct_answer || '';
+            const modelAnswer = q.model_answer || q.answer || '';
+            const correctOption = (typeof q.correct_option === 'string' && q.correct_option) ||
+                                 (typeof q.correct_answer === 'string' && q.correct_answer && q.correct_answer.length < 120 ? q.correct_answer : '');
             const explanation = q.explanation || q.marking_scheme || q.marking_scheme_solution || '';
             const keyMarkingPoints = q.key_marking_points || q.value_points || '';
             const rubric = q.rubric || null;
@@ -188,9 +189,12 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               const cleanOpt = String(opt).trim().toLowerCase();
               const cleanKey = String(correctOption).trim().toLowerCase();
 
+              if (cleanKey.length === 1) {
+                return cleanOpt.startsWith(`${cleanKey})`) || cleanOpt.startsWith(`${cleanKey}.`) || cleanOpt === cleanKey;
+              }
+
               if (cleanOpt === cleanKey) return true;
               if (cleanOpt.startsWith(`${cleanKey})`) || cleanOpt.startsWith(`${cleanKey}.`)) return true;
-              if (cleanKey.length > 3 && cleanOpt.includes(cleanKey)) return true;
 
               return false;
             };
