@@ -182,10 +182,16 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             const optionsToRender = (Array.isArray(rawOptions) ? rawOptions : []).filter((opt: any) => Boolean(opt));
 
             const isCorrectOption = (opt: string) => {
-              if (opt === correctOption || opt.startsWith(`${correctOption})`) || opt === String(correctOption)) return true;
-              if (correctOption && typeof opt === 'string' && opt.toLowerCase().includes(String(correctOption).toLowerCase())) {
-                return true;
+              if (!correctOption || typeof correctOption !== 'string' || correctOption.trim() === '') {
+                return false;
               }
+              const cleanOpt = String(opt).trim().toLowerCase();
+              const cleanKey = String(correctOption).trim().toLowerCase();
+
+              if (cleanOpt === cleanKey) return true;
+              if (cleanOpt.startsWith(`${cleanKey})`) || cleanOpt.startsWith(`${cleanKey}.`)) return true;
+              if (cleanKey.length > 3 && cleanOpt.includes(cleanKey)) return true;
+
               return false;
             };
 
