@@ -130,8 +130,15 @@ export default function NotesComponent({ data, subject }: NotesProps) {
   const fallbackTitle = chData.chapter_title || data?.chapter_title || 'NCERT Chapter';
   const chNum = chData.chapter_number || data?.chapter_number || 1;
 
-  const rawOverview = chData.overview || chData.summary || chData.core_summary || chData.description || data.overview || data.summary || '';
-  const rawTheme = chData.centralTheme || chData.central_theme || chData.core_theme_and_moral || chData.theme || data.centralTheme || '';
+  let rawOverview = chData.overview || chData.summary || chData.core_summary || chData.description || data.overview || data.summary || '';
+  if (rawOverview && typeof rawOverview === 'object') {
+    rawOverview = rawOverview.synopsis || rawOverview.text || rawOverview.content || rawOverview.overview || '';
+  }
+
+  let rawTheme = chData.centralTheme || chData.central_theme || chData.core_theme_and_moral || chData.theme || data.centralTheme || '';
+  if (rawTheme && typeof rawTheme === 'object') {
+    rawTheme = rawTheme.theme || rawTheme.core_message || rawTheme.text || '';
+  }
   const rawBreakdown = chData.sections || chData.detailedBreakdown || chData.paragraphs || data.detailedBreakdown || [];
 
   const overviewText = rawOverview || `Comprehensive NCERT study notes for Chapter ${chNum}: "${fallbackTitle}". This chapter covers foundational principles, key definitions, and practical problem-solving applications.`;

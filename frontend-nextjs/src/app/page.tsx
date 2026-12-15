@@ -437,32 +437,6 @@ export default function StudentDashboard() {
             </div>
           )}
 
-          {/* Quick Access Action Shortcuts */}
-          <div className="flex flex-wrap gap-2 pt-2">
-            <Link
-              href="/subjects"
-              className="px-4 py-2 bg-white text-teal-900 hover:bg-teal-50 font-black text-xs rounded-xl shadow-md transition-all flex items-center gap-1.5 cursor-pointer"
-            >
-              <BookOpen className="w-4 h-4 text-teal-700" />
-              <span>Explore Subjects</span>
-            </Link>
-
-            <Link
-              href="/tutor"
-              className="px-4 py-2 bg-teal-500/30 hover:bg-teal-500/50 text-white font-black text-xs rounded-xl border border-white/25 backdrop-blur-md transition-all flex items-center gap-1.5 cursor-pointer"
-            >
-              <Bot className="w-4 h-4 text-teal-200" />
-              <span>Ask AI Tutor</span>
-            </Link>
-
-            <Link
-              href="/practice"
-              className="px-4 py-2 bg-teal-500/30 hover:bg-teal-500/50 text-white font-black text-xs rounded-xl border border-white/25 backdrop-blur-md transition-all flex items-center gap-1.5 cursor-pointer"
-            >
-              <Target className="w-4 h-4 text-amber-300" />
-              <span>Practice Arena</span>
-            </Link>
-          </div>
         </div>
       </div>
 
