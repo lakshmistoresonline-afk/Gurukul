@@ -210,16 +210,18 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                       const selectedOpt = selectedOptions[qKey];
                       const isSelected = selectedOpt === opt;
                       const isCorrect = isCorrectOption(opt);
+                      const isAnswered = selectedOpt !== undefined;
+
                       let optStyle = 'bg-white border-slate-200 text-slate-700 hover:border-indigo-400 cursor-pointer';
-                      if (isSelected) {
-                        optStyle = 'bg-indigo-50 border-indigo-300 text-indigo-900 font-bold shadow-sm';
-                      }
-                      if (isAnswerVisible) {
+
+                      if (isAnswered || isAnswerVisible) {
                         if (isCorrect) {
-                          optStyle = 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold';
+                          optStyle = 'bg-emerald-50 border-emerald-500 text-emerald-900 font-bold shadow-md';
                         } else if (isSelected && !isCorrect) {
-                          optStyle = 'bg-rose-50 border-rose-300 text-rose-900 font-bold';
+                          optStyle = 'bg-rose-50 border-rose-500 text-rose-900 font-bold shadow-md';
                         }
+                      } else if (isSelected) {
+                        optStyle = 'bg-indigo-50 border-indigo-300 text-indigo-900 font-bold shadow-sm';
                       }
 
                       return (
@@ -230,8 +232,8 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                           className={`p-3 rounded-xl text-xs font-medium border text-left transition-all flex items-center justify-between ${optStyle}`}
                         >
                           <span>{renderSafeText(opt)}</span>
-                          {isAnswerVisible && isCorrect && <span className="text-emerald-600 font-black">✓</span>}
-                          {isAnswerVisible && isSelected && !isCorrect && <span className="text-rose-600 font-black">✗</span>}
+                          {(isAnswered || isAnswerVisible) && isCorrect && <span className="text-emerald-700 font-black text-xs">✓ Correct</span>}
+                          {(isAnswered || isAnswerVisible) && isSelected && !isCorrect && <span className="text-rose-700 font-black text-xs">✗ Incorrect</span>}
                         </button>
                       );
                     })}
