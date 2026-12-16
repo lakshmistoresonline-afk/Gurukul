@@ -48,16 +48,32 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   const [shuffledMap] = useState<Record<string, string[]>>(() => {
     const map: Record<string, string[]> = {};
     if (!data) return map;
-    const papers = data.question_papers || data.papers || [data];
+    const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
+    const rawPapers = chData.question_papers || chData.papers || chData.questions || data.question_papers || data.papers || (Array.isArray(data) ? data : [data]);
+    const papers = Array.isArray(rawPapers) ? rawPapers : [rawPapers];
+
     papers.forEach((paper: any, pIdx: number) => {
-      const sections = paper?.sections || paper?.question_banks || [paper];
+      const sections = paper?.sections || paper?.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [paper]);
       if (Array.isArray(sections)) {
         sections.forEach((sec: any, sIdx: number) => {
           const questions = sec?.questions || [];
           if (Array.isArray(questions)) {
             questions.forEach((q: any, qIdx: number) => {
-              if (Array.isArray(q.options) && q.options.length > 0) {
-                map[`${pIdx}-${sIdx}-${qIdx}`] = shuffleOptions(q.options);
+              let opts: string[] = [];
+              if (Array.isArray(q.options)) {
+                opts = q.options;
+              } else if (q.options && typeof q.options === 'object') {
+                opts = Object.values(q.options).map(String);
+              }
+
+              opts = opts.filter(opt => {
+                if (!opt) return false;
+                const s = String(opt).toLowerCase();
+                return !s.includes('incorrect distractor') && !s.includes('correct ncert grounded answer') && !s.includes('unrelated topic') && !s.includes('irrelevant statement') && !s.includes('false conclusion') && !s.includes('an incorrect definition') && !s.includes('a temporary condition') && !s.includes('an opposite meaning');
+              });
+
+              if (opts.length > 0) {
+                map[`${pIdx}-${sIdx}-${qIdx}`] = shuffleOptions(opts);
               }
             });
           }
@@ -175,9 +191,17 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             const correctAnswer = modelAnswer || correctOption || explanation || keyMarkingPoints;
             const displayQuestionText = cleanQuestionText(q.question_text || q.question || JSON.stringify(q));
 
-            let rawOptions = shuffledMap[qKey] || q.options || [];
-            if (rawOptions && typeof rawOptions === 'object' && !Array.isArray(rawOptions)) {
-              rawOptions = Object.entries(rawOptions).map(([k, v]) => `${k}) ${v}`);
+            let rawOptions = shuffledMap[qKey];
+            if (!rawOptions || rawOptions.length === 0) {
+              let opts = q.options;
+              if (opts && typeof opts === 'object' && !Array.isArray(opts)) {
+                opts = Object.values(opts).map(String);
+              }
+              if (Array.isArray(opts)) {
+                rawOptions = shuffleOptions(opts.map(String));
+              } else {
+                rawOptions = [];
+              }
             }
 
             const optionsToRender = (Array.isArray(rawOptions) ? rawOptions : []).filter((opt: any) => Boolean(opt));
