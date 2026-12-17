@@ -738,5 +738,204 @@
   "grade": "9",
   "chapter_id": "G9-MAT-U04-C01",
   "chapter_number": 1,
-  "chapter_title": "Maths I Chapter 1"
+  "chapter_title": "Maths I Chapter 1",
+  "foundational_modules": [
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Abscissa",
+        "meaning": "Horizontal x-coordinate measuring distance from vertical y-axis.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Ordinate",
+        "meaning": "Vertical y-coordinate measuring distance from horizontal x-axis.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Origin O(0,0)",
+        "meaning": "Perpendicular intersection point of reference coordinate axes.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Quadrant",
+        "meaning": "One of four region divisions of the 2D plane created by intersecting axes.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Prāchī & Tiryak",
+        "meaning": "Vedic East-West (Prāchī) and North-South (Tiryak) orthogonal orientation axes.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "definitions",
+      "item": {
+        "concept_defined": "Coordinates of a Point",
+        "formal_definition": "An ordered pair (x, y) that uniquely specifies the exact spatial location of a point in a 2D Cartesian plane relative to origin O(0,0).",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "concepts",
+      "item": {
+        "concept_name": "Grid-Based Spatial Representation",
+        "explanation": "Describing positions using orthogonal reference lines, rooted historically in the town planning of the Sindhu-Sarasvatī Civilisation and Baudhāyana's Śhulbasūtras.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "properties",
+      "item": {
+        "property_name": "Distance from Origin",
+        "statement": "The distance of any point P(x, y) from the origin O(0,0) is d = sqrt(x^2 + y^2).",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "rules",
+      "item": {
+        "rule_name": "Coordinate Sign Rules by Quadrant",
+        "rule_description": "Quadrant I: (+,+); Quadrant II: (-,+); Quadrant III: (-,-); Quadrant IV: (+,-).",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "rules",
+      "item": {
+        "rule_name": "Reflection Rules Across Axes",
+        "rule_description": "Reflection of point (x, y) across x-axis yields (x, -y); reflection across y-axis yields (-x, y).",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Baudhāyana-Pythagoras Distance Formula",
+        "expression": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2)",
+        "variables": "d = distance; (x1,y1) and (x2,y2) = point coordinates.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Midpoint Formula",
+        "expression": "M = ((x1 + x2) / 2, (y1 + y2) / 2)",
+        "variables": "M = midpoint coordinates of line segment joining (x1,y1) and (x2,y2).",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "symbols_notation",
+      "item": {
+        "symbol": "(x, y)",
+        "representation": "Ordered pair coordinates of a point in 2D space",
+        "source_context": "Chapter 1"
+      }
+    },
+    {
+      "category": "symbols_notation",
+      "item": {
+        "symbol": "O(0,0)",
+        "representation": "Origin point of Cartesian plane",
+        "source_context": "Chapter 1"
+      }
+    },
+    {
+      "category": "procedures",
+      "item": {
+        "procedure_name": "Plotting Points on Cartesian Grid",
+        "steps": [
+          "Start at origin O(0,0).",
+          "Move horizontally along x-axis by |x| units (right if positive, left if negative).",
+          "Move vertically parallel to y-axis by |y| units (up if positive, down if negative).",
+          "Mark and label the point P(x, y)."
+        ],
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "relationships",
+      "item": {
+        "relationship_name": "Coordinate Distance & Baudhāyana-Pythagoras Theorem",
+        "description": "Euclidean distance between two points on a 2D plane equals hypotenuse of right triangle formed by horizontal |x2 - x1| and vertical |y2 - y1| displacements.",
+        "source_context": "Chapter 1: Orienting Yourself: The Use of Coordinates"
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "measurement_type": "Linear Spatial Distance",
+        "units": [
+          "meters (m)",
+          "centimeters (cm)",
+          "kilometers (km)",
+          "unit grid lengths"
+        ],
+        "context": "Coordinate axes, distances, perimeters, radii, arc lengths."
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "measurement_type": "Surface Area",
+        "units": [
+          "square meters (m^2 or sq m)",
+          "square centimeters (cm^2 or sq cm)"
+        ],
+        "context": "Polygonal regions, circle area, sector area, segment area."
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "measurement_type": "Angular Subtension",
+        "units": [
+          "degrees (degrees)"
+        ],
+        "context": "Central angle theta, inscribed angles, sector angles."
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "measurement_type": "Rate of Change / Slope",
+        "units": [
+          "ratio of y-units per x-unit (e.g., Rs/km, liters/min, cm/day)"
+        ],
+        "context": "Linear growth and decay models."
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "measurement_type": "Probability Scale",
+        "units": [
+          "dimensionless ratio between 0.0 and 1.0 (or percentage 0% to 100%)"
+        ],
+        "context": "Likelihood quantification."
+      }
+    },
+    {
+      "category": "patterns",
+      "item": {
+        "pattern_name": "Quadrant Coordinate Signs",
+        "pattern_rule": "Counter-clockwise rotation: QI (+,+), QII (-,+), QIII (-,-), QIV (+,-).",
+        "source_context": "Chapter 1"
+      }
+    }
+  ]
 }

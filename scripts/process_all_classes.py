@@ -248,6 +248,7 @@ def process_all_contents():
 
             chapters = s_data if isinstance(s_data, list) else (
                 s_data.get('chapters') or
+                (s_data.get('chapter', {}).get('chapters_covered') if isinstance(s_data.get('chapter'), dict) else None) or
                 s_data.get('test_papers') or
                 s_data.get('chapter_model_papers') or
                 s_data.get('chapters_question_papers') or
@@ -314,6 +315,36 @@ def process_all_contents():
                                     clean_ch_obj['sections'] = parsed_parts['sections']
                                 if parsed_parts.get('scenes') and not clean_ch_obj.get('scenes'):
                                     clean_ch_obj['scenes'] = parsed_parts['scenes']
+
+                        if target_proc_name == 'foundational.json':
+                            top_content = s_data.get('content') if isinstance(s_data, dict) else None
+                            if top_content and isinstance(top_content, dict):
+                                all_foundational_items = []
+                                for cat_name, cat_items in top_content.items():
+                                    if isinstance(cat_items, list):
+                                        for item_obj in cat_items:
+                                            if isinstance(item_obj, dict):
+                                                src_ctx = str(item_obj.get('source_context') or '').lower()
+                                                ch_marker_1 = f"chapter {ch_num_int}"
+                                                ch_marker_2 = f"ch {ch_num_int}"
+                                                if not src_ctx or ch_marker_1 in src_ctx or ch_marker_2 in src_ctx or real_title.lower() in src_ctx:
+                                                    all_foundational_items.append({
+                                                        "category": cat_name,
+                                                        "item": item_obj
+                                                    })
+
+                                if not all_foundational_items:
+                                    for cat_name, cat_items in top_content.items():
+                                        if isinstance(cat_items, list):
+                                            for item_obj in cat_items:
+                                                if isinstance(item_obj, dict):
+                                                    all_foundational_items.append({
+                                                        "category": cat_name,
+                                                        "item": item_obj
+                                                    })
+
+                                if all_foundational_items:
+                                    clean_ch_obj['foundational_modules'] = all_foundational_items
 
                         if target_proc_name == 'overview.json':
                             clean_ch_obj['title'] = f"{real_title} - Chapter Overview"
