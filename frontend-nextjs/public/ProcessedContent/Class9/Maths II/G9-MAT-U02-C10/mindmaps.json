@@ -83,6 +83,100 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 10: Understanding Data] --> B[Data Combination]\n    A --> C[Weighted Mean]\n    A --> D[Stacked Bar Charts]\n    \n    B --> B1[Unequal Group Sizes]\n    C --> C1[sum(w_i * x_i) / sum(w_i)]\n    D --> D1[Standard Stacked: Total Magnitude]\n    D --> D2[100% Stacked: Proportion %]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_10_root",
+      "label": "Chapter 10: Data Combination",
+      "node_color": "#60a5fa",
+      "icon": "bar-chart-2",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Data Aggregation",
+        "description": "Merging datasets and weighted statistics.",
+        "formula": "\\bar{x}_w",
+        "example": "Combining factory batch scores"
+      }
+    },
+    {
+      "id": "node_10_simple",
+      "label": "Simple Mean Trap",
+      "node_color": "#ef4444",
+      "icon": "alert-triangle",
+      "position": {
+        "x": 180,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Simple Average Trap",
+        "description": "Fails when combining groups of unequal size.",
+        "formula": "(x1 + x2)/2",
+        "example": "Averaging 10 items @ 90% and 1000 items @ 70%"
+      }
+    },
+    {
+      "id": "node_10_weighted",
+      "label": "Weighted Mean Formula",
+      "node_color": "#10b981",
+      "icon": "calculator",
+      "position": {
+        "x": 400,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Weighted Mean",
+        "description": "Weights each value by its sample weight.",
+        "formula": "\\sum w_i x_i / \\sum w_i",
+        "example": "Gold purity mixing / overall grades"
+      }
+    },
+    {
+      "id": "node_10_stacked",
+      "label": "100% Stacked Bar Charts",
+      "node_color": "#8b5cf6",
+      "icon": "layers",
+      "position": {
+        "x": 620,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "100% Stacked Chart",
+        "description": "Scales bars to 100% to highlight component proportions.",
+        "formula": "(Subcategory / Total) * 100%",
+        "example": "Budget allocation over time"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e10_1",
+      "source": "node_10_root",
+      "target": "node_10_simple",
+      "label": "pitfall",
+      "animated": true
+    },
+    {
+      "id": "e10_2",
+      "source": "node_10_root",
+      "target": "node_10_weighted",
+      "label": "correct calculation",
+      "animated": true
+    },
+    {
+      "id": "e10_3",
+      "source": "node_10_root",
+      "target": "node_10_stacked",
+      "label": "visualized by",
+      "animated": false
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U02-C10"

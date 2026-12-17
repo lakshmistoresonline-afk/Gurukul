@@ -31,6 +31,15 @@
         "explanation": "Approximating large numbers to the nearest 10, 100, or 1,000 using midpoint benchmarks. If the target digit to the right is 5 or greater, round up; if less than 5, round down. Used with vehicle odometer readings (Final Reading - Initial Reading) for trip estimation.\n\n[Instructional Dialogue Simulation]\nTeacher: 'A taxi odometer started at 12,450 km and ended at 12,892 km. Estimate distance traveled to nearest hundred.'\nAnish: 'Actual difference = 12,892 - 12,450 = 442 km.'\nTeacher: 'Rounded to nearest hundred: 442 has tens digit 4 (< 5), so round down to 400 km!'",
         "example": "Rounding Benchmark Rules for 8,374:\n• Nearest 10: Tens digit 7, ones digit 4 (<5) -> Round down to 8,370.\n• Nearest 100: Hundreds digit 3, tens digit 7 (>=5) -> Round up to 8,400.\n• Nearest 1,000: Thousands digit 8, hundreds digit 3 (<5) -> Round down to 8,000."
       }
+    ],
+    "pedagogical_strategies": [
+      "Concrete-Pictorial-Abstract (CPA) instructional progression",
+      "Peer dialogue and mathematical inquiry questions",
+      "Diagnostic error analysis and misconception remediation"
+    ],
+    "misconception_alerts": [
+      "Avoid mechanical algorithm application without understanding place value and underlying mathematical structure in Travelling, Now and Then.",
+      "Ensure units of measurement and spatial scales are explicitly reconciled before executing multi-step computations."
     ]
   },
   "key_formulas_and_rules": [
@@ -90,8 +99,5 @@
   },
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U05-C01",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G5-MAT-U05-C01"
 }

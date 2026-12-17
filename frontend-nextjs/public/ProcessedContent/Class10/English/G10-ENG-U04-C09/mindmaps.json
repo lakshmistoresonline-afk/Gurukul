@@ -74,36 +74,97 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Language Skills: Reported Speech & Constitutional Appendix",
+        "sub_branches": [
+          {
+            "concept": "Grammar Transformation & Civic Context",
+            "details": [
+              "Converting dramatic direct dialogue into reported speech (tense backshift, pronoun & adverb changes).",
+              "Homophones and accusations/insults lexicon ('pettifogger', 'landgrabber', 'stuffed sausage').",
+              "Appendix on Fundamental Rights (Cultural, Educational, Constitutional Remedies)."
+            ],
+            "evidence_or_examples": [
+              "Lomov asked Stepan Stepanovitch respectfully if he thought he might count on her consent."
+            ],
+            "key_terms": [
+              "Reported Speech",
+              "Homophones",
+              "Fundamental Rights"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_9",
-      "label": "The Proposal",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch9_root",
+      "label": "Chapter 9: Russian Farce, Property Disputes & Pragmatic Marriage",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "The Proposal",
       "parent_id": null
     },
     {
-      "id": "node_b1_9",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_9"
+      "id": "ch9_b1",
+      "label": "Prose Play: The Proposal by Anton Chekhov",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Play: The Proposal by Anton Chekhov",
+      "parent_id": "ch9_root"
     },
     {
-      "id": "node_b2_9",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_9"
+      "id": "ch9_b1_s1",
+      "label": "Farcical Marriage Proposal Setting",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "35-year-old hypochondriac landowner Ivan Vassilevitch Lomov arrives at neighbor Stepan Stepanovitch Chubukov's house dressed in formal evening wear. | Chubukov initially suspects Lomov came to borrow money, but is delighted when Lomov asks to marry his 25-year-old daughter Natalya.",
+      "parent_id": "ch9_b1"
+    },
+    {
+      "id": "ch9_b1_s2",
+      "label": "Trivial Quarrel 1: Oxen Meadows",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Lomov attempts to lead up to the proposal by mentioning his lands, including Oxen Meadows. | Natalya interrupts, asserting Oxen Meadows belongs to her family.",
+      "parent_id": "ch9_b1"
+    },
+    {
+      "id": "ch9_b1_s3",
+      "label": "Trivial Quarrel 2: Hunting Dogs (Guess vs Squeezer)",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Overcome by severe heart palpitations and numbness, Lomov storms out. | When Natalya learns Lomov came to propose, she hysterically demands her father bring him back.",
+      "parent_id": "ch9_b1"
+    },
+    {
+      "id": "ch9_b1_s4",
+      "label": "Physical Collapse and Forced Engagement",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "The shouting causes Lomov to collapse unconscious from stress. | Fearing Lomov has died, Chubukov panics, revives him with water, shoves Natalya's hand into his, and declares them engaged.",
+      "parent_id": "ch9_b1"
+    },
+    {
+      "id": "ch9_b2",
+      "label": "Language Skills: Reported Speech & Constitutional Appendix",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Language Skills: Reported Speech & Constitutional Appendix",
+      "parent_id": "ch9_root"
+    },
+    {
+      "id": "ch9_b2_s1",
+      "label": "Grammar Transformation & Civic Context",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Converting dramatic direct dialogue into reported speech (tense backshift, pronoun & adverb changes). | Homophones and accusations/insults lexicon ('pettifogger', 'landgrabber', 'stuffed sausage').",
+      "parent_id": "ch9_b2"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_9[The Proposal] --> B1_9[Key Concepts];\n  Root_9 --> B2_9[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch9_root[\"Chapter 9: Russian Farce, Property Disputes & Pragmatic Marriage\"]\n  ch9_root --> ch9_b1[\"Prose Play: The Proposal by Anton Chekhov\"]\n  ch9_b1 --> ch9_b1_s1[\"Farcical Marriage Proposal Setting\"]\n  ch9_b1 --> ch9_b1_s2[\"Trivial Quarrel 1: Oxen Meadows\"]\n  ch9_b1 --> ch9_b1_s3[\"Trivial Quarrel 2: Hunting Dogs (Guess vs Squeezer)\"]\n  ch9_b1 --> ch9_b1_s4[\"Physical Collapse and Forced Engagement\"]\n  ch9_root --> ch9_b2[\"Language Skills: Reported Speech & Constitutional Appendix\"]\n  ch9_b2 --> ch9_b2_s1[\"Grammar Transformation & Civic Context\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U04-C09"

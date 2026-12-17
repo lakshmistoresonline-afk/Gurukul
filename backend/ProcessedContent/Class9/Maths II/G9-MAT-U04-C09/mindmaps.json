@@ -102,10 +102,125 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 9: Propositions & Converses] --> B[Declarative Statements]\n    A --> C[Conditional Implication P -> Q]\n    A --> D[Converse Statement Q -> P]\n    A --> E[Disproof via Counterexample]\n    \n    B --> B1[Truth Value: True or False]\n    C --> C1[Premise P -> Conclusion Q]\n    D --> D1[Logical Independence]\n    E --> E1[Single Contradictory Case Disproves Universal Claim]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_9_root",
+      "label": "Chapter 9: Propositions & Converses",
+      "node_color": "#c084fc",
+      "icon": "brain",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Logic Overview",
+        "description": "Mathematical logic, propositions, and disproofs.",
+        "formula": "P -> Q",
+        "example": "If x=2, then x^2=4"
+      }
+    },
+    {
+      "id": "node_9_prop",
+      "label": "Declarative Propositions",
+      "node_color": "#a855f7",
+      "icon": "file-text",
+      "position": {
+        "x": 150,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Propositions",
+        "description": "Statements that are strictly True or False.",
+        "formula": "Truth Value in {T, F}",
+        "example": "7 is a prime number (True)"
+      }
+    },
+    {
+      "id": "node_9_cond",
+      "label": "Conditional (P -> Q)",
+      "node_color": "#3b82f6",
+      "icon": "arrow-right",
+      "position": {
+        "x": 380,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Implication",
+        "description": "If Premise P holds, Conclusion Q must follow.",
+        "formula": "P \\implies Q",
+        "example": "If figure is square -> 4 equal sides"
+      }
+    },
+    {
+      "id": "node_9_conv",
+      "label": "Converse (Q -> P)",
+      "node_color": "#f59e0b",
+      "icon": "refresh-cw",
+      "position": {
+        "x": 610,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Converse Statement",
+        "description": "Swapping premise and conclusion.",
+        "formula": "Q \\implies P",
+        "example": "If 4 equal sides -> figure is square"
+      }
+    },
+    {
+      "id": "node_9_count",
+      "label": "Counterexample Disproof",
+      "node_color": "#ef4444",
+      "icon": "shield-alert",
+      "position": {
+        "x": 380,
+        "y": 310
+      },
+      "zoom_level": 1.5,
+      "hover_popover": {
+        "title": "Counterexample",
+        "description": "Single failing instance disproving universal statement.",
+        "formula": "\\exists x: \\neg P(x)",
+        "example": "Rhombus is counterexample to converse"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e9_1",
+      "source": "node_9_root",
+      "target": "node_9_prop",
+      "label": "defines",
+      "animated": false
+    },
+    {
+      "id": "e9_2",
+      "source": "node_9_root",
+      "target": "node_9_cond",
+      "label": "structures",
+      "animated": true
+    },
+    {
+      "id": "e9_3",
+      "source": "node_9_root",
+      "target": "node_9_conv",
+      "label": "inverts",
+      "animated": true
+    },
+    {
+      "id": "e9_4",
+      "source": "node_9_conv",
+      "target": "node_9_count",
+      "label": "refuted by",
+      "animated": true
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U04-C09",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_id": "G9-MAT-U04-C09"
 }

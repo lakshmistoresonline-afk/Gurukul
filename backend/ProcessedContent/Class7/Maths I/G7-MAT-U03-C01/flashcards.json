@@ -5,11 +5,11 @@
     {
       "card_id": 1,
       "level": "Basic Recall",
-      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation in the Indian System of Numeration?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Lakh = 1,00,000 = 10^5. 1 Crore = 1,00,00,000 = 10^7.",
-      "graphic_description": "Vector visual illustrating What are the values of 1 Lakh and 1 Cror...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation?",
+      "phonetic_guide": "[Ch 1: Indian System]",
+      "back_answer": "1 Lakh = 1,00,000 = 10^5; 1 Crore = 1,00,00,000 = 10^7.",
+      "graphic_description": "Place value grid comparing Lakh and Crore.",
+      "mnemonic": "Lakh = 5 zeros, Crore = 7 zeros.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "How do 1 Million and 1 Billion in the International System relate to Lakhs and Crores in the Indian System?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Million = 1,000,000 = 10 Lakhs (10^6). 1 Billion = 1,000,000,000 = 100 Crores (10^9). 1 Crore = 10 Millions.",
-      "graphic_description": "Vector visual illustrating How do 1 Million and 1 Billion in the In...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Basic Recall",
+      "front_question": "What are the values of 1 Million and 1 Billion in the International System?",
+      "phonetic_guide": "[Ch 1: International System]",
+      "back_answer": "1 Million = 1,000,000 = 10^6; 1 Billion = 1,000,000,000 = 10^9.",
+      "graphic_description": "3-digit comma grouping grid.",
+      "mnemonic": "Million = 6 zeros, Billion = 9 zeros.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What shortcut algorithm allows mental multiplication of any number N by 5 and by 25?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "To multiply N by 5: N * 5 = (N / 2) * 10 (halve N and append 0). To multiply N by 25: N * 25 = (N / 4) * 100 (divide N by 4 and append 00).",
-      "graphic_description": "Vector visual illustrating What shortcut algorithm allows mental mu...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Conversion",
+      "front_question": "How many Lakhs equal 1 Million, and how many Millions equal 1 Crore?",
+      "phonetic_guide": "[Ch 1: System Conversion]",
+      "back_answer": "1 Million = 10 Lakhs (10^6 = 10 * 10^5); 1 Crore = 10 Millions (10^7 = 10 * 10^6).",
+      "graphic_description": "Conversion arrow between Indian and International systems.",
+      "mnemonic": "10 Lakhs = 1 Million; 10 Millions = 1 Crore.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), how do you calculate the exact digit at position 100?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "Single-digit numbers (1-9) consume 9 digits. Remaining needed = 100 - 9 = 91 digits. Two-digit numbers take 2 digits each: 91 / 2 = 45 numbers with remainder 1. The 45th two-digit number after 9 is 9 + 45 = 54. The next number is 55, and its first digit is 5. Therefore, the 100th digit is 5.",
-      "graphic_description": "Vector visual illustrating If natural numbers 1, 2, 3, ... are writ...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Shortcut Rule",
+      "front_question": "What is the factor halving shortcut for multiplying N * 5?",
+      "phonetic_guide": "[Ch 1: x5 Shortcut]",
+      "back_answer": "N * 5 = (N / 2) * 10. Halve N, then append 0 (or multiply by 10). Example: 48 * 5 = 24 * 10 = 240.",
+      "graphic_description": "Formula box showing halving and scaling by 10.",
+      "mnemonic": "Halve and scale by 10.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Shortcut Rule",
+      "front_question": "What is the factor quartering shortcut for multiplying N * 25?",
+      "phonetic_guide": "[Ch 1: x25 Shortcut]",
+      "back_answer": "N * 25 = (N / 4) * 100. Quarter N, then append 00 (or multiply by 100). Example: 64 * 25 = 16 * 100 = 1600.",
+      "graphic_description": "Formula box showing quartering and scaling by 100.",
+      "mnemonic": "Quarter and scale by 100.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Real-World Scale",
+      "front_question": "How is 1 Lakh contextualized in Chapter 1?",
+      "phonetic_guide": "[Ch 1: Rice Biodiversity]",
+      "back_answer": "India historically had around 1 lakh (100,000) varieties of rice.",
+      "graphic_description": "Rice grain icon next to 100,000 label.",
+      "mnemonic": "1 Lakh rice varieties.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Digit Analytics",
+      "front_question": "How many total digit positions are occupied by 1-digit numbers (1 to 9)?",
+      "phonetic_guide": "[Ch 1: Single Digits]",
+      "back_answer": "9 single-digit numbers take exactly 9 digit positions (1 * 9 = 9).",
+      "graphic_description": "Sequence 1, 2, ..., 9.",
+      "mnemonic": "1-9 = 9 positions.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Digit Analytics",
+      "front_question": "How many total digit positions are occupied by 2-digit numbers (10 to 99)?",
+      "phonetic_guide": "[Ch 1: Double Digits]",
+      "back_answer": "90 two-digit numbers take 180 digit positions (90 * 2 = 180).",
+      "graphic_description": "Sequence 10 to 99.",
+      "mnemonic": "10-99 = 180 positions.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Comma Convention",
+      "front_question": "What is the comma placement rule in the Indian System vs. International System?",
+      "phonetic_guide": "[Ch 1: Comma Rules]",
+      "back_answer": "Indian: Comma after first 3 digits from right, then every 2 digits (e.g., 12,34,567). International: Comma every 3 digits (e.g., 1,234,567).",
+      "graphic_description": "Side-by-side comma comparison.",
+      "mnemonic": "Indian = 3 then 2; International = 3 then 3.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "Calculate 84 * 25 using the factor quartering shortcut.",
+      "phonetic_guide": "[Ch 1: Mental Math]",
+      "back_answer": "84 / 4 = 21. 21 * 100 = 2100.",
+      "graphic_description": "Step 1: 84/4=21. Step 2: 21*100=2100.",
+      "mnemonic": "84 quartered is 21 -> 2100.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -63,56 +147,16 @@
     "asset_id": "ch1_place_value_shortcuts",
     "chapter_number": 1,
     "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "title": "Large Numbers Around Us Diagram",
     "file_name": "ch1_place_value_shortcuts.png",
     "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 1.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U03-C01",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G7-MAT-U03-C01"
 }

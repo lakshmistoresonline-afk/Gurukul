@@ -1,9 +1,9 @@
 {
   "chapter_number": 15,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch15",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,41 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch15_2",
+      "scrambled_tokens": [
+        "Bibha",
+        "Chowdhuri",
+        "pioneered",
+        "cosmic",
+        "ray",
+        "research",
+        "in",
+        "India"
+      ],
+      "target_sentence": "Bibha Chowdhuri pioneered cosmic ray research in India.",
+      "grammar_rule_hint": "Subject + past verb + object + location."
+    },
+    {
+      "drill_id": "scramble_ch15_3",
+      "scrambled_tokens": [
+        "The",
+        "IAU",
+        "named",
+        "a",
+        "star",
+        "Bibha",
+        "in",
+        "2019"
+      ],
+      "target_sentence": "The IAU named a star Bibha in 2019.",
+      "grammar_rule_hint": "Subject + verb + object + object complement + time."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch15",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +66,104 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Cosmic Rays",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Emulsion Plates",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Trailblazer",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch15_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Scientific Persistence Principle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Dr. Bibha Chowdhuri",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Science Historian",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch15",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch15_2",
+      "passage_with_errors": "Erwin Schrödinger nominate Bibha Chowdhuri for the Nobel Prize.",
+      "identified_errors": [
+        "nominate -> nominated"
+      ],
+      "corrected_passage": "Erwin Schrödinger nominated Bibha Chowdhuri for the Nobel Prize.",
+      "rule_applied": "Past tense verb agreement."
+    },
+    {
+      "checker_id": "edit_ch15_3",
+      "passage_with_errors": "She was the first women faculty member at TIFR.",
+      "identified_errors": [
+        "women -> woman"
+      ],
+      "corrected_passage": "She was the first woman faculty member at TIFR.",
+      "rule_applied": "Singular noun modifier 'woman' for one person."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch15",
+    "filename": "ch15_cosmic_ray_emulsion.png",
+    "title": "Cosmic Ray Detection on High Mountain Peaks",
+    "local_url": "/assets/images/ch15_cosmic_ray_emulsion.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
-        "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
-        "x_percent": 22.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
-        "x_percent": 50.0,
+        "hotspot_id": "hs1",
+        "label": "Darjeeling Peaks",
+        "x_percent": 30.0,
         "y_percent": 30.0,
+        "w_percent": 30.0,
+        "h_percent": 30.0,
+        "annotation": "High altitude exposure site for cosmic ray interaction at Bose Institute."
+      },
+      {
+        "hotspot_id": "hs2",
+        "label": "Emulsion Plates",
+        "x_percent": 30.0,
+        "y_percent": 54.0,
         "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "h_percent": 8.0,
+        "annotation": "Recording pi-meson / pion subatomic particle tracks under Dr. Bibha Chowdhuri."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U05-C15",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G8-ENG-U05-C15"
 }

@@ -1,50 +1,110 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "Particulate Nature of Matter",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch7",
+    "label": "Particulate Nature of Matter",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Presents the kinetic particle model of matter. Explains how interparticle spacing, interparticle forces of attraction, and thermal kinetic energy dictate the physical properties of solids, liquids, and gases.",
+    "children": [
+      {
+        "id": "branch_ch7_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Particulate Nature of Matter",
+        "children": [
+          {
+            "id": "leaf_ch7_1_1",
+            "label": "Kinetic Particle Model",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Theory asserting matter is composed of continuously moving microscopic particles."
+          },
+          {
+            "id": "leaf_ch7_1_2",
+            "label": "Interparticle Distance",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Physical spatial separation existing between adjacent particles in matter."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch7_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 7.1: Diffusion Rate of Potassium Permanganate in Cold vs Hot Water",
+        "children": [
+          {
+            "id": "leaf_ch7_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Fill Beaker A with cold water and Beaker B with hot water. Drop one crystal of KMnO4 into each beaker without stirring. Observe purple color spreading over time."
+          },
+          {
+            "id": "leaf_ch7_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Purple color diffuses rapidly throughout hot water (Beaker B) compared to cold water (Beaker A)."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch7_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch7_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "All matter consists of extremely small particles separated by interparticle spaces."
+          },
+          {
+            "id": "leaf_ch7_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Particles exert mutual interparticle forces of attraction on one another."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Particulate Nature of Matter] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Kinetic Particle Model]\n  C1 --> V2[Interparticle Distance]\n  C2 --> L1[Activity 7.1: Diffusion Rate of Potassium Permanganate in Cold vs Hot Water]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch7_media_01",
+    "chapter_number": 7,
+    "chapter_title": "Particulate Nature of Matter",
+    "title": "Particulate Nature of Matter Visual Map",
+    "url": "/assets/images/ch7_particulate_matter.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Thermal & Microscopic Matter Physics",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch7_01",
+        "title": "Kinetic Particle Model",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Theory asserting matter is composed of continuously moving microscopic particles."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U03-C07",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-SCI-U03-C07"
 }

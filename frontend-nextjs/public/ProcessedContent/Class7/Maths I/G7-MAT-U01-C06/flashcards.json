@@ -4,12 +4,12 @@
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "Define parity of integers and give algebraic representations for even and odd numbers.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 6 Key Mathematical Concept]",
-      "back_answer": "Parity is the property of an integer being even or odd. Any even number is 2n; any odd number is 2n - 1 (or 2n + 1) for an integer n.",
-      "graphic_description": "Vector visual illustrating Define parity of integers and give algeb...",
-      "mnemonic": "Remember key formula / rule in Ch 6",
+      "level": "Height Line Logic",
+      "front_question": "In the height-line callout puzzle, what does each person's number represent?",
+      "phonetic_guide": "[Ch 6: Height Line]",
+      "back_answer": "The count of individuals taller than them standing ahead in line. The tallest person calls out 0.",
+      "graphic_description": "Line of people with height callout numbers.",
+      "mnemonic": "Callout = count of taller ahead.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "State the parity rules for addition and multiplication of even and odd numbers.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 6 Key Mathematical Concept]",
-      "back_answer": "Addition: Even + Even = Even; Odd + Odd = Even; Even + Odd = Odd. Multiplication: Even * Anything = Even; Odd * Odd = Odd.",
-      "graphic_description": "Vector visual illustrating State the parity rules for addition and ...",
-      "mnemonic": "Remember key formula / rule in Ch 6",
+      "level": "Parity Algebra",
+      "front_question": "What are the algebraic forms for even and odd numbers?",
+      "phonetic_guide": "[Ch 6: Even/Odd Algebra]",
+      "back_answer": "Even = 2n; Odd = 2n - 1 (or 2n + 1), where n is an integer.",
+      "graphic_description": "2n (pairs) vs 2n-1 (pair with leftover 1).",
+      "mnemonic": "Even = 2n, Odd = 2n - 1.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "Why is the sum of page numbers on any single loose sheet torn from a book always odd?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 6 Key Mathematical Concept]",
-      "back_answer": "A two-sided leaf has front page 2k-1 (odd) and back page 2k (even). Their sum = (2k-1) + 2k = 4k - 1, which is always an odd integer.",
-      "graphic_description": "Vector visual illustrating Why is the sum of page numbers on any si...",
-      "mnemonic": "Remember key formula / rule in Ch 6",
+      "level": "Parity Addition Rules",
+      "front_question": "What is the parity of (Even + Even), (Odd + Odd), and (Even + Odd)?",
+      "phonetic_guide": "[Ch 6: Parity Addition]",
+      "back_answer": "Even + Even = EVEN; Odd + Odd = EVEN; Even + Odd = ODD.",
+      "graphic_description": "Parity addition matrix.",
+      "mnemonic": "Same parity -> EVEN; Different -> ODD.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Prove why the center cell of a 3x3 magic square filled with numbers 1 to 9 must equal 5.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 6 Key Mathematical Concept]",
-      "back_answer": "Sum of 1 to 9 = 45; row sum = 45 / 3 = 15. The center cell x belongs to 4 lines (row 2, col 2, two diagonals). Summing all 4 lines gives 4 * 15 = 60. In this sum, every cell is counted once, except x which is counted 4 times: 45 + 3x = 60 => 3x = 15 => x = 5.",
-      "graphic_description": "Vector visual illustrating Prove why the center cell of a 3x3 magic...",
-      "mnemonic": "Remember key formula / rule in Ch 6",
+      "level": "Loose Leaf Page Rule",
+      "front_question": "Why is the sum of page numbers on two sides of a leaf always ODD?",
+      "phonetic_guide": "[Ch 6: Loose Leaf Sum]",
+      "back_answer": "A leaf has front page (2k-1) and back page (2k). Sum = (2k-1) + 2k = 4k - 1 (Odd + Even = ODD).",
+      "graphic_description": "Book page showing odd (2k-1) and even (2k).",
+      "mnemonic": "Leaf sum = 4k - 1 (Always Odd).",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Magic Square Proof",
+      "front_question": "For a 3x3 magic square using digits 1 to 9, what is the magic constant S and the central cell value x?",
+      "phonetic_guide": "[Ch 6: Magic Constant]",
+      "back_answer": "Magic constant S = 15; Central cell x = 5 (since 3S = Total sum + 3x => 45 + 3x = 60 => x = 5).",
+      "graphic_description": "3x3 magic square grid with 5 in center.",
+      "mnemonic": "Magic sum S = 15, Center = 5.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Magic Square Rotations",
+      "front_question": "How many total distinct rotations and reflections exist for the standard 3x3 magic square?",
+      "phonetic_guide": "[Ch 6: Symmetry]",
+      "back_answer": "Exactly 8 valid rotations and reflections.",
+      "graphic_description": "8 rotated 3x3 magic square states.",
+      "mnemonic": "8 symmetrical views of 3x3 magic square.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Cryptarithm Rule",
+      "front_question": "What is a cryptarithm?",
+      "phonetic_guide": "[Ch 6: Cryptarithms]",
+      "back_answer": "A mathematical puzzle where digits are replaced by letters. Each letter represents a unique digit (0-9).",
+      "graphic_description": "SEND + MORE = MONEY letter puzzle.",
+      "mnemonic": "Letters standing for unique digits.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Parity Proof",
+      "front_question": "Can an odd number of odd integers sum to an even number?",
+      "phonetic_guide": "[Ch 6: Impossibility Proof]",
+      "back_answer": "NO! Adding an odd count of odd numbers always yields an ODD sum.",
+      "graphic_description": "Odd + Odd + Odd = Odd proof tree.",
+      "mnemonic": "Odd count of Odds = ODD.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Cryptarithm Constraint",
+      "front_question": "In cryptarithm AB + AB = CBA, what must be the value of digit C?",
+      "phonetic_guide": "[Ch 6: Leading Digit]",
+      "back_answer": "C = 1, because adding two 2-digit numbers can produce a maximum carry of 1 in the hundreds place.",
+      "graphic_description": "Carry over 1 into hundreds column.",
+      "mnemonic": "2-digit sum carry C = 1.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "If 15 consecutive integers sum to 225, what is the middle number?",
+      "phonetic_guide": "[Ch 6: Consecutive Sum]",
+      "back_answer": "Middle number = Total sum / Count = 225 / 15 = 15.",
+      "graphic_description": "Symmetrical spread around 15.",
+      "mnemonic": "Sum / Count = Middle number.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -63,51 +147,14 @@
     "asset_id": "ch6_number_play_magic_square",
     "chapter_number": 6,
     "chapter_title": "Number Play",
-    "title": "Height Line Logic, Integer Parity & 3x3 Magic Square Diagram",
+    "title": "Number Play Diagram",
     "file_name": "ch6_number_play_magic_square.png",
     "local_url": "/assets/images/ch6_number_play_magic_square.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Height callout line logic, integer parity addition laws, loose leaf sum rule, and 3x3 magic square proof.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_6_1",
-        "title": "Height Line Logic",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Callout number = count of taller individuals standing ahead. Tallest person calls out 0."
-      },
-      {
-        "hotspot_id": "hs_6_2",
-        "title": "Integer Parity Algebra",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Even = 2n, Odd = 2n-1. Odd + Odd = Even. Loose leaf page sum = (2k-1)+2k = 4k-1 (Always ODD)."
-      },
-      {
-        "hotspot_id": "hs_6_3",
-        "title": "3x3 Magic Square Proof",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Magic constant S = 15. Center cell x belongs to 4 lines: 45 + 3x = 60 => x = 5. Exactly 8 rotations."
-      },
-      {
-        "hotspot_id": "hs_6_4",
-        "title": "Cryptarithms & Elimination",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Letter substitution puzzles solved using place-value digit constraints and parity elimination."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 6.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",

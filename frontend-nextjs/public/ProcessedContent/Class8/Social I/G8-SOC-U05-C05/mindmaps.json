@@ -2,8 +2,8 @@
   "chapter_number": 5,
   "chapter_title": "Universal Franchise and India’s Electoral System",
   "root_topic": "Universal Franchise and India’s Electoral System",
-  "node_color": "#1A365D",
-  "icon": "globe",
+  "node_color": "#805AD5",
+  "icon": "vote-yea",
   "branches": [
     {
       "theme": "5.1 Constitutional Foundation of Universal Adult Franchise",
@@ -73,38 +73,9 @@
     }
   ],
   "image_asset": {
-    "image_url": "/assets/images/ch5_election_commission_pyramid.png",
-    "title": "Mindmap Node Reference - Chapter 5",
-    "aspect_ratio": "16:9",
-    "hotspots": [
-      {
-        "id": "hs_5_1",
-        "label": "Election Commission Administrative Hierarchy",
-        "x_percent": 15.0,
-        "y_percent": 18.0,
-        "w_percent": 32.0,
-        "h_percent": 36.0,
-        "popover_description": "4-tier pyramid: Chief Election Commissioner (CEC) -> Chief Electoral Officer (CEO) -> District Election Officer (DEO) -> Returning Officer (RO)."
-      },
-      {
-        "id": "hs_5_2",
-        "label": "EVM & VVPAT Voter Verification",
-        "x_percent": 52.0,
-        "y_percent": 18.0,
-        "w_percent": 35.0,
-        "h_percent": 36.0,
-        "popover_description": "Electronic Voting Machines store votes digitally; VVPAT prints a paper slip for 7 seconds to let voters verify cast votes."
-      },
-      {
-        "id": "hs_5_3",
-        "label": "First-Past-The-Post (FPTP) Plurality Rule",
-        "x_percent": 20.0,
-        "y_percent": 62.0,
-        "w_percent": 60.0,
-        "h_percent": 26.0,
-        "popover_description": "The candidate with the highest number of valid votes in a single-member constituency wins the seat without needing an absolute majority."
-      }
-    ]
+    "filename": "ch5_diagram.png",
+    "url": "/assets/images/ch5_diagram.png",
+    "title": "Chapter 5 Visual Diagram"
   },
   "hierarchical_mind_map": {
     "root_topic": "Universal Franchise and India’s Electoral System",
@@ -170,6 +141,7 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n  Root[Universal Franchise and India’s Electoral System]\n  Root --> B1[\"5.1 Constitutional Foundation of Universal Adult Franchise\"]\n  B1 --> B1_S1[\"Principle of Universal Adult Suffrage\"]\n  Root --> B2[\"5.2 Electoral Machinery and Inclusive Process\"]\n  B2 --> B2_S1[\"Election Commission of India (ECI) and Voting System\"]\n  B2 --> B2_S2[\"Inclusivity Measures and Reserved Representation\"]",
   "grade": "8",
   "subject": "Social I",
   "chapter_id": "G8-SOC-U05-C05"

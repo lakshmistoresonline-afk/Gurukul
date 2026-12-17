@@ -1,9 +1,9 @@
 {
   "chapter_number": 5,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "Somebody's Mother",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch5",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,41 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch5_2",
+      "scrambled_tokens": [
+        "The",
+        "young",
+        "boy",
+        "guided",
+        "her",
+        "across",
+        "the",
+        "street"
+      ],
+      "target_sentence": "The young boy guided her across the street.",
+      "grammar_rule_hint": "Subject + past verb + object + prepositional phrase."
+    },
+    {
+      "drill_id": "scramble_ch5_3",
+      "scrambled_tokens": [
+        "She",
+        "prayed",
+        "for",
+        "the",
+        "noble",
+        "boy",
+        "that",
+        "night"
+      ],
+      "target_sentence": "She prayed for the noble boy that night.",
+      "grammar_rule_hint": "Subject + verb + prepositional phrase + time adverbial."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch5",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +66,113 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Hastening",
+          "correct_bin": "Verbs"
+        },
+        {
+          "item": "Timid",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Benevolence",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch5_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Somebody's Mother",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Universal Kinship Principle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Young Boy",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Old Woman",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch5",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch5_2",
+      "passage_with_errors": "The old woman was afraid of being knock down.",
+      "identified_errors": [
+        "knock -> knocked"
+      ],
+      "corrected_passage": "The old woman was afraid of being knocked down.",
+      "rule_applied": "Passive gerund 'being' requires past participle."
+    },
+    {
+      "checker_id": "edit_ch5_3",
+      "passage_with_errors": "None of the passers-by were willing to stopped.",
+      "identified_errors": [
+        "stopped -> stop"
+      ],
+      "corrected_passage": "None of the passers-by were willing to stop.",
+      "rule_applied": "Infinitive 'to' requires base verb."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch5",
+    "filename": "ch5_somebodys_mother_diagram.png",
+    "title": "Universal Empathy Circle in 'Somebody's Mother'",
+    "local_url": "/assets/images/ch5_somebodys_mother_diagram.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
+        "hotspot_id": "hs_5_1",
+        "label": "Indifferent Crowd",
+        "x_percent": 20.0,
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Busy passersby rushing past the elderly woman waiting at the snowy crossing."
+      },
+      {
+        "hotspot_id": "hs_5_2",
+        "label": "Compassionate Intervention",
         "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Young boy stops, offers his arm, and guides her safely across the slippery street."
       },
       {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
-        "x_percent": 22.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
-        "x_percent": 50.0,
-        "y_percent": 30.0,
-        "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "hotspot_id": "hs_5_3",
+        "label": "Spiritual Reciprocity",
+        "x_percent": 80.0,
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Woman prays for the helpful boy at home, reinforcing universal moral kinship."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U03-C05",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-ENG-U03-C05"
 }

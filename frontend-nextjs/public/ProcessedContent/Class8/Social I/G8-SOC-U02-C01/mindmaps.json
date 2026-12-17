@@ -2,8 +2,8 @@
   "chapter_number": 1,
   "chapter_title": "Natural Resources and Their Use",
   "root_topic": "Natural Resources and Their Use",
-  "node_color": "#1A365D",
-  "icon": "globe",
+  "node_color": "#2B6CB0",
+  "icon": "layer-group",
   "branches": [
     {
       "theme": "1.1 What Makes Nature a Resource?",
@@ -90,38 +90,9 @@
     }
   ],
   "image_asset": {
-    "image_url": "/assets/images/ch1_resource_classification.png",
-    "title": "Mindmap Node Reference - Chapter 1",
-    "aspect_ratio": "16:9",
-    "hotspots": [
-      {
-        "id": "hs_1_1",
-        "label": "Resource Origin (Biotic vs Abiotic)",
-        "x_percent": 12.5,
-        "y_percent": 18.0,
-        "w_percent": 35.0,
-        "h_percent": 32.0,
-        "popover_description": "Biotic resources derive from organic matter (forests, flora, fauna); Abiotic resources derive from non-living matter (land, water, minerals)."
-      },
-      {
-        "id": "hs_1_2",
-        "label": "Exhaustibility (Renewable vs Non-Renewable)",
-        "x_percent": 52.5,
-        "y_percent": 18.0,
-        "w_percent": 35.0,
-        "h_percent": 32.0,
-        "popover_description": "Renewable resources (solar, wind, water) regenerate naturally; Non-renewable resources (coal, petroleum) take millions of years to form."
-      },
-      {
-        "id": "hs_1_3",
-        "label": "Groundwater Stewardship & Salinity",
-        "x_percent": 25.0,
-        "y_percent": 62.0,
-        "w_percent": 50.0,
-        "h_percent": 28.0,
-        "popover_description": "Excessive tube-well pumping causes seawater intrusion into freshwater aquifers, highlighting the need for rainwater harvesting."
-      }
-    ]
+    "filename": "ch1_diagram.png",
+    "url": "/assets/images/ch1_diagram.png",
+    "title": "Chapter 1 Visual Diagram"
   },
   "hierarchical_mind_map": {
     "root_topic": "Natural Resources and Their Use",
@@ -203,6 +174,7 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n  Root[Natural Resources and Their Use]\n  Root --> B1[\"1.1 What Makes Nature a Resource?\"]\n  B1 --> B1_S1[\"Criteria for Natural Resources\"]\n  B1 --> B1_S2[\"Resource Classification Framework\"]\n  Root --> B2[\"1.2 Categorisation and Stewardship of Natural Resources\"]\n  B2 --> B2_S1[\"Resource Stewardship and Conservation\"]\n  B2 --> B2_S2[\"Ecosystem Functions versus Services\"]",
   "grade": "8",
   "subject": "Social I",
   "chapter_id": "G8-SOC-U02-C01"

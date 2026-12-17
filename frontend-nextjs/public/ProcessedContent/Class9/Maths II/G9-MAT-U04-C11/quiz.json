@@ -14,7 +14,18 @@
         "D) 0"
       ],
       "correct_answer": "B",
-      "explanation": "38 divided by 7 equals quotient 5 with remainder 3 (38 = 5 * 7 + 3). The modulo operator returns remainder 3."
+      "explanation": "38 divided by 7 equals quotient 5 with remainder 3 (38 = 5 * 7 + 3). The modulo operator returns remainder 3.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: What is the output of the modulo operation 38 mod 7?",
+        "part_2_working": "Apply substitution/derivation: 38 divided by 7 equals quotient 5 with remainder 3 (38 = 5 * 7 + 3). The modulo operator returns remainder 3.",
+        "part_3_conclusion_and_verdict": "Correct Answer: B"
+      }
     },
     {
       "question_id": 2,
@@ -23,7 +34,18 @@
       "question": "The term 'algorithm' originates from the Latin transliteration of the name of 9th-century mathematician _______.",
       "options": [],
       "correct_answer": "Muhammad ibn Musa al-Khwarizmi",
-      "explanation": "Al-Khwarizmi's treatise on Indian decimal numerals led to the Latin term 'algorismus', which evolved into 'algorithm'."
+      "explanation": "Al-Khwarizmi's treatise on Indian decimal numerals led to the Latin term 'algorismus', which evolved into 'algorithm'.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: The term 'algorithm' originates from the Latin transliterati",
+        "part_2_working": "Apply substitution/derivation: Al-Khwarizmi's treatise on Indian decimal numerals led to the Latin term 'algorismus', which evolved into 'algorithm'.",
+        "part_3_conclusion_and_verdict": "Correct Answer: Muhammad ibn Musa al-Khwarizmi"
+      }
     },
     {
       "question_id": 3,
@@ -32,7 +54,18 @@
       "question": "True or False: Euclidean subtraction gcd(m, n) = gcd(n, m - n) has a logarithmic time complexity O(log N).",
       "options": [],
       "correct_answer": "False",
-      "explanation": "Euclidean subtraction performs linear step-by-step subtractions with O(N) complexity (e.g. gcd(99, 2) takes 49 steps). Āryabhaṭa's remainder division method gcd(m, n) = gcd(n, m mod n) achieves logarithmic O(log N) complexity."
+      "explanation": "Euclidean subtraction performs linear step-by-step subtractions with O(N) complexity (e.g. gcd(99, 2) takes 49 steps). Āryabhaṭa's remainder division method gcd(m, n) = gcd(n, m mod n) achieves logarithmic O(log N) complexity.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: True or False: Euclidean subtraction gcd(m, n) = gcd(n, m - ",
+        "part_2_working": "Apply substitution/derivation: Euclidean subtraction performs linear step-by-step subtractions with O(N) complexity (e.g. gcd(99, 2) takes 49 steps). Ā",
+        "part_3_conclusion_and_verdict": "Correct Answer: False"
+      }
     },
     {
       "question_id": 4,
@@ -41,7 +74,18 @@
       "question": "Trace Āryabhaṭa's remainder division algorithm step-by-step to compute gcd(540, 192).",
       "options": [],
       "correct_answer": "Step 1: 540 mod 192 = 156. Step 2: 192 mod 156 = 36. Step 3: 156 mod 36 = 12. Step 4: 36 mod 12 = 0. Since remainder is 0, GCD is 12.",
-      "explanation": "Āryabhaṭa's division algorithm iteratively replaces (m, n) with (n, m mod n) until remainder becomes 0."
+      "explanation": "Āryabhaṭa's division algorithm iteratively replaces (m, n) with (n, m mod n) until remainder becomes 0.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: Trace Āryabhaṭa's remainder division algorithm step-by-step ",
+        "part_2_working": "Apply substitution/derivation: Āryabhaṭa's division algorithm iteratively replaces (m, n) with (n, m mod n) until remainder becomes 0.",
+        "part_3_conclusion_and_verdict": "Correct Answer: Step 1: 540 mod 192 = 156. Step 2: 192 mod 156 = 36. Step 3: 156 mod 36 = 12. Step 4: 36 mod 12 = 0. Since remainder is 0, GCD is 12."
+      }
     },
     {
       "question_id": 5,
@@ -50,7 +94,18 @@
       "question": "Refer to the geometric tile diagram for GCD. Explain geometrically why any square tile of side d that seamlessly tiles rectangle sides m and n must also cleanly tile a rectangle of sides n and (m - n).",
       "options": [],
       "correct_answer": "Since tile d divides side m into k1 segments (m = k1*d) and side n into k2 segments (n = k2*d), the difference segment (m - n) = (k1 - k2)*d is an exact integer multiple of d. Thus tile d cleanly tiles length (m - n).",
-      "explanation": "Tile d measures common units; subtracting n from m leaves a length composed of integer multiples of tile size d."
+      "explanation": "Tile d measures common units; subtracting n from m leaves a length composed of integer multiples of tile size d.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: Refer to the geometric tile diagram for GCD. Explain geometr",
+        "part_2_working": "Apply substitution/derivation: Tile d measures common units; subtracting n from m leaves a length composed of integer multiples of tile size d.",
+        "part_3_conclusion_and_verdict": "Correct Answer: Since tile d divides side m into k1 segments (m = k1*d) and side n into k2 segments (n = k2*d), the difference segment (m - n) = (k1 - k2)*d is an exact integer multiple of d. Thus tile d cleanly tiles length (m - n)."
+      }
     },
     {
       "question_id": 6,
@@ -59,7 +114,18 @@
       "question": "Explain how Āryabhaṭa's GCD algorithm can be used to compute the Least Common Multiple (LCM) of two large numbers m and n without causing 64-bit integer overflow.",
       "options": [],
       "correct_answer": "Computing m * n directly can exceed maximum integer bounds. Since gcd(m, n) * lcm(m, n) = m * n, we first compute g = gcd(m, n) using Āryabhaṭa's division algorithm. We then evaluate LCM safely as lcm(m, n) = (m // g) * n, dividing first to keep intermediate numbers small.",
-      "explanation": "Dividing m by g prior to multiplying by n avoids large product overflow while guaranteeing exact integer LCM."
+      "explanation": "Dividing m by g prior to multiplying by n avoids large product overflow while guaranteeing exact integer LCM.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: Explain how Āryabhaṭa's GCD algorithm can be used to compute",
+        "part_2_working": "Apply substitution/derivation: Dividing m by g prior to multiplying by n avoids large product overflow while guaranteeing exact integer LCM.",
+        "part_3_conclusion_and_verdict": "Correct Answer: Computing m * n directly can exceed maximum integer bounds. Since gcd(m, n) * lcm(m, n) = m * n, we first compute g = gcd(m, n) using Āryabhaṭa's division algorithm. We then evaluate LCM safely as lcm(m, n) = (m // g) * n, dividing first to keep intermediate numbers small."
+      }
     },
     {
       "question_id": 7,
@@ -68,7 +134,50 @@
       "question": "According to Lamé's Theorem, what sequence of input pairs produces the absolute worst-case computational performance for the Euclidean GCD division algorithm? Prove using (89, 55).",
       "options": [],
       "correct_answer": "Consecutive Fibonacci numbers (F_{k+1}, F_k) produce the worst-case performance. For (89, 55): 89 mod 55 = 34; 55 mod 34 = 21; 34 mod 21 = 13; 21 mod 13 = 8; 13 mod 8 = 5; 8 mod 5 = 3; 5 mod 3 = 2; 3 mod 2 = 1; 2 mod 1 = 0. Every quotient is 1, requiring maximum steps relative to digit length.",
-      "explanation": "Consecutive Fibonacci numbers minimize remainder reduction per step because quotients are always 1, forcing maximum step count."
+      "explanation": "Consecutive Fibonacci numbers minimize remainder reduction per step because quotients are always 1, forcing maximum step count.",
+      "timer_seconds": 90,
+      "hint_modal": {
+        "hint_1": "Recall the fundamental definitions and conditions established in Chapter 11.",
+        "hint_2": "Identify the key formula or theorem governing this problem.",
+        "hint_3": "Substitute the values step-by-step and verify edge case consistency."
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Identify core mathematical property: According to Lamé's Theorem, what sequence of input pairs pr",
+        "part_2_working": "Apply substitution/derivation: Consecutive Fibonacci numbers minimize remainder reduction per step because quotients are always 1, forcing maximum step",
+        "part_3_conclusion_and_verdict": "Correct Answer: Consecutive Fibonacci numbers (F_{k+1}, F_k) produce the worst-case performance. For (89, 55): 89 mod 55 = 34; 55 mod 34 = 21; 34 mod 21 = 13; 21 mod 13 = 8; 13 mod 8 = 5; 8 mod 5 = 3; 5 mod 3 = 2; 3 mod 2 = 1; 2 mod 1 = 0. Every quotient is 1, requiring maximum steps relative to digit length."
+      }
+    },
+    {
+      "question_id": "q11_hotspot_1",
+      "level": "Level 2: Application",
+      "question_type": "hotspot_choice",
+      "question": "In the Chapter 11 Algorithm Flowchart, click on the branch that achieves O(log N) logarithmic step efficiency.",
+      "visual_asset": "ch11_aryabhata_gcd_flowchart.png",
+      "hotspot_choices": [
+        {
+          "id": "hs11_1",
+          "label": "Subtraction Loop",
+          "is_correct": false
+        },
+        {
+          "id": "hs11_2",
+          "label": "Modulo Remainder Division",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "hs11_2",
+      "timer_seconds": 60,
+      "hint_modal": {
+        "hint_1": "Which method avoids subtracting 1 repeatedly?",
+        "hint_2": "Look at the right flowchart branch.",
+        "hint_3": "It uses remainder division!"
+      },
+      "step_by_step_solution_key": {
+        "part_1_concept": "Modulo remainder reduction compresses linear subtraction loops into logarithmic steps.",
+        "part_2_working": "Aryabhata's division method replaces m-n with m mod n.",
+        "part_3_conclusion_and_verdict": "Selected hs11_2 (Modulo Remainder Division)."
+      },
+      "explanation": "Modulo remainder division reduces the step complexity of GCD computation from O(N) linear to O(log N) logarithmic."
     }
   ],
   "grade": "9",

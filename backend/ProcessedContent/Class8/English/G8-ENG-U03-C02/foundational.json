@@ -1,9 +1,9 @@
 {
   "chapter_number": 2,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "A Concrete Example",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch2",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,39 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch2_2",
+      "scrambled_tokens": [
+        "Mrs.",
+        "Jones",
+        "boasted",
+        "about",
+        "her",
+        "alpine",
+        "rockery"
+      ],
+      "target_sentence": "Mrs. Jones boasted about her alpine rockery.",
+      "grammar_rule_hint": "Subject + past verb + prepositional phrase."
+    },
+    {
+      "drill_id": "scramble_ch2_3",
+      "scrambled_tokens": [
+        "The",
+        "poem",
+        "uses",
+        "situational",
+        "irony",
+        "for",
+        "humour"
+      ],
+      "target_sentence": "The poem uses situational irony for humour.",
+      "grammar_rule_hint": "Simple present tense for literary analysis."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch2",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +64,113 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Satire",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Anti-climax",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Alpine",
+          "correct_bin": "Adjectives"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch2_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "A Concrete Example",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Mechanism of Comic Anti-Climax",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Mrs. Jones",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Narrator",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch2",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch2_2",
+      "passage_with_errors": "She invited the narrator to sees her beautiful garden.",
+      "identified_errors": [
+        "sees -> see"
+      ],
+      "corrected_passage": "She invited the narrator to see her beautiful garden.",
+      "rule_applied": "Infinitive 'to' takes the base form of the verb."
+    },
+    {
+      "checker_id": "edit_ch2_3",
+      "passage_with_errors": "The rockery was make of heavy concrete blocks.",
+      "identified_errors": [
+        "make -> made"
+      ],
+      "corrected_passage": "The rockery was made of heavy concrete blocks.",
+      "rule_applied": "Passive voice requires past participle 'made'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch2",
+    "filename": "ch2_concrete_example_diagram.png",
+    "title": "Irony & Double Entendre in 'A Concrete Example'",
+    "local_url": "/assets/images/ch2_concrete_example_diagram.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
-        "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
-        "x_percent": 22.5,
-        "y_percent": 50.0,
+        "hotspot_id": "hs_2_1",
+        "label": "Mrs. Jones's Pride",
+        "x_percent": 20.5,
+        "y_percent": 57.5,
         "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
+        "h_percent": 45.0,
+        "annotation": "Boasting to neighbors about having a 'concrete example' in her garden."
       },
       {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
+        "hotspot_id": "hs_2_2",
+        "label": "Botanical Expectation",
         "x_percent": 50.0,
-        "y_percent": 30.0,
-        "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "y_percent": 57.5,
+        "w_percent": 25.0,
+        "h_percent": 45.0,
+        "annotation": "Expecting a firm, textbook alpine flower or rockery arrangement."
+      },
+      {
+        "hotspot_id": "hs_2_3",
+        "label": "Cement Debris Reality",
+        "x_percent": 79.5,
+        "y_percent": 57.5,
+        "w_percent": 25.0,
+        "h_percent": 45.0,
+        "annotation": "Literally finding a pile of broken concrete blocks and industrial rubble."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U03-C02",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-ENG-U03-C02"
 }

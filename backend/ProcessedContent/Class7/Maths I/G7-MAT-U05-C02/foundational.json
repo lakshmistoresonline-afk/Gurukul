@@ -1,6 +1,6 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Arithmetic Expressions",
   "gamified_drills": {
     "combo_multipliers": [
       1.0,
@@ -9,113 +9,110 @@
       3.0
     ],
     "drills_list": [
-      "Multiply 116 by 5",
-      "Multiply 824 by 25",
-      "Convert 2 Crores to Lakhs",
-      "Find 100th digit position"
+      "Simplify 39 - 2*6 + 11",
+      "Expand -(20 - 5)",
+      "Model 18 - 10 with tokens",
+      "Calculate (100*2) + (100/2)"
     ]
   },
   "scrambled_tile_sets": [
     {
       "tiles": [
-        "10^5",
-        "Lakh",
-        "1,00,000",
+        "-a",
+        "-",
+        "-(a - b)",
         "=",
-        "100 Thousand"
+        "+b"
       ],
       "correct_sequence": [
-        "1 Lakh",
+        "-(a - b)",
         "=",
-        "1,00,000",
-        "=",
-        "10^5"
+        "-a",
+        "+",
+        "b"
       ],
-      "hint": "Match Indian Lakh to digits and exponential notation"
+      "hint": "Negating minus inside bracket turns it into positive"
     }
   ],
   "sorting_matrices": [
     {
       "bins": [
-        "Indian System",
-        "International System"
+        "Additive Inverse",
+        "Distributive Property"
       ],
       "items": [
-        "1 Lakh",
-        "1 Million",
-        "1 Crore",
-        "1 Billion"
+        "a - b = a + (-b)",
+        "a*(b+c) = ab + ac",
+        "-(a-b) = -a+b",
+        "5*(100+2) = 510"
       ],
       "correct_mapping": {
-        "1 Lakh": "Indian System",
-        "1 Crore": "Indian System",
-        "1 Million": "International System",
-        "1 Billion": "International System"
+        "a - b = a + (-b)": "Additive Inverse",
+        "-(a-b) = -a+b": "Additive Inverse",
+        "a*(b+c) = ab + ac": "Distributive Property",
+        "5*(100+2) = 510": "Distributive Property"
       }
     }
   ],
   "editing_checkers": [
     {
-      "buggy_expression": "116 * 5 = 116 / 5 = 23.2",
-      "error_type": "Incorrect Shortcut Application",
-      "corrected_expression": "116 * 5 = (116 / 2) * 10 = 580",
-      "explanation": "To multiply by 5, divide by 2 and multiply by 10, do not divide by 5."
+      "buggy_expression": "-(20 - 5) = -20 - 5 = -25",
+      "error_type": "Bracket Negation Sign Error",
+      "corrected_expression": "-(20 - 5) = -20 + 5 = -15",
+      "explanation": "Negating a minus inside brackets turns it into a plus: -(a - b) = -a + b."
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch2_expressions_token_model",
+    "chapter_number": 2,
+    "chapter_title": "Arithmetic Expressions",
+    "title": "Term Partitioning, Laws & Zero-Pair Token Model Diagram",
+    "file_name": "ch2_expressions_token_model.png",
+    "local_url": "/assets/images/ch2_expressions_token_model.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
+    "description": "Visual diagram demonstrating term partitioning, algebraic laws, zero-pair token modeling, and bracket negation.",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
+        "hotspot_id": "hs_2_1",
+        "title": "Term Partitioning & Order",
         "x_percent": 3.125,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
+        "popover_content": "Addition and subtraction signs partition expressions into individual terms evaluated before summation."
       },
       {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
+        "hotspot_id": "hs_2_2",
+        "title": "Algebraic Laws of Arithmetic",
         "x_percent": 51.875,
         "y_percent": 53.33,
         "w_percent": 45.0,
         "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
+        "popover_content": "Commutative: a+b=b+a. Associative: (a+b)+c=a+(b+c). Distributive: a*(b+c)=ab+ac."
       },
       {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
+        "hotspot_id": "hs_2_3",
+        "title": "Zero-Pair Token Model",
         "x_percent": 3.125,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
+        "popover_content": "Subtracting b is adding its additive inverse: a-b = a+(-b). 18 blue (+1) + 10 red (-1) = 8 blue."
       },
       {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
+        "hotspot_id": "hs_2_4",
+        "title": "Bracket Negation Rules",
         "x_percent": 51.875,
         "y_percent": 11.11,
         "w_percent": 45.0,
         "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
+        "popover_content": "Negating a bracket flips internal signs: -(a+b) = -a-b and -(a-b) = -a+b."
       }
     ]
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C02",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C02"
 }

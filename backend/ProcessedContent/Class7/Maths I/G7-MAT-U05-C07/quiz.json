@@ -1,128 +1,217 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "A Tale of Three Intersecting Lines",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "What is the sum of interior angles in any triangle?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) 90°",
+        "B) 180°",
+        "C) 270°",
+        "D) 360°"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "B) 180°",
+      "hint_modal": "Angle sum property.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "Triangle interior angles.",
+        "part2_method": "Sum = 180°.",
+        "part3_conclusion": "180°."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "State the Triangle Inequality Theorem relation between side lengths a, b, and c.",
+      "options": [
+        "A) a + b < c",
+        "B) a + b = c",
+        "C) a + b > c",
+        "D) a * b = c"
+      ],
+      "correct_answer": "C) a + b > c",
+      "hint_modal": "Sum of 2 sides > 3rd side.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "Triangle Inequality.",
+        "part2_method": "a + b > c.",
+        "part3_conclusion": "a + b > c."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "Which set of side lengths can form a valid triangle?",
+      "options": [
+        "A) 2 cm, 3 cm, 6 cm",
+        "B) 3 cm, 4 cm, 5 cm",
+        "C) 1 cm, 2 cm, 3 cm",
+        "D) 5 cm, 5 cm, 11 cm"
+      ],
+      "correct_answer": "B) 3 cm, 4 cm, 5 cm",
+      "hint_modal": "Test smallest two sum > longest side.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "Test sets.",
+        "part2_method": "3 + 4 = 7 > 5 (Valid!).",
+        "part3_conclusion": "3 cm, 4 cm, 5 cm."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "What type of triangle has all 3 side lengths equal?",
+      "options": [
+        "A) Scalene",
+        "B) Isosceles",
+        "C) Equilateral",
+        "D) Right-angled"
+      ],
+      "correct_answer": "C) Equilateral",
+      "hint_modal": "Equal sides.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "3 equal sides.",
+        "part2_method": "Definition of equilateral.",
+        "part3_conclusion": "Equilateral."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "What is the measure of each angle in an equilateral triangle?",
+      "options": [
+        "A) 45°",
+        "B) 60°",
+        "C) 90°",
+        "D) 50°"
+      ],
+      "correct_answer": "B) 60°",
+      "hint_modal": "180 / 3 = 60°.",
+      "solution_key": {
+        "part1_given": "Equilateral triangle.",
+        "part2_method": "180 / 3 = 60°.",
+        "part3_conclusion": "60°."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "If two sides of a triangle are 7 cm and 11 cm, what is the range of possible values for the 3rd side x?",
+      "options": [
+        "A) 4 cm < x < 18 cm",
+        "B) 7 cm < x < 11 cm",
+        "C) 4 cm <= x <= 18 cm",
+        "D) 0 cm < x < 18 cm"
+      ],
+      "correct_answer": "A) 4 cm < x < 18 cm",
+      "hint_modal": "Difference < x < Sum.",
+      "solution_key": {
+        "part1_given": "Sides 7 and 11.",
+        "part2_method": "11 - 7 < x < 11 + 7 => 4 < x < 18.",
+        "part3_conclusion": "4 cm < x < 18 cm."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Why do compass arcs of radii 3 cm and 4 cm drawn from endpoints of a 10 cm line segment fail to intersect?",
+      "options": [
+        "A) Arcs are too large",
+        "B) 3 + 4 = 7 < 10, so arcs fall short",
+        "C) Compass angle is wrong",
+        "D) Arcs form parallel lines"
+      ],
+      "correct_answer": "B) 3 + 4 = 7 < 10, so arcs fall short",
+      "hint_modal": "Sum of radii is less than distance between centers.",
+      "solution_key": {
+        "part1_given": "Radii 3 and 4, distance 10.",
+        "part2_method": "3 + 4 = 7 < 10 => Arcs do not reach each other.",
+        "part3_conclusion": "Arcs fall short."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In an isosceles triangle, if the vertex angle is 40°, what is the measure of each base angle?",
+      "options": [
+        "A) 40°",
+        "B) 70°",
+        "C) 80°",
+        "D) 100°"
+      ],
+      "correct_answer": "B) 70°",
+      "hint_modal": "(180 - 40) / 2 = 70°.",
+      "solution_key": {
+        "part1_given": "Vertex angle = 40°.",
+        "part2_method": "Base angles equal x: 40 + 2x = 180 => 2x = 140 => x = 70°.",
+        "part3_conclusion": "70°."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "A straight direct path c connecting points A and B is compared to a detour path through C. Which statement is correct?",
+      "options": [
+        "A) c > a + b",
+        "B) c = a + b",
+        "C) c < a + b",
+        "D) c * (a + b) = 1"
+      ],
+      "correct_answer": "C) c < a + b",
+      "hint_modal": "Direct straight line is the shortest distance.",
+      "solution_key": {
+        "part1_given": "Direct vs detour path.",
+        "part2_method": "Shortest path between two points is a straight line.",
+        "part3_conclusion": "c < a + b."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "What type of triangle is formed by side lengths 5 cm, 5 cm, and 8 cm?",
+      "options": [
+        "A) Equilateral",
+        "B) Scalene",
+        "C) Isosceles",
+        "D) Impossible"
+      ],
+      "correct_answer": "C) Isosceles",
+      "hint_modal": "Two sides are equal (5 cm = 5 cm).",
+      "solution_key": {
+        "part1_given": "Sides 5, 5, 8.",
+        "part2_method": "5 + 5 = 10 > 8 (Valid triangle). 2 equal sides => Isosceles.",
+        "part3_conclusion": "Isosceles."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch7_triangle_inequality_detour",
+    "chapter_number": 7,
+    "chapter_title": "A Tale of Three Intersecting Lines",
+    "title": "A Tale of Three Intersecting Lines Diagram",
+    "file_name": "ch7_triangle_inequality_detour.png",
+    "local_url": "/assets/images/ch7_triangle_inequality_detour.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 7.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C07",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C07"
 }

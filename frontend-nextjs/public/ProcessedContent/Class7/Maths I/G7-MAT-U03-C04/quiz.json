@@ -3,69 +3,198 @@
   "chapter_title": "Expressions using Letter-Numbers",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "What is the algebraic expression for the perimeter of a regular pentagon with side length 's'?",
+      "question": "What is the formula for the perimeter of a regular hexagon with side length s?",
       "options": [
-        "A) 3s",
-        "B) 4s",
-        "C) 5s",
-        "D) 6s"
+        "A) 4s",
+        "B) 5s",
+        "C) 6s",
+        "D) 8s"
       ],
-      "correct_answer": "C) 5s",
-      "hint_modal": "Recall core principles from Chapter 4: A regular pentagon has 5 equal sides of length s. Perimeter ...",
+      "correct_answer": "C) 6s",
+      "hint_modal": "A regular hexagon has 6 equal sides.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "A regular pentagon has 5 equal sides of length s. Perimeter = s + s + s + s + s = 5s."
+        "part1_given": "Regular hexagon.",
+        "part2_method": "Perimeter = 6 * s = 6s.",
+        "part3_conclusion": "6s."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Short Answer",
-      "question": "Simplify the expression by combining like terms: 5y + x + x + 5y - 6 + 2.",
-      "options": [],
-      "correct_answer": "10y + 2x - 4",
-      "hint_modal": "Recall core principles from Chapter 4: Group like terms: (5y + 5y) + (x + x) + (-6 + 2) = 10y + 2x ...",
+      "question_type": "MCQ",
+      "question": "In the matchstick square pattern, how many matchsticks are needed to build w connected squares?",
+      "options": [
+        "A) 4w",
+        "B) 3w + 1",
+        "C) 3w - 1",
+        "D) 4w + 1"
+      ],
+      "correct_answer": "B) 3w + 1",
+      "hint_modal": "First square takes 4; each added square takes 3.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Group like terms: (5y + 5y) + (x + x) + (-6 + 2) = 10y + 2x - 4."
+        "part1_given": "Connected square pattern.",
+        "part2_method": "Rule = 3w + 1.",
+        "part3_conclusion": "3w + 1."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Pattern Analysis",
-      "question": "Write the general formula for the number of matchsticks required to construct 'w' connected squares.",
-      "options": [],
-      "correct_answer": "3w + 1",
-      "hint_modal": "Recall core principles from Chapter 4: 1 square requires 4 matchsticks (3*1 + 1). Each additional c...",
+      "question_type": "MCQ",
+      "question": "In an endless 4-column grid, what is the formula for the number N at row r and column c?",
+      "options": [
+        "A) N = 4r + c",
+        "B) N = 4r - 4 + c",
+        "C) N = 4r - c",
+        "D) N = 4(r + c)"
+      ],
+      "correct_answer": "B) N = 4r - 4 + c",
+      "hint_modal": "Row r starts after 4(r-1) numbers.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 square requires 4 matchsticks (3*1 + 1). Each additional connected square shares an edge and requires 3 extra matchsticks. Thus, w connected squares require 3w + 1 matchsticks."
+        "part1_given": "4-column matrix grid.",
+        "part2_method": "N = 4(r - 1) + c = 4r - 4 + c.",
+        "part3_conclusion": "N = 4r - 4 + c."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Matrix Coordinate Synthesis",
-      "question": "In an endless 4-column grid where numbers are filled sequentially by row, determine the exact row 'r' and column 'c' where the number 143 appears.",
-      "options": [],
-      "correct_answer": "Row 36, Column 3",
-      "hint_modal": "Recall core principles from Chapter 4: The formula for number N in row r, column c is N = 4(r - 1) ...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Combine like terms: 5y + 3x + 2y - x.",
+      "options": [
+        "A) 7y + 2x",
+        "B) 8y + x",
+        "C) 7y + 4x",
+        "D) 9xy"
+      ],
+      "correct_answer": "A) 7y + 2x",
+      "hint_modal": "(5y+2y) + (3x-x) = 7y + 2x.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 4",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "The formula for number N in row r, column c is N = 4(r - 1) + c. Divide 143 by 4: 143 = 4 * 35 + 3. Remainder = 3, so Column c = 3. Substituting into row equation: 4(r - 1) + 3 = 143 => 4(r - 1) = 140 => r - 1 = 35 => Row r = 36."
+        "part1_given": "5y + 3x + 2y - x.",
+        "part2_method": "(5y+2y) = 7y; (3x-x) = 2x.",
+        "part3_conclusion": "7y + 2x."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Evaluate 2n^2 + 3 when n = 4.",
+      "options": [
+        "A) 19",
+        "B) 35",
+        "C) 67",
+        "D) 32"
+      ],
+      "correct_answer": "B) 35",
+      "hint_modal": "4^2 = 16 -> 2*16 = 32 -> 32+3 = 35.",
+      "solution_key": {
+        "part1_given": "n = 4.",
+        "part2_method": "2*(16) + 3 = 32 + 3 = 35.",
+        "part3_conclusion": "35."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In an endless 4-column grid, in which row and column does number 143 lie?",
+      "options": [
+        "A) Row 35, Column 3",
+        "B) Row 36, Column 3",
+        "C) Row 36, Column 4",
+        "D) Row 35, Column 4"
+      ],
+      "correct_answer": "B) Row 36, Column 3",
+      "hint_modal": "143 / 4 = 35 with remainder 3.",
+      "solution_key": {
+        "part1_given": "Number 143 in 4-col grid.",
+        "part2_method": "143 = 4*35 + 3 => Quotient 35 completed -> Row 36, Col 3.",
+        "part3_conclusion": "Row 36, Column 3."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which of the following pair consists of LIKE terms?",
+      "options": [
+        "A) 4x and 4y",
+        "B) 5ab and 2ba",
+        "C) 3x^2 and 3x",
+        "D) 7m and 7"
+      ],
+      "correct_answer": "B) 5ab and 2ba",
+      "hint_modal": "ab = ba by commutative property.",
+      "solution_key": {
+        "part1_given": "Term comparison.",
+        "part2_method": "ab = ba, so variables are identical.",
+        "part3_conclusion": "5ab and 2ba."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Simplify: 3(2a + 5b) - 2(a - 2b).",
+      "options": [
+        "A) 4a + 11b",
+        "B) 4a + 19b",
+        "C) 4a + 15b",
+        "D) 5a + 19b"
+      ],
+      "correct_answer": "B) 4a + 19b",
+      "hint_modal": "6a + 15b - 2a + 4b = 4a + 19b.",
+      "solution_key": {
+        "part1_given": "3(2a+5b) - 2(a-2b).",
+        "part2_method": "6a + 15b - 2a + 4b = 4a + 19b.",
+        "part3_conclusion": "4a + 19b."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "If the perimeter of a regular pentagon is 35 cm, what is its side length s?",
+      "options": [
+        "A) 5 cm",
+        "B) 6 cm",
+        "C) 7 cm",
+        "D) 8 cm"
+      ],
+      "correct_answer": "C) 7 cm",
+      "hint_modal": "5s = 35 => s = 7.",
+      "solution_key": {
+        "part1_given": "Pentagon perimeter = 35 cm.",
+        "part2_method": "5s = 35 => s = 35/5 = 7.",
+        "part3_conclusion": "7 cm."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Write an expression for: '5 less than three times a number x.'",
+      "options": [
+        "A) 5 - 3x",
+        "B) 3x - 5",
+        "C) 3(x - 5)",
+        "D) 5x - 3"
+      ],
+      "correct_answer": "B) 3x - 5",
+      "hint_modal": "Three times x is 3x; 5 less is 3x - 5.",
+      "solution_key": {
+        "part1_given": "Word problem.",
+        "part2_method": "3 * x - 5 = 3x - 5.",
+        "part3_conclusion": "3x - 5."
       }
     }
   ],
@@ -73,51 +202,14 @@
     "asset_id": "ch4_variables_matchstick_grid",
     "chapter_number": 4,
     "chapter_title": "Expressions using Letter-Numbers",
-    "title": "Variables, Matchstick Patterns & Matrix Coordinates Diagram",
+    "title": "Expressions using Letter-Numbers Diagram",
     "file_name": "ch4_variables_matchstick_grid.png",
     "local_url": "/assets/images/ch4_variables_matchstick_grid.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Polygon perimeters, matchstick square pattern rule 3w+1, 4-column matrix coordinate formula, and like terms.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_4_1",
-        "title": "Polygon Perimeters",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Equilateral Triangle = 3s, Square = 4s, Regular Pentagon = 5s, Regular Hexagon = 6s."
-      },
-      {
-        "hotspot_id": "hs_4_2",
-        "title": "Matchstick Square Rule",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Building w connected squares requires 3w + 1 matchsticks (1st square takes 4, each added takes 3)."
-      },
-      {
-        "hotspot_id": "hs_4_3",
-        "title": "Endless 4-Column Grid Formula",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Number N in row r, col c: N = 4(r - 1) + c = 4r - 4 + c. 143 lies in Row 36, Column 3."
-      },
-      {
-        "hotspot_id": "hs_4_4",
-        "title": "Combining Like Terms",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Like terms share identical variables: 5y + 2y = 7y. Unlike terms (3x + 4y) cannot be merged."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 4.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",

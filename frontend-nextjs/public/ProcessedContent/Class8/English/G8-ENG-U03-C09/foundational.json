@@ -14,6 +14,34 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch9_2",
+      "scrambled_tokens": [
+        "Living",
+        "root",
+        "bridges",
+        "grow",
+        "stronger",
+        "over",
+        "time"
+      ],
+      "target_sentence": "Living root bridges grow stronger over time.",
+      "grammar_rule_hint": "Noun phrase subject + linking verb + comparative adjective."
+    },
+    {
+      "drill_id": "scramble_ch9_3",
+      "scrambled_tokens": [
+        "Bioluminescence",
+        "is",
+        "caused",
+        "by",
+        "microscopic",
+        "marine",
+        "organisms"
+      ],
+      "target_sentence": "Bioluminescence is caused by microscopic marine organisms.",
+      "grammar_rule_hint": "Passive present tense scientific statement."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +64,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Ficus elastica",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Phumdi",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Optical Illusion",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch9_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Spectacular Wonders",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Indigenous Bio-Engineering Principle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Environmental Guide",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Student Explorer",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,32 +114,59 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch9_2",
+      "passage_with_errors": "Loktak Lake are famous for its floating phumdis.",
+      "identified_errors": [
+        "are -> is"
+      ],
+      "corrected_passage": "Loktak Lake is famous for its floating phumdis.",
+      "rule_applied": "Singular proper noun subject takes 'is'."
+    },
+    {
+      "checker_id": "edit_ch9_3",
+      "passage_with_errors": "Magnetic Hill creates a optical illusion for drivers.",
+      "identified_errors": [
+        "a -> an"
+      ],
+      "corrected_passage": "Magnetic Hill creates an optical illusion for drivers.",
+      "rule_applied": "Use 'an' before vowel sound 'optical'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch9_bridge",
+    "asset_id": "img_ch9",
+    "filename": "ch9_living_root_bridge_structure.png",
     "title": "Anatomy of a Living Root Bridge",
     "local_url": "/assets/images/ch9_living_root_bridge_structure.png",
     "aspect_ratio": "16:9",
-    "description": "Indigenous Khasi bio-engineering of Ficus elastica roots across Meghalaya rivers",
     "hotspots": [
       {
-        "hotspot_id": "hs_9_1",
+        "hotspot_id": "hs1",
         "label": "Parent Ficus elastica",
         "x_percent": 12.5,
         "y_percent": 50.0,
-        "w_percent": 15.0,
-        "h_percent": 60.0,
-        "annotation": "Anchor rubber trees on riverbanks"
+        "w_percent": 20.0,
+        "h_percent": 40.0,
+        "annotation": "Indian rubber tree providing pliable aerial secondary roots."
       },
       {
-        "hotspot_id": "hs_9_2",
+        "hotspot_id": "hs2",
         "label": "Root Span Mesh",
         "x_percent": 50.0,
         "y_percent": 50.0,
-        "w_percent": 60.0,
-        "h_percent": 16.0,
-        "annotation": "Guided through betel nut trunks to interweave"
+        "w_percent": 40.0,
+        "h_percent": 30.0,
+        "annotation": "Intertwined bio-engineered bridge growing stronger over centuries across rainforest rivers."
+      },
+      {
+        "hotspot_id": "hs3",
+        "label": "River Crossing",
+        "x_percent": 87.5,
+        "y_percent": 50.0,
+        "w_percent": 20.0,
+        "h_percent": 40.0,
+        "annotation": "Sustainable indigenous infrastructure woven by Khasi tribes in Meghalaya."
       }
     ]
   },

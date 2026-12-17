@@ -113,36 +113,128 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Language Skills: Homographs & Suffix Nominalization",
+        "sub_branches": [
+          {
+            "concept": "Word Formation & Meaning Contrasts",
+            "details": [
+              "Converting verbs to abstract nouns via -tion/-ment/-ion (emancipate -> emancipation, rebel -> rebellion).",
+              "Distinguishing homographs/homophones such as 'desert / dessert / desert'."
+            ],
+            "evidence_or_examples": [
+              "'The soldier decided to desert his dessert in the desert.'"
+            ],
+            "key_terms": [
+              "Nominalization",
+              "Homograph",
+              "Abstract Noun"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_2",
-      "label": "Nelson Mandela: Long Walk to Freedom (including 'A Tiger in the Zoo')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch2_root",
+      "label": "Chapter 2: Democracy, Human Freedom & Captivity",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "Nelson Mandela: Long Walk to Freedom (including 'A Tiger in the Zoo')",
       "parent_id": null
     },
     {
-      "id": "node_b1_2",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_2"
+      "id": "ch2_b1",
+      "label": "Historical Memoir: The Pretoria Inauguration",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Historical Memoir: The Pretoria Inauguration",
+      "parent_id": "ch2_root"
     },
     {
-      "id": "node_b2_2",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_2"
+      "id": "ch2_b1_s1",
+      "label": "May 10, 1994 Swearing-in Ceremony",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Held at the sandstone amphitheatre in Pretoria's Union Buildings. | Dignitaries and world leaders from over 140 countries attend to mark the birth of South Africa's first non-racial democratic government.",
+      "parent_id": "ch2_b1"
+    },
+    {
+      "id": "ch2_b1_s2",
+      "label": "Military Salute and Symbolic Flight",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "South African jets, helicopters, and troop carriers fly in perfect formation over the Union Buildings. | Highest military generals, wearing medals, salute Mandela, signifying the military's submission to democratic rule.",
+      "parent_id": "ch2_b1"
+    },
+    {
+      "id": "ch2_b2",
+      "label": "Mandela's Political Philosophy and Human Rights",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Mandela's Political Philosophy and Human Rights",
+      "parent_id": "ch2_root"
+    },
+    {
+      "id": "ch2_b2_s1",
+      "label": "Definition of True Courage and Tribute to Martyrs",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Courage is not the absence of fear, but triumph over it. | Mandela pays homage to anti-apartheid freedom fighters like Oliver Tambo, Walter Sisulu, Chief Luthuli, Yusuf Dadoo, Bram Fischer, and Robert Sobukwe.",
+      "parent_id": "ch2_b2"
+    },
+    {
+      "id": "ch2_b2_s2",
+      "label": "Twin Obligations and Evolution of Freedom",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Every man has twin obligations: 1) To family, parents, wife, children; 2) To community, people, and country. | Under apartheid, Black South Africans attempting to fulfill social duties were forcibly separated from their families.",
+      "parent_id": "ch2_b2"
+    },
+    {
+      "id": "ch2_b2_s3",
+      "label": "Liberation of the Oppressor",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "An oppressor who deprives another of freedom is trapped behind bars of hatred, prejudice, and narrow-mindedness. | Both oppressor and oppressed are stripped of their core humanity and require liberation.",
+      "parent_id": "ch2_b2"
+    },
+    {
+      "id": "ch2_b3",
+      "label": "Poetic Study: A Tiger in the Zoo by Leslie Norris",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: A Tiger in the Zoo by Leslie Norris",
+      "parent_id": "ch2_root"
+    },
+    {
+      "id": "ch2_b3_s1",
+      "label": "Dual Imagery of Captivity vs Natural Freedom",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "In the zoo: The tiger stalks the few steps of his concrete cell in quiet rage, locked behind steel bars, ignoring visitors. | In the wild: He should be lurking in shadows, sliding through long grass near water holes to ambush fat deer, or snarling around houses at the jungle edge to terrify villagers.",
+      "parent_id": "ch2_b3"
+    },
+    {
+      "id": "ch2_b4",
+      "label": "Language Skills: Homographs & Suffix Nominalization",
+      "node_color": "#7C3AED",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Language Skills: Homographs & Suffix Nominalization",
+      "parent_id": "ch2_root"
+    },
+    {
+      "id": "ch2_b4_s1",
+      "label": "Word Formation & Meaning Contrasts",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Converting verbs to abstract nouns via -tion/-ment/-ion (emancipate -> emancipation, rebel -> rebellion). | Distinguishing homographs/homophones such as 'desert / dessert / desert'.",
+      "parent_id": "ch2_b4"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_2[Nelson Mandela: Long Walk to Freedom (including 'A Tiger in the Zoo')] --> B1_2[Key Concepts];\n  Root_2 --> B2_2[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch2_root[\"Chapter 2: Democracy, Human Freedom & Captivity\"]\n  ch2_root --> ch2_b1[\"Historical Memoir: The Pretoria Inauguration\"]\n  ch2_b1 --> ch2_b1_s1[\"May 10, 1994 Swearing-in Ceremony\"]\n  ch2_b1 --> ch2_b1_s2[\"Military Salute and Symbolic Flight\"]\n  ch2_root --> ch2_b2[\"Mandela's Political Philosophy and Human Rights\"]\n  ch2_b2 --> ch2_b2_s1[\"Definition of True Courage and Tribute to Martyrs\"]\n  ch2_b2 --> ch2_b2_s2[\"Twin Obligations and Evolution of Freedom\"]\n  ch2_b2 --> ch2_b2_s3[\"Liberation of the Oppressor\"]\n  ch2_root --> ch2_b3[\"Poetic Study: A Tiger in the Zoo by Leslie Norris\"]\n  ch2_b3 --> ch2_b3_s1[\"Dual Imagery of Captivity vs Natural Freedom\"]\n  ch2_root --> ch2_b4[\"Language Skills: Homographs & Suffix Nominalization\"]\n  ch2_b4 --> ch2_b4_s1[\"Word Formation & Meaning Contrasts\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U02-C02"

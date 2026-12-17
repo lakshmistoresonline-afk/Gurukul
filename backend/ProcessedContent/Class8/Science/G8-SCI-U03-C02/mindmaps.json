@@ -1,50 +1,110 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "The Invisible Living World: Beyond Our Naked Eye",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch2",
+    "label": "The Invisible Living World: Beyond Our Naked Eye",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Explores the microscopic world revealed through optical magnification tools. Details the discovery of cork cells by Robert Hooke (1665) and single-celled animacules by Leeuwenhoek, compound microscope mechanics, and the five major microorganism groups.",
+    "children": [
+      {
+        "id": "branch_ch2_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of The Invisible Living World: Beyond Our Naked Eye",
+        "children": [
+          {
+            "id": "leaf_ch2_1_1",
+            "label": "Microorganism",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Microscopic living organisms invisible to the unaided eye, measured in micrometers (µm)."
+          },
+          {
+            "id": "leaf_ch2_1_2",
+            "label": "Lactobacillus",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Beneficial rod-shaped bacterium that ferments milk lactose into lactic acid to form curd."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch2_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 2.9: Temperature Dependency of Lactobacillus Fermentation",
+        "children": [
+          {
+            "id": "leaf_ch2_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Add starter curd to lukewarm milk (A), cold milk (B), and boiling milk (C). Incubate for 6-8 hours. Observe coagulation and acidity."
+          },
+          {
+            "id": "leaf_ch2_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Bowl A (lukewarm) forms firm curd; Bowl B remains liquid milk; Bowl C fails due to bacterial heat denaturing."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch2_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch2_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Human vision resolution limit (~0.1 mm) necessitates optical magnification lenses to observe microscopic cells."
+          },
+          {
+            "id": "leaf_ch2_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Robert Hooke discovered cell walls in cork (1665); Antonie van Leeuwenhoek observed living single-celled organisms."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[The Invisible Living World: Beyond Our Naked Eye] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Microorganism]\n  C1 --> V2[Lactobacillus]\n  C2 --> L1[Activity 2.9: Temperature Dependency of Lactobacillus Fermentation]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch2_media_01",
+    "chapter_number": 2,
+    "chapter_title": "The Invisible Living World: Beyond Our Naked Eye",
+    "title": "The Invisible Living World: Beyond Our Naked Eye Visual Map",
+    "url": "/assets/images/ch2_microscopic_world.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Microbiology & Cell Biology",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch2_01",
+        "title": "Microorganism",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Microscopic living organisms invisible to the unaided eye, measured in micrometers (µm)."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U03-C02",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-SCI-U03-C02"
 }

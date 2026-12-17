@@ -1,7 +1,7 @@
 {
   "subject": "Maths",
   "chapter": {
-    "total_chapters": 14,
+    "total_chapters": 16,
     "chapters_covered": [
       "Real Numbers",
       "Polynomials",
@@ -16,7 +16,9 @@
       "Areas Related to Circles",
       "Surface Areas and Volumes",
       "Statistics",
-      "Probability"
+      "Probability",
+      "Appendix 1: Proofs in Mathematics",
+      "Appendix 2: Mathematical Modelling"
     ]
   },
   "content": {
@@ -215,6 +217,21 @@
         "term": "Complementary Event",
         "chapter": "Probability",
         "context": "The event 'not E', denoted Ē, representing non-occurrence of event E."
+      },
+      {
+        "term": "Deductive Proof",
+        "chapter": "Appendix 1: Proofs in Mathematics",
+        "context": "Logical derivation of truth from axioms."
+      },
+      {
+        "term": "Proof by Contradiction",
+        "chapter": "Appendix 1: Proofs in Mathematics",
+        "context": "Assuming negation leads to absurdity."
+      },
+      {
+        "term": "Mathematical Model",
+        "chapter": "Appendix 2: Mathematical Modelling",
+        "context": "Quantitative representation of real system."
       }
     ],
     "definitions": [
@@ -322,6 +339,16 @@
         "term": "Theoretical (Classical) Probability",
         "chapter": "Probability",
         "definition": "P(E) = (Number of outcomes favorable to E) / (Number of all possible outcomes of the experiment), assuming all outcomes are equally likely."
+      },
+      {
+        "term": "Mathematical Statement",
+        "chapter": "Appendix 1: Proofs in Mathematics",
+        "definition": "A sentence that is unambiguously either True or False."
+      },
+      {
+        "term": "Model Validation",
+        "chapter": "Appendix 2: Mathematical Modelling",
+        "definition": "Testing model output against experimental observations."
       }
     ],
     "concepts": [
@@ -695,6 +722,16 @@
         "name": "Classical Probability Formula",
         "chapter": "Probability",
         "formula": "P(E) = n(E) / n(S)"
+      },
+      {
+        "name": "Rule of Negation",
+        "chapter": "Appendix 1: Proofs in Mathematics",
+        "formula": "¬(P ∧ Q) ≡ ¬P ∨ ¬Q (De Morgan's Law)"
+      },
+      {
+        "name": "Stopping Distance Model",
+        "chapter": "Appendix 2: Mathematical Modelling",
+        "formula": "d = v * t + v^2 / (2 * a)"
       }
     ],
     "symbols_notation": [
@@ -1018,8 +1055,5 @@
   "grade": "10",
   "chapter_id": "G10-MAT-U04-C01",
   "chapter_number": 1,
-  "chapter_title": "Maths Chapter 1",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_title": "Maths Chapter 1"
 }

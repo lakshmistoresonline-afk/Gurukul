@@ -1,9 +1,85 @@
 {
   "chapter_number": 11,
   "chapter_title": "From Barter to Money",
-  "scrambled_tile_sets": [],
-  "sorting_matrices": [],
-  "editing_checkers": [],
+  "scrambled_tile_sets": [
+    {
+      "set_id": "tile_ch11_1",
+      "prompt": "Unscramble barter limitation",
+      "scrambled_tiles": [
+        "Barter",
+        "requires",
+        "a",
+        "double",
+        "coincidence",
+        "of",
+        "wants",
+        "to",
+        "trade"
+      ],
+      "correct_sequence": [
+        "Barter",
+        "requires",
+        "a",
+        "double",
+        "coincidence",
+        "of",
+        "wants",
+        "to",
+        "trade"
+      ],
+      "hint": "Start with 'Barter requires...'"
+    }
+  ],
+  "sorting_matrices": [
+    {
+      "matrix_title": "Four Functions of Money",
+      "categories": [
+        "Medium of Exchange",
+        "Unit of Account",
+        "Store of Value",
+        "Standard of Deferred Payment"
+      ],
+      "items": [
+        {
+          "item_id": "m11_1",
+          "text": "Paying ₹50 cash for a notebook",
+          "correct_category": "Medium of Exchange"
+        },
+        {
+          "item_id": "m11_2",
+          "text": "Pricing a shirt at ₹500",
+          "correct_category": "Unit of Account"
+        },
+        {
+          "item_id": "m11_3",
+          "text": "Depositing ₹10,000 in a bank savings account",
+          "correct_category": "Store of Value"
+        },
+        {
+          "item_id": "m11_4",
+          "text": "Repaying a loan in monthly installments",
+          "correct_category": "Standard of Deferred Payment"
+        }
+      ]
+    }
+  ],
+  "editing_checkers": [
+    {
+      "checker_id": "chk_ch11_1",
+      "passage_with_errors": "Paper currency notes are backed by gold in every pocket. Barter allows instant digital transfers.",
+      "corrected_passage": "Paper currency notes are fiat money guaranteed by RBI legal tender. Digital UPI allows instant transfers.",
+      "error_list": [
+        {
+          "error": "backed by gold in every pocket",
+          "correction": "fiat money guaranteed by RBI legal tender"
+        },
+        {
+          "error": "Barter allows instant digital transfers",
+          "correction": "Digital UPI allows instant transfers"
+        }
+      ]
+    }
+  ],
   "grade": "7",
   "subject": "Social I",
   "chapter_id": "G7-SOC-U04-C11"

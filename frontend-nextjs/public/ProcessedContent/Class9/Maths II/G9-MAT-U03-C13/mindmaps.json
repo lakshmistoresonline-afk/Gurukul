@@ -71,6 +71,76 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 13: Linear Equations] --> B[Standard Form ax + by + c = 0]\n    A --> C[Cartesian Line Plotting]\n    A --> D[Linear Systems Classification]\n    \n    B --> B1[Infinitely Many Ordered Pair Solutions]\n    C --> C1[Slope m & Intercept c]\n    D --> D1[Unique: a1/a2 != b1/b2]\n    D --> D2[Parallel: a1/a2 = b1/b2 != c1/c2]\n    D --> D3[Coincident: a1/a2 = b1/b2 = c1/c2]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_13_root",
+      "label": "Chapter 13: Two Variables, One Line",
+      "node_color": "#f472b6",
+      "icon": "trending-up",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Linear Equations",
+        "description": "Algebraic equations in 2 variables and coordinate lines.",
+        "formula": "ax + by + c = 0",
+        "example": "2x + 3y = 12"
+      }
+    },
+    {
+      "id": "node_13_sol",
+      "label": "Ordered Pair Solutions",
+      "node_color": "#8b5cf6",
+      "icon": "list",
+      "position": {
+        "x": 200,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Infinite Solutions",
+        "description": "Infinitely many (x, y) solution pairs lie on the graph line.",
+        "formula": "(x, y) : ax + by + c = 0",
+        "example": "(0, 4), (6, 0), (3, 2)"
+      }
+    },
+    {
+      "id": "node_13_sys",
+      "label": "Linear Systems Conditions",
+      "node_color": "#10b981",
+      "icon": "git-merge",
+      "position": {
+        "x": 600,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Systems Ratios",
+        "description": "Ratio comparison predicting line interactions.",
+        "formula": "a1/a2 \\text{ vs } b1/b2 \\text{ vs } c1/c2",
+        "example": "Unique, Parallel, or Coincident"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e13_1",
+      "source": "node_13_root",
+      "target": "node_13_sol",
+      "label": "generates",
+      "animated": true
+    },
+    {
+      "id": "e13_2",
+      "source": "node_13_root",
+      "target": "node_13_sys",
+      "label": "classifies",
+      "animated": true
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U03-C13"

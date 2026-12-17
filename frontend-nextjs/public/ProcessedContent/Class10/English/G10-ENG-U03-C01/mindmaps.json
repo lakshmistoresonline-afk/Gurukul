@@ -132,36 +132,137 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Language & Civic Literacy (Money Order & Clauses)",
+        "sub_branches": [
+          {
+            "concept": "Money Order (M.O.-8) & Grammar Mechanics",
+            "details": [
+              "M.O.-8 form costs 50 paise and has 6 sections (3 filled by sender, 3 by official/receiver) plus Space for Communication.",
+              "Defining vs Non-defining relative clauses (who, whose, which, whom) and hidden relative pronouns.",
+              "Negatives for emphasis ('nothing else but', 'no other reason than')."
+            ],
+            "evidence_or_examples": [
+              "'The house — [which was] the only one in the entire valley...'"
+            ],
+            "key_terms": [
+              "Money Order M.O.-8",
+              "Non-defining Clause",
+              "Emphatic Negative"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_1",
-      "label": "A Letter to God (including 'Dust of Snow' & 'Fire and Ice')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch1_root",
+      "label": "Chapter 1: Faith, Nature & Destructive Forces",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "A Letter to God (including 'Dust of Snow' & 'Fire and Ice')",
       "parent_id": null
     },
     {
-      "id": "node_b1_1",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_1"
+      "id": "ch1_b1",
+      "label": "Prose Narrative: A Letter to God",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Narrative: A Letter to God",
+      "parent_id": "ch1_root"
     },
     {
-      "id": "node_b2_1",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_1"
+      "id": "ch1_b1_s1",
+      "label": "Setting and Initial Agrarian Optimism",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Lencho's solitary house sits on the crest of a low hill overlooking the river and fields of ripe corn dotted with flowers. | Lencho anticipates a rich harvest requiring only a good downpour or gentle shower.",
+      "parent_id": "ch1_b1"
+    },
+    {
+      "id": "ch1_b1_s2",
+      "label": "The Hailstorm Crisis and Total Crop Ruin",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Strong north-east winds bring large hailstones that fall for an hour across the valley, house, garden, hillside, and cornfield. | The entire field turns completely white as if covered with salt; not a leaf remains on trees, and corn is totally destroyed.",
+      "parent_id": "ch1_b1"
+    },
+    {
+      "id": "ch1_b1_s3",
+      "label": "Lencho's Unshakable Faith and Letter to God",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Despite facing starvation, Lencho retains absolute trust in divine providence. | On Sunday morning, he writes a letter addressed 'To God', requesting 100 pesos to sow his land again and live until the next harvest.",
+      "parent_id": "ch1_b1"
+    },
+    {
+      "id": "ch1_b1_s4",
+      "label": "Post Office Staff Reaction and Benevolent Intervention",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "A postman sees the unique address and shows it to the postmaster. | The postmaster, an amiable fat man, initially laughs but quickly admires Lencho's profound faith.",
+      "parent_id": "ch1_b1"
+    },
+    {
+      "id": "ch1_b1_s5",
+      "label": "The Ironical Climax",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Lencho receives the letter the following Sunday; he shows no surprise upon seeing money, but grows angry when counting only 70 pesos. | Convinced God could not miscalculate or deny his request, he immediately writes a second letter.",
+      "parent_id": "ch1_b1"
+    },
+    {
+      "id": "ch1_b2",
+      "label": "Poetic Study: Dust of Snow by Robert Frost",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: Dust of Snow by Robert Frost",
+      "parent_id": "ch1_root"
+    },
+    {
+      "id": "ch1_b2_s1",
+      "label": "Unconventional Nature Symbolism and Epiphany",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Frost chooses a crow and a poisonous hemlock tree—symbols associated with gloom and death—rather than traditionally beautiful nature elements. | A crow sitting on a hemlock branch shakes down a fine dust of snow onto the poet.",
+      "parent_id": "ch1_b2"
+    },
+    {
+      "id": "ch1_b3",
+      "label": "Poetic Study: Fire and Ice by Robert Frost",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: Fire and Ice by Robert Frost",
+      "parent_id": "ch1_root"
+    },
+    {
+      "id": "ch1_b3_s1",
+      "label": "Dual Apocalyptic Metaphors",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Fire metaphorically represents burning human desire, lust, greed, and unbridled passion. | Ice metaphorically represents cold apathy, insensitivity, hatred, and rigid indifference.",
+      "parent_id": "ch1_b3"
+    },
+    {
+      "id": "ch1_b4",
+      "label": "Language & Civic Literacy (Money Order & Clauses)",
+      "node_color": "#7C3AED",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Language & Civic Literacy (Money Order & Clauses)",
+      "parent_id": "ch1_root"
+    },
+    {
+      "id": "ch1_b4_s1",
+      "label": "Money Order (M.O.-8) & Grammar Mechanics",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "M.O.-8 form costs 50 paise and has 6 sections (3 filled by sender, 3 by official/receiver) plus Space for Communication. | Defining vs Non-defining relative clauses (who, whose, which, whom) and hidden relative pronouns.",
+      "parent_id": "ch1_b4"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_1[A Letter to God (including 'Dust of Snow' & 'Fire and Ice')] --> B1_1[Key Concepts];\n  Root_1 --> B2_1[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch1_root[\"Chapter 1: Faith, Nature & Destructive Forces\"]\n  ch1_root --> ch1_b1[\"Prose Narrative: A Letter to God\"]\n  ch1_b1 --> ch1_b1_s1[\"Setting and Initial Agrarian Optimism\"]\n  ch1_b1 --> ch1_b1_s2[\"The Hailstorm Crisis and Total Crop Ruin\"]\n  ch1_b1 --> ch1_b1_s3[\"Lencho's Unshakable Faith and Letter to God\"]\n  ch1_b1 --> ch1_b1_s4[\"Post Office Staff Reaction and Benevolent Intervention\"]\n  ch1_b1 --> ch1_b1_s5[\"The Ironical Climax\"]\n  ch1_root --> ch1_b2[\"Poetic Study: Dust of Snow by Robert Frost\"]\n  ch1_b2 --> ch1_b2_s1[\"Unconventional Nature Symbolism and Epiphany\"]\n  ch1_root --> ch1_b3[\"Poetic Study: Fire and Ice by Robert Frost\"]\n  ch1_b3 --> ch1_b3_s1[\"Dual Apocalyptic Metaphors\"]\n  ch1_root --> ch1_b4[\"Language & Civic Literacy (Money Order & Clauses)\"]\n  ch1_b4 --> ch1_b4_s1[\"Money Order (M.O.-8) & Grammar Mechanics\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U03-C01"

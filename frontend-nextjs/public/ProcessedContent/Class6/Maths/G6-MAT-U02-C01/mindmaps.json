@@ -163,6 +163,51 @@
             "example_problem": "Find side count at 2nd iteration: 3 x 4^2 = 48 sides."
           }
         ]
+      },
+      {
+        "theme": "1.5 Visual Dot Arrays & Algebraic Proofs",
+        "sub_branches": [
+          {
+            "concept_or_rule": "Triangular & Square Arrays",
+            "step_by_step_procedure": [
+              "Arrange dots in equilateral triangles (T_n) and square grids (n^2).",
+              "Fit adjacent triangular arrays T_n and T_{n-1} along diagonal to form square grid n^2."
+            ],
+            "formulas_and_identities": [
+              "T_n = n(n+1)/2",
+              "T_n + T_{n-1} = n^2"
+            ],
+            "example_problem": "Prove T_4 (10) + T_3 (6) = 16 = 4^2 using dot grid superposition."
+          },
+          {
+            "concept_or_rule": "L-Shaped Gnomon Decomposition",
+            "step_by_step_procedure": [
+              "Decompose n x n square grid into concentric L-shaped gnomon layers.",
+              "Layer k contains (2k - 1) dots.",
+              "Sum gnomons from k=1 to n to get total square sum n^2."
+            ],
+            "formulas_and_identities": [
+              "1 + 3 + 5 + ... + (2n-1) = n^2"
+            ],
+            "example_problem": "Sum of first 12 odd numbers = 12^2 = 144."
+          }
+        ]
+      },
+      {
+        "theme": "1.6 Cross-Disciplinary & Indian Mathematical Context",
+        "sub_branches": [
+          {
+            "concept_or_rule": "Virahānka Prosody & Music Rhythms",
+            "step_by_step_procedure": [
+              "Count short (1 unit) and long (2 units) poetic meter beats (matras).",
+              "Recurrence relation V_n = V_{n-1} + V_{n-2} yields 1, 2, 3, 5, 8, 13, 21..."
+            ],
+            "formulas_and_identities": [
+              "Virahānka Recurrence: V_n = V_{n-1} + V_{n-2}"
+            ],
+            "example_problem": "Calculate 6th Virahānka number: V_6 = 13."
+          }
+        ]
       }
     ]
   },

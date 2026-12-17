@@ -61,6 +61,96 @@
     "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
     "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
   ],
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#c084fc",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 40,
+      "competency_tag": "Formal Logic & Disproof"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_9_1",
+      "frame_title": "The Structure of a Statement",
+      "visual_description": "A split panel showing declarative statements vs non-declarative commands.",
+      "narration_script": "In mathematical logic, every proposition must be unambiguously True or False. Ambiguous or subjective statements cannot be propositions.",
+      "interactive_hotspot_trigger": "hs9_1"
+    },
+    {
+      "frame_id": "frame_9_2",
+      "frame_title": "Conditional Implication (P -> Q)",
+      "visual_description": "An arrow extending from Premise P to Conclusion Q.",
+      "narration_script": "If P is true, then Q must logically follow. This is the foundation of mathematical implication.",
+      "interactive_hotspot_trigger": "hs9_1"
+    },
+    {
+      "frame_id": "frame_9_3",
+      "frame_title": "Forming the Converse (Q -> P)",
+      "visual_description": "The arrow reverses, swapping Premise and Conclusion.",
+      "narration_script": "To form the converse, we swap premise and conclusion. Crucially, the truth of P -> Q does NOT guarantee the truth of Q -> P.",
+      "interactive_hotspot_trigger": "hs9_2"
+    },
+    {
+      "frame_id": "frame_9_4",
+      "frame_title": "The Power of a Counterexample",
+      "visual_description": "A truth tree branching down to a red node highlighting a single failing case.",
+      "narration_script": "To disprove a general statement 'For all x, P(x) is true', we only need a single counterexample where P(x) fails.",
+      "interactive_hotspot_trigger": "hs9_3"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Logic & Propositions",
+    "local_video_url": "/studio/videos/logic_and_propositions.mp4",
+    "duration": "06:45",
+    "presenter_persona": "Logic Specialist",
+    "topics_covered": [
+      "Declarative Statements",
+      "Conditional Propositions",
+      "Truth Value Trees"
+    ],
+    "thumbnail_asset": "ch9_propositions_truth_tree.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch9_propositions_truth_tree.png",
+    "hotspots": [
+      {
+        "id": "hs9_1",
+        "label": "Conditional Implication (P -> Q)",
+        "x_percent": 25.0,
+        "y_percent": 30.0,
+        "w_percent": 20.0,
+        "h_percent": 15.0,
+        "popover_tooltip": "Premise implies conclusion. Validity does not imply converse truth."
+      },
+      {
+        "id": "hs9_2",
+        "label": "Converse Implication (Q -> P)",
+        "x_percent": 55.0,
+        "y_percent": 30.0,
+        "w_percent": 20.0,
+        "h_percent": 15.0,
+        "popover_tooltip": "Formed by swapping premise and conclusion."
+      },
+      {
+        "id": "hs9_3",
+        "label": "Counterexample Node",
+        "x_percent": 40.0,
+        "y_percent": 70.0,
+        "w_percent": 20.0,
+        "h_percent": 15.0,
+        "popover_tooltip": "Single case that contradicts a universal proposition."
+      }
+    ]
+  },
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U01-C09",

@@ -1,111 +1,183 @@
 {
   "chapter_number": 10,
-  "chapter_title": "Propositions and their Converses",
+  "chapter_title": "How Quantities Combine: Understanding Data",
   "mind_map": {
-    "root_topic": "Propositions and their Converses",
+    "root_topic": "How Quantities Combine: Understanding Data",
     "branches": [
       {
-        "theme": "Logical Foundations of Propositions & Implication",
+        "theme": "Weighted Mean and Data Aggregation",
         "sub_branches": [
           {
-            "concept": "Conditional Propositions (If P then Q)",
+            "concept": "Fallacy of Unweighted Averages in Unequal Groups",
             "details": [
-              "A proposition is a declarative statement that is definitively either true or false.",
-              "Expressed as 'If P then Q', 'P implies Q', 'Q when P', or 'P is sufficient for Q'.",
-              "Premise P is the hypothesis; consequence Q is the conclusion.",
-              "The truth value of an implication depends on the formal logical relationship between P and Q."
+              "Taking a simple unweighted average of group means ignores group size differences.",
+              "Larger groups exert a greater pull on the true overall population mean.",
+              "Weighted arithmetic mean accounts for subgroup counts or weights w_i."
             ],
             "evidence_or_examples": [
-              "If a number is a multiple of 6, then it is a multiple of 3 (True).",
-              "If a number is a perfect square, then it has an odd number of factors (True)."
+              "Combining Section A (30 students, avg 80%) and Section B (10 students, avg 60%) yields true weighted mean 75%, not 70%."
             ],
             "key_terms": [
-              "Proposition",
-              "Premise / Hypothesis",
-              "Conclusion / Consequence",
-              "Implication (P -> Q)"
+              "Simple Average",
+              "Weighted Mean",
+              "Weights (w_i)",
+              "Subgroup Aggregation"
             ]
           },
           {
-            "concept": "Formulating and Evaluating Converse Statements",
+            "concept": "Weighted Mean Formula and Physical/Financial Applications",
             "details": [
-              "The converse of 'If P then Q' is formed by swapping hypothesis and conclusion to obtain 'If Q then P'.",
-              "A proposition and its converse are logically independent statements.",
-              "The truth of an implication does not guarantee the truth of its converse."
+              "Formula: x_bar = sum(w_i * x_i) / sum(w_i).",
+              "Used in weighted test grading, gold alloy purity, solution concentration, and mixture blending.",
+              "Preserves total quantity and mass conservation across combined subsets."
             ],
             "evidence_or_examples": [
-              "Proposition: 'If a quadrilateral is a square, then all its angles are equal' (True). Converse: 'If all angles of a quadrilateral are equal, then it is a square' (False; counterexample: rectangle with unequal adjacent sides)."
+              "Academic grade calculation with assignments (30%), midterm (20%), and final exam (50%).",
+              "Mixing brass alloy Batch A (200 kg at 70%), Batch B (120 kg at 50%), and Batch C (240 kg at 45%) to get 55% concentration."
             ],
             "key_terms": [
-              "Converse Statement (Q -> P)",
-              "Logical Independence",
-              "Bi-implication / Equivalence (P <-> Q)"
+              "Formula: x_bar = sum(w_i * x_i) / sum(w_i)",
+              "Percentage Concentration",
+              "Mass Conservation"
             ]
           },
           {
-            "concept": "Contrapositive Equivalence",
+            "concept": "Rate Combinations & Weighted Harmonic Mean",
             "details": [
-              "The contrapositive of 'If P then Q' is 'If not Q then not P'.",
-              "A proposition and its contrapositive are logically equivalent (they always share identical truth values).",
-              "Proving the contrapositive is a valid method of proving the original proposition."
+              "Combining speeds v_i over equal distances d_i requires weighted harmonic mean, not arithmetic mean.",
+              "Formula for average speed: v_avg = sum(d_i) / sum(d_i / v_i) = Total Distance / Total Time.",
+              "Simpson's Paradox occurs when aggregated group weights cause overall statistical trends to reverse."
             ],
             "evidence_or_examples": [
-              "To prove 'If n^2 is even, then n is even', prove contrapositive 'If n is odd, then n^2 is odd': (2k+1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1 (odd)."
+              "Traveling 100 km at 40 km/h and returning 100 km at 60 km/h yields average speed 48 km/h, not 50 km/h."
             ],
             "key_terms": [
-              "Contrapositive (~Q -> ~P)",
-              "Logical Equivalence",
-              "Indirect Proof"
+              "Weighted Harmonic Mean",
+              "Rate/Speed Combinations",
+              "Simpson's Paradox"
             ]
           }
         ]
       },
       {
-        "theme": "Disproof via Counterexamples & Geometric Equivalences",
+        "theme": "Multi-Category Data Visualizations",
         "sub_branches": [
           {
-            "concept": "Role of Counterexamples in Proofs",
+            "concept": "Cluster-Column, Stacked Bar & 100% Stacked Bar Charts",
             "details": [
-              "A universal statement ('For all x, P(x)') claims something holds for every element in a set.",
-              "A single valid counterexample refutes a universal mathematical claim.",
-              "Counterexamples provide disproof, but multiple examples cannot establish general proof."
+              "Cluster-column charts place category bars side-by-side per group.",
+              "Stacked bar charts stack category components vertically to preserve absolute group totals.",
+              "100% stacked bar charts scale all group bars to 100% height to isolate relative percentage distributions."
             ],
             "evidence_or_examples": [
-              "Euler disproving Fermat's prime conjecture F_n = 2^(2^n) + 1 at n=5: F_5 = 4,294,967,297 = 641 x 6,700,417 (composite).",
-              "Triangles with equal perimeters (3,4,5 and 4,4,4) are not congruent."
+              "Comparing household spending (housing, food, education, healthcare) across families with different total incomes."
             ],
             "key_terms": [
-              "Counterexample",
-              "Refutation",
-              "Universal Quantifier (For All)",
-              "Existential Quantifier (Exists)"
-            ]
-          },
-          {
-            "concept": "Baudhāyana-Pythagoras Equivalence & Angle Bisectors",
-            "details": [
-              "When both proposition and converse are true, the conditions are logically equivalent (if and only if).",
-              "Pythagoras Theorem and its converse form a bi-conditional equivalence: right-angled at C <==> a^2 + b^2 = c^2.",
-              "Steiner-Lehmus Theorem: Equal angle bisectors implies isosceles triangle (converse of isosceles angle bisector property)."
-            ],
-            "evidence_or_examples": [
-              "Masons using 3-4-5 knotted rope loops to lay exact 90-degree corners relying on the converse of Pythagoras theorem."
-            ],
-            "key_terms": [
-              "Equivalence (<==>)",
-              "Necessary and Sufficient Conditions",
-              "Baudhāyana-Pythagoras Converse",
-              "Steiner-Lehmus Theorem"
+              "Cluster-Column Chart",
+              "Stacked Bar Chart",
+              "100% Stacked Bar Chart",
+              "Relative Proportions vs Absolute Totals"
             ]
           }
         ]
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 10: Understanding Data] --> B[Data Combination]\n    A --> C[Weighted Mean]\n    A --> D[Stacked Bar Charts]\n    \n    B --> B1[Unequal Group Sizes]\n    C --> C1[sum(w_i * x_i) / sum(w_i)]\n    D --> D1[Standard Stacked: Total Magnitude]\n    D --> D2[100% Stacked: Proportion %]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_10_root",
+      "label": "Chapter 10: Data Combination",
+      "node_color": "#60a5fa",
+      "icon": "bar-chart-2",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Data Aggregation",
+        "description": "Merging datasets and weighted statistics.",
+        "formula": "\\bar{x}_w",
+        "example": "Combining factory batch scores"
+      }
+    },
+    {
+      "id": "node_10_simple",
+      "label": "Simple Mean Trap",
+      "node_color": "#ef4444",
+      "icon": "alert-triangle",
+      "position": {
+        "x": 180,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Simple Average Trap",
+        "description": "Fails when combining groups of unequal size.",
+        "formula": "(x1 + x2)/2",
+        "example": "Averaging 10 items @ 90% and 1000 items @ 70%"
+      }
+    },
+    {
+      "id": "node_10_weighted",
+      "label": "Weighted Mean Formula",
+      "node_color": "#10b981",
+      "icon": "calculator",
+      "position": {
+        "x": 400,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Weighted Mean",
+        "description": "Weights each value by its sample weight.",
+        "formula": "\\sum w_i x_i / \\sum w_i",
+        "example": "Gold purity mixing / overall grades"
+      }
+    },
+    {
+      "id": "node_10_stacked",
+      "label": "100% Stacked Bar Charts",
+      "node_color": "#8b5cf6",
+      "icon": "layers",
+      "position": {
+        "x": 620,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "100% Stacked Chart",
+        "description": "Scales bars to 100% to highlight component proportions.",
+        "formula": "(Subcategory / Total) * 100%",
+        "example": "Budget allocation over time"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e10_1",
+      "source": "node_10_root",
+      "target": "node_10_simple",
+      "label": "pitfall",
+      "animated": true
+    },
+    {
+      "id": "e10_2",
+      "source": "node_10_root",
+      "target": "node_10_weighted",
+      "label": "correct calculation",
+      "animated": true
+    },
+    {
+      "id": "e10_3",
+      "source": "node_10_root",
+      "target": "node_10_stacked",
+      "label": "visualized by",
+      "animated": false
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U02-C10",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G9-MAT-U02-C10"
 }

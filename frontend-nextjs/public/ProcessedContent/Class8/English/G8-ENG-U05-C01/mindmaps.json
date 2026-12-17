@@ -120,53 +120,173 @@
           }
         }
       ]
+    },
+    {
+      "theme": "Vocabulary & Grammar Mastery",
+      "icon": "spell-check",
+      "node_color": "#f59e0b",
+      "sub_branches": [
+        {
+          "concept": "Key Term: Renowned (Adjective)",
+          "icon": "tag",
+          "details": [
+            "Well known and celebrated by many people."
+          ],
+          "evidence_or_examples": [
+            "King Krishnadeva Raya was a renowned patron of arts and literature."
+          ],
+          "key_terms": [
+            "Renowned",
+            "Adjective"
+          ],
+          "tooltip_popover": {
+            "title": "Renowned",
+            "content": "(Adjective) Well known and celebrated by many people."
+          }
+        },
+        {
+          "concept": "Key Term: Illustrious (Adjective)",
+          "icon": "tag",
+          "details": [
+            "Respected, admired, and famous for past achievements."
+          ],
+          "evidence_or_examples": [
+            "The Ashtadiggajas formed an illustrious circle of poets."
+          ],
+          "key_terms": [
+            "Illustrious",
+            "Adjective"
+          ],
+          "tooltip_popover": {
+            "title": "Illustrious",
+            "content": "(Adjective) Respected, admired, and famous for past achievements."
+          }
+        },
+        {
+          "concept": "Key Term: Eminent (Adjective)",
+          "icon": "tag",
+          "details": [
+            "Famous and respected within a particular sphere."
+          ],
+          "evidence_or_examples": [
+            "Eminent scholars visited the Vijayanagara court."
+          ],
+          "key_terms": [
+            "Eminent",
+            "Adjective"
+          ],
+          "tooltip_popover": {
+            "title": "Eminent",
+            "content": "(Adjective) Famous and respected within a particular sphere."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Interactive Lab & Rule Engine",
+      "icon": "flask",
+      "node_color": "#ec4899",
+      "sub_branches": [
+        {
+          "concept": "Lab Step 1: Compound Word & Riddle Lab (NCERT Unit 1)",
+          "icon": "check-circle",
+          "details": [
+            "Match Column 1 roots (quick, soft, common, house) with Column 2 words (witted, spoken, sense, hold)."
+          ],
+          "evidence_or_examples": [
+            "Wit = Keen Observation + Psychological Insight + Humorous Reframing"
+          ],
+          "key_terms": [
+            "Principle of Diplomatic Wit"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 1",
+            "content": "Match Column 1 roots (quick, soft, common, house) with Column 2 words (witted, spoken, sense, hold)."
+          }
+        },
+        {
+          "concept": "Lab Step 2: Compound Word & Riddle Lab (NCERT Unit 1)",
+          "icon": "check-circle",
+          "details": [
+            "Solve Unit 1 riddles (e.g., 'I can be a friend or a foe... Words/Tongue', 'Always in front of you... Future')."
+          ],
+          "evidence_or_examples": [
+            "Wit = Keen Observation + Psychological Insight + Humorous Reframing"
+          ],
+          "key_terms": [
+            "Principle of Diplomatic Wit"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 2",
+            "content": "Solve Unit 1 riddles (e.g., 'I can be a friend or a foe... Words/Tongue', 'Always in front of you... Future')."
+          }
+        },
+        {
+          "concept": "Lab Step 3: Compound Word & Riddle Lab (NCERT Unit 1)",
+          "icon": "check-circle",
+          "details": [
+            "Construct a diplomatic response to a boastful peer using humor."
+          ],
+          "evidence_or_examples": [
+            "Wit = Keen Observation + Psychological Insight + Humorous Reframing"
+          ],
+          "key_terms": [
+            "Principle of Diplomatic Wit"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 3",
+            "content": "Construct a diplomatic response to a boastful peer using humor."
+          }
+        }
+      ]
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
+    "asset_id": "img_ch1",
+    "filename": "ch1_tenali_court_map.png",
     "title": "King Krishnadeva Raya's Court Layout",
     "local_url": "/assets/images/ch1_tenali_court_map.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
+        "hotspot_id": "hs1",
         "label": "King's Throne",
         "x_percent": 50.0,
         "y_percent": 76.0,
         "w_percent": 20.0,
         "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
+        "annotation": "Krishnadeva Raya presiding over the royal court assembly in Vijayanagara."
       },
       {
-        "hotspot_id": "hs_1_2",
+        "hotspot_id": "hs2",
         "label": "Visiting Scholar",
         "x_percent": 22.5,
         "y_percent": 50.0,
         "w_percent": 25.0,
         "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
+        "annotation": "Arrogant visiting scholar challenging the Ashtadiggajas carrying a silk-wrapped bundle."
       },
       {
-        "hotspot_id": "hs_1_3",
+        "hotspot_id": "hs3",
         "label": "Tenali Rama",
         "x_percent": 77.5,
         "y_percent": 50.0,
         "w_percent": 25.0,
         "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
+        "annotation": "Clever courtier presenting his counter-bundle 'Tilakashtatishthamahisha'."
       },
       {
-        "hotspot_id": "hs_1_4",
+        "hotspot_id": "hs4",
         "label": "Silk Bundle",
         "x_percent": 50.0,
         "y_percent": 30.0,
         "w_percent": 16.0,
         "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "annotation": "The mysterious bundle containing simple sesame sticks tied with buffalo rope."
       }
     ]
   },
+  "mermaid_syntax": "mindmap\n  root((The Wit that Won Hearts))\n    Narrative Structure & Literary Themes\n      Main Narrative Arc of The Wit that Won Hearts\n    Linguistic, Grammatical & Conceptual Principles\n      Master Glossary & Vocabulary\n    Experiential Learning & Practical Methodology\n    Visual Architecture & Comparative Analytics\n      Visual Representation\n    Critical Reasoning & Common Misconceptions\n      Analytical Precision & Exam Insights\n    Vocabulary & Grammar Mastery\n      Key Term: Renowned (Adjective)\n      Key Term: Illustrious (Adjective)\n      Key Term: Eminent (Adjective)\n    Interactive Lab & Rule Engine\n      Lab Step 1: Compound Word & Riddle Lab (NCERT Unit 1)\n      Lab Step 2: Compound Word & Riddle Lab (NCERT Unit 1)\n      Lab Step 3: Compound Word & Riddle Lab (NCERT Unit 1)",
   "grade": "8",
   "subject": "English",
   "chapter_id": "G8-ENG-U05-C01"

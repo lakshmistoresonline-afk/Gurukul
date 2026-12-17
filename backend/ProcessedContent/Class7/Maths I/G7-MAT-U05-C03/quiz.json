@@ -1,128 +1,217 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "A Peek Beyond the Point",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "What is 1 mm expressed in centimeters?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) 0.01 cm",
+        "B) 0.1 cm",
+        "C) 1.0 cm",
+        "D) 10 cm"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "B) 0.1 cm",
+      "hint_modal": "10 mm = 1 cm.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "1 mm to cm.",
+        "part2_method": "1 / 10 = 0.1.",
+        "part3_conclusion": "0.1 cm."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "What place value is represented by the digit 7 in 0.375?",
+      "options": [
+        "A) Tenths",
+        "B) Hundredths",
+        "C) Thousandths",
+        "D) Tens"
+      ],
+      "correct_answer": "B) Hundredths",
+      "hint_modal": "2nd digit right of decimal point.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "0.375.",
+        "part2_method": "3=Tenths, 7=Hundredths, 5=Thousandths.",
+        "part3_conclusion": "Hundredths."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "How is 65 Paise written in Rupees in decimal notation?",
+      "options": [
+        "A) ₹6.5",
+        "B) ₹0.65",
+        "C) ₹0.065",
+        "D) ₹65.0"
+      ],
+      "correct_answer": "B) ₹0.65",
+      "hint_modal": "100 Paise = ₹1.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "65 Paise.",
+        "part2_method": "65 / 100 = 0.65.",
+        "part3_conclusion": "₹0.65."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Which decimal is equivalent to 0.4?",
+      "options": [
+        "A) 0.04",
+        "B) 0.400",
+        "C) 0.004",
+        "D) 4.0"
+      ],
+      "correct_answer": "B) 0.400",
+      "hint_modal": "Trailing zeros right of point do not change value.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "0.4.",
+        "part2_method": "0.4 = 0.40 = 0.400.",
+        "part3_conclusion": "0.400."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "What is the crucial rule when performing column addition of decimals?",
+      "options": [
+        "A) Align rightmost digits",
+        "B) Align decimal points vertically",
+        "C) Add zeros to whole numbers",
+        "D) Multiply by 100 first"
+      ],
+      "correct_answer": "B) Align decimal points vertically",
+      "hint_modal": "Vertical dot alignment.",
+      "solution_key": {
+        "part1_given": "Decimal addition.",
+        "part2_method": "Align place value columns by aligning decimal points.",
+        "part3_conclusion": "Align decimal points vertically."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which statement is TRUE when comparing 0.08 and 0.3?",
+      "options": [
+        "A) 0.08 > 0.3",
+        "B) 0.3 > 0.08",
+        "C) 0.08 = 0.3",
+        "D) 0.3 = 0.03"
+      ],
+      "correct_answer": "B) 0.3 > 0.08",
+      "hint_modal": "Compare tenths: 3 tenths > 0 tenths.",
+      "solution_key": {
+        "part1_given": "0.08 vs 0.3.",
+        "part2_method": "0.3 = 0.30; 30/100 > 8/100.",
+        "part3_conclusion": "0.3 > 0.08."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Calculate: 12.5 - 4.85.",
+      "options": [
+        "A) 7.65",
+        "B) 7.75",
+        "C) 8.35",
+        "D) 7.35"
+      ],
+      "correct_answer": "A) 7.65",
+      "hint_modal": "12.50 - 4.85 = 7.65.",
+      "solution_key": {
+        "part1_given": "12.5 - 4.85.",
+        "part2_method": "12.50 - 4.85 = 7.65.",
+        "part3_conclusion": "7.65."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "How many millimeters are in 0.45 meters?",
+      "options": [
+        "A) 45 mm",
+        "B) 450 mm",
+        "C) 4500 mm",
+        "D) 4.5 mm"
+      ],
+      "correct_answer": "B) 450 mm",
+      "hint_modal": "1 m = 1000 mm.",
+      "solution_key": {
+        "part1_given": "0.45 m.",
+        "part2_method": "0.45 * 1000 = 450 mm.",
+        "part3_conclusion": "450 mm."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "What is 45.08 expanded in fraction form?",
+      "options": [
+        "A) 40 + 5 + 8/10",
+        "B) 40 + 5 + 8/100",
+        "C) 4 + 5/10 + 8/100",
+        "D) 400 + 5 + 8/100"
+      ],
+      "correct_answer": "B) 40 + 5 + 8/100",
+      "hint_modal": "0 tenths + 8 hundredths.",
+      "solution_key": {
+        "part1_given": "45.08.",
+        "part2_method": "40 + 5 + 0/10 + 8/100 = 40 + 5 + 8/100.",
+        "part3_conclusion": "40 + 5 + 8/100."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "A pen costs ₹18.75 and a notebook costs ₹45.50. What is the total cost?",
+      "options": [
+        "A) ₹64.25",
+        "B) ₹64.15",
+        "C) ₹63.25",
+        "D) ₹65.25"
+      ],
+      "correct_answer": "A) ₹64.25",
+      "hint_modal": "18.75 + 45.50 = 64.25.",
+      "solution_key": {
+        "part1_given": "18.75 + 45.50.",
+        "part2_method": "18.75 + 45.50 = 64.25.",
+        "part3_conclusion": "₹64.25."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch3_decimals_measurement_grid",
+    "chapter_number": 3,
+    "chapter_title": "A Peek Beyond the Point",
+    "title": "A Peek Beyond the Point Diagram",
+    "file_name": "ch3_decimals_measurement_grid.png",
+    "local_url": "/assets/images/ch3_decimals_measurement_grid.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 3.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C03",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C03"
 }

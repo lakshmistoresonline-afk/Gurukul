@@ -1,92 +1,156 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Propositions and their Converses",
-  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
+  "chapter_title": "The World of Algorithms",
+  "core_summary": "Explores the nature of algorithms as finite, ordered, unambiguous step-by-step procedures for solving mathematical and computational problems. Traces the evolution of list-based data structures and Greatest Common Divisor (GCD) algorithms from brute-force factor checking to Euclidean iterative subtraction and Āryabhaṭa's division-by-remainder method. Highlights how remainder reduction reduces computational complexity from linear O(N) steps to logarithmic O(log N) steps.",
   "key_concepts": [
-    "Declarative Nature of Propositions (must be unambiguously true or false)",
-    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
-    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
-    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
-    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
-    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
-    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
-    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
-    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
+    "Unambiguous Finite Step Procedures (defining algorithms as structured, deterministic rules)",
+    "Role of Lists and Data Structures (storing, ordering, and accessing intermediate computational values)",
+    "Modulo Arithmetic and Remainder Extraction (m mod n yielding the integer remainder after division)",
+    "Common Divisor Properties (proving that any common divisor of m and n also divides m - n and m mod n)",
+    "Euclidean Subtraction Algorithm (iteratively replacing gcd(m, n) with gcd(n, m - n))",
+    "Āryabhaṭa's Remainder Algorithm (replacing repetitive subtractions with gcd(n, m mod n))",
+    "Computational Complexity and Efficiency (comparing step counts between linear subtraction and logarithmic division)",
+    "Product Identity for GCD and LCM (utilizing m * n = gcd(m, n) * lcm(m, n) for efficient LCM calculation)",
+    "Historical Development of Positional Algorithms (contributions of Āryabhaṭa and Al-Khwārizmī in establishing decimal algorithms)"
   ],
   "key_terms": [
     {
-      "term": "Proposition",
-      "definition": "A declarative statement that is definitively true or false."
+      "term": "Algorithm",
+      "definition": "A finite, ordered sequence of well-defined rules for solving a specific problem."
     },
     {
-      "term": "Converse",
-      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
+      "term": "Modulo Operator (m mod n)",
+      "definition": "An operation returning the integer remainder when m is divided by n."
     },
     {
-      "term": "Counterexample",
-      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
+      "term": "Greatest Common Divisor (GCD)",
+      "definition": "The largest positive integer that divides two or more integers without a remainder."
     },
     {
-      "term": "Implication",
-      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
+      "term": "Least Common Multiple (LCM)",
+      "definition": "The smallest positive integer that is a multiple of two or more numbers."
     },
     {
-      "term": "Premise / Hypothesis",
-      "definition": "The initial condition or assumption P in a conditional statement."
+      "term": "Euclidean Subtraction",
+      "definition": "A GCD algorithm that repeatedly subtracts the smaller number from the larger."
     },
     {
-      "term": "Conclusion / Consequence",
-      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
+      "term": "Āryabhaṭa's Remainder Method",
+      "definition": "A GCD algorithm using division remainders to rapidly reduce problem size."
     },
     {
-      "term": "Equivalence",
-      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
+      "term": "Computational Complexity",
+      "definition": "A measure of the time or number of steps an algorithm requires as input size grows."
     },
     {
-      "term": "Necessary Condition",
-      "definition": "A requirement that must be satisfied for a statement to hold."
-    },
-    {
-      "term": "Sufficient Condition",
-      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
-    },
-    {
-      "term": "Fermat Prime Conjecture",
-      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
+      "term": "List Structure",
+      "definition": "An ordered collection of items used by algorithms to track state and intermediate results."
     }
   ],
   "key_takeaways": [
-    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
-    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
-    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
-    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
+    "An algorithm must be finite, deterministic, and unambiguous.",
+    "Remainder-based algorithms (Āryabhaṭa's method) perform division in one step instead of dozens of subtractions, drastically improving efficiency.",
+    "The GCD of two numbers divides their difference and their division remainder.",
+    "LCM can be calculated efficiently without prime factorization using the formula LCM(m, n) = (m * n) / GCD(m, n)."
   ],
-  "grade": "9",
-  "subject": "Maths II",
-  "chapter_id": "G9-MAT-U03-C11",
-  "title": "Propositions and their Converses - Chapter Overview",
-  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=9",
-  "video_title": "Propositions and their Converses Interactive Video Studio",
-  "image_asset": {
-    "title": "Propositions and their Converses Concept Diagram",
-    "asset_url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "filename": "11-ch9_propositions_truth_tree.png",
-    "type": "16:9 Diagram",
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#34d399",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 50,
+      "competency_tag": "Algorithmic Complexity & Step Efficiency"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_11_1",
+      "frame_title": "Step-by-Step Problem Solving",
+      "visual_description": "A flowchart representing input transformation through deterministic algorithmic steps.",
+      "narration_script": "An algorithm is a finite, unambiguous sequence of instructions designed to solve a problem.",
+      "interactive_hotspot_trigger": "hs11_1"
+    },
+    {
+      "frame_id": "frame_11_2",
+      "frame_title": "Euclidean Subtraction GCD",
+      "visual_description": "Repeatedly subtracting smaller number from larger number until equality.",
+      "narration_script": "Euclidean subtraction relies on gcd(a,b) = gcd(a-b,b). While intuitive, it degrades to O(N) steps for large ratio differences.",
+      "interactive_hotspot_trigger": "hs11_1"
+    },
+    {
+      "frame_id": "frame_11_3",
+      "frame_title": "Aryabhata Remainder Division GCD",
+      "visual_description": "Replacing subtraction loops with modulo remainder reduction: gcd(a,b) = gcd(b, a mod b).",
+      "narration_script": "Aryabhata's division method compresses hundreds of subtraction steps into a single remainder step, achieving logarithmic O(log N) efficiency.",
+      "interactive_hotspot_trigger": "hs11_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "The World of Algorithms",
+    "local_video_url": "/studio/videos/the_world_of_algorithms.mp4",
+    "duration": "09:05",
+    "presenter_persona": "CS Specialist",
+    "topics_covered": [
+      "Step-by-step Procedures",
+      "Modulo Operations",
+      "Euclidean Subtraction",
+      "Aryabhata Remainder Division"
+    ],
+    "thumbnail_asset": "ch11_aryabhata_gcd_flowchart.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch11_aryabhata_gcd_flowchart.png",
     "hotspots": [
       {
-        "id": "hs_9_1",
-        "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
+        "id": "hs11_1",
+        "label": "Subtraction Loop",
+        "x_percent": 15.0,
+        "y_percent": 35.0,
+        "w_percent": 25.0,
+        "h_percent": 35.0,
+        "popover_tooltip": "Iterative subtraction loop gcd(m, n) = gcd(n, m-n); O(N) complexity."
       },
       {
-        "id": "hs_9_2",
-        "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
+        "id": "hs11_2",
+        "label": "Modulo Remainder Division",
+        "x_percent": 60.0,
+        "y_percent": 35.0,
+        "w_percent": 25.0,
+        "h_percent": 35.0,
+        "popover_tooltip": "Remainder reduction gcd(m, n) = gcd(n, m mod n); logarithmic O(log N) complexity."
       }
     ]
   },
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "grade": "9",
+  "subject": "Maths II",
+  "chapter_id": "G9-MAT-U03-C11",
+  "title": "The World of Algorithms - Chapter Overview",
+  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=11",
+  "video_title": "The World of Algorithms Interactive Video Studio",
+  "image_asset": {
+    "title": "The World of Algorithms Concept Diagram",
+    "asset_url": "/assets/images/05-ch11_harvest_hymn_deities.png",
+    "url": "/assets/images/05-ch11_harvest_hymn_deities.png",
+    "filename": "05-ch11_harvest_hymn_deities.png",
+    "type": "16:9 Diagram",
+    "hotspots": [
+      {
+        "id": "hs_11_1",
+        "label": "Core Mechanism",
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of The World of Algorithms."
+      },
+      {
+        "id": "hs_11_2",
+        "label": "Practical Application",
+        "tooltip_explanation": "Real-world application and exam synthesis for The World of Algorithms."
+      }
+    ]
+  }
 }

@@ -1,92 +1,156 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Propositions and their Converses",
-  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
+  "chapter_title": "Two Variables, One Line",
+  "core_summary": "Details linear equations in two variables (ax + by + c = 0), establishing their algebraic properties and graphical representation on the Cartesian plane. Shows that every linear equation has infinitely many ordered pair solutions forming a continuous straight line. Covers slope-intercept form (y = mx + d), physical interpretations of slope as steepness/rate of change, and classifies systems of linear equations (unique, parallel/none, coincident/infinite) using coefficient ratio comparisons.",
   "key_concepts": [
-    "Declarative Nature of Propositions (must be unambiguously true or false)",
-    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
-    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
-    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
-    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
-    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
-    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
-    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
-    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
+    "Standard Linear Form (ax + by + c = 0 where a, b are not both zero)",
+    "Ordered Pair Solutions (pairs (u, v) satisfying the equation, corresponding to points on the graph)",
+    "Infinitude of Line Solutions (straight line represents an infinite set of solution coordinates)",
+    "Axis Intercept Computation (finding x-intercept at y=0 and y-intercept at x=0)",
+    "Slope-Intercept Form (y = mx + d where m is slope and d is y-intercept)",
+    "Physical Meaning of Slope (m = rise / run = (y2 - y1) / (x2 - x1) as rate of change)",
+    "Systems of Two Linear Equations (analyzing pair behavior algebraically and graphically)",
+    "Coefficient Ratio Classification (a1/a2 != b1/b2 for unique intersection; a1/a2 = b1/b2 != c1/c2 for parallel/none; a1/a2 = b1/b2 = c1/c2 for coincident/infinite)",
+    "Algebraic Methods of Solution (substitution and elimination techniques)"
   ],
   "key_terms": [
     {
-      "term": "Proposition",
-      "definition": "A declarative statement that is definitively true or false."
+      "term": "Linear Equation",
+      "definition": "An algebraic equation of degree 1 representing a straight line on a coordinate plane."
     },
     {
-      "term": "Converse",
-      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
+      "term": "Ordered Pair (x, y)",
+      "definition": "A pair of coordinate numbers identifying a specific point on the Cartesian plane."
     },
     {
-      "term": "Counterexample",
-      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
+      "term": "Slope (m)",
+      "definition": "The measure of steepness of a line, defined as vertical change divided by horizontal change (rise over run)."
     },
     {
-      "term": "Implication",
-      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
+      "term": "Y-Intercept (d)",
+      "definition": "The y-coordinate where a line crosses the Y-axis (x = 0)."
     },
     {
-      "term": "Premise / Hypothesis",
-      "definition": "The initial condition or assumption P in a conditional statement."
+      "term": "X-Intercept",
+      "definition": "The x-coordinate where a line crosses the X-axis (y = 0)."
     },
     {
-      "term": "Conclusion / Consequence",
-      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
+      "term": "Consistent System",
+      "definition": "A system of linear equations having at least one solution (unique or infinite)."
     },
     {
-      "term": "Equivalence",
-      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
+      "term": "Inconsistent System",
+      "definition": "A system of linear equations having no solution (parallel lines)."
     },
     {
-      "term": "Necessary Condition",
-      "definition": "A requirement that must be satisfied for a statement to hold."
-    },
-    {
-      "term": "Sufficient Condition",
-      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
-    },
-    {
-      "term": "Fermat Prime Conjecture",
-      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
+      "term": "Coincident Lines",
+      "definition": "Two linear equations representing the exact same line, yielding infinitely many solutions."
     }
   ],
   "key_takeaways": [
-    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
-    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
-    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
-    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
+    "A linear equation in two variables has infinitely many solutions forming a straight line.",
+    "Slope m = (y2 - y1)/(x2 - x1) reflects steepness and direction (positive = rising, negative = falling).",
+    "If a1/a2 != b1/b2, the system has a unique solution (lines intersect).",
+    "If a1/a2 = b1/b2 != c1/c2, the lines are parallel and have no solution."
   ],
-  "grade": "9",
-  "subject": "Maths II",
-  "chapter_id": "G9-MAT-U02-C13",
-  "title": "Propositions and their Converses - Chapter Overview",
-  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=9",
-  "video_title": "Propositions and their Converses Interactive Video Studio",
-  "image_asset": {
-    "title": "Propositions and their Converses Concept Diagram",
-    "asset_url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "filename": "11-ch9_propositions_truth_tree.png",
-    "type": "16:9 Diagram",
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#f472b6",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 45,
+      "competency_tag": "Linear Systems & Cartesian Graphs"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_13_1",
+      "frame_title": "Standard Linear Form (ax + by + c = 0)",
+      "visual_description": "Equation card showing coefficients a, b, and constant c.",
+      "narration_script": "A linear equation in two variables models relationships between two changing quantities with infinitely many ordered pair solutions.",
+      "interactive_hotspot_trigger": "hs13_1"
+    },
+    {
+      "frame_id": "frame_13_2",
+      "frame_title": "Cartesian Line Plotting",
+      "visual_description": "Plotting ordered pairs (x, y) on a coordinate grid forming a straight continuous line.",
+      "narration_script": "Every point on the line is a valid solution, and every valid solution lies strictly on the line.",
+      "interactive_hotspot_trigger": "hs13_1"
+    },
+    {
+      "frame_id": "frame_13_3",
+      "frame_title": "Linear Systems Classification",
+      "visual_description": "Three grid panels: Intersecting (Unique), Parallel (Inconsistent), and Coincident (Infinitely many).",
+      "narration_script": "Comparing coefficient ratios (a1/a2 vs b1/b2 vs c1/c2) predicts graphical behavior without plotting.",
+      "interactive_hotspot_trigger": "hs13_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Demystifying Linear Equations",
+    "local_video_url": "/studio/videos/demystifying_linear_equations.mp4",
+    "duration": "07:45",
+    "presenter_persona": "Algebra Specialist",
+    "topics_covered": [
+      "Standard Form (ax + by + c = 0)",
+      "Ordered Pair Solutions",
+      "Slope-Intercept Form",
+      "Coefficient Ratio Conditions"
+    ],
+    "thumbnail_asset": "ch13_linear_systems_graph.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch13_linear_systems_graph.png",
     "hotspots": [
       {
-        "id": "hs_9_1",
-        "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
+        "id": "hs13_1",
+        "label": "Intersection Point (Unique Solution)",
+        "x_percent": 25.0,
+        "y_percent": 45.0,
+        "w_percent": 15.0,
+        "h_percent": 15.0,
+        "popover_tooltip": "Unique point solution where a1/a2 != b1/b2."
       },
       {
-        "id": "hs_9_2",
-        "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
+        "id": "hs13_2",
+        "label": "Parallel Lines (No Solution)",
+        "x_percent": 55.0,
+        "y_percent": 20.0,
+        "w_percent": 25.0,
+        "h_percent": 25.0,
+        "popover_tooltip": "Non-intersecting parallel lines condition: a1/a2 = b1/b2 != c1/c2."
       }
     ]
   },
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "grade": "9",
+  "subject": "Maths II",
+  "chapter_id": "G9-MAT-U02-C13",
+  "title": "Two Variables, One Line - Chapter Overview",
+  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=13",
+  "video_title": "Two Variables, One Line Interactive Video Studio",
+  "image_asset": {
+    "title": "Two Variables, One Line Concept Diagram",
+    "asset_url": "/assets/images/15-ch13_linear_systems_graph.png",
+    "url": "/assets/images/15-ch13_linear_systems_graph.png",
+    "filename": "15-ch13_linear_systems_graph.png",
+    "type": "16:9 Diagram",
+    "hotspots": [
+      {
+        "id": "hs_13_1",
+        "label": "Core Mechanism",
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Two Variables, One Line."
+      },
+      {
+        "id": "hs_13_2",
+        "label": "Practical Application",
+        "tooltip_explanation": "Real-world application and exam synthesis for Two Variables, One Line."
+      }
+    ]
+  }
 }

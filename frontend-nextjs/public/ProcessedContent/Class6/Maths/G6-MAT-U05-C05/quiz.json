@@ -101,6 +101,66 @@
       "options": [],
       "correct_answer": "(a) 12 cm, (b) 19 pieces",
       "step_by_step_solution": "(a) Maximum piece length = HCF(48, 72, 108). 48 = 2^4 x 3, 72 = 2^3 x 3^2, 108 = 2^2 x 3^3. HCF = 2^2 x 3 = 12 cm. (b) Total pieces = (48/12) + (72/12) + (108/12) = 4 + 6 + 9 = 19 pieces."
+    },
+    {
+      "question_id": 11,
+      "level": "Medium (Level 2)",
+      "question_type": "MCQ",
+      "question_text": "What is the HCF of two consecutive co-prime numbers, such as 8 and 9?",
+      "options": [
+        "A. 0",
+        "B. 1",
+        "C. 2",
+        "D. Their product"
+      ],
+      "correct_answer": "B. 1",
+      "step_by_step_solution": "Co-prime numbers by definition have no common factors other than 1. Hence HCF = 1."
+    },
+    {
+      "question_id": 12,
+      "level": "Hard (Level 3)",
+      "question_type": "MCQ",
+      "question_text": "If the HCF of two numbers is 6 and their LCM is 120, and one number is 24, what is the second number?",
+      "options": [
+        "A. 30",
+        "B. 36",
+        "C. 48",
+        "D. 60"
+      ],
+      "correct_answer": "A. 30",
+      "step_by_step_solution": "Using HCF x LCM = a x b -> 6 x 120 = 24 x b -> 720 = 24b -> b = 720 / 24 = 30."
+    },
+    {
+      "question_id": 13,
+      "level": "Hard (Level 3)",
+      "question_type": "Multiple Select",
+      "question_text": "Which of the following numbers are Prime Numbers? (Select all that apply)",
+      "options": [
+        "A. 2",
+        "B. 37",
+        "C. 51",
+        "D. 97"
+      ],
+      "correct_answer": "A, B, D",
+      "step_by_step_solution": "A (2), B (37), and D (97) are primes. C (51) is composite because 51 = 3 x 17."
+    },
+    {
+      "question_id": 14,
+      "level": "Medium (Level 2)",
+      "question_type": "Fill in the Blanks",
+      "question_text": "The total number of prime numbers between 1 and 100 is ____.",
+      "options": [],
+      "correct_answer": "25",
+      "step_by_step_solution": "By the Sieve of Eratosthenes, there are exactly 25 prime numbers from 1 to 100."
+    },
+    {
+      "question_id": 15,
+      "level": "Medium (Level 2)",
+      "question_type": "Short Answer",
+      "question_text": "Find the prime factorization of 180.",
+      "options": [],
+      "correct_answer": "2^2 x 3^2 x 5 (or 2 x 2 x 3 x 3 x 5)",
+      "step_by_step_solution": "180 = 2 x 90 = 2 x 2 x 45 = 2 x 2 x 3 x 15 = 2 x 2 x 3 x 3 x 5 = 2^2 x 3^2 x 5."
     }
   ],
   "grade": "6",

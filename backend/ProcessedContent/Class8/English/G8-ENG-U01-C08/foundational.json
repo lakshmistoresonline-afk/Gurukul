@@ -14,6 +14,34 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch8_2",
+      "scrambled_tokens": [
+        "Gopi",
+        "painted",
+        "useful",
+        "tools",
+        "for",
+        "poor",
+        "farmers"
+      ],
+      "target_sentence": "Gopi painted useful tools for poor farmers.",
+      "grammar_rule_hint": "Subject + past verb + object + prepositional phrase."
+    },
+    {
+      "drill_id": "scramble_ch8_3",
+      "scrambled_tokens": [
+        "The",
+        "greedy",
+        "Zamindar",
+        "wanted",
+        "mountains",
+        "of",
+        "gold"
+      ],
+      "target_sentence": "The greedy Zamindar wanted mountains of gold.",
+      "grammar_rule_hint": "Adjective + noun subject + verb + object."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +64,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Altruism",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Tyranny",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Typhoon",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch8_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "The Magic Brush of Dreams",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Moral Stewardship of Talent",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Zamindar",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Gopi",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,23 +114,50 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch8_2",
+      "passage_with_errors": "Gopi refuse to paint gold for the cruel Zamindar.",
+      "identified_errors": [
+        "refuse -> refused"
+      ],
+      "corrected_passage": "Gopi refused to paint gold for the cruel Zamindar.",
+      "rule_applied": "Past tense consistency."
+    },
+    {
+      "checker_id": "edit_ch8_3",
+      "passage_with_errors": "The villagers was very happy with the new wooden plows.",
+      "identified_errors": [
+        "was -> were"
+      ],
+      "corrected_passage": "The villagers were very happy with the new wooden plows.",
+      "rule_applied": "Plural subject 'villagers' requires 'were'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch8_overview",
-    "title": "Chapter 8 Visual Conceptual Diagram: The Magic Brush of Dreams",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch8",
+    "filename": "ch8_magic_brush_morality.png",
+    "title": "Ethical Art vs Feudal Greed in 'The Magic Brush of Dreams'",
+    "local_url": "/assets/images/ch8_magic_brush_morality.png",
     "aspect_ratio": "16:9",
-    "description": "Conceptual diagram illustrating Foundational skill drill",
     "hotspots": [
       {
-        "hotspot_id": "hs_ch8_1",
-        "label": "Core Focus: The Magic Brush of Dreams",
-        "x_percent": 50.0,
-        "y_percent": 50.0,
-        "w_percent": 30.0,
-        "h_percent": 20.0,
-        "annotation": "Key learning concept for Chapter 8"
+        "hotspot_id": "hs_8_1",
+        "label": "Gopi's Altruism",
+        "x_percent": 27.0,
+        "y_percent": 57.5,
+        "w_percent": 38.0,
+        "h_percent": 45.0,
+        "annotation": "Painting plows and tools to help poor villagers work and thrive."
+      },
+      {
+        "hotspot_id": "hs_8_2",
+        "label": "Zamindar's Greed",
+        "x_percent": 73.0,
+        "y_percent": 57.5,
+        "w_percent": 38.0,
+        "h_percent": 45.0,
+        "annotation": "Demanding gold and warships; Gopi paints ocean storm that sinks the tyrant."
       }
     ]
   },

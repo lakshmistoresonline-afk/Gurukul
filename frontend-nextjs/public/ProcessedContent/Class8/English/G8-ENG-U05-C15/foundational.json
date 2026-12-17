@@ -14,6 +14,36 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch15_2",
+      "scrambled_tokens": [
+        "Bibha",
+        "Chowdhuri",
+        "pioneered",
+        "cosmic",
+        "ray",
+        "research",
+        "in",
+        "India"
+      ],
+      "target_sentence": "Bibha Chowdhuri pioneered cosmic ray research in India.",
+      "grammar_rule_hint": "Subject + past verb + object + location."
+    },
+    {
+      "drill_id": "scramble_ch15_3",
+      "scrambled_tokens": [
+        "The",
+        "IAU",
+        "named",
+        "a",
+        "star",
+        "Bibha",
+        "in",
+        "2019"
+      ],
+      "target_sentence": "The IAU named a star Bibha in 2019.",
+      "grammar_rule_hint": "Subject + verb + object + object complement + time."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +66,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Cosmic Rays",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Emulsion Plates",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Trailblazer",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch15_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Scientific Persistence Principle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Dr. Bibha Chowdhuri",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Science Historian",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,32 +116,50 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch15_2",
+      "passage_with_errors": "Erwin Schrödinger nominate Bibha Chowdhuri for the Nobel Prize.",
+      "identified_errors": [
+        "nominate -> nominated"
+      ],
+      "corrected_passage": "Erwin Schrödinger nominated Bibha Chowdhuri for the Nobel Prize.",
+      "rule_applied": "Past tense verb agreement."
+    },
+    {
+      "checker_id": "edit_ch15_3",
+      "passage_with_errors": "She was the first women faculty member at TIFR.",
+      "identified_errors": [
+        "women -> woman"
+      ],
+      "corrected_passage": "She was the first woman faculty member at TIFR.",
+      "rule_applied": "Singular noun modifier 'woman' for one person."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch15_physics",
+    "asset_id": "img_ch15",
+    "filename": "ch15_cosmic_ray_emulsion.png",
     "title": "Cosmic Ray Detection on High Mountain Peaks",
     "local_url": "/assets/images/ch15_cosmic_ray_emulsion.png",
     "aspect_ratio": "16:9",
-    "description": "Dr. Bibha Chowdhuri's pioneer cosmic ray research at Darjeeling using nuclear emulsion plates",
     "hotspots": [
       {
-        "hotspot_id": "hs_15_1",
+        "hotspot_id": "hs1",
         "label": "Darjeeling Peaks",
         "x_percent": 30.0,
         "y_percent": 30.0,
         "w_percent": 30.0,
         "h_percent": 30.0,
-        "annotation": "High altitude exposure site for cosmic ray interaction"
+        "annotation": "High altitude exposure site for cosmic ray interaction at Bose Institute."
       },
       {
-        "hotspot_id": "hs_15_2",
+        "hotspot_id": "hs2",
         "label": "Emulsion Plates",
         "x_percent": 30.0,
         "y_percent": 54.0,
         "w_percent": 16.0,
         "h_percent": 8.0,
-        "annotation": "Recording pi-meson / pion subatomic tracks"
+        "annotation": "Recording pi-meson / pion subatomic particle tracks under Dr. Bibha Chowdhuri."
       }
     ]
   },

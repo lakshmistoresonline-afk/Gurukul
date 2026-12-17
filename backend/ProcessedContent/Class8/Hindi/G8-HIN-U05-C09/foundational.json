@@ -1,98 +1,91 @@
 {
   "chapter_number": 9,
-  "chapter_title": "स्वदेश (Swadesh)",
+  "chapter_title": "आदमी का अनुपात (Aadmi ka Anupat)",
   "scrambled_tile_sets": [
     {
-      "id": "tile_ch1_1",
       "scrambled_tiles": [
-        "प्रेम",
-        "स्वदेश",
-        "ही",
-        "सच्चा",
-        "जीवन",
+        "मातृभूमि",
+        "रक्षा",
+        "की",
+        "हमारा",
+        "कर्तव्य",
         "है।"
       ],
-      "correct_sequence": [
-        "स्वदेश",
-        "प्रेम",
-        "ही",
+      "correct_sentence": "मातृभूमि की रक्षा हमारा कर्तव्य है।",
+      "grammar_rule_hint": "पदक्रम नियम: कर्ता + कर्म + क्रिया।",
+      "difficulty_level": "Medium"
+    },
+    {
+      "scrambled_tiles": [
         "सच्चा",
+        "प्रेम",
+        "स्वदेश",
         "जीवन",
+        "सार्थक",
+        "बनाता",
         "है।"
       ],
-      "hint": "वाक्य को अर्थपूर्ण क्रम में सजाएं।"
+      "correct_sentence": "स्वदेश सच्चा प्रेम जीवन सार्थक बनाता है।",
+      "grammar_rule_hint": "विशेषण विशेष्य के साथ आता है।",
+      "difficulty_level": "Easy"
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_title": "तत्सम बनाम तद्भव शब्द वर्गीकरण",
-      "bin_names": [
-        "तत्सम शब्द",
-        "तद्भव शब्द"
+      "matrix_title": "शब्द भेद छँटाई (संज्ञा, विशेषण, क्रिया)",
+      "bins": [
+        "संज्ञा (Noun)",
+        "विशेषण (Adjective)",
+        "क्रिया (Verb)"
       ],
       "items": [
         {
-          "text": "हृदय",
-          "correct_bin": "तत्सम शब्द"
+          "item": "स्वदेश",
+          "target_bin": "संज्ञा (Noun)",
+          "rationale": "स्थान या देश का नाम है।"
         },
         {
-          "text": "हिया/दिल",
-          "correct_bin": "तद्भव शब्द"
+          "item": "उन्मुक्त",
+          "target_bin": "विशेषण (Adjective)",
+          "rationale": "अवस्था या गुण बताता है।"
         },
         {
-          "text": "सत्य",
-          "correct_bin": "तत्सम शब्द"
-        },
-        {
-          "text": "सच",
-          "correct_bin": "तद्भव शब्द"
+          "item": "उड़ना",
+          "target_bin": "क्रिया (Verb)",
+          "rationale": "कार्य का होना दर्शाता है।"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "original_flawed_text": "हमे अपने स्वदेस का सम्मान करना चाहीए।",
-      "errors_count": 3,
-      "corrected_text": "हमें अपने स्वदेश का सम्मान करना चाहिए।",
-      "error_explanations": "1. 'हमे' -> 'हमें' (अनुस्वार त्रुटि). 2. 'स्वदेस' -> 'स्वदेश' (स/श त्रुटि). 3. 'चाहीए' -> 'चाहिए' (मात्रा त्रुटि)."
+      "original_flawed_text": "हमे अपनी देस से प्रेम करना चाहीए।",
+      "errors_list": [
+        {
+          "position": 1,
+          "error_type": "वर्तनी (Spelling)",
+          "correction": "हमें"
+        },
+        {
+          "position": 3,
+          "error_type": "वर्तनी (Spelling)",
+          "correction": "देश"
+        },
+        {
+          "position": 5,
+          "error_type": "वर्तनी (Spelling)",
+          "correction": "चाहिए"
+        }
+      ],
+      "corrected_final_text": "हमें अपने देश से प्रेम करना चाहिए।",
+      "explanation": "अनुस्वार, तालव्य श तथा चाहिए की शुद्ध वर्तनी का प्रयोग आवश्यक है।"
     }
   ],
   "image_asset": {
-    "title": "Interactive Visual Diagram: स्वदेश (Swadesh)",
-    "url": "/assets/images/ch1_swadesh.png",
-    "dimensions": "2400x1350 (16:9)",
-    "hotspots": [
-      {
-        "x_percent": 8,
-        "y_percent": 50,
-        "w_percent": 38,
-        "h_percent": 30,
-        "label": "Theme Breakdown",
-        "details": "स्वदेश (Swadesh) - Core Concept Breakdown"
-      },
-      {
-        "x_percent": 54,
-        "y_percent": 50,
-        "w_percent": 38,
-        "h_percent": 30,
-        "label": "Textual Evidence",
-        "details": "स्वदेश (Swadesh) - Key Quotes & Citations"
-      },
-      {
-        "x_percent": 31,
-        "y_percent": 15,
-        "w_percent": 38,
-        "h_percent": 28,
-        "label": "Synthesis & Outcome",
-        "details": "स्वदेश (Swadesh) - Applied Life Values"
-      }
-    ]
+    "filename": "ch9_anupat.png",
+    "url": "/assets/images/ch9_anupat.png"
   },
   "grade": "8",
   "subject": "Hindi",
-  "chapter_id": "G8-HIN-U05-C09",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G8-HIN-U05-C09"
 }

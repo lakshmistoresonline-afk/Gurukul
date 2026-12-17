@@ -1,50 +1,321 @@
 {
-  "module_title": "Student Portfolio Dashboard & Competency Rubrics",
+  "module_title": "Master Module",
   "subject": "Maths II",
   "student_portfolio": {
     "student_name": "Class 8 Mathematics Scholar",
     "competency_rubric_sliders": [
       {
-        "skill": "Proportional Reasoning",
+        "skill": "Proportional Reasoning & Percentages",
         "score": 5,
-        "max_score": 5
+        "max_score": 5,
+        "description": "Mastery of fractions per 100, benchmark estimations, profit/loss, discounts, GST, successive percentage changes, and base shift rules.",
+        "chapter_alignment": "Chapter 1 & Chapter 3"
       },
       {
         "skill": "Geometric Proofs & Baudhāyana Theorem",
         "score": 5,
-        "max_score": 5
+        "max_score": 5,
+        "description": "Rigorous understanding of square doubling, right-angled triangle side relations (a^2+b^2=c^2), Baudhāyana triples scaling, and 3D space diagonals.",
+        "chapter_alignment": "Chapter 2"
       },
       {
-        "skill": "Statistical Analysis & Fulcrum Mean",
-        "score": 4,
-        "max_score": 5
-      },
-      {
-        "skill": "Algebraic Modeling & Optimization",
+        "skill": "Map Cartography & Pie Chart Data Analysis",
         "score": 5,
-        "max_score": 5
+        "max_score": 5,
+        "description": "Converting Representative Fractions (RF) to ground distances, linear vs area scale factors (1:k^2), and pie chart central angle conversions.",
+        "chapter_alignment": "Chapter 3"
+      },
+      {
+        "skill": "Fractal Geometry & Spatial Polyhedral Nets",
+        "score": 5,
+        "max_score": 5,
+        "description": "Understanding self-similarity in nature and architecture, Sierpinski Carpet hole sequences, Koch Snowflake infinite perimeter limit, and 11 cube nets.",
+        "chapter_alignment": "Chapter 4"
+      },
+      {
+        "skill": "Statistical Mechanics & Fulcrum Mean Analysis",
+        "score": 5,
+        "max_score": 5,
+        "description": "Modelling arithmetic mean as dot plot fulcrum pivot, zero total deviation property sum(x_i - mean)=0, linear data shifts, and weighted/combined averages.",
+        "chapter_alignment": "Chapter 5"
+      },
+      {
+        "skill": "Algebraic Modeling & Optimization Puzzles",
+        "score": 5,
+        "max_score": 5,
+        "description": "Deconstructing mind tricks with linear equations, 2-digit and 3-digit reversal differences, Pascal binomial pyramid weights, and binary search bounds.",
+        "chapter_alignment": "Chapter 6"
+      },
+      {
+        "skill": "Polygon Area Derivations & Pick's Grid Theorem",
+        "score": 5,
+        "max_score": 5,
+        "description": "Deriving trapezium and parallelogram areas via shear transformations, area vs perimeter independence, and Pick's Theorem Area = I + B/2 - 1.",
+        "chapter_alignment": "Chapter 7"
       }
     ],
     "project_logs": [
       {
-        "interactive_log_template": "Completed 100% exhaustive study of all 7 NCERT Grade 8 Mathematics Part-II chapters.",
-        "timestamp": "2026-10-25"
+        "chapter_number": 1,
+        "project_title": "Commercial KYC & Discount Audit",
+        "interactive_log_template": "Analyzed retail promotional schemes, nutritional label RDA percentages, GST tax additions, and successive discount multiplicative losses.",
+        "timestamp": "2026-10-20",
+        "key_findings": "Successive discounts of 20% and 10% equal 28% total discount, not 30%. Base value shift from A to B requires [p/(100+p)]*100% reduction.",
+        "skills_verified": [
+          "Commercial Calculations",
+          "Base Shift Rule",
+          "Successive Discounts"
+        ]
+      },
+      {
+        "chapter_number": 2,
+        "project_title": "Baudhāyana Diagonal & 3D Space Geometry",
+        "interactive_log_template": "Constructed paper-folding square doubling proofs, verified Baudhāyana primitive triples (3-4-5, 5-12-13, 8-15-17), and computed 3D space diagonals.",
+        "timestamp": "2026-10-22",
+        "key_findings": "Diagonal of side s square is s*sqrt(2). Space diagonal of cuboid l x w x h is sqrt(l^2 + w^2 + h^2). Sulbasutra sqrt(2) approx 577/408.",
+        "skills_verified": [
+          "Right Triangle Proofs",
+          "Baudhāyana Triples",
+          "3D Distance Formula"
+        ]
+      },
+      {
+        "chapter_number": 3,
+        "project_title": "Cartographic RF Scaling & Pie Chart Synthesis",
+        "interactive_log_template": "Converted map RF scales (1:50,000) to ground kilometers, applied 1:k^2 area scaling factors, and plotted 360° sectoral pie charts.",
+        "timestamp": "2026-10-24",
+        "key_findings": "Map linear scale 1:k converts map area 1 cm^2 to k^2 cm^2 ground area. Pie chart central angle = % * 3.6°.",
+        "skills_verified": [
+          "Representative Fractions",
+          "Area Scaling Factor",
+          "Pie Chart Construction"
+        ]
+      },
+      {
+        "chapter_number": 4,
+        "project_title": "Fractal Iteration & 3D Polyhedral Net Routing",
+        "interactive_log_template": "Iterated Sierpinski Carpet cutout hole sequences H_n = (8^n-1)/7, proved Koch Snowflake infinite perimeter vs finite area limit, and mapped 11 cube nets.",
+        "timestamp": "2026-10-26",
+        "key_findings": "Koch Snowflake perimeter grows infinitely while area approaches 1.6 * A0. Exactly 11 hexominoes fold into a closed cube.",
+        "skills_verified": [
+          "Fractal Sequences",
+          "Koch Paradox Proof",
+          "Cube Net Unfolding"
+        ]
+      },
+      {
+        "chapter_number": 5,
+        "project_title": "Dot Plot Balance Beam & Fulcrum Mean Analysis",
+        "interactive_log_template": "Modeled arithmetic mean as physical balance pivot on dot plots, proved sum of signed deviations sum(x_i - mean)=0, and corrected misread data.",
+        "timestamp": "2026-10-28",
+        "key_findings": "Arithmetic mean is the unique point where positive and negative distance moments balance to 0. Adding c shifts mean by c.",
+        "skills_verified": [
+          "Fulcrum Equilibrium",
+          "Zero Deviation Property",
+          "Data Correction Algorithm"
+        ]
+      },
+      {
+        "chapter_number": 6,
+        "project_title": "Algebraic Mind-Reading & Binomial Pyramid Synthesis",
+        "interactive_log_template": "Algebraically deconstructed date mind tricks, proved 3-digit reversal difference 99(x-z), and modeled additive pyramids using Pascal's triangle coefficients.",
+        "timestamp": "2026-10-30",
+        "key_findings": "Additive pyramid top cell weights match binomial expansion C(n-1, k). Digit product maximization requires minimizing absolute difference.",
+        "skills_verified": [
+          "Variable Identity Proofs",
+          "Pascal Pyramid Weights",
+          "Binary Search Bounds"
+        ]
+      },
+      {
+        "chapter_number": 7,
+        "project_title": "Shear Transformation Proofs & Pick's Grid Geometry",
+        "interactive_log_template": "Proved parallelogram area b*h via shear rectangle equivalence, trapezium area 1/2*(a+b)*h via diagonal split, and Pick's Theorem Area = I + B/2 - 1.",
+        "timestamp": "2026-11-01",
+        "key_findings": "Shearing preserves base, altitude, and area. Square maximizes area among rectangles of fixed perimeter. Pick's Theorem gives exact grid area.",
+        "skills_verified": [
+          "Shear Area Proofs",
+          "Area vs Perimeter Independence",
+          "Pick's Grid Theorem"
+        ]
       }
     ],
     "celebratory_badge_unlock_modals": [
       {
+        "badge_id": "b_percent_master",
+        "badge_name": "Proportional & Percentage Expert",
+        "unlocked": true,
+        "description": "Achieved 100% mastery in commercial percentages, benchmark estimations, and base shift rules!",
+        "icon_symbol": "%",
+        "chapter_ref": "Chapter 1"
+      },
+      {
+        "badge_id": "b_baudhayana_master",
+        "badge_name": "Baudhāyana Theorem Scholar",
+        "unlocked": true,
+        "description": "Mastered geometric square doubling, Sulbasutra irrational approximations, and 3D space diagonals!",
+        "icon_symbol": "📐",
+        "chapter_ref": "Chapter 2"
+      },
+      {
+        "badge_id": "b_cartography_master",
+        "badge_name": "Cartographer & Data Visualizer",
+        "unlocked": true,
+        "description": "Mastered map Representative Fractions, 2D area scaling, and 360° pie chart sector analysis!",
+        "icon_symbol": "🗺️",
+        "chapter_ref": "Chapter 3"
+      },
+      {
+        "badge_id": "b_fractal_master",
+        "badge_name": "Fractal & Spatial Architect",
+        "unlocked": true,
+        "description": "Mastered self-similarity, Sierpinski recursive sequences, Koch snowflake area limits, and 3D cube nets!",
+        "icon_symbol": "❄️",
+        "chapter_ref": "Chapter 4"
+      },
+      {
+        "badge_id": "b_stat_master",
+        "badge_name": "Fulcrum Mean Analyst",
+        "unlocked": true,
+        "description": "Mastered dot plot equilibrium balance, zero mean deviation property, and weighted data corrections!",
+        "icon_symbol": "⚖️",
+        "chapter_ref": "Chapter 5"
+      },
+      {
+        "badge_id": "b_algebra_master",
+        "badge_name": "Algebraic Mind-Reader & Optimizer",
+        "unlocked": true,
+        "description": "Mastered variable trick proofs, 3-digit reversal identities 99(x-z), and Pascal pyramid weights!",
+        "icon_symbol": "🧩",
+        "chapter_ref": "Chapter 6"
+      },
+      {
+        "badge_id": "b_geometry_master",
+        "badge_name": "Polygon Area & Pick's Geometer",
+        "unlocked": true,
+        "description": "Mastered shear rectangle area derivations, trapezium proofs, and Pick's Theorem lattice calculations!",
+        "icon_symbol": "🟩",
+        "chapter_ref": "Chapter 7"
+      },
+      {
         "badge_id": "b_math_master",
         "badge_name": "Master Curriculum Architect",
         "unlocked": true,
-        "description": "Achieved 100% subject mastery across all 7 NCERT Grade 8 Mathematics modules!"
+        "description": "Achieved 100% complete curriculum mastery across all 7 NCERT Grade 8 Mathematics Part-II modules!",
+        "icon_symbol": "🏆",
+        "chapter_ref": "All Chapters"
+      }
+    ],
+    "chapter_mastery_matrix": [
+      {
+        "chapter_number": 1,
+        "chapter_title": "Fractions in Disguise",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of percentages, profit/loss, GST, base shifts, and KYC labels."
+      },
+      {
+        "chapter_number": 2,
+        "chapter_title": "The Baudhāyana-Pythagoras Theorem",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of square doubling, a^2+b^2=c^2, sqrt(2) bounds, and 3D diagonals."
+      },
+      {
+        "chapter_number": 3,
+        "chapter_title": "Proportional Reasoning-2",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of multi-term ratios, map RF scales, pie charts, and inverse work."
+      },
+      {
+        "chapter_number": 4,
+        "chapter_title": "Exploring Some Geometric Themes",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of fractals, Sierpinski Carpet, Koch Snowflake, and 11 cube nets."
+      },
+      {
+        "chapter_number": 5,
+        "chapter_title": "Tales by Dots and Lines",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of fulcrum arithmetic mean, zero deviation sum, and weighted averages."
+      },
+      {
+        "chapter_number": 6,
+        "chapter_title": "Algebra Play",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of mind tricks, 3-digit reversals, Pascal pyramids, and binary search."
+      },
+      {
+        "chapter_number": 7,
+        "chapter_title": "Area and Perimeter",
+        "mastery_percentage": 100,
+        "completed_modules": [
+          "Overview",
+          "Notes",
+          "Foundational",
+          "Mindmaps",
+          "Flashcards",
+          "Quiz",
+          "Question_Papers"
+        ],
+        "notes": "100% complete coverage of shear transformations, trapezium area, area-perimeter independence, and Pick's Theorem."
       }
     ]
   },
   "grade": "8",
   "chapter_id": "G8-MAT-U05-C01",
   "chapter_number": 1,
-  "chapter_title": "Rational Numbers",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_title": "Rational Numbers"
 }

@@ -1,128 +1,217 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Expressions using Letter-Numbers",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "What is the formula for the perimeter of a regular hexagon with side length s?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) 4s",
+        "B) 5s",
+        "C) 6s",
+        "D) 8s"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "C) 6s",
+      "hint_modal": "A regular hexagon has 6 equal sides.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "Regular hexagon.",
+        "part2_method": "Perimeter = 6 * s = 6s.",
+        "part3_conclusion": "6s."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "In the matchstick square pattern, how many matchsticks are needed to build w connected squares?",
+      "options": [
+        "A) 4w",
+        "B) 3w + 1",
+        "C) 3w - 1",
+        "D) 4w + 1"
+      ],
+      "correct_answer": "B) 3w + 1",
+      "hint_modal": "First square takes 4; each added square takes 3.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "Connected square pattern.",
+        "part2_method": "Rule = 3w + 1.",
+        "part3_conclusion": "3w + 1."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "In an endless 4-column grid, what is the formula for the number N at row r and column c?",
+      "options": [
+        "A) N = 4r + c",
+        "B) N = 4r - 4 + c",
+        "C) N = 4r - c",
+        "D) N = 4(r + c)"
+      ],
+      "correct_answer": "B) N = 4r - 4 + c",
+      "hint_modal": "Row r starts after 4(r-1) numbers.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "4-column matrix grid.",
+        "part2_method": "N = 4(r - 1) + c = 4r - 4 + c.",
+        "part3_conclusion": "N = 4r - 4 + c."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Combine like terms: 5y + 3x + 2y - x.",
+      "options": [
+        "A) 7y + 2x",
+        "B) 8y + x",
+        "C) 7y + 4x",
+        "D) 9xy"
+      ],
+      "correct_answer": "A) 7y + 2x",
+      "hint_modal": "(5y+2y) + (3x-x) = 7y + 2x.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "5y + 3x + 2y - x.",
+        "part2_method": "(5y+2y) = 7y; (3x-x) = 2x.",
+        "part3_conclusion": "7y + 2x."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Evaluate 2n^2 + 3 when n = 4.",
+      "options": [
+        "A) 19",
+        "B) 35",
+        "C) 67",
+        "D) 32"
+      ],
+      "correct_answer": "B) 35",
+      "hint_modal": "4^2 = 16 -> 2*16 = 32 -> 32+3 = 35.",
+      "solution_key": {
+        "part1_given": "n = 4.",
+        "part2_method": "2*(16) + 3 = 32 + 3 = 35.",
+        "part3_conclusion": "35."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In an endless 4-column grid, in which row and column does number 143 lie?",
+      "options": [
+        "A) Row 35, Column 3",
+        "B) Row 36, Column 3",
+        "C) Row 36, Column 4",
+        "D) Row 35, Column 4"
+      ],
+      "correct_answer": "B) Row 36, Column 3",
+      "hint_modal": "143 / 4 = 35 with remainder 3.",
+      "solution_key": {
+        "part1_given": "Number 143 in 4-col grid.",
+        "part2_method": "143 = 4*35 + 3 => Quotient 35 completed -> Row 36, Col 3.",
+        "part3_conclusion": "Row 36, Column 3."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which of the following pair consists of LIKE terms?",
+      "options": [
+        "A) 4x and 4y",
+        "B) 5ab and 2ba",
+        "C) 3x^2 and 3x",
+        "D) 7m and 7"
+      ],
+      "correct_answer": "B) 5ab and 2ba",
+      "hint_modal": "ab = ba by commutative property.",
+      "solution_key": {
+        "part1_given": "Term comparison.",
+        "part2_method": "ab = ba, so variables are identical.",
+        "part3_conclusion": "5ab and 2ba."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Simplify: 3(2a + 5b) - 2(a - 2b).",
+      "options": [
+        "A) 4a + 11b",
+        "B) 4a + 19b",
+        "C) 4a + 15b",
+        "D) 5a + 19b"
+      ],
+      "correct_answer": "B) 4a + 19b",
+      "hint_modal": "6a + 15b - 2a + 4b = 4a + 19b.",
+      "solution_key": {
+        "part1_given": "3(2a+5b) - 2(a-2b).",
+        "part2_method": "6a + 15b - 2a + 4b = 4a + 19b.",
+        "part3_conclusion": "4a + 19b."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "If the perimeter of a regular pentagon is 35 cm, what is its side length s?",
+      "options": [
+        "A) 5 cm",
+        "B) 6 cm",
+        "C) 7 cm",
+        "D) 8 cm"
+      ],
+      "correct_answer": "C) 7 cm",
+      "hint_modal": "5s = 35 => s = 7.",
+      "solution_key": {
+        "part1_given": "Pentagon perimeter = 35 cm.",
+        "part2_method": "5s = 35 => s = 35/5 = 7.",
+        "part3_conclusion": "7 cm."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Write an expression for: '5 less than three times a number x.'",
+      "options": [
+        "A) 5 - 3x",
+        "B) 3x - 5",
+        "C) 3(x - 5)",
+        "D) 5x - 3"
+      ],
+      "correct_answer": "B) 3x - 5",
+      "hint_modal": "Three times x is 3x; 5 less is 3x - 5.",
+      "solution_key": {
+        "part1_given": "Word problem.",
+        "part2_method": "3 * x - 5 = 3x - 5.",
+        "part3_conclusion": "3x - 5."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch4_variables_matchstick_grid",
+    "chapter_number": 4,
+    "chapter_title": "Expressions using Letter-Numbers",
+    "title": "Expressions using Letter-Numbers Diagram",
+    "file_name": "ch4_variables_matchstick_grid.png",
+    "local_url": "/assets/images/ch4_variables_matchstick_grid.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 4.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C04",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C04"
 }

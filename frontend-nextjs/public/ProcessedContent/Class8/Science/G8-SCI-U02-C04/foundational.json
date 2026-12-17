@@ -3,100 +3,114 @@
   "chapter_title": "Electricity: Magnetic and Heating Effects",
   "skill_drills": [
     {
-      "drill_type": "drag_and_drop_unscrambler",
-      "title": "Scientific Method Sequence Unscrambler - Ch 4",
+      "drill_id": "drill_ch4_01",
+      "type": "scrambled_tile_sets",
+      "title": "Unscramble Electromagnet Definition",
+      "instruction": "Drag and drop tiles in correct sequential order to form the definition of Electromagnet.",
       "scrambled_tile_sets": [
         {
-          "id": "t3",
-          "text": "Formulate Testable Hypothesis"
-        },
-        {
           "id": "t1",
-          "text": "Observe Natural Phenomenon"
-        },
-        {
-          "id": "t5",
-          "text": "Draw Evidence-Based Conclusion"
+          "text": "Electromagnet"
         },
         {
           "id": "t2",
-          "text": "Ask Investigative Question"
+          "text": "is the"
+        },
+        {
+          "id": "t3",
+          "text": "Temporary magnet cre"
         },
         {
           "id": "t4",
-          "text": "Conduct Controlled Experiment"
-        }
-      ],
-      "correct_sequence_ids": [
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
-      ]
-    },
-    {
-      "drill_type": "multi_bin_sorting_matrix",
-      "title": "Concept Categorization Matrix - Ch 4",
-      "bins": [
-        "Category A",
-        "Category B",
-        "Category C"
-      ],
-      "items": [
-        {
-          "text": "Component 1 of Electricity: Magnetic and Heating Effects",
-          "bin": "Category A"
-        },
-        {
-          "text": "Component 2 of Electricity: Magnetic and Heating Effects",
-          "bin": "Category B"
-        },
-        {
-          "text": "Component 3 of Electricity: Magnetic and Heating Effects",
-          "bin": "Category C"
+          "text": "ated by passing electric current through a wire coil wrapped around soft iron."
         }
       ]
     },
     {
-      "drill_type": "editing_checker",
-      "title": "Misconception Corrector - Ch 4",
-      "erroneous_statement": "Common student misconception regarding Electricity: Magnetic and Heating Effects.",
-      "corrected_statement": "Scientifically verified fact correcting the misconception in Electricity: Magnetic and Heating Effects."
+      "drill_id": "drill_ch4_02",
+      "type": "multi_bin_sorting",
+      "title": "Classification Matrix for Electricity: Magnetic and Heating Effects",
+      "instruction": "Sort the items into their correct scientific bin category.",
+      "sorting_matrix": {
+        "categories": [
+          "Category A: Core Terms",
+          "Category B: Lab Variables"
+        ],
+        "items": [
+          {
+            "item_id": "i1",
+            "label": "Electromagnet",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i2",
+            "label": "Magnetic Deflection",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i3",
+            "label": "Independent Variable",
+            "correct_category": "Category B: Lab Variables"
+          },
+          {
+            "item_id": "i4",
+            "label": "Controlled Variable",
+            "correct_category": "Category B: Lab Variables"
+          }
+        ]
+      }
+    },
+    {
+      "drill_id": "drill_ch4_03",
+      "type": "editing_checker",
+      "title": "Scientific Misconception Editing Checker for Electricity: Magnetic and Heating Effects",
+      "instruction": "Identify and correct false scientific statements.",
+      "editing_checker_items": [
+        {
+          "original_flawed_text": "Misconception: Electromagnet is just a subjective guess with no empirical facts.",
+          "corrected_text": "Correction: Electromagnet is Temporary magnet created by passing electric current through a wire coil wrapped around soft iron.",
+          "explanation": "Scientific explanations must be grounded in empirical data."
+        }
+      ]
+    },
+    {
+      "drill_id": "drill_ch4_04",
+      "type": "combo_multiplier_quiz",
+      "title": "Speed Recall Drill for Electricity: Magnetic and Heating Effects",
+      "instruction": "Answer rapid-fire questions correctly to build your combo score multiplier!",
+      "questions": [
+        {
+          "q": "What is the SI unit or notation for Electromagnet?",
+          "a": "N/A or Standard Units"
+        },
+        {
+          "q": "What is the primary variable in Activity 4.1: Oersted Deflection Experiment & Electromagnet Assembly?",
+          "a": "Independent Variable"
+        }
+      ]
     }
   ],
   "image_asset": {
     "asset_id": "ch4_media_01",
     "chapter_number": 4,
     "chapter_title": "Electricity: Magnetic and Heating Effects",
-    "title": "Oersted Deflection & Electromagnet Core Circuit",
+    "title": "Electricity: Magnetic and Heating Effects Visual Map",
     "url": "/assets/images/ch4_electricity_magnetism.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Magnetic Field",
-      "Electromagnet",
-      "Nichrome",
-      "Oersted"
+      "Electromagnetism & Thermal Physics",
+      "Foundational Playground"
     ],
     "hotspots": [
       {
         "hotspot_id": "hs_ch4_01",
-        "title": "Component A: Magnetic Field Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Magnetic Field and Electromagnet."
-      },
-      {
-        "hotspot_id": "hs_ch4_02",
-        "title": "Component B: Nichrome Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Nichrome and Oersted."
+        "title": "Electromagnet",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Temporary magnet created by passing electric current through a wire coil wrapped around soft iron."
       }
     ]
   },

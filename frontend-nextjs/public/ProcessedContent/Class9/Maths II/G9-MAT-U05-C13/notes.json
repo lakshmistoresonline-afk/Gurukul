@@ -184,6 +184,163 @@
       "correct_approach": "Align both equations in standard ax + by + c = 0 form before taking ratios."
     }
   ],
+  "scripted_multi_character_dialogues": [
+    {
+      "scene_title": "Algebra Meets Geometry on the Cartesian Plane",
+      "setting": "Graphing Calculator Workshop",
+      "characters": [
+        {
+          "name": "Rohan",
+          "role": "Algebra Student"
+        },
+        {
+          "name": "Dr. Raman",
+          "role": "Math Educator"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "speaker": "Rohan",
+          "speech_text": "Dr. Raman, how can an equation like 2x + 3y = 12 have infinitely many solutions?",
+          "concept_highlight": "Two Variable Infinite Solutions"
+        },
+        {
+          "speaker": "Dr. Raman",
+          "speech_text": "For any value of x you choose, you can calculate a corresponding y = (12 - 2x)/3. Plot all those (x, y) pairs!",
+          "concept_highlight": "Ordered Pair Generation"
+        },
+        {
+          "speaker": "Rohan",
+          "speech_text": "They all line up in a perfect straight line! So every point on the line is a solution!",
+          "concept_highlight": "Geometric Line Representation"
+        },
+        {
+          "speaker": "Dr. Raman",
+          "speech_text": "Correct! Algebra and Geometry are two sides of the same coin.",
+          "concept_highlight": "Algebra-Geometry Equivalence"
+        }
+      ]
+    }
+  ],
+  "toggleable_stem_lab_drawers": [
+    {
+      "drawer_id": "lab_drawer_13_1",
+      "drawer_title": "Interactive Linear Systems Classifier",
+      "is_expanded_default": true,
+      "interactive_controls": [
+        {
+          "control_id": "line1_a1",
+          "label": "Line 1 a1",
+          "type": "number",
+          "default": 2
+        },
+        {
+          "control_id": "line1_b1",
+          "label": "Line 1 b1",
+          "type": "number",
+          "default": 3
+        },
+        {
+          "control_id": "line1_c1",
+          "label": "Line 1 c1",
+          "type": "number",
+          "default": -12
+        },
+        {
+          "control_id": "line2_a2",
+          "label": "Line 2 a2",
+          "type": "number",
+          "default": 4
+        },
+        {
+          "control_id": "line2_b2",
+          "label": "Line 2 b2",
+          "type": "number",
+          "default": 6
+        },
+        {
+          "control_id": "line2_c2",
+          "label": "Line 2 c2",
+          "type": "number",
+          "default": -24
+        }
+      ],
+      "realtime_engine_output": {
+        "ratio_comparison": "a1/a2 vs b1/b2 vs c1/c2",
+        "system_classification": "Intersecting (Unique) | Parallel (Inconsistent) | Coincident (Dependent)",
+        "intersection_coordinates": "(x, y) solution pair if unique"
+      }
+    }
+  ],
+  "formula_rule_engine": [
+    {
+      "rule_id": "f_rule_13_1",
+      "rule_name": "Standard Linear Equation Form",
+      "latex_expression": "ax + by + c = 0 \\quad (a^2 + b^2 \\neq 0)",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "description": "Coefficients of x and y",
+          "type": "Real"
+        },
+        {
+          "symbol": "c",
+          "description": "Constant term",
+          "type": "Real"
+        }
+      ],
+      "edge_cases": "If a=0, line is horizontal (by + c = 0). If b=0, line is vertical (ax + c = 0)."
+    },
+    {
+      "rule_id": "f_rule_13_2",
+      "rule_name": "Linear Systems Classification Conditions",
+      "latex_expression": "\\text{Unique:} \\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}, \\quad \\text{Parallel:} \\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}, \\quad \\text{Coincident:} \\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}",
+      "variables": [
+        {
+          "symbol": "a1, b1, c1",
+          "description": "Line 1 coefficients",
+          "type": "Real"
+        },
+        {
+          "symbol": "a2, b2, c2",
+          "description": "Line 2 coefficients",
+          "type": "Real"
+        }
+      ],
+      "edge_cases": "Division by zero handled by checking cross-multiplication a1*b2 == a2*b1."
+    }
+  ],
+  "comparison_tables": [
+    {
+      "table_title": "Linear Systems Ratio Conditions & Graphical Outcomes",
+      "headers": [
+        "Coefficient Ratio Condition",
+        "Graphical Relationship",
+        "Algebraic Consistency",
+        "Number of Solutions"
+      ],
+      "rows": [
+        [
+          "a1/a2 != b1/b2",
+          "Intersecting Lines",
+          "Consistent",
+          "Exactly One Unique Solution"
+        ],
+        [
+          "a1/a2 = b1/b2 != c1/c2",
+          "Parallel Lines",
+          "Inconsistent",
+          "Zero Solutions"
+        ],
+        [
+          "a1/a2 = b1/b2 = c1/c2",
+          "Coincident Lines",
+          "Consistent & Dependent",
+          "Infinitely Many Solutions"
+        ]
+      ]
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U05-C13"

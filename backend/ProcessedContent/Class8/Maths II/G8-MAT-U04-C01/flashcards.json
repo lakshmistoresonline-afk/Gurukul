@@ -1,13 +1,16 @@
 {
-  "module_title": "3D Flip Flashcards & SM-2 Self-Grading Engine",
+  "module_title": "Flashcards Module",
   "subject": "Maths II",
   "sm2_engine_config": {
-    "buttons": [
-      "Easy",
-      "Medium",
-      "Hard"
-    ],
-    "phonetic_guide_enabled": true
+    "interval_modifier": 1.0,
+    "ease_factor_default": 2.5,
+    "max_interval_days": 365,
+    "review_response_buttons": [
+      "Again (1d)",
+      "Hard (3d)",
+      "Good (7d)",
+      "Easy (14d)"
+    ]
   },
   "chapters_flashcards": [
     {
@@ -18,73 +21,136 @@
           "card_id": 1,
           "level": "Basic Recall",
           "front_question": "What is the fundamental definition of a percentage?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "A percentage is a fraction whose denominator is 100, represented by the symbol '%', meaning 'per hundred' or 'out of 100'.",
-          "graphic_description": "Visual model for What is the fundamental definition of a percentage?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Percentages]",
+          "back_answer": "A percentage is a fraction with a denominator of 100, represented by '%', meaning 'parts per hundred'.",
+          "graphic_description": "Diagram showing a 10x10 square grid with shaded cells.",
+          "mnemonic": "Remember: Percent = Per 100!"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "How do you convert any given fraction or decimal into a percentage?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "Multiply the fraction or decimal by 100 and append the percentage symbol '%'. For example, 3/4 * 100 = 75%.",
-          "graphic_description": "Visual model for How do you convert any given fraction or decimal into a percentage?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "front_question": "How do you convert a fraction p/q to a percentage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Percentages]",
+          "back_answer": "Multiply the fraction p/q by 100 and append the '%' symbol: (p/q) * 100%.",
+          "graphic_description": "Equation showing (p/q) * 100 = Percentage.",
+          "mnemonic": "Multiply by 100 to get percent!"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "Explain the benchmark percentage decomposition method for mental math.",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "Arbitrary percentages are calculated mentally by combining standard easily-computed benchmark fractions (such as 50%, 25%, 10%, 5%, and 1%). For instance, 15% of a number is calculated as 10% plus 5% (half of 10%).",
-          "graphic_description": "Visual model for Explain the benchmark percentage decomposition method for mental math.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Basic Recall",
+          "front_question": "What is the formula for Profit Percentage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Commerce]",
+          "back_answer": "Profit % = (Profit / Cost Price) * 100.",
+          "graphic_description": "Bar chart comparing Cost Price and Selling Price.",
+          "mnemonic": "Profit is always over Cost Price!"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "Why is x% of y mathematically equal to y% of x?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "By algebraic expansion: x% of y = (x/100) * y = (x * y) / 100. Similarly, y% of x = (y/100) * x = (y * x) / 100. Since multiplication is commutative (x * y = y * x), both expressions yield identical values.",
-          "graphic_description": "Visual model for Why is x% of y mathematically equal to y% of x?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Basic Recall",
+          "front_question": "What is the formula for Discount Percentage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Commerce]",
+          "back_answer": "Discount % = (Discount / Marked Price) * 100.",
+          "graphic_description": "Price tag showing Marked Price slashed down to Selling Price.",
+          "mnemonic": "Discount is always over Marked Price!"
         },
         {
           "card_id": 5,
-          "level": "Conceptual Understanding",
-          "front_question": "What does a percentage greater than 100% signify in growth and scaling contexts?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "A percentage above 100% indicates that a quantity exceeds its original baseline reference value. For example, a value that is 250% of the baseline represents a 150% increase over the original 100% base.",
-          "graphic_description": "Visual model for What does a percentage greater than 100% signify in growth and scaling contexts?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "How do you convert 75% into a simplified fraction?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Benchmark Fractions]",
+          "back_answer": "75% = 75/100. Divide numerator and denominator by 25 to get 3/4.",
+          "graphic_description": "Pie chart split into 4 equal quarters with 3 shaded.",
+          "mnemonic": "75 per 100 simplifies to 3 out of 4."
         },
         {
           "card_id": 6,
-          "level": "Experimental",
-          "front_question": "In the Know Your Contents (KYC) food mix activity, how do you determine which drink mix has a higher almond concentration when package sizes differ?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "Calculate the badam powder weight as a percentage of total product weight for each mix separately: (badam_weight / total_weight) * 100. Comparing these normalized percentages (e.g., 8% vs 10%) reveals the true relative concentration regardless of total package weights.",
-          "graphic_description": "Visual model for In the Know Your Contents (KYC) food mix activity, how do you determine which drink mix has a higher almond concentration when package sizes differ?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "How do you calculate 15% of 240 mentally using benchmark percentages?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Mental Calculation]",
+          "back_answer": "Find 10% of 240 = 24. Find 5% = half of 10% = 12. Add them: 24 + 12 = 36.",
+          "graphic_description": "Number breakdown showing 240 -> 24 + 12 = 36.",
+          "mnemonic": "15% = 10% + 5%!"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "If a shopkeeper marks up an item by 35% above cost price and then offers a 30% discount on the marked price, why does he incur a net loss rather than a 5% profit?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "The mark-up and discount apply to different base values. Setting Cost Price = 100 gives Marked Price = 135. The 30% discount applies to 135, giving 135 * 0.70 = 94.50. Since 94.50 is less than the original cost of 100, the shopkeeper incurs a net loss of 5.5%.",
-          "graphic_description": "Visual model for If a shopkeeper marks up an item by 35% above cost price and then offers a 30% discount on the marked price, why does he incur a net loss rather than a 5% profit?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "What does a percentage of 250% mean in terms of growth?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Percentage Growth]",
+          "back_answer": "250% means the new value is 2.5 times the original value, representing a 150% growth increase above original.",
+          "graphic_description": "Bar model showing original 1x block extended to 2.5x length.",
+          "mnemonic": "Above 100% means multi-fold scaling!"
         },
         {
           "card_id": 8,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "In a school trip of 200 students where 40% are Grade 8 students and 60% of Grade 8 students are girls, how many Grade 8 girls are present?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - Fractions in Disguise]",
-          "back_answer": "Total Grade 8 students = 40% of 200 = 80 students. Grade 8 girls = 60% of 80 = (60/100) * 80 = 48 girls.",
-          "graphic_description": "Visual model for In a school trip of 200 students where 40% are Grade 8 students and 60% of Grade 8 students are girls, how many Grade 8 girls are present?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "An article with Marked Price $500 is sold for $400. What is the discount percentage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Discount Calculation]",
+          "back_answer": "Discount = 500 - 400 = $100. Discount % = (100 / 500) * 100 = 20%.",
+          "graphic_description": "Discount calculation diagram.",
+          "mnemonic": "Discount % = (Discount / MP) * 100."
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "A item is marked up by 20% and then discounted by 20%. What is the net profit or loss percentage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Successive Changes]",
+          "back_answer": "Net loss of 4%. New price = CP * 1.20 * 0.80 = 0.96 * CP, which is 4% less than CP.",
+          "graphic_description": "Flowchart showing CP -> 1.20 CP -> 0.96 CP.",
+          "mnemonic": "Successive equal mark-up and discount always yields a loss!"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "If Quantity A is 25% greater than Quantity B, by what percentage is B less than A?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Base Shift]",
+          "back_answer": "B is 20% less than A. Formula: [25 / (100 + 25)] * 100% = (25/125)*100 = 20%.",
+          "graphic_description": "Two unequal bar blocks representing A and B.",
+          "mnemonic": "Base Shift Rule: [p / (100 + p)] * 100%!"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "A shopkeeper buys an item for $200 and wants a 25% profit after offering a 20% discount on MP. What should MP be?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Reverse Pricing]",
+          "back_answer": "Target SP = 200 * 1.25 = $250. SP = MP * 0.80 => 250 = MP * 0.80 => MP = 250 / 0.80 = $312.50.",
+          "graphic_description": "Three-step diagram: CP -> SP -> MP.",
+          "mnemonic": "Work backwards from SP to MP!"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "What is the net effective discount of successive discounts of 20% and 10%?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Successive Discounts]",
+          "back_answer": "Net discount is 28%. Final price = 1.00 * (1 - 0.20) * (1 - 0.10) = 0.80 * 0.90 = 0.72 = 72% of MP. Net discount = 100 - 72 = 28%.",
+          "graphic_description": "Sequential price reduction bar.",
+          "mnemonic": "Multiply multipliers: 0.8 * 0.9 = 0.72!"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "The price of oil rises by 25%. By what percentage must consumption be reduced to keep total cost unchanged?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Expenditure Invariance]",
+          "back_answer": "Consumption must be reduced by 20%. Reduction % = [25 / (100 + 25)] * 100% = 20%.",
+          "graphic_description": "Product balance scale showing Price x Consumption = Constant.",
+          "mnemonic": "Constant expenditure implies Base Shift reduction!"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "A dealer sells two items for $990 each, one at a profit of 10% and the other at a loss of 10%. What is the overall profit or loss?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Twin Sales Paradox]",
+          "back_answer": "Overall loss of 1%. Total SP = $1980. Item 1 CP = 990/1.10 = $900. Item 2 CP = 990/0.90 = $1100. Total CP = $2000. Loss = 2000 - 1980 = $20 (1%).",
+          "graphic_description": "Comparison matrix for two equal SP sales.",
+          "mnemonic": "Equal SP with equal % profit/loss yields net loss = (r/10)^2 %!"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "A nutritional label shows 15g fat per serving, which is 25% of Daily Value. What is the total Daily Value for fat?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - KYC Label Analysis]",
+          "back_answer": "Daily Value = 15 / 0.25 = 60 grams.",
+          "graphic_description": "Label diagram showing 15g = 25% -> 100% = 60g.",
+          "mnemonic": "Divide part by percentage fraction!"
         }
       ],
       "image_asset": {
@@ -101,15 +167,6 @@
             "w_percent": 20,
             "h_percent": 17,
             "tooltip": "Represents 1/4 of total value"
-          },
-          {
-            "id": "hs_ch1_2",
-            "title": "50% Half Point",
-            "x_percent": 30,
-            "y_percent": 50,
-            "w_percent": 20,
-            "h_percent": 17,
-            "tooltip": "Represents 1/2 of total value"
           }
         ]
       }
@@ -121,65 +178,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "State the Baudhāyana-Pythagoras Theorem.",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "In any right-angled triangle, the area of the square constructed on the hypotenuse equals the sum of the areas of the squares constructed on the other two legs: a^2 + b^2 = c^2.",
-          "graphic_description": "Visual model for State the Baudhāyana-Pythagoras Theorem.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "front_question": "What does the Baudhāyana-Pythagoras Theorem state?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Right Triangles]",
+          "back_answer": "In any right-angled triangle, the area of the square on the hypotenuse equals the sum of areas of squares on the two legs: a^2 + b^2 = c^2.",
+          "graphic_description": "Right triangle with squares drawn on all 3 sides.",
+          "mnemonic": "a^2 + b^2 = c^2!"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "What is a Baudhāyana Triple? Give two classic primitive integer examples.",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "A Baudhāyana triple is a set of three positive integers (a, b, c) that satisfy a^2 + b^2 = c^2. Primitive examples include (3, 4, 5) and (5, 12, 13).",
-          "graphic_description": "Visual model for What is a Baudhāyana Triple? Give two classic primitive integer examples.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "front_question": "What is the hypotenuse of a right triangle?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Triangle Geometry]",
+          "back_answer": "The longest side of a right triangle, situated directly opposite the 90-degree right angle.",
+          "graphic_description": "Right triangle highlighting the hypotenuse side c.",
+          "mnemonic": "Hypotenuse is always opposite the 90° angle!"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "What geometric relationship exists between the side length of a square and its diagonal?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "In a square of side length 'a', the diagonal 'c' forms the hypotenuse of an isosceles right triangle with legs 'a'. By the theorem, c^2 = a^2 + a^2 = 2a^2, so diagonal c = a * sqrt(2).",
-          "graphic_description": "Visual model for What geometric relationship exists between the side length of a square and its diagonal?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Basic Recall",
+          "front_question": "What is a Baudhāyana primitive triple?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Triples]",
+          "back_answer": "A set of three positive integers (a, b, c) with no common factor > 1 that satisfies a^2 + b^2 = c^2 (e.g., 3-4-5).",
+          "graphic_description": "Set of numbers (3, 4, 5) forming a right triangle.",
+          "mnemonic": "3-4-5 is the classic primitive triple!"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "What are the numerical properties and decimal bounds of sqrt(2)?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "sqrt(2) is an irrational number bounded between 1.414 and 1.415 with a non-terminating, non-repeating decimal expansion. It represents the exact diagonal length of a unit square.",
-          "graphic_description": "Visual model for What are the numerical properties and decimal bounds of sqrt(2)?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Basic Recall",
+          "front_question": "What is the relationship between the side s and diagonal d of a square?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Square Diagonals]",
+          "back_answer": "d = s * sqrt(2). The square built on the diagonal has double the area of the square built on the side (2s^2).",
+          "graphic_description": "Square showing diagonal d dividing it into two right triangles.",
+          "mnemonic": "Diagonal of square = side * sqrt(2)!"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "Describe the 4-triangle paper rearrangement dissection proof of the Baudhāyana theorem.",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "Four congruent right triangles with legs 'a', 'b' and hypotenuse 'c' are placed inside a square of side (a + b). The central unshaded tilted square has area c^2. Rearranging the same four triangles into two (a x b) rectangles leaves unshaded squares of areas a^2 and b^2, proving c^2 = a^2 + b^2.",
-          "graphic_description": "Visual model for Describe the 4-triangle paper rearrangement dissection proof of the Baudhāyana theorem.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "If legs of a right triangle are 6 cm and 8 cm, what is the hypotenuse?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Triple Scaling]",
+          "back_answer": "c = sqrt(6^2 + 8^2) = sqrt(36 + 64) = sqrt(100) = 10 cm. (Scaled 3-4-5 triple by factor 2).",
+          "graphic_description": "Right triangle with legs 6 and 8, hypotenuse 10.",
+          "mnemonic": "6-8-10 is double 3-4-5!"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "How do you calculate the side length of a rhombus if its diagonals measure 24 units and 70 units?",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "Diagonals of a rhombus bisect each other at right angles. The half-diagonals form legs a = 12 and b = 35 of a right triangle. Side length s = sqrt(12^2 + 35^2) = sqrt(144 + 1225) = sqrt(1369) = 37 units.",
-          "graphic_description": "Visual model for How do you calculate the side length of a rhombus if its diagonals measure 24 units and 70 units?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "How did Baudhāyana approximate sqrt(2) in the Sulba Sutras?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Indian Mathematics]",
+          "back_answer": "sqrt(2) approx 1 + 1/3 + 1/(3*4) - 1/(3*4*34) = 577/408 approx 1.41421568...",
+          "graphic_description": "Historical manuscript text showing fraction expansion.",
+          "mnemonic": "577/408 is the Sulbasutra approximation!"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "Solve Bhāskarāchārya's Lotus Problem: A lotus peeking 1 unit above water sways 3 units sideways when blown by wind until submerged.",
-          "phonetic_guide": "[Phonetic Guide: Math Concept - The Baudhāyana-Pythagoras Theorem]",
-          "back_answer": "Let water depth be x. The stem length (hypotenuse) is x + 1. Applying Baudhāyana's theorem: x^2 + 3^2 = (x + 1)^2 => x^2 + 9 = x^2 + 2x + 1 => 2x = 8 => x = 4 units depth.",
-          "graphic_description": "Visual model for Solve Bhāskarāchārya's Lotus Problem: A lotus peeking 1 unit above water sways 3 units sideways when blown by wind until submerged.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "level": "Conceptual Application",
+          "front_question": "What is the 2D coordinate distance formula between (x1, y1) and (x2, y2)?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Coordinate Geometry]",
+          "back_answer": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2).",
+          "graphic_description": "Coordinate plane showing right triangle formed by dx and dy.",
+          "mnemonic": "Distance formula is just Baudhāyana theorem in 2D coordinates!"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "What is the main 3D space diagonal formula for a cuboid box of dimensions l, w, h?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - 3D Diagonals]",
+          "back_answer": "d = sqrt(l^2 + w^2 + h^2).",
+          "graphic_description": "3D box with internal space diagonal drawn corner to corner.",
+          "mnemonic": "Space diagonal = sqrt(l^2 + w^2 + h^2)!"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "A rectangle has length 12 cm and diagonal 13 cm. What is its width and area?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Rectangle Geometry]",
+          "back_answer": "Width w = sqrt(13^2 - 12^2) = sqrt(169 - 144) = sqrt(25) = 5 cm. Area = 12 * 5 = 60 cm^2.",
+          "graphic_description": "Rectangle with diagonal 13 and length 12.",
+          "mnemonic": "5-12-13 is a primitive Baudhāyana triple!"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "What is the Converse of the Baudhāyana Theorem?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Converse Proof]",
+          "back_answer": "If a triangle has sides a, b, c satisfying a^2 + b^2 = c^2, then the angle opposite side c is a right angle (90°).",
+          "graphic_description": "Triangle tested for 90-degree angle.",
+          "mnemonic": "Equal squared sides imply right angle!"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "A rhombus has diagonals of length 16 cm and 12 cm. What is its side length?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Rhombus Geometry]",
+          "back_answer": "Diagonals bisect at 90°. Half-diagonals are 8 cm and 6 cm. Side s = sqrt(8^2 + 6^2) = sqrt(64+36) = sqrt(100) = 10 cm.",
+          "graphic_description": "Rhombus showing right-angled quarter triangles.",
+          "mnemonic": "Rhombus side is hypotenuse of half-diagonals!"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "Find the space diagonal of a cube with side length 5 cm.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Cube Space Diagonal]",
+          "back_answer": "d = sqrt(5^2 + 5^2 + 5^2) = sqrt(75) = 5*sqrt(3) approx 8.66 cm.",
+          "graphic_description": "Cube with main space diagonal drawn.",
+          "mnemonic": "Cube space diagonal = side * sqrt(3)!"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "Prove whether a triangle with sides 7 cm, 24 cm, 25 cm is right-angled.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Converse Test]",
+          "back_answer": "7^2 + 24^2 = 49 + 576 = 625. 25^2 = 625. Since 7^2 + 24^2 = 25^2, it is a right triangle opposite 25 cm.",
+          "graphic_description": "Triangle sides labeled 7, 24, 25.",
+          "mnemonic": "7-24-25 is a primitive Baudhāyana triple!"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "A ladder 15 m long reaches a window 12 m high. How far is the foot of ladder from wall?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Ladder Problem]",
+          "back_answer": "Distance = sqrt(15^2 - 12^2) = sqrt(225 - 144) = sqrt(81) = 9 m. (Scaled 3-4-5 triple by 3).",
+          "graphic_description": "Ladder leaning against vertical wall.",
+          "mnemonic": "Wall and ground meet at 90 degrees!"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "What are the decimal bounds for sqrt(2)?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Irrational Bounds]",
+          "back_answer": "1.4142 < sqrt(2) < 1.4143.",
+          "graphic_description": "Number line showing sqrt(2) squeezed between 1.4142 and 1.4143.",
+          "mnemonic": "sqrt(2) is approximately 1.414!"
         }
       ],
       "image_asset": {
@@ -195,16 +324,7 @@
             "y_percent": 35,
             "w_percent": 20,
             "h_percent": 20,
-            "tooltip": "c² = a² + b² (3² + 4² = 25)"
-          },
-          {
-            "id": "hs_ch2_2",
-            "title": "Right Angle Corner",
-            "x_percent": 18,
-            "y_percent": 20,
-            "w_percent": 10,
-            "h_percent": 10,
-            "tooltip": "90-degree angle bisector"
+            "tooltip": "c² = a² + b²"
           }
         ]
       }
@@ -216,65 +336,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "What is a Representative Fraction (RF) on a map, and why is it unitless?",
+          "front_question": "What is a Representative Fraction (RF)?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Representative Fraction (RF) is the ratio of map distance to actual ground distance. It is unitless because both numerator and denominator are measured in identical units (e.g., 1 cm : 50,000 cm).",
-          "graphic_description": "Visual model for What is a Representative Fraction (RF) on a map, and why is it unitless?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "RF is a unitless ratio of Map Distance to Ground Distance in identical units.",
+          "graphic_description": "Diagram for What is a Representative Fract",
+          "mnemonic": "Mnemonic for Ch3 card 1"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "State the mathematical condition defining inverse proportion between two variables x and y.",
+          "front_question": "What is the formula for multi-term ratio sharing a:b:c?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Two variables x and y are inversely proportional if their product remains constant: x * y = k, or x1 * y1 = x2 * y2.",
-          "graphic_description": "Visual model for State the mathematical condition defining inverse proportion between two variables x and y.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Part A = [a / (a + b + c)] * Total Quantity.",
+          "graphic_description": "Diagram for What is the formula for multi-",
+          "mnemonic": "Mnemonic for Ch3 card 2"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "How do you calculate the central sector angle for a category when constructing a pie chart?",
+          "level": "Basic Recall",
+          "front_question": "What is the central angle formula for a pie chart sector?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Central Angle = (Category Frequency / Total Sum of all Frequencies) * 360 degrees. The sum of all sector angles in a pie chart equals 360°.",
-          "graphic_description": "Visual model for How do you calculate the central sector angle for a category when constructing a pie chart?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Central Angle = (Category Value / Total Value) * 360° = Percentage * 3.6°.",
+          "graphic_description": "Diagram for What is the central angle form",
+          "mnemonic": "Mnemonic for Ch3 card 3"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "Distinguish between direct proportion and inverse proportion equations.",
+          "level": "Basic Recall",
+          "front_question": "What defines inverse proportion?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "In direct proportion, the quotient is constant (x / y = k), meaning both variables increase together. In inverse proportion, the product is constant (x * y = k), meaning as one variable increases by factor n, the other decreases by factor 1/n.",
-          "graphic_description": "Visual model for Distinguish between direct proportion and inverse proportion equations.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Two quantities x and y are inversely proportional if x * y = k (constant product).",
+          "graphic_description": "Diagram for What defines inverse proportio",
+          "mnemonic": "Mnemonic for Ch3 card 4"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "How do you divide $120 among three individuals in the multi-term ratio 2 : 3 : 5?",
+          "level": "Conceptual Application",
+          "front_question": "If linear map scale is 1:k, what is the area map scale factor?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Sum total ratio parts: 2 + 3 + 5 = 10 parts. First share = (2/10) * 120 = $24. Second share = (3/10) * 120 = $36. Third share = (5/10) * 120 = $60. Total checks: 24 + 36 + 60 = $120.",
-          "graphic_description": "Visual model for How do you divide $120 among three individuals in the multi-term ratio 2 : 3 : 5?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area scale factor is 1 : k^2. 1 cm^2 on map represents k^2 cm^2 on ground.",
+          "graphic_description": "Diagram for If linear map scale is 1:k, wh",
+          "mnemonic": "Mnemonic for Ch3 card 5"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "If 20 road workers require 4 days to complete a project, how many days will 10 workers take?",
+          "level": "Conceptual Application",
+          "front_question": "Divide $1200 in the ratio 2 : 3 : 5.",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Worker count and time vary inversely: x1 * y1 = x2 * y2 => 20 * 4 = 10 * d => 80 = 10d => d = 8 days.",
-          "graphic_description": "Visual model for If 20 road workers require 4 days to complete a project, how many days will 10 workers take?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Total parts = 10. Shares are 2/10*1200=$240, 3/10*1200=$360, 5/10*1200=$600.",
+          "graphic_description": "Diagram for Divide $1200 in the ratio 2 : ",
+          "mnemonic": "Mnemonic for Ch3 card 6"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "On a map with RF 1 : 6,000,000, two cities are 3.5 cm apart. What is the real ground distance in kilometers?",
+          "level": "Conceptual Application",
+          "front_question": "Convert 30% into a pie chart central angle.",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
-          "back_answer": "Ground distance = 3.5 cm * 6,000,000 = 21,000,000 cm. Converting to meters: 21,000,000 / 100 = 210,000 m. Converting to kilometers: 210,000 / 1,000 = 210 km.",
-          "graphic_description": "Visual model for On a map with RF 1 : 6,000,000, two cities are 3.5 cm apart. What is the real ground distance in kilometers?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Angle = 30 * 3.6° = 108°.",
+          "graphic_description": "Diagram for Convert 30% into a pie chart c",
+          "mnemonic": "Mnemonic for Ch3 card 7"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "If 6 workers take 10 days to build a wall, how many days will 15 workers take?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Inverse proportion: 6 * 10 = 15 * D => 60 = 15D => D = 4 days.",
+          "graphic_description": "Diagram for If 6 workers take 10 days to b",
+          "mnemonic": "Mnemonic for Ch3 card 8"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "A map RF is 1:50,000. What ground distance does 4 cm represent?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Ground distance = 4 * 50,000 cm = 200,000 cm = 2,000 m = 2 km.",
+          "graphic_description": "Diagram for A map RF is 1:50,000. What gro",
+          "mnemonic": "Mnemonic for Ch3 card 9"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "What is the compound multi-variable work equation?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "(W1 * D1 * H1) / Work1 = (W2 * D2 * H2) / Work2.",
+          "graphic_description": "Diagram for What is the compound multi-var",
+          "mnemonic": "Mnemonic for Ch3 card 10"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "A pie chart has a category angle of 54°. What percentage of total does it represent?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Percentage = 54° / 3.6° = 15%.",
+          "graphic_description": "Diagram for A pie chart has a category ang",
+          "mnemonic": "Mnemonic for Ch3 card 11"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "On a 1:20,000 map, a lake has area 5 cm^2. What is its real ground area in m^2?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Ground Area = 5 * (20,000)^2 cm^2 = 5 * 400,000,000 = 2,000,000,000 cm^2 = 200,000 m^2.",
+          "graphic_description": "Diagram for On a 1:20,000 map, a lake has ",
+          "mnemonic": "Mnemonic for Ch3 card 12"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "12 workers working 8 hrs/day complete a job in 10 days. How many days will 15 workers working 6 hrs/day take?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "12 * 10 * 8 = 15 * D * 6 => 960 = 90D => D = 960/90 = 10.67 days (10 days 16 hrs).",
+          "graphic_description": "Diagram for 12 workers working 8 hrs/day c",
+          "mnemonic": "Mnemonic for Ch3 card 13"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "If speed increases by 25%, by what percentage does travel time decrease for a fixed distance?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Time decreases by 20%. T_new = D / 1.25S = 0.80 T_old => 20% reduction.",
+          "graphic_description": "Diagram for If speed increases by 25%, by ",
+          "mnemonic": "Mnemonic for Ch3 card 14"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "A multi-term ratio is 1/2 : 1/3 : 1/4. Convert to whole numbers.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Proportional Reasoning-2]",
+          "back_answer": "Multiply by LCM(2,3,4) = 12: 6 : 4 : 3.",
+          "graphic_description": "Diagram for A multi-term ratio is 1/2 : 1/",
+          "mnemonic": "Mnemonic for Ch3 card 15"
         }
       ],
       "image_asset": {
@@ -290,7 +482,7 @@
             "y_percent": 40,
             "w_percent": 20,
             "h_percent": 20,
-            "tooltip": "Central Angle = (12/40) * 360° = 108°"
+            "tooltip": "Central Angle = 108°"
           }
         ]
       }
@@ -302,56 +494,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "What is a fractal in geometry?",
+          "front_question": "What is a fractal?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "A fractal is a complex geometric structure that exhibits self-similarity, meaning its smaller sub-parts repeat identical patterns similar to the whole structure across all scales.",
-          "graphic_description": "Visual model for What is a fractal in geometry?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "A geometric shape exhibiting self-similarity across multiple scale levels.",
+          "graphic_description": "Diagram for What is a fractal?",
+          "mnemonic": "Mnemonic for Ch4 card 1"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "What is a planar net of a 3D solid?",
+          "front_question": "What is self-similarity?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "A planar net is a 2D continuous pattern of connected polygon faces that can be folded along shared edges to construct a complete 3D solid figure.",
-          "graphic_description": "Visual model for What is a planar net of a 3D solid?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "The property where sub-parts replicate the structural pattern of the entire object.",
+          "graphic_description": "Diagram for What is self-similarity?",
+          "mnemonic": "Mnemonic for Ch4 card 2"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "What are the iterative formulas for remaining squares and remaining area at step n in the Sierpinski Carpet?",
+          "level": "Basic Recall",
+          "front_question": "How many distinct nets fold into a 3D cube?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "At step n, the number of remaining small solid squares is 8^n, and the remaining surface area relative to the initial square is (8/9)^n.",
-          "graphic_description": "Visual model for What are the iterative formulas for remaining squares and remaining area at step n in the Sierpinski Carpet?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Exactly 11 valid hexomino nets fold into a closed 3D cube.",
+          "graphic_description": "Diagram for How many distinct nets fold in",
+          "mnemonic": "Mnemonic for Ch4 card 3"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "How does the perimeter of the Koch Snowflake change at each iteration step n?",
+          "level": "Basic Recall",
+          "front_question": "What is the Sierpinski Carpet hole count formula at step n?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "Each straight edge segment is replaced by 4 segments of 1/3 length, multiplying perimeter by 4/3 at each step. At step n, perimeter P_n = 3 * (4/3)^n, which approaches infinity as n increases while area remains bounded.",
-          "graphic_description": "Visual model for How does the perimeter of the Koch Snowflake change at each iteration step n?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "H_n = (8^n - 1) / 7.",
+          "graphic_description": "Diagram for What is the Sierpinski Carpet ",
+          "mnemonic": "Mnemonic for Ch4 card 4"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "How do you find the shortest crawling distance for an insect between two opposite corners on the outer surface of a cuboid box?",
+          "level": "Conceptual Application",
+          "front_question": "What paradox is demonstrated by the Koch Snowflake?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "Unfold the 3D cuboid into its 2D planar net layout and draw a straight line segment connecting the start and target points across adjacent unfolded faces. The length of this straight line gives the true shortest surface path.",
-          "graphic_description": "Visual model for How do you find the shortest crawling distance for an insect between two opposite corners on the outer surface of a cuboid box?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "An infinite perimeter line (P_n -> infinity) enclosing a strictly finite area (1.6 A0).",
+          "graphic_description": "Diagram for What paradox is demonstrated b",
+          "mnemonic": "Mnemonic for Ch4 card 5"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "Derive the formula for total holes H_n in the Sierpinski Carpet at step n.",
+          "level": "Conceptual Application",
+          "front_question": "What is the remaining area ratio of Sierpinski Carpet after step n?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
-          "back_answer": "Each remaining square R_n = 8^n produces 1 new hole in step n+1. Total holes H_(n+1) = H_n + 8^n. Summing the geometric series H_n = 1 + 8 + 8^2 + ... + 8^(n-1) yields H_n = (8^n - 1) / 7.",
-          "graphic_description": "Visual model for Derive the formula for total holes H_n in the Sierpinski Carpet at step n.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Remaining Area ratio = (8/9)^n.",
+          "graphic_description": "Diagram for What is the remaining area rat",
+          "mnemonic": "Mnemonic for Ch4 card 6"
+        },
+        {
+          "card_id": 7,
+          "level": "Conceptual Application",
+          "front_question": "Give 3 examples of natural fractals.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Fern fronds, branching trees, Romanesco broccoli, and snowflakes.",
+          "graphic_description": "Diagram for Give 3 examples of natural fra",
+          "mnemonic": "Mnemonic for Ch4 card 7"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "How do you find the shortest surface path across adjacent 3D cuboid faces?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Unfold the adjacent faces flat onto a 2D net plane and draw a straight line segment.",
+          "graphic_description": "Diagram for How do you find the shortest s",
+          "mnemonic": "Mnemonic for Ch4 card 8"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "Calculate total holes H_4 in Sierpinski Carpet at step 4.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "H_4 = (8^4 - 1) / 7 = (4096 - 1) / 7 = 4095 / 7 = 585 holes.",
+          "graphic_description": "Diagram for Calculate total holes H_4 in S",
+          "mnemonic": "Mnemonic for Ch4 card 9"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "What is the area limit of Koch Snowflake as step n -> infinity?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Area limit = 1.6 * A0 (or 8/5 of initial equilateral triangle area A0).",
+          "graphic_description": "Diagram for What is the area limit of Koch",
+          "mnemonic": "Mnemonic for Ch4 card 10"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "Why does a 1x6 line of 6 squares not fold into a cube?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Faces overlap and lack opposing top/bottom base caps.",
+          "graphic_description": "Diagram for Why does a 1x6 line of 6 squar",
+          "mnemonic": "Mnemonic for Ch4 card 11"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "Find the shortest surface path on a box 3m long, 2m wide, 2m high from bottom corner to opposite top corner.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Unfold faces: base + side = 3 + 2 = 5m length, 2m height. Path = sqrt(5^2 + 2^2) = sqrt(29) approx 5.39m.",
+          "graphic_description": "Diagram for Find the shortest surface path",
+          "mnemonic": "Mnemonic for Ch4 card 12"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "In Sierpinski Carpet step 3, what fraction of original square area is removed?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Removed fraction = 1 - (8/9)^3 = 1 - 512/729 = 217/729 approx 29.77%.",
+          "graphic_description": "Diagram for In Sierpinski Carpet step 3, w",
+          "mnemonic": "Mnemonic for Ch4 card 13"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "How many total triangles are added in step 3 of Koch Snowflake construction?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "Triangles added = 3 * 4^(3-1) = 3 * 4^2 = 48 triangles.",
+          "graphic_description": "Diagram for How many total triangles are a",
+          "mnemonic": "Mnemonic for Ch4 card 14"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "Where are self-similar geometric patterns seen in Indian heritage?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Exploring Some Geometric Themes]",
+          "back_answer": "In traditional temple towers (shikharas) such as Kandariya Mahadeva temple.",
+          "graphic_description": "Diagram for Where are self-similar geometr",
+          "mnemonic": "Mnemonic for Ch4 card 15"
         }
       ],
       "image_asset": {
@@ -379,65 +652,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "State the standard algebraic formula for the arithmetic mean.",
+          "front_question": "What is the physical interpretation of arithmetic mean on a dot plot?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "Mean (x_bar) = (Sum of all data values x_i) / Total count N = (x1 + x2 + ... + xN) / N.",
-          "graphic_description": "Visual model for State the standard algebraic formula for the arithmetic mean.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "The mean is the physical fulcrum balance point of the dot plot.",
+          "graphic_description": "Diagram for What is the physical interpret",
+          "mnemonic": "Mnemonic for Ch5 card 1"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "State the Zero Total Deviation Law for the arithmetic mean.",
+          "front_question": "What is the fundamental mathematical property of deviations from the mean?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "The sum of all individual deviations from the mean equals zero: Sum of (x_i - Mean) = 0.",
-          "graphic_description": "Visual model for State the Zero Total Deviation Law for the arithmetic mean.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "The sum of signed deviations from the mean is identically zero: sum(x_i - mean) = 0.",
+          "graphic_description": "Diagram for What is the fundamental mathem",
+          "mnemonic": "Mnemonic for Ch5 card 2"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "Explain the visual dot-plot balance (fulcrum) model of the arithmetic mean.",
+          "level": "Basic Recall",
+          "front_question": "What is the weighted mean formula?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "When data points are plotted as uniform weight dots on a number line, the mean acts as the balance point (fulcrum) where total leftward distance moments equal total rightward distance moments.",
-          "graphic_description": "Visual model for Explain the visual dot-plot balance (fulcrum) model of the arithmetic mean.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "x_bar_w = sum(w_i * x_i) / sum(w_i).",
+          "graphic_description": "Diagram for What is the weighted mean form",
+          "mnemonic": "Mnemonic for Ch5 card 3"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "What happens to the arithmetic mean when a constant value k is added to every data point in a dataset?",
+          "level": "Basic Recall",
+          "front_question": "How does adding a constant c to every data point affect the mean?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "The arithmetic mean increases by exactly the same constant k. If every data point x_i becomes x_i + k, the new mean becomes x_bar + k.",
-          "graphic_description": "Visual model for What happens to the arithmetic mean when a constant value k is added to every data point in a dataset?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "The mean increases by exactly c: new_mean = old_mean + c.",
+          "graphic_description": "Diagram for How does adding a constant c t",
+          "mnemonic": "Mnemonic for Ch5 card 4"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "Describe the physical meter stick fulcrum balance experiment.",
+          "level": "Conceptual Application",
+          "front_question": "How does multiplying every data point by scalar k affect the mean?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "Place equal weight washers at number line positions 20 cm, 30 cm, and 70 cm. Calculate mean = (20 + 30 + 70)/3 = 40 cm. Placing a wedge pivot at 40 cm balances the stick because left moments (20 + 10 = 30) equal right moment (30).",
-          "graphic_description": "Visual model for Describe the physical meter stick fulcrum balance experiment.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "The mean is multiplied by k: new_mean = k * old_mean.",
+          "graphic_description": "Diagram for How does multiplying every dat",
+          "mnemonic": "Mnemonic for Ch5 card 5"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "The mean of 5 numbers is 18. When one number is removed, the mean of the remaining 4 numbers becomes 16. What was the removed number?",
+          "level": "Conceptual Application",
+          "front_question": "What is the combined mean formula for two groups?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "Original total sum = 5 * 18 = 90. New total sum after removal = 4 * 16 = 64. Removed value = 90 - 64 = 26.",
-          "graphic_description": "Visual model for The mean of 5 numbers is 18. When one number is removed, the mean of the remaining 4 numbers becomes 16. What was the removed number?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "x_bar = (n1*x1_bar + n2*x2_bar) / (n1 + n2).",
+          "graphic_description": "Diagram for What is the combined mean form",
+          "mnemonic": "Mnemonic for Ch5 card 6"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "Class A has 20 students with mean height 145 cm. Class B has 30 students with mean height 150 cm. Calculate the combined mean height of all 50 students.",
+          "level": "Conceptual Application",
+          "front_question": "How do you correct a misrecorded data entry in a mean calculation?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
-          "back_answer": "Class A total height = 20 * 145 = 2900 cm. Class B total height = 30 * 150 = 4500 cm. Overall total height = 2900 + 4500 = 7400 cm. Combined mean = 7400 / 50 = 148 cm.",
-          "graphic_description": "Visual model for Class A has 20 students with mean height 145 cm. Class B has 30 students with mean height 150 cm. Calculate the combined mean height of all 50 students.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Correct Sum = (Old Mean * n) - Misread Entry + True Entry; Correct Mean = Correct Sum / n.",
+          "graphic_description": "Diagram for How do you correct a misrecord",
+          "mnemonic": "Mnemonic for Ch5 card 7"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "What does the slope of a line graph represent?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Slope represents the rate of change of the variable over time.",
+          "graphic_description": "Diagram for What does the slope of a line ",
+          "mnemonic": "Mnemonic for Ch5 card 8"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "Five numbers have mean 20. If one number 36 is removed, what is the new mean?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Old sum = 5 * 20 = 100. New sum = 100 - 36 = 64. New count = 4. New mean = 64 / 4 = 16.",
+          "graphic_description": "Diagram for Five numbers have mean 20. If ",
+          "mnemonic": "Mnemonic for Ch5 card 9"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "Section A (30 students) has mean 80; Section B (20 students) has mean 70. Find combined mean.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Combined mean = (30*80 + 20*70) / (30 + 20) = (2400 + 1400) / 50 = 3800 / 50 = 76.",
+          "graphic_description": "Diagram for Section A (30 students) has me",
+          "mnemonic": "Mnemonic for Ch5 card 10"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "A student's average in 5 tests was 72. Mark 45 was misread as 54. Find true average.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Old sum = 5 * 72 = 360. Correct sum = 360 - 54 + 45 = 351. True mean = 351 / 5 = 70.2.",
+          "graphic_description": "Diagram for A student's average in 5 tests",
+          "mnemonic": "Mnemonic for Ch5 card 11"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "Verify sum of deviations for data set {10, 20, 30, 40, 50}.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Mean = 30. Deviations: -20, -10, 0, +10, +20. Sum = (-20) + (-10) + 0 + 10 + 20 = 0.",
+          "graphic_description": "Diagram for Verify sum of deviations for d",
+          "mnemonic": "Mnemonic for Ch5 card 12"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "Mean of 10 numbers is 40. If each number is doubled and then 5 is added, what is new mean?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "New mean = (40 * 2) + 5 = 85.",
+          "graphic_description": "Diagram for Mean of 10 numbers is 40. If e",
+          "mnemonic": "Mnemonic for Ch5 card 13"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "Four numbers have mean 15. A fifth number x is added and mean becomes 18. Find x.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Old sum = 4 * 15 = 60. New sum = 5 * 18 = 90. x = 90 - 60 = 30.",
+          "graphic_description": "Diagram for Four numbers have mean 15. A f",
+          "mnemonic": "Mnemonic for Ch5 card 14"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "Why is median sometimes preferred over mean for data with extreme outliers?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Tales by Dots and Lines]",
+          "back_answer": "Median is resistant to extreme outliers, whereas outliers pull the mean away from typical values.",
+          "graphic_description": "Diagram for Why is median sometimes prefer",
+          "mnemonic": "Mnemonic for Ch5 card 15"
         }
       ],
       "image_asset": {
@@ -465,65 +810,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "How is a two-digit number with tens digit 'x' and units digit 'y' expressed algebraically?",
+          "front_question": "How do you represent a 2-digit number with tens digit x and units digit y algebraically?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "It is written in expanded place-value notation as 10x + y (not xy, which denotes multiplication).",
-          "graphic_description": "Visual model for How is a two-digit number with tens digit 'x' and units digit 'y' expressed algebraically?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "10x + y.",
+          "graphic_description": "Diagram for How do you represent a 2-digit",
+          "mnemonic": "Mnemonic for Ch6 card 1"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "In a 3-tier additive number pyramid with bottom cells a, b, c, what is the formula for the top cell?",
+          "front_question": "What is the difference between a 2-digit number 10x + y and its reverse 10y + x?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "The middle cells are (a + b) and (b + c). Summing these gives the top cell formula: Top = a + 2b + c.",
-          "graphic_description": "Visual model for In a 3-tier additive number pyramid with bottom cells a, b, c, what is the formula for the top cell?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "(10x + y) - (10y + x) = 9(x - y), universally divisible by 9.",
+          "graphic_description": "Diagram for What is the difference between",
+          "mnemonic": "Mnemonic for Ch6 card 2"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "Why does a number trick like 'Think of x, double it, add 10, divide by 2, subtract x' always yield 5?",
+          "level": "Basic Recall",
+          "front_question": "What is the top cell formula for a 3-tier additive pyramid with base (a, b, c)?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "Tracing algebraically: x -> 2x -> 2x + 10 -> (2x + 10)/2 = x + 5 -> (x + 5) - x = 5. The variable x cancels out completely, leaving the constant 5.",
-          "graphic_description": "Visual model for Why does a number trick like 'Think of x, double it, add 10, divide by 2, subtract x' always yield 5?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Top = a + 2b + c.",
+          "graphic_description": "Diagram for What is the top cell formula f",
+          "mnemonic": "Mnemonic for Ch6 card 3"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "What is the optimization principle for maximizing the product of two multi-digit numbers formed from a set of digits?",
+          "level": "Basic Recall",
+          "front_question": "What coefficients dictate top cell contributions in n-tier additive pyramids?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "Assign the largest available digits to the highest place values (tens places) and arrange remaining digits so that the absolute numerical difference between the two numbers is minimized.",
-          "graphic_description": "Visual model for What is the optimization principle for maximizing the product of two multi-digit numbers formed from a set of digits?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Binomial coefficients C(n-1, k) from Pascal's Triangle.",
+          "graphic_description": "Diagram for What coefficients dictate top ",
+          "mnemonic": "Mnemonic for Ch6 card 4"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "How does an algebraic secret date guessing game decode birth month M and birth day D?",
+          "level": "Conceptual Application",
+          "front_question": "What is the difference between a 3-digit number 100x+10y+z and its reverse 100z+10y+x?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "Operations on month M and day D yield final total T = 100M + D + 165. Subtracting 165 gives 100M + D. The hundreds digits yield month M and the remaining two digits yield day D.",
-          "graphic_description": "Visual model for How does an algebraic secret date guessing game decode birth month M and birth day D?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "99(x - z), universally divisible by 99, 9, and 11.",
+          "graphic_description": "Diagram for What is the difference between",
+          "mnemonic": "Mnemonic for Ch6 card 5"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "Prove that the sum of any two-digit number 10x + y and its reverse 10y + x is always divisible by 11.",
+          "level": "Conceptual Application",
+          "front_question": "How many numbers can be uniquely identified using n binary yes/no questions?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "Sum = (10x + y) + (10y + x) = 11x + 11y = 11(x + y). Since 11 is a factor of the expression, the sum is universally divisible by 11.",
-          "graphic_description": "Visual model for Prove that the sum of any two-digit number 10x + y and its reverse 10y + x is always divisible by 11.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Up to 2^n numbers.",
+          "graphic_description": "Diagram for How many numbers can be unique",
+          "mnemonic": "Mnemonic for Ch6 card 6"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "What are the coefficients for bottom cells a, b, c, d in a 4-tier additive number pyramid top cell formula?",
+          "level": "Conceptual Application",
+          "front_question": "Why do 'Think of a Number' tricks always give a fixed result?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
-          "back_answer": "Row 1: a, b, c, d. Row 2: (a+b), (b+c), (c+d). Row 3: (a+2b+c), (b+2c+d). Top Row 4: a + 3b + 3c + d. The coefficients are 1, 3, 3, 1 (Row 3 of Pascal's Triangle).",
-          "graphic_description": "Visual model for What are the coefficients for bottom cells a, b, c, d in a 4-tier additive number pyramid top cell formula?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Intermediate arithmetic operations cancel out the initial variable x.",
+          "graphic_description": "Diagram for Why do 'Think of a Number' tri",
+          "mnemonic": "Mnemonic for Ch6 card 7"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "How do you maximize the product of two 2-digit numbers formed from digits {2,3,4,5}?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Form 52 and 43: product = 52 * 43 = 2236 (minimizes difference |52 - 43| = 9).",
+          "graphic_description": "Diagram for How do you maximize the produc",
+          "mnemonic": "Mnemonic for Ch6 card 8"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "A 3-tier pyramid has base (4, x, 7) and top cell 25. Find x.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Top = 4 + 2x + 7 = 25 => 11 + 2x = 25 => 2x = 14 => x = 7.",
+          "graphic_description": "Diagram for A 3-tier pyramid has base (4, ",
+          "mnemonic": "Mnemonic for Ch6 card 9"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "Show why the sum of a 2-digit number 10x+y and its reverse 10y+x is always divisible by 11.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Sum = (10x + y) + (10y + x) = 11x + 11y = 11(x + y), which has factor 11.",
+          "graphic_description": "Diagram for Show why the sum of a 2-digit ",
+          "mnemonic": "Mnemonic for Ch6 card 10"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "What is the top cell formula for a 4-tier pyramid with base (a, b, c, d)?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Top = a + 3b + 3c + d (coefficients 1, 3, 3, 1).",
+          "graphic_description": "Diagram for What is the top cell formula f",
+          "mnemonic": "Mnemonic for Ch6 card 11"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "How many yes/no questions are needed to guess a secret number between 1 and 100?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "7 questions, because 2^6 = 64 < 100 < 128 = 2^7.",
+          "graphic_description": "Diagram for How many yes/no questions are ",
+          "mnemonic": "Mnemonic for Ch6 card 12"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "Using digits {1, 3, 5, 7, 9}, form two numbers with maximum product.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Form 953 and 74... (using digits 9,7,5,3,1 => 951 * 73 vs 93 * 751).",
+          "graphic_description": "Diagram for Using digits {1, 3, 5, 7, 9}, ",
+          "mnemonic": "Mnemonic for Ch6 card 13"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "Prove that (100x + 10y + z) - (100z + 10y + x) is divisible by 99.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Difference = 99x - 99z = 99(x - z).",
+          "graphic_description": "Diagram for Prove that (100x + 10y + z) - ",
+          "mnemonic": "Mnemonic for Ch6 card 14"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "Find base value x if 4-tier pyramid base (1, x, 2, 4) has top cell 35.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Algebra Play]",
+          "back_answer": "Top = 1(1) + 3(x) + 3(2) + 1(4) = 1 + 3x + 6 + 4 = 13 + 3x = 35 => 3x = 22 => x = 7.33.",
+          "graphic_description": "Diagram for Find base value x if 4-tier py",
+          "mnemonic": "Mnemonic for Ch6 card 15"
         }
       ],
       "image_asset": {
@@ -539,7 +956,7 @@
             "y_percent": 55,
             "w_percent": 20,
             "h_percent": 15,
-            "tooltip": "Top = a + 2b + c = 4 + 2x + 7 = 25 ⇒ x = 7"
+            "tooltip": "Top = a + 2b + c = 25"
           }
         ]
       }
@@ -551,65 +968,137 @@
         {
           "card_id": 1,
           "level": "Basic Recall",
-          "front_question": "State the area formulas for a triangle and a trapezium.",
+          "front_question": "What is the area formula for a rectangle?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Triangle Area = 0.5 * base * height. Trapezium Area = 0.5 * (a + b) * height, where 'a' and 'b' are parallel sides.",
-          "graphic_description": "Visual model for State the area formulas for a triangle and a trapezium.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area = length * width (l * w).",
+          "graphic_description": "Diagram for What is the area formula for a",
+          "mnemonic": "Mnemonic for Ch7 card 1"
         },
         {
           "card_id": 2,
           "level": "Basic Recall",
-          "front_question": "What is the fundamental difference between area and perimeter?",
+          "front_question": "What is the area formula for a parallelogram?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Perimeter is a 1D linear measurement of the outer boundary length of a shape. Area is a 2D measurement of the total surface region enclosed within that boundary.",
-          "graphic_description": "Visual model for What is the fundamental difference between area and perimeter?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area = base * perpendicular height (b * h).",
+          "graphic_description": "Diagram for What is the area formula for a",
+          "mnemonic": "Mnemonic for Ch7 card 2"
         },
         {
           "card_id": 3,
-          "level": "Conceptual Understanding",
-          "front_question": "Explain how a parallelogram can be transformed into a rectangle to derive its area formula Area = base * height.",
+          "level": "Basic Recall",
+          "front_question": "What is the area formula for a triangle?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Drop a perpendicular height from a top vertex to the base, cutting off a right triangle. Translating this right triangle to the opposite side transforms the parallelogram into a rectangle with identical base and height, proving Area = base * height.",
-          "graphic_description": "Visual model for Explain how a parallelogram can be transformed into a rectangle to derive its area formula Area = base * height.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area = 1/2 * base * height (1/2 * b * h).",
+          "graphic_description": "Diagram for What is the area formula for a",
+          "mnemonic": "Mnemonic for Ch7 card 3"
         },
         {
           "card_id": 4,
-          "level": "Conceptual Understanding",
-          "front_question": "Why do shapes with the same perimeter not necessarily have the same area?",
+          "level": "Basic Recall",
+          "front_question": "What is the area formula for a trapezium?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Boundary length (perimeter) can be stretched into long, narrow shapes with small enclosed space, whereas compact balanced shapes (like squares) maximize enclosed surface area for the same perimeter.",
-          "graphic_description": "Visual model for Why do shapes with the same perimeter not necessarily have the same area?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area = 1/2 * (parallel base 1 + parallel base 2) * height = 1/2 * (a + b) * h.",
+          "graphic_description": "Diagram for What is the area formula for a",
+          "mnemonic": "Mnemonic for Ch7 card 4"
         },
         {
           "card_id": 5,
-          "level": "Experimental",
-          "front_question": "How do you calculate the area of an irregular polygon on 1 cm grid paper?",
+          "level": "Conceptual Application",
+          "front_question": "What is Pick's Theorem formula for lattice grid polygons?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Count full unit grid squares completely inside the shape, combine pairs of half squares as full square units, and dissect remaining boundary regions into standard triangles/rectangles, then sum all sub-areas.",
-          "graphic_description": "Visual model for How do you calculate the area of an irregular polygon on 1 cm grid paper?",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "Area = I + (B / 2) - 1 where I = interior dots and B = boundary dots.",
+          "graphic_description": "Diagram for What is Pick's Theorem formula",
+          "mnemonic": "Mnemonic for Ch7 card 5"
         },
         {
           "card_id": 6,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "A square and a rectangle both have a perimeter of 40 cm. If the rectangle's length is 12 cm, compare their enclosed areas.",
+          "level": "Conceptual Application",
+          "front_question": "How is parallelogram area proven from rectangle area?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Square side = 40/4 = 10 cm; Square Area = 10 * 10 = 100 cm^2. Rectangle width = (40 - 24)/2 = 8 cm; Rectangle Area = 12 * 8 = 96 cm^2. The square encloses 4 cm^2 more area than the rectangle.",
-          "graphic_description": "Visual model for A square and a rectangle both have a perimeter of 40 cm. If the rectangle's length is 12 cm, compare their enclosed areas.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "By shearing: slicing a right triangle from one end and translating it to the other to form an equivalent rectangle.",
+          "graphic_description": "Diagram for How is parallelogram area prov",
+          "mnemonic": "Mnemonic for Ch7 card 6"
         },
         {
           "card_id": 7,
-          "level": "Scientific Reasoning & Application",
-          "front_question": "Derive the trapezium area formula Area = 0.5 * (a + b) * h by dissecting it into a central rectangle and two right triangles.",
+          "level": "Conceptual Application",
+          "front_question": "What shape maximizes area for a fixed perimeter?",
           "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
-          "back_answer": "Let bottom base b = x + a + y. Area = Left Triangle + Rectangle + Right Triangle = 0.5*x*h + a*h + 0.5*y*h = h*(0.5*x + a + 0.5*y) = 0.5*h*(x + 2a + y) = 0.5*h*[(x + a + y) + a] = 0.5*(b + a)*h.",
-          "graphic_description": "Visual model for Derive the trapezium area formula Area = 0.5 * (a + b) * h by dissecting it into a central rectangle and two right triangles.",
-          "mnemonic": "Remember: Practice step-by-step substitution!"
+          "back_answer": "A square maximizes area among all rectangles with a given perimeter.",
+          "graphic_description": "Diagram for What shape maximizes area for ",
+          "mnemonic": "Mnemonic for Ch7 card 7"
+        },
+        {
+          "card_id": 8,
+          "level": "Conceptual Application",
+          "front_question": "What is the area of a path of width w surrounding a rectangular park (L x W)?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Area = 2w(L + W + 2w).",
+          "graphic_description": "Diagram for What is the area of a path of ",
+          "mnemonic": "Mnemonic for Ch7 card 8"
+        },
+        {
+          "card_id": 9,
+          "level": "Advanced Mastery",
+          "front_question": "Find area of a trapezium with parallel bases 14 cm and 10 cm and height 6 cm.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Area = 1/2 * (14 + 10) * 6 = 1/2 * 24 * 6 = 72 cm^2.",
+          "graphic_description": "Diagram for Find area of a trapezium with ",
+          "mnemonic": "Mnemonic for Ch7 card 9"
+        },
+        {
+          "card_id": 10,
+          "level": "Advanced Mastery",
+          "front_question": "A lattice polygon on dot paper has 14 interior dots and 8 boundary dots. Find its area.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Pick's Area = 14 + (8/2) - 1 = 14 + 4 - 1 = 17 cm^2.",
+          "graphic_description": "Diagram for A lattice polygon on dot paper",
+          "mnemonic": "Mnemonic for Ch7 card 10"
+        },
+        {
+          "card_id": 11,
+          "level": "Advanced Mastery",
+          "front_question": "Find area of parallelogram with base 15 cm and perpendicular height 8 cm.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Area = 15 * 8 = 120 cm^2.",
+          "graphic_description": "Diagram for Find area of parallelogram wit",
+          "mnemonic": "Mnemonic for Ch7 card 11"
+        },
+        {
+          "card_id": 12,
+          "level": "Advanced Mastery",
+          "front_question": "A square has perimeter 36 cm. What is its area?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Side s = 36 / 4 = 9 cm. Area = 9^2 = 81 cm^2.",
+          "graphic_description": "Diagram for A square has perimeter 36 cm. ",
+          "mnemonic": "Mnemonic for Ch7 card 12"
+        },
+        {
+          "card_id": 13,
+          "level": "Edge Case / Challenge",
+          "front_question": "A rectangular field is 50m x 40m. A 2m wide path is built outside around it. Find path area.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Path Area = 2(2)*(50 + 40 + 2*2) = 4 * (90 + 4) = 4 * 94 = 376 m^2.",
+          "graphic_description": "Diagram for A rectangular field is 50m x 4",
+          "mnemonic": "Mnemonic for Ch7 card 13"
+        },
+        {
+          "card_id": 14,
+          "level": "Edge Case / Challenge",
+          "front_question": "A rectangle has area 36 cm^2. What dimensions give the minimum perimeter?",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "Dimensions 6 cm x 6 cm (a square), giving minimum perimeter 24 cm.",
+          "graphic_description": "Diagram for A rectangle has area 36 cm^2. ",
+          "mnemonic": "Mnemonic for Ch7 card 14"
+        },
+        {
+          "card_id": 15,
+          "level": "Edge Case / Challenge",
+          "front_question": "Trapezium has area 180 cm^2, height 12 cm, and one parallel base 20 cm. Find the other base.",
+          "phonetic_guide": "[Phonetic Guide: Math Concept - Area and Perimeter]",
+          "back_answer": "180 = 1/2 * (20 + b) * 12 => 180 = 6 * (20 + b) => 30 = 20 + b => b = 10 cm.",
+          "graphic_description": "Diagram for Trapezium has area 180 cm^2, h",
+          "mnemonic": "Mnemonic for Ch7 card 15"
         }
       ],
       "image_asset": {
@@ -634,8 +1123,5 @@
   "grade": "8",
   "chapter_id": "G8-MAT-U04-C01",
   "chapter_number": 1,
-  "chapter_title": "Rational Numbers",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_title": "Rational Numbers"
 }

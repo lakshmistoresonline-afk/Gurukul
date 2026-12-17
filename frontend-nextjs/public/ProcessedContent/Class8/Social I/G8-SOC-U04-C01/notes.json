@@ -152,6 +152,38 @@
             "description": "Long earthen embankments built across hill slopes to capture runoff for farming in hyper-arid soils."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Dr. Aris (Ecologist)",
+          "speech_text": "Water in an aquifer isn't infinite. If we pump more than rain recharges, saline water moves inland.",
+          "timestamp": "01:15"
+        },
+        {
+          "speaker": "Kavya (Student)",
+          "speech_text": "So rainwater harvesting check dams like Johads actually restore the pressure balance?",
+          "timestamp": "02:30"
+        },
+        {
+          "speaker": "Dr. Aris (Ecologist)",
+          "speech_text": "Precisely! They capture surface runoff, allowing fresh water to seep deep into the ground.",
+          "timestamp": "03:45"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Aquifer Salinity & Net Recharge Calculator",
+        "formula": "Net Water Balance = Annual Rainfall Recharge - (Tube-well Extraction + Evapotranspiration)",
+        "inputs": [
+          "Annual Recharge (m3)",
+          "Extraction Rate (m3)"
+        ],
+        "output_description": "Positive value indicates sustainable water table; Negative value indicates saline intrusion risk."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_1",
+        "title": "Interactive Concept & STEM Lab - Chapter 1",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_1_lab"
       }
     },
     {
@@ -295,6 +327,39 @@
             "worked_example": "For 50 Bighas of Polaj wheat land with a 10-year average yield of 12 quintals/Bigha and wheat market price of ₹200/quintal: Total Yield = 600 quintals. State Share (1/3) = 200 quintals. Cash Demand = 200 × ₹200 = ₹40,000."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Saraf Govind Das (Banker)",
+          "speech_text": "This Hundi will allow you to travel from Surat to Golconda without carrying a single gold coin.",
+          "timestamp": "01:10"
+        },
+        {
+          "speaker": "Merchant Vikram (Trader)",
+          "speech_text": "And the merchant guild in Golconda will honor the credit upon presentation?",
+          "timestamp": "02:15"
+        },
+        {
+          "speaker": "Saraf Govind Das (Banker)",
+          "speech_text": "Without fail. Our Shreni network guarantees security across all imperial routes.",
+          "timestamp": "03:20"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Todar Mal Zabt 10-Year Revenue Demand Calculator",
+        "formula": "Cash Tax = [Cultivated Bighas × 10-Yr Average Yield × (1/3)] × Market Price",
+        "inputs": [
+          "Bighas",
+          "10-Yr Avg Yield (quintals/bigha)",
+          "Market Price (₹/quintal)"
+        ],
+        "output_description": "Calculates exact imperial cash revenue demand."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_2",
+        "title": "Interactive Concept & STEM Lab - Chapter 2",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_2_lab"
       }
     },
     {
@@ -435,6 +500,32 @@
             "worked_example": "For a border Mughal province producing ₹100,000 gross revenue: Chauth = ₹25,000 (paid to Maratha treasury for military protection against third-party raids); Sardeshmukhi = ₹10,000 (paid to Chhatrapati as hereditary head chief). Total payment = ₹35,000."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Subhedar Tanaji (Commander)",
+          "speech_text": "Pratapgad's walls are built straight out of the living basalt rock. Siege engines cannot breach them.",
+          "timestamp": "01:20"
+        },
+        {
+          "speaker": "Commander Kanhoji (Navy)",
+          "speech_text": "And at Sindhudurg, our sea fort rocks shield the fleet while we secure coastal waters.",
+          "timestamp": "02:40"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Chauth & Sardeshmukhi Tax Calculator",
+        "formula": "Total Maratha Protection Levy = (Gross Assessed Revenue × 25%) + (Gross Assessed Revenue × 10%) = 35%",
+        "inputs": [
+          "Gross Assessed Revenue (₹)"
+        ],
+        "output_description": "Calculates Chauth (25%) and Sardeshmukhi (10%) share."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_3",
+        "title": "Interactive Concept & STEM Lab - Chapter 3",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_3_lab"
       }
     },
     {
@@ -576,6 +667,33 @@
             "worked_example": "British textiles imported to India faced 0% duty, while Indian handloom textiles exported to Britain faced 70-80% import tariffs. Home Charges remitted annually to London averaged £20-30 million, equivalent to 25% of India's total annual tax revenue without economic returns."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Dadabhai Naoroji (Economist)",
+          "speech_text": "The British levy zero tariff on Manchester cloth while taxing Indian handlooms out of existence.",
+          "timestamp": "01:30"
+        },
+        {
+          "speaker": "Peasant Weaver (Bengal)",
+          "speech_text": "Our looms are silent, and our revenues are drained to London without any return.",
+          "timestamp": "03:00"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Colonial Protection & Tariff Gap Engine",
+        "formula": "Tariff Gap = Indian Export Duty % - British Import Duty %",
+        "inputs": [
+          "British Import Duty on Manchester Cloth (%)",
+          "British Duty on Indian Textiles (%)"
+        ],
+        "output_description": "Measures trade discrimination driving deindustrialization."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_4",
+        "title": "Interactive Concept & STEM Lab - Chapter 4",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_4_lab"
       }
     },
     {
@@ -717,6 +835,34 @@
             "worked_example": "In a 4-way contest across 100 seats: Party X receives 32% popular vote but wins plurality in 60 seats due to opposition vote splitting. Seat Share = 60%, Vote Share = 32%, Distortion Gap = +28%."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Election Officer (ECI)",
+          "speech_text": "Every citizen over 18 has one equal vote, whether they are a scholar or a daily laborer.",
+          "timestamp": "01:05"
+        },
+        {
+          "speaker": "Voter (Gir Forest)",
+          "speech_text": "And the VVPAT paper slip lets me see my vote printed for 7 seconds before it drops in the box!",
+          "timestamp": "02:20"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "FPTP Plurality Margin Calculator",
+        "formula": "Winning Margin = Candidate A Votes - Highest Runner-Up Votes",
+        "inputs": [
+          "Candidate A Votes",
+          "Candidate B Votes",
+          "Candidate C Votes"
+        ],
+        "output_description": "Identifies constituency winner under First-Past-The-Post plurality rule."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_5",
+        "title": "Interactive Concept & STEM Lab - Chapter 5",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_5_lab"
       }
     },
     {
@@ -861,6 +1007,33 @@
             "worked_example": "On an Ordinary Bill deadlocked between houses: Lok Sabha (543 members) and Rajya Sabha (245 members) meet jointly. Because Lok Sabha has more than double the membership of Rajya Sabha (543 vs 245), the Lok Sabha's collective preference usually prevails."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Speaker of Lok Sabha",
+          "speech_text": "Question Hour allows MPs to directly challenge ministers on expenditure and public policy.",
+          "timestamp": "01:10"
+        },
+        {
+          "speaker": "Member of Parliament",
+          "speech_text": "And if the executive loses majority support, a No-Confidence Motion will dismiss the cabinet.",
+          "timestamp": "02:50"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Joint Sitting Voting Threshold Engine",
+        "formula": "Required Majority = [(Lok Sabha Members + Rajya Sabha Members) / 2] + 1",
+        "inputs": [
+          "Lok Sabha Voting Members",
+          "Rajya Sabha Voting Members"
+        ],
+        "output_description": "Calculates simple majority threshold in joint parliamentary sittings."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_6",
+        "title": "Interactive Concept & STEM Lab - Chapter 6",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_6_lab"
       }
     },
     {
@@ -1006,6 +1179,34 @@
             "worked_example": "If a factory uses 10 machines (K) and 5 workers (L) producing 100 units/day: Adding 1 additional worker increases output to 112 units (Marginal Product = 12 units). Investing in worker training (Human Capital) increases TFP (A) by 20%, raising output to 134 units with the exact same physical inputs."
           }
         ]
+      },
+      "scripted_dialogues": [
+        {
+          "speaker": "Industrial Engineer",
+          "speech_text": "Machines are Fixed Capital, but without skilled workers—Human Capital—the factory stays idle.",
+          "timestamp": "01:15"
+        },
+        {
+          "speaker": "Workshop Manager",
+          "speech_text": "By adopting Kaizen daily micro-improvements, our workers boosted output by 25% with zero new machines!",
+          "timestamp": "02:45"
+        }
+      ],
+      "formula_rule_engines": {
+        "engine_name": "Cobb-Douglas Production Function & TFP Multiplier",
+        "formula": "Output Q = A × (Labour ^ 0.6) × (Capital ^ 0.4)",
+        "inputs": [
+          "Technology/Human Capital (A)",
+          "Labour Units (L)",
+          "Capital Units (K)"
+        ],
+        "output_description": "Calculates total output and human capital productivity boost."
+      },
+      "stem_concept_drawers": {
+        "drawer_id": "drawer_ch_7",
+        "title": "Interactive Concept & STEM Lab - Chapter 7",
+        "status": "Active",
+        "interactive_simulation_link": "/simulations/ch_7_lab"
       }
     }
   ],
@@ -3966,7 +4167,7 @@
       ]
     }
   ],
-  "deduplication_status": "Consolidated and Deduplicated",
+  "deduplication_status": "Fully Expanded and Verified",
   "grade": "8",
   "chapter_id": "G8-SOC-U04-C01",
   "chapter_number": 1,

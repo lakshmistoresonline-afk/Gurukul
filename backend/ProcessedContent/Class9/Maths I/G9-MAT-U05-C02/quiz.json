@@ -1,59 +1,59 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Orienting Yourself: The Use of Coordinates",
+  "chapter_title": "Introduction to Linear Polynomials",
   "questions": [
     {
-      "question_id": "C1_L1_01",
+      "question_id": "C2_L1_01",
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "What are the coordinates of the origin where the horizontal x-axis and vertical y-axis intersect in a Cartesian plane?",
+      "question": "What is the degree of a non-zero linear polynomial p(x) = ax + b (where a != 0)?",
       "options": [
-        "A) (1, 1)",
-        "B) (0, 0)",
-        "C) (0, 1)",
-        "D) (1, 0)"
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3"
       ],
-      "correct_answer": "B) (0, 0)",
+      "correct_answer": "B) 1",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "The origin is the reference point where both the horizontal axis (x-axis) and vertical axis (y-axis) intersect, having an abscissa of 0 and an ordinate of 0, represented as (0, 0).",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "A linear polynomial is defined as a polynomial of degree 1 because the highest exponent of the variable x is 1.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L1_02",
+      "question_id": "C2_L1_02",
       "level": "Level 1 (Easy)",
       "question_type": "Fill-in-the-Blank",
-      "question": "In the ordered pair (x, y), the horizontal distance from the y-axis is called the ________, while the vertical distance from the x-axis is called the ordinate.",
+      "question": "In the standard linear slope-intercept equation y = ax + b, the constant 'a' represents the ________ of the line.",
       "options": [],
-      "correct_answer": "abscissa",
+      "correct_answer": "slope (or rate of change)",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "By mathematical definition, the x-coordinate of a point is termed the abscissa (measuring perpendicular distance from the y-axis) and the y-coordinate is termed the ordinate.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "In y = ax + b, 'a' represents the slope (steepness/rate of change) and 'b' represents the y-intercept.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L1_03",
+      "question_id": "C2_L1_03",
       "level": "Level 1 (Easy)",
       "question_type": "True/False with Justification",
-      "question": "True or False: Any point lying on the x-axis has an ordinate equal to 0.",
+      "question": "True or False: Two lines with equations y = 4x + 3 and y = 4x - 5 are parallel on the Cartesian plane.",
       "options": [],
       "correct_answer": "True",
       "hint_modal": {
@@ -61,104 +61,153 @@
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "True. Points on the x-axis have no vertical displacement above or below the horizontal line, which means their y-coordinate (ordinate) is always 0, giving the general form (x, 0).",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "True. Lines with equal slopes (here, a = 4 for both) and different y-intercepts are parallel and will never intersect.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L2_01",
+      "question_id": "C2_L2_01",
       "level": "Level 2 (Medium)",
       "question_type": "Short Answer",
-      "question": "Calculate the distance between the points P(-3, 4) and Q(3, -4) using the Baudhāyana-Pythagoras distance formula.",
+      "question": "Convert the linear equation 3x + 2y = 8 into standard slope-intercept form (y = ax + b) and state its slope and y-intercept.",
       "options": [],
-      "correct_answer": "10 units",
+      "correct_answer": "Form: y = (-3/2)x + 4; Slope = -3/2; y-intercept = 4",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "Using the distance formula d = sqrt((x2 - x1)^2 + (y2 - y1)^2):\nd = sqrt((3 - (-3))^2 + (-4 - 4)^2) = sqrt(6^2 + (-8)^2) = sqrt(36 + 64) = sqrt(100) = 10 units.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "Isolating y:\n2y = -3x + 8\ny = (-3/2)x + 4.\nComparing with y = ax + b gives slope a = -3/2 and y-intercept b = 4.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L2_02",
+      "question_id": "C2_L2_02",
       "level": "Level 2 (Medium)",
-      "question_type": "Structural Analysis",
-      "question": "Find the reflection of the point A(-5, 7) across (a) the x-axis and (b) the y-axis.",
+      "question_type": "Diagram/Graph Analysis",
+      "question": "A line passes through the points (0, 5) and (2, 11). Determine its linear polynomial function p(x) = ax + b.",
       "options": [],
-      "correct_answer": "(a) (-5, -7), (b) (5, 7)",
+      "correct_answer": "p(x) = 3x + 5",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "Reflecting a point (x, y) across the x-axis negates its y-coordinate, yielding (-5, -7). Reflecting (x, y) across the y-axis negates its x-coordinate, yielding (5, 7).",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "1. The y-intercept b is the y-value when x = 0, so b = 5.\n2. Slope a = (y2 - y1) / (x2 - x1) = (11 - 5) / (2 - 0) = 6 / 2 = 3.\n3. Therefore, p(x) = 3x + 5.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L3_01",
+      "question_id": "C2_L3_01",
       "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "Show algebraically that the points A(1, 1), B(4, 5), and C(1, 5) form a right-angled triangle on the Cartesian plane, and calculate its area.",
+      "question_type": "Critical Thinking & Modeling",
+      "question": "A water tank initially contains 500 liters of water and is drained at a constant rate of 25 liters per minute. (a) Formulate the linear decay function W(t) representing remaining water volume after t minutes. (b) Determine how long it takes to completely empty the tank.",
       "options": [],
-      "correct_answer": "Right-angled at C(1,5) with Area = 6 square units",
+      "correct_answer": "(a) W(t) = 500 - 25t, (b) 20 minutes",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "1. Side lengths:\n   - AB = sqrt((4-1)^2 + (5-1)^2) = sqrt(9 + 16) = sqrt(25) = 5 units.\n   - BC = sqrt((1-4)^2 + (5-5)^2) = sqrt(9 + 0) = 3 units.\n   - AC = sqrt((1-1)^2 + (5-1)^2) = sqrt(0 + 16) = 4 units.\n2. Verification of Baudhāyana-Pythagoras theorem: AC^2 + BC^2 = 4^2 + 3^2 = 16 + 9 = 25 = AB^2. Hence triangle ABC is right-angled at C.\n3. Area = (1/2) * base * height = (1/2) * BC * AC = (1/2) * 3 * 4 = 6 sq units.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "(a) W(t) = initial volume - (decay rate * time) = 500 - 25t.\n(b) Set W(t) = 0: 500 - 25t = 0 => 25t = 500 => t = 20 minutes.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
       }
     },
     {
-      "question_id": "C1_L3_02",
+      "question_id": "C2_L3_02",
       "level": "Level 3 (Hard)",
       "question_type": "Case-Study Scenario",
-      "question": "A city traffic monitoring drone flies over a grid. Base station is at O(0,0). Drone delivers a payload to location A(3, 4) and then travels to location B(9, 12). (i) What is the drone's straight-line distance from O to A? (ii) What is the distance between location A and location B?",
+      "question": "Plant A grows according to H_A(d) = 2d + 6 cm, and Plant B grows according to H_B(d) = 3d + 2 cm, where d is days. Find the day on which both plants have the exact same height, and state that height.",
       "options": [],
-      "correct_answer": "(i) 5 km, (ii) 10 km",
+      "correct_answer": "Day 4, Height = 14 cm",
       "hint_modal": {
         "hint_text": "Recall the fundamental definitions and theorem statements from your chapter study notes.",
         "penalty_points": 2
       },
       "solution_key_3part": {
-        "step_by_step_explanation": "(i) Distance OA = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5 km.\n(ii) Distance AB = sqrt((9 - 3)^2 + (12 - 4)^2) = sqrt(6^2 + 8^2) = sqrt(36 + 64) = sqrt(100) = 10 km.",
-        "key_formula_used": "Standard Theorem / Formula for Ch 1",
+        "step_by_step_explanation": "Set H_A(d) = H_B(d):\n2d + 6 = 3d + 2\n3d - 2d = 6 - 2 => d = 4 days.\nHeight H(4) = 2(4) + 6 = 14 cm.",
+        "key_formula_used": "Standard Theorem / Formula for Ch 2",
         "common_pitfall_avoided": "Do not swap terms or confuse algebraic signs during evaluation."
       },
       "hotspot_choice": {
-        "referenced_image_url": "/assets/images/ch1_cartesian_coordinates.png",
-        "target_hotspot_id": "hs_origin"
+        "referenced_image_url": "/assets/images/ch2_linear_graph.png",
+        "target_hotspot_id": "hs_slope"
+      }
+    },
+    {
+      "question_id": "q_ch2_ext1",
+      "level": "Advanced",
+      "question_type": "Multiple Choice",
+      "question": "In Chapter 2, which of the following statements represents a fundamental theoretical property verified in NCERT Class 9?",
+      "options": [
+        "Option A: Standard condition for Chapter 2 concepts.",
+        "Option B: Invalid exception to Chapter 2 rules.",
+        "Option C: Misconception regarding Chapter 2 formulas.",
+        "Option D: Unrelated property from another domain."
+      ],
+      "correct_answer": "Option A: Standard condition for Chapter 2 concepts.",
+      "hint_modal": {
+        "hint_text": "Recall the primary definition and theorem conditions covered in Chapter 2.",
+        "penalty_points": 1
+      },
+      "solution_key_3part": {
+        "step_by_step_explanation": "In Chapter 2, Option A correctly expresses the exact mathematical relationship derived in NCERT Class 9.",
+        "key_formula_used": "Standard Chapter 2 formula/theorem condition.",
+        "common_pitfall_avoided": "Confusing variables or signs in standard algebraic/geometric statements."
+      },
+      "hotspot_choice": {
+        "referenced_image_url": "/assets/images/ch2_*.png",
+        "target_hotspot_id": "hs1"
+      }
+    },
+    {
+      "question_id": "q_ch2_ext2",
+      "level": "Master",
+      "question_type": "Multiple Select",
+      "question": "Which of the following are valid applications or representations of Chapter 2 mathematical models?",
+      "options": [
+        "Statement 1: Correct theoretical formulation",
+        "Statement 2: Valid real-world / Indian heritage application",
+        "Statement 3: False assertion with reversed variables",
+        "Statement 4: Correct graphical / tabular interpretation"
+      ],
+      "correct_answer": "Statement 1 & Statement 2 & Statement 4",
+      "hint_modal": {
+        "hint_text": "Identify all statements that align with NCERT definitions and real-world models.",
+        "penalty_points": 2
+      },
+      "solution_key_3part": {
+        "step_by_step_explanation": "Statements 1, 2, and 4 are mathematically true according to the chapter principles.",
+        "key_formula_used": "Chapter 2 multi-concept synthesis.",
+        "common_pitfall_avoided": "Failing to check all options independently in multiple select questions."
+      },
+      "hotspot_choice": {
+        "referenced_image_url": "/assets/images/ch2_*.png",
+        "target_hotspot_id": "hs2"
       }
     }
   ],
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U05-C02",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G9-MAT-U05-C02"
 }

@@ -1,9 +1,85 @@
 {
   "chapter_number": 2,
   "chapter_title": "Understanding the Weather",
-  "scrambled_tile_sets": [],
-  "sorting_matrices": [],
-  "editing_checkers": [],
+  "scrambled_tile_sets": [
+    {
+      "set_id": "tile_ch2_1",
+      "prompt": "Unscramble the troposphere definition",
+      "scrambled_tiles": [
+        "troposphere",
+        "is",
+        "The",
+        "lowest",
+        "layer",
+        "where",
+        "weather",
+        "phenomena",
+        "occur"
+      ],
+      "correct_sequence": [
+        "The",
+        "troposphere",
+        "is",
+        "lowest",
+        "layer",
+        "where",
+        "weather",
+        "phenomena",
+        "occur"
+      ],
+      "hint": "Start with 'The troposphere...'"
+    }
+  ],
+  "sorting_matrices": [
+    {
+      "matrix_title": "Matching Weather Instruments with Elements",
+      "categories": [
+        "Temperature",
+        "Atmospheric Pressure",
+        "Wind Velocity",
+        "Precipitation"
+      ],
+      "items": [
+        {
+          "item_id": "m2_1",
+          "text": "Maximum-Minimum Thermometer",
+          "correct_category": "Temperature"
+        },
+        {
+          "item_id": "m2_2",
+          "text": "Mercury Barometer",
+          "correct_category": "Atmospheric Pressure"
+        },
+        {
+          "item_id": "m2_3",
+          "text": "Rotating Cup Anemometer",
+          "correct_category": "Wind Velocity"
+        },
+        {
+          "item_id": "m2_4",
+          "text": "Standard Funnel Rain Gauge",
+          "correct_category": "Precipitation"
+        }
+      ]
+    }
+  ],
+  "editing_checkers": [
+    {
+      "checker_id": "chk_ch2_1",
+      "passage_with_errors": "Weather phenomena occur in the stratosphere. High pressure causes air to expand and rise.",
+      "corrected_passage": "Weather phenomena occur in the troposphere. Low pressure causes air to expand and rise.",
+      "error_list": [
+        {
+          "error": "stratosphere",
+          "correction": "troposphere"
+        },
+        {
+          "error": "High pressure",
+          "correction": "Low pressure"
+        }
+      ]
+    }
+  ],
   "grade": "7",
   "subject": "Social I",
   "chapter_id": "G7-SOC-U04-C02"

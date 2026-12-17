@@ -1,48 +1,69 @@
 {
   "chapter_number": 11,
-  "chapter_title": "Chemical Reactions and Equations",
+  "chapter_title": "Electricity",
   "flashcards": [
     {
-      "card_id": 1,
+      "card_id": 101,
       "level": "Basic Recall",
-      "front_question": "What is a chemical equation and why must it be balanced?",
-      "back_answer": "A chemical equation is a symbolic representation of a chemical reaction using formulas of reactants and products. It must be balanced to satisfy the Law of Conservation of Mass, which dictates that total mass and total atom count for each element must remain equal on both sides of the reaction."
+      "front_question": "Define electric current, potential difference, electrical resistance, and state their SI units.",
+      "back_answer": "Current (I = Q/t): Rate of charge flow; SI unit Ampere (A). Potential Difference (V = W/Q): Work done moving unit positive charge between 2 points; SI unit Volt (V). Resistance (R = V/I): Opposes current flow; SI unit Ohm (Ω)."
     },
     {
-      "card_id": 2,
+      "card_id": 102,
       "level": "Basic Recall",
-      "front_question": "Define combination, decomposition, displacement, double displacement, and redox reactions with general definitions.",
-      "back_answer": "Combination: Two or more substances combine to form a single product. Decomposition: A single reactant breaks down into two or more simpler products. Displacement: A more reactive element displaces a less reactive element from its salt solution. Double Displacement: Exchange of ions between two compounds forming new products (often a precipitate). Redox: Simultaneous reduction (gain of electrons/loss of oxygen) and oxidation (loss of electrons/gain of oxygen)."
+      "front_question": "State Ohm's Law, Joule's Law of Heating, and Electric Power formulas.",
+      "back_answer": "Ohm's Law: V = IR (at constant temp). Joule's Law: H = I^2 Rt. Power: P = VI = I^2 R = V^2 / R [Unit Watt (W)]. Commercial energy: 1 kWh = 3.6 x 10^6 Joules."
     },
     {
-      "card_id": 3,
+      "card_id": 103,
       "level": "Conceptual Understanding",
-      "front_question": "Why is respiration considered an exothermic reaction?",
-      "back_answer": "During respiration, digested glucose (C6H12O6) combines with oxygen in body cells to break down into carbon dioxide and water, releasing energy in the form of ATP to sustain cellular processes. Chemical equation: C6H12O6(aq) + 6O2(g) -> 6CO2(g) + 6H2O(l) + Energy."
+      "front_question": "What is electrical resistivity (ρ)? State factors affecting conductor resistance.",
+      "back_answer": "Resistivity (ρ): Intrinsic material property [Unit Ω·m]. Resistance R depends on: 1. Directly proportional to length (L). 2. Inversely proportional to area (A): R = ρ(L/A). 3. Material nature. 4. Temperature."
     },
     {
-      "card_id": 4,
+      "card_id": 104,
+      "level": "Conceptual Understanding",
+      "front_question": "Why are parallel circuits preferred over series circuits for domestic home wiring?",
+      "back_answer": "1. Appliances get full supply voltage (220 V). 2. Independent switches; failure of one appliance doesn't break circuit. 3. Total circuit resistance decreases (1/Rp = sum 1/R)."
+    },
+    {
+      "card_id": 105,
       "level": "Experimental / Observational Insights",
-      "front_question": "Describe the observation, balanced reaction, and safety step when burning a magnesium ribbon in air (Activity 1.1).",
-      "back_answer": "Observation: Magnesium burns with a dazzling white flame to form a white powder of Magnesium Oxide (MgO). Balanced Equation: 2Mg(s) + O2(g) -> 2MgO(s). Safety step: Clean the ribbon with sandpaper before burning to remove the protective layer of basic magnesium carbonate formed on its surface."
+      "front_question": "Derive equivalent resistance for series (Rs) and parallel (Rp) resistor combinations.",
+      "back_answer": "Series: Current I constant; V = V1+V2+V3 => IRs = IR1+IR2+IR3 => Rs = R1+R2+R3. Parallel: Voltage V constant; I = I1+I2+I3 => V/Rp = V/R1+V/R2+V/R3 => 1/Rp = 1/R1+1/R2+1/R3."
     },
     {
-      "card_id": 5,
+      "card_id": 106,
       "level": "Experimental / Observational Insights",
-      "front_question": "In the electrolysis of water experiment (Activity 1.6), explain why the volume of gas collected at one electrode is double the other, and identify the gas at each electrode.",
-      "back_answer": "Water (H2O) is composed of two hydrogen atoms and one oxygen atom (2:1 ratio). Electrolysis decomposes water into Hydrogen gas at the Cathode (-) and Oxygen gas at the Anode (+). Equation: 2H2O(l) -> 2H2(g) + O2(g). Hence, the volume of H2 collected at the cathode is double the volume of O2 collected at the anode."
+      "front_question": "Describe Ohm's Law verification experiment and V-I graph analysis (Activity 11.1).",
+      "back_answer": "Connect nichrome wire, ammeter, voltmeter, cell, key. Record V and I with 1, 2, 3, 4 cells. Plot V vs I. Straight line passing through origin proves V ∝ I; graph slope equals resistance R."
     },
     {
-      "card_id": 6,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Explain corrosion and rancidity, and state two preventive measures for each.",
-      "back_answer": "Corrosion: Gradual eating away of metals by reaction with atmospheric moisture, air, or acids (e.g. rusting of iron: 2Fe2O3.xH2O). Prevention: Galvanization (zinc coating), painting, or oiling. Rancidity: Oxidation of fats and oils in food leading to foul smell and bad taste. Prevention: Flushing food packages with nitrogen gas, adding antioxidants (BHA/BHT), or storing in airtight containers."
+      "card_id": 107,
+      "level": "Scientific Reasoning / Application",
+      "front_question": "An electric heater rated 2 kW, 220 V operates 5 hours daily for 30 days. Calculate monthly energy in kWh and bill cost at Rs 6.00 per unit.",
+      "back_answer": "Daily energy = 2 kW x 5 h = 10 kWh. Monthly energy = 10 x 30 = 300 kWh (units). Cost = 300 units x Rs 6.00 = Rs 1,800.00."
+    },
+    {
+      "card_id": 108,
+      "level": "Scientific Reasoning / Application",
+      "front_question": "How does wire resistance change when length is doubled and radius is halved?",
+      "back_answer": "R = ρ L / (π r^2). Doubling L (2L) and halving r (r/2) gives R' = ρ (2L) / [π (r/2)^2] = 8 x [ρ L / (π r^2)] = 8R. Resistance increases to 8 times original value."
+    },
+    {
+      "card_id": 109,
+      "level": "Basic Recall",
+      "front_question": "How are Ammeter and Voltmeter connected in an electrical circuit and why?",
+      "back_answer": "Ammeter: Connected in Series (low resistance) to measure total current. Voltmeter: Connected in Parallel (high resistance) across component to measure potential difference."
+    },
+    {
+      "card_id": 110,
+      "level": "Conceptual Understanding",
+      "front_question": "Why are heating elements of electric irons and toasters made of alloys rather than pure metals?",
+      "back_answer": "1. Alloys have much higher resistivity than constituent pure metals. 2. Alloys do not oxidise (burn) easily at high red-hot temperatures."
     }
   ],
   "grade": "10",
   "subject": "Science",
-  "chapter_id": "G10-SCI-U04-C11",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_id": "G10-SCI-U04-C11"
 }

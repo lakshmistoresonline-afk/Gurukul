@@ -191,6 +191,147 @@
       "correct_approach": "Multiply each group average by its weight, sum the products, and divide by total weight."
     }
   ],
+  "scripted_multi_character_dialogues": [
+    {
+      "scene_title": "Unmasking the Simple Average Trap",
+      "setting": "Data Analytics Lab",
+      "characters": [
+        {
+          "name": "Kabir",
+          "role": "Data Analyst"
+        },
+        {
+          "name": "Meera",
+          "role": "Quality Inspector"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "speaker": "Meera",
+          "speech_text": "Kabir, Factory A scored 90% pass rate and Factory B scored 70%. Can't we say the company average pass rate is (90 + 70) / 2 = 80%?",
+          "concept_highlight": "Simple Mean Assumption"
+        },
+        {
+          "speaker": "Kabir",
+          "speech_text": "Hold on, Meera! How many items did each factory test? Factory A tested 10 items, while Factory B tested 1,000 items!",
+          "concept_highlight": "Sample Size Disparity"
+        },
+        {
+          "speaker": "Meera",
+          "speech_text": "Oh! Factory B's 70% applies to 1,000 items, so total passes are 9 + 700 = 709 out of 1,010 total items!",
+          "concept_highlight": "Weighted Contribution"
+        },
+        {
+          "speaker": "Kabir",
+          "speech_text": "Exactly! 709 / 1010 is 70.2%, not 80%! That is why weighted arithmetic mean is mandatory for unequal groups.",
+          "concept_highlight": "Weighted Arithmetic Mean Formula"
+        }
+      ]
+    }
+  ],
+  "toggleable_stem_lab_drawers": [
+    {
+      "drawer_id": "lab_drawer_10_1",
+      "drawer_title": "Interactive Weighted Mean & Stacked Bar Simulator",
+      "is_expanded_default": true,
+      "interactive_controls": [
+        {
+          "control_id": "group1_size",
+          "label": "Group 1 Size (w1)",
+          "type": "slider",
+          "min": 1,
+          "max": 1000,
+          "default": 100
+        },
+        {
+          "control_id": "group1_val",
+          "label": "Group 1 Mean (x1)",
+          "type": "slider",
+          "min": 0,
+          "max": 100,
+          "default": 85
+        },
+        {
+          "control_id": "group2_size",
+          "label": "Group 2 Size (w2)",
+          "type": "slider",
+          "min": 1,
+          "max": 1000,
+          "default": 900
+        },
+        {
+          "control_id": "group2_val",
+          "label": "Group 2 Mean (x2)",
+          "type": "slider",
+          "min": 0,
+          "max": 100,
+          "default": 65
+        }
+      ],
+      "realtime_engine_output": {
+        "simple_mean": "(x1 + x2) / 2",
+        "weighted_mean": "(w1*x1 + w2*x2) / (w1 + w2)",
+        "chart_toggle": "Switch between Absolute Stacked Bar and 100% Normalized Stacked Bar"
+      }
+    }
+  ],
+  "formula_rule_engine": [
+    {
+      "rule_id": "f_rule_10_1",
+      "rule_name": "Weighted Arithmetic Mean Formula",
+      "latex_expression": "\\bar{x}_w = \\frac{\\sum_{i=1}^{n} w_i x_i}{\\sum_{i=1}^{n} w_i}",
+      "variables": [
+        {
+          "symbol": "w_i",
+          "description": "Weight / Group Size / Frequency",
+          "type": "Positive Real"
+        },
+        {
+          "symbol": "x_i",
+          "description": "Group Mean / Value",
+          "type": "Real"
+        }
+      ],
+      "edge_cases": "When all w_i are equal, \\bar{x}_w simplifies to standard arithmetic mean \\bar{x}."
+    }
+  ],
+  "comparison_tables": [
+    {
+      "table_title": "Simple Mean vs Weighted Mean vs Stacked Chart Types",
+      "headers": [
+        "Method / Visualization",
+        "Formula / Focus",
+        "Key Advantage",
+        "Best Used For"
+      ],
+      "rows": [
+        [
+          "Simple Mean",
+          "sum(x_i) / n",
+          "Quick mental calculation",
+          "Equal group sizes / equal item importance"
+        ],
+        [
+          "Weighted Mean",
+          "sum(w_i * x_i) / sum(w_i)",
+          "Mathematically exact aggregate",
+          "Unequal group sizes, grades, gold purity"
+        ],
+        [
+          "Standard Stacked Bar",
+          "Absolute heights stacked",
+          "Shows total magnitude & sub-parts",
+          "Comparing total revenues / expenditures"
+        ],
+        [
+          "100% Stacked Bar",
+          "Bars normalized to 100%",
+          "Isolates relative % proportions",
+          "Comparing budget allocations across years"
+        ]
+      ]
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U02-C10"

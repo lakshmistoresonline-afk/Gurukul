@@ -1,73 +1,67 @@
 {
   "chapter_number": 12,
   "chapter_title": "Earth, Moon, and the Sun",
-  "mind_map": {
-    "root_topic": "Earth, Moon, and the Sun",
-    "branches": [
-      {
-        "theme": "Section 12.1 Celestial Motions and Eclipses",
-        "sub_branches": [
-          {
-            "concept": "12.1 Celestial Motions and Eclipses",
-            "details": [
-              "Anti-clockwise Earth rotation causes Sun to appear rising in East and setting in West. Earth's axial tilt (23.5 deg) combined with revolution creates summer and winter solstices. Eclipses occur when umbra/penumbra shadow cones fall on celestial bodies."
-            ],
-            "evidence_or_examples": [
-              "Indian Institute of Astrophysics (IIA Bengaluru) and Aryabhatta Research Institute of Observational Sciences (ARIES Nainital) track solar, lunar, and deep-space celestial events."
-            ],
-            "key_terms": [
-              "Indian Astronomical Observatories",
-              "Solar Eclipse Alignment",
-              "Lunar Eclipse Alignment"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "Practical Laboratory Manual & Methodology",
-        "sub_branches": [
-          {
-            "concept": "To model solar and lunar eclipse shadow geometries using a torch and spheres.",
-            "details": [
-              "Align torch light, small ball, and large globe in a straight line in a dark room.",
-              "Observe shadow of small ball falling on large globe (Solar Eclipse simulation).",
-              "Re-position large globe between torch and small ball to observe globe shadow covering small ball (Lunar Eclipse simulation).",
-              "Observation: In position 1, small ball blocks light, casting a shadow on globe. In position 2, large globe blocks light, submerging small ball in darkness."
-            ],
-            "evidence_or_examples": [
-              "Eclipses are natural shadow formations resulting from linear alignment of Sun, Earth, and Moon."
-            ],
-            "key_terms": [
-              "Torch (Sun)",
-              "Large globe/ball (Earth)",
-              "Small tennis ball (Moon)",
-              "Darkened room"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "Visual Diagrams, Tabular Data & Glossary",
-        "sub_branches": [
-          {
-            "concept": "Master Glossary & Formulae",
-            "details": [
-              "Solar Eclipse Alignment: Sun --- Moon --- Earth (Moon obstructs solar light).",
-              "Lunar Eclipse Alignment: Sun --- Earth --- Moon (Earth obstructs light reaching Moon)."
-            ],
-            "evidence_or_examples": [
-              "Daytime solar obstruction.",
-              "Nighttime lunar darkening."
-            ],
-            "key_terms": [
-              "New Moon Alignment",
-              "Full Moon Alignment"
-            ]
-          }
-        ]
-      }
-    ]
-  },
+  "root_topic": "Celestial Mechanics, Planetary Rotation & Orbital Eclipses",
+  "branches": [
+    {
+      "theme": "1. Core Principles of Earth, Moon, and the Sun",
+      "sub_branches": [
+        {
+          "topic": "Theoretical Framework",
+          "detail": "Earth rotates West-to-East (anti-clockwise) every 24 hours, making celestial bodies appear to move East-to-West. Grounded in empirical observations and rigorous inquiry.",
+          "node_color": "#38bdf8",
+          "icon": "globe",
+          "tooltip_popover": "Primary principle of Earth, Moon, and the Sun."
+        },
+        {
+          "topic": "Key Definitions",
+          "detail": "Fundamental terminology and concepts governing Chapter 12.",
+          "node_color": "#818cf8",
+          "icon": "book",
+          "tooltip_popover": "Glossary terms for Earth, Moon, and the Sun."
+        }
+      ]
+    },
+    {
+      "theme": "2. Experimental Methods & Activities",
+      "sub_branches": [
+        {
+          "topic": "Lab Activity Setup",
+          "detail": "Step-by-step procedures to test hypotheses in Earth, Moon, and the Sun.",
+          "node_color": "#34d399",
+          "icon": "activity",
+          "tooltip_popover": "Practical activity for Earth, Moon, and the Sun."
+        },
+        {
+          "topic": "Empirical Observations",
+          "detail": "Data recording, variable control, and conclusion formulation.",
+          "node_color": "#f43f5e",
+          "icon": "eye",
+          "tooltip_popover": "Lab results and insights."
+        }
+      ]
+    },
+    {
+      "theme": "3. Real-World Applications & Systems",
+      "sub_branches": [
+        {
+          "topic": "Natural Ecosystems",
+          "detail": "How Earth, Moon, and the Sun manifests in nature and biological systems.",
+          "node_color": "#fbbf24",
+          "icon": "globe",
+          "tooltip_popover": "Environmental links."
+        },
+        {
+          "topic": "Modern Technology",
+          "detail": "Eclipses do not occur every month because the Moon's orbit is tilted at ~5 degrees relative to Earth's orbit. Practical technological innovations.",
+          "node_color": "#38bdf8",
+          "icon": "cpu",
+          "tooltip_popover": "Technology applications."
+        }
+      ]
+    }
+  ],
+  "mermaid_syntax": "graph TD;\n  Root[Celestial Mechanics, Planetary Rotation & Orbital Eclipses] --> B1[1. Core Principles];\n  Root --> B2[2. Lab Activities];\n  Root --> B3[3. Applications];\n  B1 --> S1[Theory: Earth rotates West-to-East (an...];\n  B2 --> S2[Experiment Setup];\n  B3 --> S3[Real World: Eclipses do not occur every mo...];",
   "grade": "7",
   "subject": "Science",
   "chapter_id": "G7-SCI-U03-C12"

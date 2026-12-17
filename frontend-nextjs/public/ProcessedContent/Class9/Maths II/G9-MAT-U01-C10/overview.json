@@ -53,6 +53,80 @@
     "Use standard stacked bar charts to compare absolute totals; use 100% stacked bar charts to compare relative budget allocations or proportions.",
     "Percentage concentrations in mixtures follow weighted average principles based on batch masses or volumes."
   ],
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#60a5fa",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 45,
+      "competency_tag": "Statistical Data Combination"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_10_1",
+      "frame_title": "The Simple Average Trap",
+      "visual_description": "Two groups of unequal size (10 students vs 100 students) showing misleading simple averages.",
+      "narration_script": "Taking the arithmetic mean of two group means without weighting produces distorted results when group sizes differ.",
+      "interactive_hotspot_trigger": "hs10_1"
+    },
+    {
+      "frame_id": "frame_10_2",
+      "frame_title": "Applying Weighted Arithmetic Mean",
+      "visual_description": "Formula scale balancing w1*x1 + w2*x2 divided by total weight (w1 + w2).",
+      "narration_script": "The weighted mean correctly scales each component's contribution by its weight or sample size.",
+      "interactive_hotspot_trigger": "hs10_1"
+    },
+    {
+      "frame_id": "frame_10_3",
+      "frame_title": "Standard vs 100% Stacked Bar Charts",
+      "visual_description": "Side-by-side bars: left shows absolute height, right scales all bars to 100%.",
+      "narration_script": "Standard stacked bars highlight absolute totals, while 100% stacked bars isolate proportion allocations.",
+      "interactive_hotspot_trigger": "hs10_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "The Simple Average Trap",
+    "local_video_url": "/studio/videos/the_simple_average_trap.mp4",
+    "duration": "08:10",
+    "presenter_persona": "Data Analyst",
+    "topics_covered": [
+      "Weighted Mean",
+      "Sample Size Weighting",
+      "100% Stacked Bar Charts"
+    ],
+    "thumbnail_asset": "ch10_stacked_bar_comparison.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch10_stacked_bar_comparison.png",
+    "hotspots": [
+      {
+        "id": "hs10_1",
+        "label": "Standard Stacked Bar",
+        "x_percent": 20.0,
+        "y_percent": 40.0,
+        "w_percent": 25.0,
+        "h_percent": 40.0,
+        "popover_tooltip": "Preserves total family expenditure amounts in absolute units."
+      },
+      {
+        "id": "hs10_2",
+        "label": "100% Stacked Bar",
+        "x_percent": 65.0,
+        "y_percent": 40.0,
+        "w_percent": 25.0,
+        "h_percent": 40.0,
+        "popover_tooltip": "Scales all bars to 100% to isolate relative budget percentage allocations."
+      }
+    ]
+  },
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U01-C10",

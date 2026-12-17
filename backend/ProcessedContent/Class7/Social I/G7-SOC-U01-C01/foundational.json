@@ -1,9 +1,120 @@
 {
   "chapter_number": 1,
   "chapter_title": "Geographical Diversity of India",
-  "scrambled_tile_sets": [],
-  "sorting_matrices": [],
-  "editing_checkers": [],
+  "scrambled_tile_sets": [
+    {
+      "set_id": "tile_ch1_1",
+      "prompt": "Unscramble the definition of the Indian Subcontinent",
+      "scrambled_tiles": [
+        "Indian",
+        "The",
+        "Subcontinent",
+        "a",
+        "is",
+        "distinct",
+        "bounded",
+        "landmass",
+        "by",
+        "natural",
+        "barriers"
+      ],
+      "correct_sequence": [
+        "The",
+        "Indian",
+        "Subcontinent",
+        "is",
+        "a",
+        "distinct",
+        "landmass",
+        "bounded",
+        "by",
+        "natural",
+        "barriers"
+      ],
+      "hint": "Start with 'The Indian Subcontinent...'"
+    },
+    {
+      "set_id": "tile_ch1_2",
+      "prompt": "Unscramble the origin of the Himalayas",
+      "scrambled_tiles": [
+        "Himalayas",
+        "were",
+        "tectonic",
+        "formed",
+        "by",
+        "collision",
+        "between",
+        "Indian",
+        "and",
+        "Eurasian",
+        "plates"
+      ],
+      "correct_sequence": [
+        "Himalayas",
+        "were",
+        "formed",
+        "by",
+        "tectonic",
+        "collision",
+        "between",
+        "Indian",
+        "and",
+        "Eurasian",
+        "plates"
+      ],
+      "hint": "Start with 'Himalayas were formed...'"
+    }
+  ],
+  "sorting_matrices": [
+    {
+      "matrix_title": "Classification of India's 5 Physical Zones",
+      "categories": [
+        "Great Mountains",
+        "Northern Plains",
+        "Peninsular Plateau",
+        "Coasts & Islands"
+      ],
+      "items": [
+        {
+          "item_id": "m1_1",
+          "text": "Himalayas & Karakoram Ranges",
+          "correct_category": "Great Mountains"
+        },
+        {
+          "item_id": "m1_2",
+          "text": "Gangetic Alluvial Floodplains",
+          "correct_category": "Northern Plains"
+        },
+        {
+          "item_id": "m1_3",
+          "text": "Deccan Traps & Mineral Belts",
+          "correct_category": "Peninsular Plateau"
+        },
+        {
+          "item_id": "m1_4",
+          "text": "Barren Island & Sundarbans Delta",
+          "correct_category": "Coasts & Islands"
+        }
+      ]
+    }
+  ],
+  "editing_checkers": [
+    {
+      "checker_id": "chk_ch1_1",
+      "passage_with_errors": "India is the third-largest country in the world. The Himalayas were formed by volcanic eruptions.",
+      "corrected_passage": "India is the seventh-largest country in the world. The Himalayas were formed by tectonic collision.",
+      "error_list": [
+        {
+          "error": "third-largest",
+          "correction": "seventh-largest"
+        },
+        {
+          "error": "volcanic eruptions",
+          "correction": "tectonic collision"
+        }
+      ]
+    }
+  ],
   "grade": "7",
   "subject": "Social I",
   "chapter_id": "G7-SOC-U01-C01"

@@ -183,6 +183,135 @@
       "correct_approach": "Remember m mod n extracts strictly the integer remainder."
     }
   ],
+  "scripted_multi_character_dialogues": [
+    {
+      "scene_title": "Euclid vs Aryabhata: Algorithm Speed Race",
+      "setting": "Computer Science Laboratory",
+      "characters": [
+        {
+          "name": "Dev",
+          "role": "Algorithm Student"
+        },
+        {
+          "name": "Prof. Chawla",
+          "role": "Computer Scientist"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "speaker": "Dev",
+          "speech_text": "Prof. Chawla, to find GCD(1000000, 1), Euclidean subtraction requires subtracting 1 one million times!",
+          "concept_highlight": "O(N) Linear Complexity Trap"
+        },
+        {
+          "speaker": "Prof. Chawla",
+          "speech_text": "Spot on, Dev! That's 1,000,000 iterations for subtraction. Now, how does Aryabhata's remainder division method handle it?",
+          "concept_highlight": "Modulo Division Method"
+        },
+        {
+          "speaker": "Dev",
+          "speech_text": "1000000 mod 1 = 0 in a single division step! GCD is 1 in just 1 step!",
+          "concept_highlight": "Logarithmic Compression O(log N)"
+        },
+        {
+          "speaker": "Prof. Chawla",
+          "speech_text": "Remarkable! By using remainder division, Aryabhata reduced linear O(N) step complexity to logarithmic O(log N).",
+          "concept_highlight": "Algorithmic Efficiency"
+        }
+      ]
+    }
+  ],
+  "toggleable_stem_lab_drawers": [
+    {
+      "drawer_id": "lab_drawer_11_1",
+      "drawer_title": "Interactive GCD Algorithm Step Counter",
+      "is_expanded_default": true,
+      "interactive_controls": [
+        {
+          "control_id": "number_m",
+          "label": "First Number (m)",
+          "type": "number",
+          "default": 123456
+        },
+        {
+          "control_id": "number_n",
+          "label": "Second Number (n)",
+          "type": "number",
+          "default": 789
+        }
+      ],
+      "realtime_engine_output": {
+        "euclidean_subtraction_steps": "Calculates total subtraction loop count",
+        "aryabhata_division_steps": "Calculates total remainder division steps",
+        "efficiency_ratio": "Subtraction Steps / Division Steps"
+      }
+    }
+  ],
+  "formula_rule_engine": [
+    {
+      "rule_id": "f_rule_11_1",
+      "rule_name": "Euclidean Subtraction Invariant",
+      "latex_expression": "\\gcd(a, b) = \\gcd(a - b, b) \\quad (a > b)",
+      "variables": [
+        {
+          "symbol": "a",
+          "description": "Larger positive integer",
+          "type": "Integer"
+        },
+        {
+          "symbol": "b",
+          "description": "Smaller positive integer",
+          "type": "Integer"
+        }
+      ],
+      "edge_cases": "When a == b, gcd(a, b) = a."
+    },
+    {
+      "rule_id": "f_rule_11_2",
+      "rule_name": "Aryabhata Remainder Reduction Rule",
+      "latex_expression": "\\gcd(a, b) = \\gcd(b, a \\pmod b)",
+      "variables": [
+        {
+          "symbol": "a \\pmod b",
+          "description": "Remainder of a divided by b",
+          "type": "Integer"
+        }
+      ],
+      "edge_cases": "When remainder r = 0, current divisor b is the Greatest Common Divisor."
+    }
+  ],
+  "comparison_tables": [
+    {
+      "table_title": "Euclidean Subtraction vs Aryabhata Division GCD Algorithms",
+      "headers": [
+        "Property",
+        "Euclidean Subtraction",
+        "Aryabhata Division Method"
+      ],
+      "rows": [
+        [
+          "Operation Type",
+          "Repeated Subtraction Loops",
+          "Modulo Remainder Division"
+        ],
+        [
+          "Time Complexity",
+          "O(N) Linear (worst case for large m/n)",
+          "O(log N) Logarithmic"
+        ],
+        [
+          "Step Count for (10^6, 1)",
+          "1,000,000 steps",
+          "1 step"
+        ],
+        [
+          "Space Complexity",
+          "O(1) Auxiliary Space",
+          "O(1) Auxiliary Space"
+        ]
+      ]
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U01-C11"

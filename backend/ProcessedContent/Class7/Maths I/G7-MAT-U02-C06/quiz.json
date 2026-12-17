@@ -1,128 +1,217 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Number Play",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "In the height line callout puzzle, what number does the tallest person call out?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) 1",
+        "B) 0",
+        "C) Total number of people",
+        "D) 100"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "B) 0",
+      "hint_modal": "Callout = count of taller people ahead.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "Height line rule.",
+        "part2_method": "No one ahead is taller than the tallest person.",
+        "part3_conclusion": "0."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "What is the general algebraic expression for any even integer n?",
+      "options": [
+        "A) 2n + 1",
+        "B) 2n",
+        "C) n + 2",
+        "D) 2n - 3"
+      ],
+      "correct_answer": "B) 2n",
+      "hint_modal": "Multiples of 2.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "Even integer definition.",
+        "part2_method": "2n.",
+        "part3_conclusion": "2n."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "What is the sum of page numbers on two sides of a single loose leaf in a book?",
+      "options": [
+        "A) 4k",
+        "B) 4k - 1",
+        "C) 4k + 2",
+        "D) 2k"
+      ],
+      "correct_answer": "B) 4k - 1",
+      "hint_modal": "Front page (2k-1) + Back page (2k) = 4k - 1.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "Page numbers on a leaf.",
+        "part2_method": "(2k-1) + 2k = 4k - 1.",
+        "part3_conclusion": "4k - 1 (Always ODD)."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "What is the magic constant S of a 3x3 magic square using digits 1 to 9?",
+      "options": [
+        "A) 12",
+        "B) 15",
+        "C) 18",
+        "D) 21"
+      ],
+      "correct_answer": "B) 15",
+      "hint_modal": "Sum of 1-9 is 45; divided by 3 rows.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "Digits 1-9.",
+        "part2_method": "Total sum = 45. 3 rows => 45 / 3 = 15.",
+        "part3_conclusion": "15."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Which parity rule is ALWAYS correct for addition?",
+      "options": [
+        "A) Odd + Odd = Odd",
+        "B) Odd + Odd = Even",
+        "C) Even + Odd = Even",
+        "D) Odd + Even = Odd"
+      ],
+      "correct_answer": "B) Odd + Odd = Even",
+      "hint_modal": "(2a-1) + (2b-1) = 2(a+b-1).",
+      "solution_key": {
+        "part1_given": "Parity algebra.",
+        "part2_method": "Adding two odd numbers yields an even sum.",
+        "part3_conclusion": "Odd + Odd = Even."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "How many total distinct rotations and reflections exist for a 3x3 magic square?",
+      "options": [
+        "A) 4",
+        "B) 6",
+        "C) 8",
+        "D) 12"
+      ],
+      "correct_answer": "C) 8",
+      "hint_modal": "4 rotations * 2 reflections.",
+      "solution_key": {
+        "part1_given": "Symmetry group of a square.",
+        "part2_method": "D4 dihedral group has 8 symmetries.",
+        "part3_conclusion": "8."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In the cryptarithm puzzle AB + AB = CBA, what is the value of digit C?",
+      "options": [
+        "A) 1",
+        "B) 2",
+        "C) 5",
+        "D) 9"
+      ],
+      "correct_answer": "A) 1",
+      "hint_modal": "Sum of two 2-digit numbers is at most 198.",
+      "solution_key": {
+        "part1_given": "AB + AB = CBA.",
+        "part2_method": "Max 2-digit sum = 99 + 99 = 198 => Hundreds digit C = 1.",
+        "part3_conclusion": "C = 1."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Can 5 odd integers add up to 50?",
+      "options": [
+        "A) Yes, always",
+        "B) Yes, if numbers are negative",
+        "C) No, because an odd count of odd numbers is always ODD",
+        "D) Yes, if numbers repeat"
+      ],
+      "correct_answer": "C) No, because an odd count of odd numbers is always ODD",
+      "hint_modal": "5 is an odd count.",
+      "solution_key": {
+        "part1_given": "Sum of 5 odd numbers.",
+        "part2_method": "Odd + Odd + Odd + Odd + Odd = ODD. 50 is EVEN.",
+        "part3_conclusion": "Impossible."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "If the sum of 3 consecutive odd integers is 57, what is the largest integer?",
+      "options": [
+        "A) 17",
+        "B) 19",
+        "C) 21",
+        "D) 23"
+      ],
+      "correct_answer": "C) 21",
+      "hint_modal": "Middle = 57 / 3 = 19. Numbers are 17, 19, 21.",
+      "solution_key": {
+        "part1_given": "Sum = 57.",
+        "part2_method": "Middle = 19. Three numbers: 17, 19, 21. Largest = 21.",
+        "part3_conclusion": "21."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In a height line of 7 children, if the callout sequence from front to back is 0, 1, 2, 3, 4, 5, 6, how are the children arranged?",
+      "options": [
+        "A) Ascending height order",
+        "B) Descending height order",
+        "C) Random order",
+        "D) Equal height"
+      ],
+      "correct_answer": "A) Ascending height order",
+      "hint_modal": "Each person sees everyone ahead of them as taller.",
+      "solution_key": {
+        "part1_given": "Callouts 0, 1, 2, ...",
+        "part2_method": "Person at front sees 0 taller ahead; next sees 1 taller ahead -> arranged shortest to tallest.",
+        "part3_conclusion": "Ascending height order."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch6_number_play_magic_square",
+    "chapter_number": 6,
+    "chapter_title": "Number Play",
+    "title": "Number Play Diagram",
+    "file_name": "ch6_number_play_magic_square.png",
+    "local_url": "/assets/images/ch6_number_play_magic_square.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 6.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U02-C06",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G7-MAT-U02-C06"
 }

@@ -1,150 +1,147 @@
 {
   "chapter_number": 15,
-  "chapter_title": "Real Numbers",
+  "chapter_title": "Appendix 1: Proofs in Mathematics",
   "flashcards": [
     {
-      "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "State the Fundamental Theorem of Arithmetic.",
-      "back_answer": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1501,
+      "level": "Easy",
+      "front_question": "What defines a mathematical statement?",
+      "back_answer": "A sentence that is unambiguously either definitively True or definitively False, but not both.",
+      "ipa_phonetic_guide": "/ˌmæθ.əˈmæt.ɪ.kəl ˈsteɪt.mənt/",
+      "visual_icon": "scale",
+      "mnemonic": "STMT: Strict Truth Measurement Testing.",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     },
     {
-      "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "What is the mathematical relationship between the HCF, LCM, and product of two positive integers a and b?",
-      "back_answer": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1502,
+      "level": "Medium",
+      "front_question": "How does Proof by Contradiction work?",
+      "back_answer": "Assume the negation (~P) is true, derive a logical impossibility, and conclude P must be true.",
+      "ipa_phonetic_guide": "/pruːf baɪ ˌkɒn.trəˈdɪk.ʃən/",
+      "visual_icon": "alert-triangle",
+      "mnemonic": "Assume False -> Reach Absurdity -> Claim True!",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     },
     {
-      "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "If p is a prime number and p divides a^2 (where a is a positive integer), what can be concluded about p and a?",
-      "back_answer": "By Theorem 1.2, if a prime p divides a^2, then p must also divide a.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1503,
+      "level": "Medium",
+      "front_question": "What is the converse of a conditional statement 'If P then Q'?",
+      "back_answer": "'If Q then P' (interchanging the hypothesis P and conclusion Q).",
+      "ipa_phonetic_guide": "/ˈkɒn.vɜːs/",
+      "visual_icon": "repeat",
+      "mnemonic": "Flip P and Q around the arrow.",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     },
     {
-      "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Explain why 6^n cannot end with the digit 0 for any natural number n.",
-      "back_answer": "For a number to end in digit 0, its prime factorisation must contain the prime factor 5. Since 6^n = (2 × 3)^n = 2^n × 3^n, its prime factors are only 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 cannot be a factor, so 6^n never ends in 0.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1504,
+      "level": "Hard",
+      "front_question": "What is the contrapositive of 'If P then Q'?",
+      "back_answer": "'If NOT Q then NOT P' (always logically equivalent to the original statement).",
+      "ipa_phonetic_guide": "/ˌkɒn.trəˈpɒz.ɪ.tɪv/",
+      "visual_icon": "git-commit",
+      "mnemonic": "Negate both AND swap order!",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     },
     {
-      "card_id": 5,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Outline the proof by contradiction strategy used to prove √2 is irrational.",
-      "back_answer": "Assume √2 is rational, i.e., √2 = a/b where a and b are coprime integers. Squaring gives a^2 = 2b^2, meaning 2 divides a^2 and thus 2 divides a. Writing a = 2c gives 4c^2 = 2b^2 => b^2 = 2c^2, so 2 divides b. This contradicts that a and b are coprime, proving √2 is irrational.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1505,
+      "level": "Medium",
+      "front_question": "Why is proof by contradiction required for √2 irrationality?",
+      "back_answer": "Because you cannot list infinitely many non-repeating decimals; assuming √2 = p/q leads to a common factor contradiction.",
+      "ipa_phonetic_guide": "/ɪˈræʃ.ən.əl/",
+      "visual_icon": "divide",
+      "mnemonic": "p/q co-primes break when 2 divides both!",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     },
     {
-      "card_id": 6,
-      "level": "Conceptual Understanding",
-      "front_question": "Find the HCF and LCM of 96 and 404 using the prime factorisation method.",
-      "back_answer": "Prime factorisations: 96 = 2^5 × 3, 404 = 2^2 × 101. HCF is the product of smallest powers of common factors: HCF = 2^2 = 4. LCM = (96 × 404) / 4 = 9696.",
-      "ipa_phonetic_guide": "/mæθəˈmætɪks/",
-      "visual_icon": "help-circle",
-      "mnemonic": "Recall key terms and formulas step-by-step.",
+      "card_id": 1506,
+      "level": "Easy",
+      "front_question": "What is an axiom in mathematics?",
+      "back_answer": "A self-evident truth accepted without formal proof as a foundational starting point for deduction.",
+      "ipa_phonetic_guide": "/ˈæk.si.əm/",
+      "visual_icon": "check-circle",
+      "mnemonic": "Axiom = Accepted Starting Fact.",
       "sm2_grading_buttons": [
         {
-          "label": "Easy",
-          "quality_score": 5
+          "label": "Again (1)",
+          "quality_score": 1
         },
         {
-          "label": "Medium",
+          "label": "Good (3)",
           "quality_score": 3
         },
         {
-          "label": "Hard",
-          "quality_score": 1
+          "label": "Easy (5)",
+          "quality_score": 5
         }
       ]
     }
   ],
   "grade": "10",
   "subject": "Maths",
-  "chapter_id": "G10-MAT-U05-C15",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G10-MAT-U05-C15"
 }

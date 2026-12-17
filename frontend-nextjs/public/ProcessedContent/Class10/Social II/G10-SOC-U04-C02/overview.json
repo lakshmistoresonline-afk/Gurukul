@@ -1,61 +1,100 @@
 {
   "chapter_number": 2,
   "chapter_title": "Sectors of the Indian Economy",
-  "executive_summary": "Economic activities are classified into Primary, Secondary, and Tertiary sectors. In India, while Tertiary GDP share grew to over 50%, agricultural labor remained stuck at over 44%, creating disguised unemployment.",
-  "storyboard": [
+  "unit_or_theme": "Structure & Employment in Indian Economy",
+  "executive_summary": "Economic activities are grouped into Primary (agriculture, mining), Secondary (manufacturing), and Tertiary (services). While the Tertiary sector leads GDP contribution (>50%), Agriculture continues to employ over 44% of the labor force, causing disguised unemployment. Work environments are split between Organised (formal security, legal benefits) and Unorganised (informal, insecure, low-paying) sectors.",
+  "storyboards": [
     {
-      "frame_id": 1,
-      "title": "The Three Economic Sectors",
-      "description": "Following cotton from farm harvest (Primary) to fabric weaving (Secondary) to retail shop sale (Tertiary).",
-      "key_takeaway": "Sectors are highly interdependent."
+      "scene_number": 1,
+      "title": "Sectoral Production Chain",
+      "visual_description": "Farmer harvesting cotton -> Mill turning yarn into fabric -> Retailer selling garments in a city showroom.",
+      "narration_script": "All three sectors are tightly interdependent; primary harvest feeds secondary factories, backed by tertiary transport and banking.",
+      "interactive_hotspot_ref": "h2_1"
     },
     {
-      "frame_id": 2,
-      "title": "Disguised Unemployment in Farming",
-      "description": "Depicting Laxmi's family of 5 working a 2-hectare plot where 2 members produce zero marginal yield.",
-      "key_takeaway": "Underemployment hides surplus labor in agriculture."
-    }
-  ],
-  "video_embeds": [
+      "scene_number": 2,
+      "title": "GDP Calculation & Final Goods",
+      "visual_description": "Wheat farmer selling grain to flour mill, flour sold to baker, baker selling biscuit packet for ₹60.",
+      "narration_script": "To prevent double counting, only final goods like biscuit packets are counted in national GDP.",
+      "interactive_hotspot_ref": "h2_2"
+    },
     {
-      "video_id": "vid_ch2_01",
-      "title": "Organised vs Unorganised Sectors & MGNREGA",
-      "duration": "05:15",
-      "video_url": "media/video_ch2_sectors.mp4",
-      "transcript_summary": "Contrasts Kanta's formal job benefits with Kamal's informal vulnerability, explaining MGNREGA 2005 legal guarantees."
+      "scene_number": 3,
+      "title": "The Disguised Unemployment Dilemma",
+      "visual_description": "Laxmi's 2-hectare plot where 5 family members work simultaneously on tasks needing only 2 people.",
+      "narration_script": "When 5 people do work meant for 2, marginal productivity is zero—underemployment hides surplus farm labor.",
+      "interactive_hotspot_ref": "h2_3"
+    },
+    {
+      "scene_number": 4,
+      "title": "Organised vs Unorganised Workers",
+      "visual_description": "Kanta receiving formal monthly appointment letter & PF vs Kamal working 12 hours at a corner store without paid leave.",
+      "narration_script": "Organised workers enjoy statutory safety and regular wages; unorganised laborers require urgent legal protection.",
+      "interactive_hotspot_ref": "h2_4"
     }
-  ],
-  "hotspot_overlays": {
-    "image_url": "ch2_sectors.png",
-    "aspect_ratio": "16:9",
-    "hotspots": [
-      {
-        "id": "h2_1",
-        "x_percent": 5.0,
-        "y_percent": 22.0,
-        "w_percent": 40.0,
-        "h_percent": 32.0,
-        "popover_title": "Three Sectors & Interdependence",
-        "popover_content": "Primary extracts natural goods, Secondary manufactures processed items, Tertiary provides transport, banking, and trade services."
-      }
-    ]
-  },
-  "key_terms": [
-    "Primary Sector",
-    "Secondary Sector",
-    "Tertiary Sector",
-    "Gross Domestic Product",
-    "Disguised Unemployment",
-    "Organised Sector",
-    "Unorganised Sector",
-    "MGNREGA 2005"
   ],
   "key_takeaways": [
-    "GDP includes final goods only to avoid double counting.",
-    "Primary sector retains excess labor with low GDP contribution.",
-    "MGNREGA 2005 guarantees 100 days of rural wage employment.",
-    "Public sector provides essential infrastructure driven by social welfare."
+    "Primary (extraction), Secondary (manufacturing), and Tertiary (services) sectors are interdependent.",
+    "GDP measures total market value of final goods and services to prevent double counting of intermediate goods.",
+    "India's Tertiary sector dominates GDP (>50%), but Primary agriculture still employs >44% of the labor force.",
+    "Disguised unemployment occurs when more workers are engaged than required; marginal output is zero.",
+    "Organised sector offers statutory job security, fixed hours, and PF; Unorganised sector lacks safety.",
+    "MGNREGA 2005 guarantees 100 days of rural statutory wage work under the legal 'Right to Work'."
   ],
+  "hotspot_overlays": [
+    {
+      "id": "h2_1",
+      "label": "1. Economic Sectors & Interdependence",
+      "x_percent": 5.0,
+      "y_percent": 22.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Primary, Secondary & Tertiary Interdependence",
+      "tooltip_explanation": "Cotton farming -> Fabric weaving -> Transport & Retail distribution"
+    },
+    {
+      "id": "h2_2",
+      "label": "2. GDP & Employment Discrepancy",
+      "x_percent": 55.0,
+      "y_percent": 22.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Sectoral Share Discrepancy",
+      "tooltip_explanation": "Tertiary sector generates >50% GDP; Primary retains >44% workforce for <16% GDP"
+    },
+    {
+      "id": "h2_3",
+      "label": "3. Employment: Organised vs Unorganised",
+      "x_percent": 5.0,
+      "y_percent": 62.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Labor Conditions & Disguised Unemployment",
+      "tooltip_explanation": "Kanta (Organised formal security) vs Kamal (Unorganised vulnerability); Laxmi's farm"
+    },
+    {
+      "id": "h2_4",
+      "label": "4. Asset Ownership & Social Safety",
+      "x_percent": 55.0,
+      "y_percent": 62.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Public vs Private Sector & MGNREGA 2005",
+      "tooltip_explanation": "Public welfare (Railways) vs Private profit (TATA); MGNREGA 100-day Right to Work"
+    }
+  ],
+  "video_embed": {
+    "video_title": "The Employment Puzzle",
+    "duration": "04:30",
+    "source_pdf": "jess202.pdf",
+    "key_topics": [
+      "Primary, Secondary & Tertiary Sectors",
+      "GDP Share vs Employment Share Discrepancy",
+      "Disguised Unemployment",
+      "Organised vs Unorganised Employment",
+      "MGNREGA 2005 Right to Work"
+    ]
+  },
   "grade": "10",
   "subject": "Social II",
   "chapter_id": "G10-SOC-U04-C02",

@@ -80,36 +80,105 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Philosophical Parallels: Tagore, Gibran & Yeats",
+        "sub_branches": [
+          {
+            "concept": "Grief, Joy & Spiritual Love",
+            "details": [
+              "Kahlil Gibran's insight that joy and sorrow are inseparable.",
+              "Rabindranath Tagore's metaphor: death is putting out the lamp because dawn has come.",
+              "Yeats's dialogue on divine love transcending external beauty."
+            ],
+            "evidence_or_examples": [
+              "'A death is not the extinguishing of a light, but the putting out of the lamp because the dawn has come.'"
+            ],
+            "key_terms": [
+              "Inseparable Joy/Sorrow",
+              "Lamp & Dawn",
+              "Divine Love"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_8",
-      "label": "The Sermon at Benares (including 'For Anne Gregory')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch8_root",
+      "label": "Chapter 8: Enlightenment, Universal Mortality & Pure Love",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "The Sermon at Benares (including 'For Anne Gregory')",
       "parent_id": null
     },
     {
-      "id": "node_b1_8",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_8"
+      "id": "ch8_b1",
+      "label": "Prose Narrative: The Sermon at Benares",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Narrative: The Sermon at Benares",
+      "parent_id": "ch8_root"
     },
     {
-      "id": "node_b2_8",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_8"
+      "id": "ch8_b1_s1",
+      "label": "Siddhartha Gautama's Renunciation and Enlightenment",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Prince Siddhartha is shielded from life's miseries until age 25, when he sees four sights: a sick man, an aged man, a funeral procession, and a begging monk. | Renounces royalty, wanders for 7 years, meditates under a peepal tree (Bodhi Tree) for 7 days at Bodh Gaya, and becomes the Buddha.",
+      "parent_id": "ch8_b1"
+    },
+    {
+      "id": "ch8_b1_s2",
+      "label": "Kisa Gotami and the Parable of Mustard Seeds",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Kisa Gotami's only son dies; grief-stricken, she seeks medicine to revive him. | Buddha instructs her to fetch mustard seeds from a home where no parent, child, husband, or friend has ever died.",
+      "parent_id": "ch8_b1"
+    },
+    {
+      "id": "ch8_b1_s3",
+      "label": "Core Sermon on Universal Impermanence",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Sitting by the road watching city lights flicker out, Gotami realizes human lives flicker and extinguish similarly. | Buddha teaches that life of mortals is brief and combined with pain.",
+      "parent_id": "ch8_b1"
+    },
+    {
+      "id": "ch8_b2",
+      "label": "Poetic Study: For Anne Gregory by W.B. Yeats",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: For Anne Gregory by W.B. Yeats",
+      "parent_id": "ch8_root"
+    },
+    {
+      "id": "ch8_b2_s1",
+      "label": "Physical Beauty vs Divine Love",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "A young man tells Anne Gregory that suitors love her for her striking golden hair ('honey-coloured ramparts') rather than her inner self. | Anne suggests she can dye her hair brown, black, or carrot so men love her character alone.",
+      "parent_id": "ch8_b2"
+    },
+    {
+      "id": "ch8_b3",
+      "label": "Philosophical Parallels: Tagore, Gibran & Yeats",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Philosophical Parallels: Tagore, Gibran & Yeats",
+      "parent_id": "ch8_root"
+    },
+    {
+      "id": "ch8_b3_s1",
+      "label": "Grief, Joy & Spiritual Love",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Kahlil Gibran's insight that joy and sorrow are inseparable. | Rabindranath Tagore's metaphor: death is putting out the lamp because dawn has come.",
+      "parent_id": "ch8_b3"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_8[The Sermon at Benares (including 'For Anne Gregory')] --> B1_8[Key Concepts];\n  Root_8 --> B2_8[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch8_root[\"Chapter 8: Enlightenment, Universal Mortality & Pure Love\"]\n  ch8_root --> ch8_b1[\"Prose Narrative: The Sermon at Benares\"]\n  ch8_b1 --> ch8_b1_s1[\"Siddhartha Gautama's Renunciation and Enlightenment\"]\n  ch8_b1 --> ch8_b1_s2[\"Kisa Gotami and the Parable of Mustard Seeds\"]\n  ch8_b1 --> ch8_b1_s3[\"Core Sermon on Universal Impermanence\"]\n  ch8_root --> ch8_b2[\"Poetic Study: For Anne Gregory by W.B. Yeats\"]\n  ch8_b2 --> ch8_b2_s1[\"Physical Beauty vs Divine Love\"]\n  ch8_root --> ch8_b3[\"Philosophical Parallels: Tagore, Gibran & Yeats\"]\n  ch8_b3 --> ch8_b3_s1[\"Grief, Joy & Spiritual Love\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U01-C08"

@@ -79,36 +79,105 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Literary Craft: Child Perspective & Parody Ballad",
+        "sub_branches": [
+          {
+            "concept": "Translation, Illustration & Poetic Parody",
+            "details": [
+              "Tamil translation by K. S. Sundaram with illustrations by R. K. Laxman.",
+              "Eight-year-old sensory focalization (gleaming bus, tiny specs of trains, thoroughfare shops).",
+              "Ogden Nash's parody ballad combining colloquial prosy lines with unexpected rhyme."
+            ],
+            "evidence_or_examples": [
+              "'He went at the pirate like a robin at a worm.'"
+            ],
+            "key_terms": [
+              "Child Focalization",
+              "R. K. Laxman",
+              "Parody Ballad"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_7",
-      "label": "Madam Rides the Bus (including 'The Tale of Custard the Dragon')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch7_root",
+      "label": "Chapter 7: Independence, Initiation into Life/Death & True Heroism",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "Madam Rides the Bus (including 'The Tale of Custard the Dragon')",
       "parent_id": null
     },
     {
-      "id": "node_b1_7",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_7"
+      "id": "ch7_b1",
+      "label": "Prose Narrative: Madam Rides the Bus by Vallikkannan",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Narrative: Madam Rides the Bus by Vallikkannan",
+      "parent_id": "ch7_root"
     },
     {
-      "id": "node_b2_7",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_7"
+      "id": "ch7_b1_s1",
+      "label": "Valli's Desire, Budgeting & Logistics",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "8-year-old Valli's strongest desire is to ride the bus running between her village and the nearest town (6 miles away). | Calculates logistics: 30 paise fare one way (60 paise round trip), 45 minutes trip duration.",
+      "parent_id": "ch7_b1"
+    },
+    {
+      "id": "ch7_b1_s2",
+      "label": "The Bus Journey and Independent Persona",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Boards the 1:00 PM bus independently; proudly rejects help from the conductor, who humorously calls her 'Madam'. | Stands on her seat to enjoy views of green fields, palm trees, and mountains.",
+      "parent_id": "ch7_b1"
+    },
+    {
+      "id": "ch7_b1_s3",
+      "label": "Encounter with Mortality",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "In town, Valli stays in her seat and pays 30 paise for the return journey. | On the return trip, she sees the same cow lying dead on the roadside, struck by a fast vehicle.",
+      "parent_id": "ch7_b1"
+    },
+    {
+      "id": "ch7_b2",
+      "label": "Poetic Study: The Tale of Custard the Dragon by Ogden Nash",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: The Tale of Custard the Dragon by Ogden Nash",
+      "parent_id": "ch7_root"
+    },
+    {
+      "id": "ch7_b2_s1",
+      "label": "Subversion of Heroism in Comic Ballad",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Belinda lives with pets who boast of courage: Ink (kitten) and Blink (mouse) chase lions down stairs; Mustard (dog) is brave as a enraged tiger; Custard (dragon) cries for a safe cage. | An armed pirate attacks the house; all boastful pets panic and flee.",
+      "parent_id": "ch7_b2"
+    },
+    {
+      "id": "ch7_b3",
+      "label": "Literary Craft: Child Perspective & Parody Ballad",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Literary Craft: Child Perspective & Parody Ballad",
+      "parent_id": "ch7_root"
+    },
+    {
+      "id": "ch7_b3_s1",
+      "label": "Translation, Illustration & Poetic Parody",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Tamil translation by K. S. Sundaram with illustrations by R. K. Laxman. | Eight-year-old sensory focalization (gleaming bus, tiny specs of trains, thoroughfare shops).",
+      "parent_id": "ch7_b3"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_7[Madam Rides the Bus (including 'The Tale of Custard the Dragon')] --> B1_7[Key Concepts];\n  Root_7 --> B2_7[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch7_root[\"Chapter 7: Independence, Initiation into Life/Death & True Heroism\"]\n  ch7_root --> ch7_b1[\"Prose Narrative: Madam Rides the Bus by Vallikkannan\"]\n  ch7_b1 --> ch7_b1_s1[\"Valli's Desire, Budgeting & Logistics\"]\n  ch7_b1 --> ch7_b1_s2[\"The Bus Journey and Independent Persona\"]\n  ch7_b1 --> ch7_b1_s3[\"Encounter with Mortality\"]\n  ch7_root --> ch7_b2[\"Poetic Study: The Tale of Custard the Dragon by Ogden Nash\"]\n  ch7_b2 --> ch7_b2_s1[\"Subversion of Heroism in Comic Ballad\"]\n  ch7_root --> ch7_b3[\"Literary Craft: Child Perspective & Parody Ballad\"]\n  ch7_b3 --> ch7_b3_s1[\"Translation, Illustration & Poetic Parody\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U05-C07"

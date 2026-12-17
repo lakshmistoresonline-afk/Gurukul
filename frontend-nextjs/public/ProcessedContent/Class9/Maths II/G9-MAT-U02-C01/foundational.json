@@ -605,6 +605,217 @@
     "duplicate_free": true,
     "source_grounded": true
   },
+  "gamified_playground": {
+    "combo_multipliers": {
+      "streak_3_multiplier": "1.5x XP",
+      "streak_5_multiplier": "2.0x XP",
+      "streak_10_multiplier": "3.0x XP",
+      "perfect_round_bonus": "500 Gold Coins"
+    },
+    "scrambled_tile_sets": [
+      {
+        "challenge_id": "tile_ch9_1",
+        "title": "Unscramble: Conditional Implication Definition",
+        "topic": "Logic",
+        "scrambled_tiles": [
+          "If P is true,",
+          "is the foundation of",
+          "then Q must follow,",
+          "mathematical implication."
+        ],
+        "correct_ordered_sequence": [
+          "If P is true,",
+          "then Q must follow,",
+          "is the foundation of",
+          "mathematical implication."
+        ],
+        "hint": "Start with the premise condition (If P is true...)"
+      },
+      {
+        "challenge_id": "tile_ch10_1",
+        "title": "Unscramble: Weighted Mean Formula",
+        "topic": "Data Combination",
+        "scrambled_tiles": [
+          "divided by",
+          "sum of all weights.",
+          "The sum of (weight * value)",
+          "gives the weighted mean"
+        ],
+        "correct_ordered_sequence": [
+          "The sum of (weight * value)",
+          "divided by",
+          "sum of all weights.",
+          "gives the weighted mean"
+        ],
+        "hint": "Numerator is sum of weight-value products."
+      },
+      {
+        "challenge_id": "tile_ch11_1",
+        "title": "Unscramble: Aryabhata Remainder Invariant",
+        "topic": "Algorithms",
+        "scrambled_tiles": [
+          "gcd(a, b)",
+          "is equal to",
+          "gcd(b, a mod b)",
+          "until remainder is zero."
+        ],
+        "correct_ordered_sequence": [
+          "gcd(a, b)",
+          "is equal to",
+          "gcd(b, a mod b)",
+          "until remainder is zero."
+        ],
+        "hint": "GCD of (a, b) equals GCD of (b, remainder)."
+      },
+      {
+        "challenge_id": "tile_ch12_1",
+        "title": "Unscramble: Varignon Parallelogram Theorem",
+        "topic": "Quadrilaterals",
+        "scrambled_tiles": [
+          "Midpoints of any quadrilateral",
+          "always form a parallelogram",
+          "whose area is exactly",
+          "half the original polygon."
+        ],
+        "correct_ordered_sequence": [
+          "Midpoints of any quadrilateral",
+          "always form a parallelogram",
+          "whose area is exactly",
+          "half the original polygon."
+        ],
+        "hint": "Start with midpoints of any quadrilateral."
+      },
+      {
+        "challenge_id": "tile_ch13_1",
+        "title": "Unscramble: Unique Solution Condition",
+        "topic": "Linear Systems",
+        "scrambled_tiles": [
+          "Two lines intersect at one point",
+          "if and only if",
+          "ratio a1/a2",
+          "is not equal to b1/b2."
+        ],
+        "correct_ordered_sequence": [
+          "Two lines intersect at one point",
+          "if and only if",
+          "ratio a1/a2",
+          "is not equal to b1/b2."
+        ],
+        "hint": "Check coefficient ratio inequality."
+      },
+      {
+        "challenge_id": "tile_ch14_1",
+        "title": "Unscramble: Archimedes Ratio Theorem",
+        "topic": "3D Mensuration",
+        "scrambled_tiles": [
+          "Cone, Sphere, and Cylinder",
+          "with height equal to diameter",
+          "have volumes in ratio",
+          "1 : 2 : 3."
+        ],
+        "correct_ordered_sequence": [
+          "Cone, Sphere, and Cylinder",
+          "with height equal to diameter",
+          "have volumes in ratio",
+          "1 : 2 : 3."
+        ],
+        "hint": "Start with the 3 solid types."
+      }
+    ],
+    "sorting_matrices": [
+      {
+        "matrix_id": "sort_matrix_1",
+        "matrix_title": "Classify Linear Systems Behavior",
+        "categories": [
+          "Unique Solution (Intersecting)",
+          "No Solution (Parallel)",
+          "Infinitely Many (Coincident)"
+        ],
+        "items_to_sort": [
+          {
+            "item": "a1/a2 != b1/b2",
+            "correct_category": "Unique Solution (Intersecting)"
+          },
+          {
+            "item": "a1/a2 = b1/b2 != c1/c2",
+            "correct_category": "No Solution (Parallel)"
+          },
+          {
+            "item": "a1/a2 = b1/b2 = c1/c2",
+            "correct_category": "Infinitely Many (Coincident)"
+          },
+          {
+            "item": "Lines cross at exactly one coordinate (x,y)",
+            "correct_category": "Unique Solution (Intersecting)"
+          },
+          {
+            "item": "Railway tracks on a plane that never meet",
+            "correct_category": "No Solution (Parallel)"
+          },
+          {
+            "item": "Two equations representing the exact same line",
+            "correct_category": "Infinitely Many (Coincident)"
+          }
+        ]
+      },
+      {
+        "matrix_id": "sort_matrix_2",
+        "matrix_title": "Classify 3D Surface Area Types",
+        "categories": [
+          "Curved Surface Area (CSA)",
+          "Total Surface Area (TSA)"
+        ],
+        "items_to_sort": [
+          {
+            "item": "2 * pi * r * h (Cylinder)",
+            "correct_category": "Curved Surface Area (CSA)"
+          },
+          {
+            "item": "2 * pi * r * (r + h) (Cylinder)",
+            "correct_category": "Total Surface Area (TSA)"
+          },
+          {
+            "item": "pi * r * l (Cone)",
+            "correct_category": "Curved Surface Area (CSA)"
+          },
+          {
+            "item": "pi * r * (r + l) (Cone)",
+            "correct_category": "Total Surface Area (TSA)"
+          },
+          {
+            "item": "4 * pi * r^2 (Sphere)",
+            "correct_category": "Total Surface Area (TSA)"
+          },
+          {
+            "item": "2 * pi * r^2 (Hemisphere)",
+            "correct_category": "Curved Surface Area (CSA)"
+          }
+        ]
+      }
+    ],
+    "real_time_editing_checkers": [
+      {
+        "checker_id": "checker_1",
+        "title": "Equation Normalizer (ax + by + c = 0)",
+        "input_placeholder": "e.g. 2x = 3y - 12",
+        "validation_rules": [
+          "Move all terms to LHS",
+          "Ensure coefficients a, b, c are integers",
+          "Calculate GCD of (a, b, c)"
+        ],
+        "sample_output": "2x - 3y + 12 = 0 | a=2, b=-3, c=12"
+      },
+      {
+        "checker_id": "checker_2",
+        "title": "GCD Step Efficiency Evaluator",
+        "input_placeholder": "Enter pair: m, n",
+        "validation_rules": [
+          "Compare Euclidean Subtraction steps vs Aryabhata Modulo steps"
+        ],
+        "sample_output": "m=1000, n=3 -> Subtraction: 334 steps | Modulo: 2 steps"
+      }
+    ]
+  },
   "grade": "9",
   "chapter_id": "G9-MAT-U02-C01",
   "chapter_number": 1,

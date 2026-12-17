@@ -84,6 +84,76 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 11: World of Algorithms] --> B[Algorithm Definition]\n    A --> C[Euclidean Subtraction GCD]\n    A --> D[Aryabhata Remainder Division]\n    \n    B --> B1[Deterministic Step Procedure]\n    C --> C1[gcd(a,b) = gcd(a-b,b) | O(N)]\n    D --> D1[gcd(a,b) = gcd(b, a mod b) | O(log N)]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_11_root",
+      "label": "Chapter 11: World of Algorithms",
+      "node_color": "#34d399",
+      "icon": "cpu",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Algorithmic Logic",
+        "description": "Step-by-step procedures and complexity reduction.",
+        "formula": "O(N) -> O(\\log N)",
+        "example": "Greatest Common Divisor algorithms"
+      }
+    },
+    {
+      "id": "node_11_sub",
+      "label": "Euclidean Subtraction",
+      "node_color": "#f59e0b",
+      "icon": "minus-circle",
+      "position": {
+        "x": 220,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Subtraction GCD",
+        "description": "Iterative subtraction loops.",
+        "formula": "\\gcd(a,b) = \\gcd(a-b, b)",
+        "example": "10^6 - 1 subtractions"
+      }
+    },
+    {
+      "id": "node_11_div",
+      "label": "Aryabhata Remainder GCD",
+      "node_color": "#10b981",
+      "icon": "percent",
+      "position": {
+        "x": 580,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Modulo Remainder GCD",
+        "description": "Logarithmic remainder division method.",
+        "formula": "\\gcd(a,b) = \\gcd(b, a \\pmod b)",
+        "example": "1 division step for (10^6, 1)"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e11_1",
+      "source": "node_11_root",
+      "target": "node_11_sub",
+      "label": "linear procedure",
+      "animated": false
+    },
+    {
+      "id": "e11_2",
+      "source": "node_11_root",
+      "target": "node_11_div",
+      "label": "optimized procedure",
+      "animated": true
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U03-C11"

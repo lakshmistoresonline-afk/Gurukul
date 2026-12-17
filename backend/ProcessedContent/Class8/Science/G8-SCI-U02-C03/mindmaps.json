@@ -1,50 +1,110 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "Health: The Ultimate Treasure",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch3",
+    "label": "Health: The Ultimate Treasure",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Examines holistic physical, mental, and social health according to WHO and traditional Ayurveda. Distinguishes communicable and non-communicable diseases, vector transmission by mosquitoes, and immunization mechanics.",
+    "children": [
+      {
+        "id": "branch_ch3_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Health: The Ultimate Treasure",
+        "children": [
+          {
+            "id": "leaf_ch3_1_1",
+            "label": "Communicable Disease",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Infectious illness transmissible from an infected host or vector to a healthy individual."
+          },
+          {
+            "id": "leaf_ch3_1_2",
+            "label": "Vector",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Organism (e.g. mosquito, housefly) that carries and transmits pathogens to humans."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch3_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 3.3: Survey of Mosquito Breeding Dynamics in Standing Water",
+        "children": [
+          {
+            "id": "leaf_ch3_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Inspect residential surroundings for standing water in coolers, open drains, and discarded tires. Identify mosquito larvae. Propose oil film drainage."
+          },
+          {
+            "id": "leaf_ch3_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Stagnant water harbors active larvae of Anopheles and Aedes mosquitoes."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch3_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch3_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Health is a complete state of physical, mental, and social well-being, not merely the absence of disease."
+          },
+          {
+            "id": "leaf_ch3_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Symptoms are subjective patient feelings; signs are objective measurable clinical metrics."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Health: The Ultimate Treasure] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Communicable Disease]\n  C1 --> V2[Vector]\n  C2 --> L1[Activity 3.3: Survey of Mosquito Breeding Dynamics in Standing Water]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch3_media_01",
+    "chapter_number": 3,
+    "chapter_title": "Health: The Ultimate Treasure",
+    "title": "Health: The Ultimate Treasure Visual Map",
+    "url": "/assets/images/ch3_health_and_disease.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Human Health, Immunology & Disease",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch3_01",
+        "title": "Communicable Disease",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Infectious illness transmissible from an infected host or vector to a healthy individual."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U02-C03",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G8-SCI-U02-C03"
 }

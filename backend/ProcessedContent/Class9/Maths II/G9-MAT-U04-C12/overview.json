@@ -1,92 +1,160 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Propositions and their Converses",
-  "core_summary": "Introduces formal mathematical logic, conditional statements ('If P then Q'), and their converses ('If Q then P'). Emphasizes that a proposition and its converse are logically distinct statements—the truth of a proposition does not imply the truth of its converse. Establishes the role of counterexamples as a definitive tool for disproving false universal claims across number theory and plane geometry, and investigates bi-conditional equivalence (e.g. Baudhāyana-Pythagoras theorem and its converse).",
+  "chapter_title": "Quadrilaterals",
+  "core_summary": "Investigates the geometry of plane quadrilaterals, establishing classification rules, parallelogram theorems, and midpoint relationships. Covers convex vs. non-convex shapes, proves properties regarding opposite sides, angles, and diagonal bisection, and details the Midpoint Theorem for triangles. Features Varignon's Theorem—proving that connecting midpoints of any quadrilateral forms a parallelogram—and demonstrates universal 2D plane tessellation with arbitrary quadrilaterals.",
   "key_concepts": [
-    "Declarative Nature of Propositions (must be unambiguously true or false)",
-    "Conditional Structure (Implication P -> Q with premise P and conclusion Q)",
-    "Formation of Converse Statements (swapping premise and conclusion to form Q -> P)",
-    "Logical Independence of Converses (a true implication can have a true, false, or unproven converse)",
-    "Refutation by Counterexample (a single valid exception invalidates a universal statement)",
-    "Bi-conditional Equivalence (P <-> Q when both implication and converse are true)",
-    "Necessary vs. Sufficient Conditions (distinguishing conditions needed vs. conditions that guarantee an outcome)",
-    "Application to Geometric Converses (isosceles triangle angle bisectors, diagonal properties of quadrilaterals)",
-    "Baudhāyana-Pythagoras Theorem Equivalence (a^2 + b^2 = c^2 <-> right-angled triangle)"
+    "Planar Classification of 4-Gons (distinguishing convex, non-convex, and self-intersecting quadrilaterals)",
+    "Parallelogram Theorem Equivalence (opposite sides equal <-> opposite angles equal <-> diagonals bisect each other)",
+    "Special Parallelograms (rectangles with equal diagonals, rhombuses with perpendicular diagonals, squares with both)",
+    "Midpoint Theorem for Triangles (segment joining side midpoints is parallel to third side and half its length)",
+    "Centroid Section Ratio (medians concur at centroid G, dividing each median in a 2:1 ratio)",
+    "Varignon's Theorem (midpoints of ANY quadrilateral form a parallelogram)",
+    "Varignon Shape Invariants (rectangle midpoints form a rhombus; rhombus midpoints form a rectangle)",
+    "Universal Plane Tessellation (any arbitrary quadrilateral tiles a 2D plane without gaps due to 360-degree corner sums)",
+    "Midpoint Rotation Tiling (rotating a quadrilateral 180 degrees around side midpoints creates seamless grid patterns)"
   ],
   "key_terms": [
     {
-      "term": "Proposition",
-      "definition": "A declarative statement that is definitively true or false."
+      "term": "Quadrilateral",
+      "definition": "A four-sided polygon lying in a single plane."
     },
     {
-      "term": "Converse",
-      "definition": "A statement formed by swapping the hypothesis (premise) and conclusion of a conditional proposition."
+      "term": "Convex Quadrilateral",
+      "definition": "A quadrilateral where all interior angles are less than 180 degrees and diagonals intersect inside."
     },
     {
-      "term": "Counterexample",
-      "definition": "A specific instance or case that contradicts a universal claim, proving it false."
+      "term": "Parallelogram",
+      "definition": "A quadrilateral with both pairs of opposite sides parallel."
     },
     {
-      "term": "Implication",
-      "definition": "A logical conditional relationship expressed as 'If P, then Q'."
+      "term": "Midpoint Theorem",
+      "definition": "Theorem stating that the segment connecting midpoints of two triangle sides is parallel to the third side and half its length."
     },
     {
-      "term": "Premise / Hypothesis",
-      "definition": "The initial condition or assumption P in a conditional statement."
+      "term": "Centroid (G)",
+      "definition": "The intersection point of a triangle's three medians, dividing each in a 2:1 ratio."
     },
     {
-      "term": "Conclusion / Consequence",
-      "definition": "The outcome or result Q dependent on the premise in a conditional statement."
+      "term": "Varignon Parallelogram",
+      "definition": "The parallelogram formed by connecting adjacent side midpoints of any quadrilateral."
     },
     {
-      "term": "Equivalence",
-      "definition": "A state where both a proposition and its converse are true (P if and only if Q)."
+      "term": "Tessellation",
+      "definition": "A tiling pattern covering a 2D plane using geometric shapes with no gaps or overlaps."
     },
     {
-      "term": "Necessary Condition",
-      "definition": "A requirement that must be satisfied for a statement to hold."
+      "term": "Rhombus",
+      "definition": "A parallelogram with four equal side lengths and perpendicular diagonals."
     },
     {
-      "term": "Sufficient Condition",
-      "definition": "A requirement that, if satisfied, guarantees the truth of the statement."
-    },
-    {
-      "term": "Fermat Prime Conjecture",
-      "definition": "Pierre de Fermat's hypothesis that 2^(2^n)+1 is always prime, disproven by Euler's counterexample at n=5."
+      "term": "Rectangle",
+      "definition": "A parallelogram with four right angles and equal diagonal lengths."
     }
   ],
   "key_takeaways": [
-    "A proposition and its converse are independent; proving 'If P then Q' does not automatically prove 'If Q then P'.",
-    "One single counterexample is sufficient to disprove a universal mathematical assertion.",
-    "Equivalence (if and only if) holds only when both the direct proposition and its converse are independently verified as true.",
-    "Practical applications like the mason's 3-4-5 rope loop rely on the truth of the converse of the Baudhāyana-Pythagoras theorem."
+    "Midpoint segment of a triangle DE = 1/2 BC and DE || BC.",
+    "The centroid divides every triangle median in a 2:1 ratio from vertex to opposite side.",
+    "Connecting the midpoints of ANY quadrilateral always yields a parallelogram (Varignon's Theorem).",
+    "Every single quadrilateral can tile a flat surface seamlessly because its four internal angles sum to exactly 360 degrees."
   ],
-  "grade": "9",
-  "subject": "Maths II",
-  "chapter_id": "G9-MAT-U04-C12",
-  "title": "Propositions and their Converses - Chapter Overview",
-  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=9",
-  "video_title": "Propositions and their Converses Interactive Video Studio",
-  "image_asset": {
-    "title": "Propositions and their Converses Concept Diagram",
-    "asset_url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "url": "/assets/images/11-ch9_propositions_truth_tree.png",
-    "filename": "11-ch9_propositions_truth_tree.png",
-    "type": "16:9 Diagram",
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#fbbf24",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 50,
+      "competency_tag": "Geometric Midpoints & Tessellation"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_12_1",
+      "frame_title": "Classification of Quadrilaterals",
+      "visual_description": "Venn diagram showing Convex, Non-Convex, Parallelogram, Rhombus, Rectangle, and Square hierarchies.",
+      "narration_script": "Quadrilaterals are 4-sided polygons classified by side parallelism, angle congruence, and diagonal properties.",
+      "interactive_hotspot_trigger": "hs12_1"
+    },
+    {
+      "frame_id": "frame_12_2",
+      "frame_title": "The Midpoint Theorem",
+      "visual_description": "Segment connecting midpoints of two triangle sides drawn parallel to base and half its length.",
+      "narration_script": "The Midpoint Theorem states that the line segment joining midpoints of two sides of a triangle is parallel to the third side and half its length.",
+      "interactive_hotspot_trigger": "hs12_2"
+    },
+    {
+      "frame_id": "frame_12_3",
+      "frame_title": "Varignon's Universal Parallelogram",
+      "visual_description": "Connecting side midpoints of ANY arbitrary 4-sided polygon always yields a parallelogram.",
+      "narration_script": "Varignon's Theorem proves that connecting consecutive side midpoints of any quadrilateral forms a parallelogram whose area is exactly half the outer polygon.",
+      "interactive_hotspot_trigger": "hs12_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Hidden Quadrilateral Order",
+    "local_video_url": "/studio/videos/hidden_quadrilateral_order.mp4",
+    "duration": "08:30",
+    "presenter_persona": "Geometry Specialist",
+    "topics_covered": [
+      "Parallelogram Theorems",
+      "Midpoint Theorem",
+      "Varignon Parallelograms",
+      "Universal Plane Tessellation"
+    ],
+    "thumbnail_asset": "ch12_varignon_quadrilateral.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch12_varignon_quadrilateral.png",
     "hotspots": [
       {
-        "id": "hs_9_1",
-        "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Propositions and their Converses."
+        "id": "hs12_1",
+        "label": "Outer Quadrilateral ABCD",
+        "x_percent": 10.0,
+        "y_percent": 10.0,
+        "w_percent": 80.0,
+        "h_percent": 80.0,
+        "popover_tooltip": "Arbitrary 4-sided polygon with vertices A, B, C, D."
       },
       {
-        "id": "hs_9_2",
-        "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Propositions and their Converses."
+        "id": "hs12_2",
+        "label": "Varignon Parallelogram PQRS",
+        "x_percent": 30.0,
+        "y_percent": 30.0,
+        "w_percent": 40.0,
+        "h_percent": 40.0,
+        "popover_tooltip": "Inscribed parallelogram formed by connecting side midpoints P, Q, R, S."
       }
     ]
   },
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "grade": "9",
+  "subject": "Maths II",
+  "chapter_id": "G9-MAT-U04-C12",
+  "title": "Quadrilaterals - Chapter Overview",
+  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths ii&chapter=12",
+  "video_title": "Quadrilaterals Interactive Video Studio",
+  "image_asset": {
+    "title": "Quadrilaterals Concept Diagram",
+    "asset_url": "/assets/images/03-ch12_urban_local_bodies.png",
+    "url": "/assets/images/03-ch12_urban_local_bodies.png",
+    "filename": "03-ch12_urban_local_bodies.png",
+    "type": "16:9 Diagram",
+    "hotspots": [
+      {
+        "id": "hs_12_1",
+        "label": "Core Mechanism",
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Quadrilaterals."
+      },
+      {
+        "id": "hs_12_2",
+        "label": "Practical Application",
+        "tooltip_explanation": "Real-world application and exam synthesis for Quadrilaterals."
+      }
+    ]
+  }
 }

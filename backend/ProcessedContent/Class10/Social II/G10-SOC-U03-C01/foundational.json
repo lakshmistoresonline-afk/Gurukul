@@ -728,100 +728,87 @@
     ]
   },
   "gamified_playground_config": {
-    "combo_multipliers": [
-      1.0,
-      1.5,
-      2.0,
-      3.0
-    ],
-    "streak_bonus": true,
+    "combo_multipliers": {
+      "3_streak": "1.5x",
+      "5_streak": "2.0x",
+      "10_streak": "3.0x"
+    },
+    "streak_bonus": 500,
     "sound_effects_enabled": true
   },
   "scrambled_tile_sets": [
     {
-      "set_id": "tile_01",
-      "prompt": "Unscramble the formula for Per Capita Income:",
-      "tiles": [
-        "Total Population",
-        "Per Capita Income",
-        "=",
-        "/",
-        "Total National Income"
+      "id": "scramble_1",
+      "term": "PER CAPITA INCOME",
+      "scrambled_tiles": [
+        "CAPITA",
+        "PER",
+        "INCOME"
       ],
-      "correct_sequence": [
-        "Per Capita Income",
-        "=",
-        "Total National Income",
-        "/",
-        "Total Population"
-      ]
+      "correct_order": [
+        "PER",
+        "CAPITA",
+        "INCOME"
+      ],
+      "hint": "Total National Income divided by Total Population."
     },
     {
-      "set_id": "tile_02",
-      "prompt": "Unscramble the statutory employment guarantee act name:",
-      "tiles": [
-        "Guarantee Act",
-        "Mahatma Gandhi",
-        "Employment",
-        "National Rural",
-        "2005"
+      "id": "scramble_2",
+      "term": "DISGUISED UNEMPLOYMENT",
+      "scrambled_tiles": [
+        "UNEMPLOYMENT",
+        "DISGUISED"
       ],
-      "correct_sequence": [
-        "Mahatma Gandhi",
-        "National Rural",
-        "Employment",
-        "Guarantee Act",
-        "2005"
-      ]
+      "correct_order": [
+        "DISGUISED",
+        "UNEMPLOYMENT"
+      ],
+      "hint": "Marginal labor productivity is zero."
     }
   ],
   "sorting_matrices": [
     {
-      "matrix_id": "sort_sectors",
-      "title": "Categorize Economic Activities into Sectors",
-      "categories": [
+      "id": "matrix_1",
+      "category_headers": [
         "Primary Sector",
         "Secondary Sector",
         "Tertiary Sector"
       ],
       "items_to_sort": [
-        {
-          "item": "Cotton farming",
-          "correct_category": "Primary Sector"
-        },
-        {
-          "item": "Textile fabric weaving",
-          "correct_category": "Secondary Sector"
-        },
-        {
-          "item": "Goods transport truck driving",
-          "correct_category": "Tertiary Sector"
-        },
-        {
-          "item": "Banking & IT software support",
-          "correct_category": "Tertiary Sector"
-        },
-        {
-          "item": "Iron ore mining",
-          "correct_category": "Primary Sector"
-        }
-      ]
+        "Dairy Farming",
+        "Cotton Cloth Weaving",
+        "Banking & IT Support",
+        "Iron Ore Mining",
+        "Sugar Production"
+      ],
+      "correct_mapping": {
+        "Primary Sector": [
+          "Dairy Farming",
+          "Iron Ore Mining"
+        ],
+        "Secondary Sector": [
+          "Cotton Cloth Weaving",
+          "Sugar Production"
+        ],
+        "Tertiary Sector": [
+          "Banking & IT Support"
+        ]
+      }
     }
   ],
   "real_time_checkers": [
     {
-      "rule_id": "check_bmi",
-      "input_label": "Calculate BMI for 60 kg weight and 1.5 m height:",
-      "expected_value": "26.67",
-      "feedback_on_correct": "Correct! 60 / (1.5 * 1.5) = 26.67 kg/m² (Overweight status).",
-      "feedback_on_error": "Incorrect! Divide 60 by (1.5 * 1.5 = 2.25)."
+      "id": "checker_1",
+      "user_input_prompt": "State the two conditions that distinguish the Organised sector from the Unorganised sector.",
+      "sample_answer": "1. Registered under government acts (Factories Act, Minimum Wages Act). 2. Offers statutory job security, paid leave, and provident fund.",
+      "verification_criteria": [
+        "Government registration mentioned",
+        "Job security / paid leave mentioned"
+      ]
     }
   ],
   "grade": "10",
   "chapter_id": "G10-SOC-U03-C01",
   "chapter_number": 1,
-  "chapter_title": "Social II Chapter 1",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_title": "Social II Chapter 1"
 }

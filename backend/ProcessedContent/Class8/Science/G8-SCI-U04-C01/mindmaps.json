@@ -2,49 +2,109 @@
   "chapter_number": 1,
   "chapter_title": "Exploring the Investigative World of Science",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch1",
+    "label": "Exploring the Investigative World of Science",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "This chapter introduces students to the core tenets of scientific inquiry, emphasizing how natural curiosity connects everyday observations to empirical testing. It explores variable control, fair testing, and hypothesis formulation using relatable examples like Puri dough expansion during frying.",
+    "children": [
+      {
+        "id": "branch_ch1_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Exploring the Investigative World of Science",
+        "children": [
+          {
+            "id": "leaf_ch1_1_1",
+            "label": "Scientific Inquiry",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "The systematic process of asking questions, gathering empirical evidence, and testing hypotheses to understand nature."
+          },
+          {
+            "id": "leaf_ch1_1_2",
+            "label": "Hypothesis",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "A proposed, testable explanation for an observation grounded in empirical facts."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch1_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 1.1: Thermal Expansion of Steam in Frying Dough (Puri Puffing)",
+        "children": [
+          {
+            "id": "leaf_ch1_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Prepare uniform dough discs using wheat flour and water. Submerge dough disc into hot frying oil under supervision. Observe steam pressure generation and outer layer expansion."
+          },
+          {
+            "id": "leaf_ch1_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Trapped water inside the dough rapidly transitions into high-pressure steam upon heating, lifting the top dough layer."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch1_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch1_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Scientific inquiry begins with observing natural phenomena and asking testable, empirical questions."
+          },
+          {
+            "id": "leaf_ch1_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "A fair test requires isolating a single independent variable while keeping all other controlled variables constant."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Exploring the Investigative World of Science] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Scientific Inquiry]\n  C1 --> V2[Hypothesis]\n  C2 --> L1[Activity 1.1: Thermal Expansion of Steam in Frying Dough (Puri Puffing)]",
   "image_asset": {
     "asset_id": "ch1_media_01",
     "chapter_number": 1,
     "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
+    "title": "Exploring the Investigative World of Science Visual Map",
     "url": "/assets/images/ch1_investigative_science.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Scientific Methodology & Inquiry",
+      "Mindmap"
     ],
     "hotspots": [
       {
         "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "title": "Scientific Inquiry",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "The systematic process of asking questions, gathering empirical evidence, and testing hypotheses to understand nature."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U04-C01",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_id": "G8-SCI-U04-C01"
 }

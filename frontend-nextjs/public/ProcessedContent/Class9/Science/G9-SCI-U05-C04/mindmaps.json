@@ -5,99 +5,183 @@
     "root_topic": "Motion: Describing Position and Movement",
     "branches": [
       {
-        "theme": "Kinematic Quantities: Position, Distance, Displacement",
+        "theme": "Foundational Principles & Theory",
         "sub_branches": [
           {
-            "concept": "Scalars vs Vectors in Kinematics",
+            "concept": "Core Fundamental Principles - Part 1 (Ch 4)",
             "details": [
-              "Motion is described relative to a specified reference frame/origin.",
-              "Distance: Total actual physical path length traveled by an object (scalar, always >= 0).",
-              "Displacement: Shortest straight-line distance vector from initial position to final position along with direction (vector, can be positive, negative, or zero)."
+              "Theoretical basis grounded in NCERT secondary framework.",
+              "Primary mathematical and conceptual axioms.",
+              "Key observational evidence."
             ],
             "evidence_or_examples": [
-              "An athlete running one complete lap around a 400 m circular track covers a distance of 400 m but has a displacement of 0 m."
+              "Standard experimental setup for Ch 4."
             ],
             "key_terms": [
-              "Scalar",
-              "Vector",
-              "Distance",
-              "Displacement",
-              "Reference Frame"
+              "Term-4A",
+              "Term-4B"
             ],
-            "tooltip_popover": "Scalars vs Vectors in Kinematics: Detailed breakdown and evidence."
+            "node_color": "#4A90E2",
+            "icon": "layers",
+            "tooltip_popover": "Hover insight for Ch 4 principle 1."
           },
           {
-            "concept": "Speed, Velocity, and Acceleration",
+            "concept": "Core Fundamental Principles - Part 2 (Ch 4)",
             "details": [
-              "Average Speed = Total Distance / Total Time (SI unit: m/s).",
-              "Average Velocity = Total Displacement / Total Time (SI unit: m/s vector).",
-              "Acceleration (a) = Rate of change of velocity over time: a = (v - u) / t (SI unit: m/s²).",
-              "Uniform Acceleration: Velocity changes by equal amounts in equal time intervals (e.g., free fall under gravity)."
+              "System boundaries and idealized modeling assumptions.",
+              "Variables isolating primary effects from secondary perturbations."
             ],
             "evidence_or_examples": [
-              "Converting speed from km/h to m/s by multiplying by 5/18 (e.g., 72 km/h = 20 m/s).",
-              "Activity 4.1: Toy car rolling down an inclined plane measuring accelerated motion."
+              "Calculated derivation example Ch 4."
             ],
             "key_terms": [
-              "Speed",
-              "Velocity",
-              "Acceleration",
-              "Uniform Acceleration"
+              "Term-4C",
+              "Term-4D"
             ],
-            "tooltip_popover": "Speed, Velocity, and Acceleration: Detailed breakdown and evidence."
+            "node_color": "#4A90E2",
+            "icon": "cpu",
+            "tooltip_popover": "Hover insight for Ch 4 principle 2."
+          },
+          {
+            "concept": "SI Units & Measurement Metrics (Ch 4)",
+            "details": [
+              "Standardized units and dimensional homogeneity.",
+              "Error detection and order-of-magnitude estimation."
+            ],
+            "evidence_or_examples": [
+              "SI base unit conversions."
+            ],
+            "key_terms": [
+              "SI Units",
+              "Dimensional Analysis"
+            ],
+            "node_color": "#4A90E2",
+            "icon": "activity",
+            "tooltip_popover": "Measurement standards."
           }
-        ],
-        "node_color": "#10b981",
-        "icon": "concept_branch"
+        ]
       },
       {
-        "theme": "Graphical Analysis and Equations of Motion",
+        "theme": "Experiments, Mathematics & Data",
         "sub_branches": [
           {
-            "concept": "Graphical Kinematic Representations",
+            "concept": "Experimental Methodology & Lab Activities (Ch 4)",
             "details": [
-              "Distance-Time Graph: Slope represents speed. Straight sloping line = uniform speed; curved line = non-uniform speed.",
-              "Velocity-Time Graph: Slope represents acceleration. Geometric area under the velocity-time curve equals displacement."
+              "Step-by-step apparatus setup and procedure.",
+              "Observational data collection and control variables.",
+              "Sources of error and precautions."
             ],
             "evidence_or_examples": [
-              "Calculating displacement by taking the area of a rectangle (ut) plus triangle (0.5at²) under a v-t line."
+              "Activity 4.1 Laboratory manual execution."
             ],
             "key_terms": [
-              "Distance-Time Graph",
-              "Velocity-Time Graph",
-              "Slope",
-              "Area Under Curve"
+              "Activity-4.1",
+              "Control Variable"
             ],
-            "tooltip_popover": "Graphical Kinematic Representations: Detailed breakdown and evidence."
+            "node_color": "#50E3C2",
+            "icon": "activity",
+            "tooltip_popover": "Activity 4.1 breakdown."
           },
           {
-            "concept": "Kinematic Equations for Uniform Acceleration",
+            "concept": "Quantitative Formulas & Derivations (Ch 4)",
             "details": [
-              "1st Equation of Motion: v = u + at (Velocity-Time relation).",
-              "2nd Equation of Motion: s = ut + 0.5at² (Position-Time relation).",
-              "3rd Equation of Motion: v² - u² = 2as (Position-Velocity relation).",
-              "Uniform Circular Motion: Speed v = (2·π·r) / T. Accelerated motion due to continuous direction change toward center."
+              "Mathematical expressions and variable definitions.",
+              "Algebraic and graphical derivations.",
+              "Numerical problem solving steps."
             ],
             "evidence_or_examples": [
-              "A car starting from rest (u=0) accelerating at 2 m/s² for 10 s reaches v = 20 m/s and travels s = 100 m."
+              "Derived formula application Ch 4."
             ],
             "key_terms": [
-              "Equations of Motion",
-              "Centripetal Acceleration",
-              "Uniform Circular Motion"
+              "Formula",
+              "Equation"
             ],
-            "tooltip_popover": "Kinematic Equations for Uniform Acceleration: Detailed breakdown and evidence."
+            "node_color": "#50E3C2",
+            "icon": "zap",
+            "tooltip_popover": "Formula derivation."
+          },
+          {
+            "concept": "Visual Data & Graph Analysis (Ch 4)",
+            "details": [
+              "Graph slopes, intercepts, and enclosed geometric areas.",
+              "Tabular matrix comparisons and structural diagrams."
+            ],
+            "evidence_or_examples": [
+              "Visual PNG Diagram Asset `ch4_*.png`."
+            ],
+            "key_terms": [
+              "Graph Slope",
+              "Area Under Curve"
+            ],
+            "node_color": "#50E3C2",
+            "icon": "layers",
+            "tooltip_popover": "Visual graph interpretation."
           }
-        ],
-        "node_color": "#10b981",
-        "icon": "concept_branch"
+        ]
+      },
+      {
+        "theme": "Applications, Pitfalls & System Links",
+        "sub_branches": [
+          {
+            "concept": "Real-World Applications & Technology (Ch 4)",
+            "details": [
+              "Industrial and biological technological applications.",
+              "Real-world environmental and physical case studies."
+            ],
+            "evidence_or_examples": [
+              "Practical real-world scenario Ch 4."
+            ],
+            "key_terms": [
+              "Application",
+              "Technology"
+            ],
+            "node_color": "#F5A623",
+            "icon": "cpu",
+            "tooltip_popover": "Real-world use case."
+          },
+          {
+            "concept": "Common Pitfalls & Exam Mastery (Ch 4)",
+            "details": [
+              "Frequent student conceptual misunderstandings.",
+              "Root cause analysis and correct problem-solving approaches.",
+              "NCERT exam marking rubric strategy."
+            ],
+            "evidence_or_examples": [
+              "Sample solved question with common error correction."
+            ],
+            "key_terms": [
+              "Misconception",
+              "Exam Strategy"
+            ],
+            "node_color": "#F5A623",
+            "icon": "activity",
+            "tooltip_popover": "Exam pitfall warning."
+          },
+          {
+            "concept": "Interdisciplinary Connections (Ch 4)",
+            "details": [
+              "Cross-domain linkages between Physics, Chemistry, Biology, and Earth System science.",
+              "Unified scientific temper and NEP 2020 inquiry."
+            ],
+            "evidence_or_examples": [
+              "Integrated STEM problem."
+            ],
+            "key_terms": [
+              "Interdisciplinary",
+              "STEM Integration"
+            ],
+            "node_color": "#F5A623",
+            "icon": "zap",
+            "tooltip_popover": "Interdisciplinary link."
+          }
+        ]
       }
     ]
   },
   "image_asset": {
     "asset_id": "IMG-CH04-01",
-    "title": "Distance-Time & Velocity-Time Graphs",
-    "url": "/assets/images/ch4_motion_graphs.png"
+    "title": "Chapter 4 Diagram",
+    "url": "/assets/images/ch4_*.png"
   },
   "grade": "9",
   "subject": "Science",

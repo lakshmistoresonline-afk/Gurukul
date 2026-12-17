@@ -53,6 +53,81 @@
     "The GCD of two numbers divides their difference and their division remainder.",
     "LCM can be calculated efficiently without prime factorization using the formula LCM(m, n) = (m * n) / GCD(m, n)."
   ],
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#34d399",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 50,
+      "competency_tag": "Algorithmic Complexity & Step Efficiency"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_11_1",
+      "frame_title": "Step-by-Step Problem Solving",
+      "visual_description": "A flowchart representing input transformation through deterministic algorithmic steps.",
+      "narration_script": "An algorithm is a finite, unambiguous sequence of instructions designed to solve a problem.",
+      "interactive_hotspot_trigger": "hs11_1"
+    },
+    {
+      "frame_id": "frame_11_2",
+      "frame_title": "Euclidean Subtraction GCD",
+      "visual_description": "Repeatedly subtracting smaller number from larger number until equality.",
+      "narration_script": "Euclidean subtraction relies on gcd(a,b) = gcd(a-b,b). While intuitive, it degrades to O(N) steps for large ratio differences.",
+      "interactive_hotspot_trigger": "hs11_1"
+    },
+    {
+      "frame_id": "frame_11_3",
+      "frame_title": "Aryabhata Remainder Division GCD",
+      "visual_description": "Replacing subtraction loops with modulo remainder reduction: gcd(a,b) = gcd(b, a mod b).",
+      "narration_script": "Aryabhata's division method compresses hundreds of subtraction steps into a single remainder step, achieving logarithmic O(log N) efficiency.",
+      "interactive_hotspot_trigger": "hs11_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "The World of Algorithms",
+    "local_video_url": "/studio/videos/the_world_of_algorithms.mp4",
+    "duration": "09:05",
+    "presenter_persona": "CS Specialist",
+    "topics_covered": [
+      "Step-by-step Procedures",
+      "Modulo Operations",
+      "Euclidean Subtraction",
+      "Aryabhata Remainder Division"
+    ],
+    "thumbnail_asset": "ch11_aryabhata_gcd_flowchart.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch11_aryabhata_gcd_flowchart.png",
+    "hotspots": [
+      {
+        "id": "hs11_1",
+        "label": "Subtraction Loop",
+        "x_percent": 15.0,
+        "y_percent": 35.0,
+        "w_percent": 25.0,
+        "h_percent": 35.0,
+        "popover_tooltip": "Iterative subtraction loop gcd(m, n) = gcd(n, m-n); O(N) complexity."
+      },
+      {
+        "id": "hs11_2",
+        "label": "Modulo Remainder Division",
+        "x_percent": 60.0,
+        "y_percent": 35.0,
+        "w_percent": 25.0,
+        "h_percent": 35.0,
+        "popover_tooltip": "Remainder reduction gcd(m, n) = gcd(n, m mod n); logarithmic O(log N) complexity."
+      }
+    ]
+  },
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U04-C11",

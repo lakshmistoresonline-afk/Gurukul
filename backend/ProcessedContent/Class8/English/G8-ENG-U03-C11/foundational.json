@@ -1,9 +1,9 @@
 {
   "chapter_number": 11,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "Harvest Hymn",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch11",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,41 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch11_2",
+      "scrambled_tokens": [
+        "Men",
+        "and",
+        "women",
+        "sing",
+        "alternating",
+        "verses",
+        "of",
+        "gratitude"
+      ],
+      "target_sentence": "Men and women sing alternating verses of gratitude.",
+      "grammar_rule_hint": "Compound subject + plural verb + object."
+    },
+    {
+      "drill_id": "scramble_ch11_3",
+      "scrambled_tokens": [
+        "Nature",
+        "and",
+        "human",
+        "labour",
+        "work",
+        "in",
+        "sacred",
+        "harmony"
+      ],
+      "target_sentence": "Nature and human labour work in sacred harmony.",
+      "grammar_rule_hint": "Compound subject + verb + prepositional phrase."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch11",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +66,113 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Bounty",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Antiphonal",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Sustenance",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch11_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Harvest Hymn",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Sacred Agrarian Partnership",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Chorus of Men",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Chorus of Women",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch11",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch11_2",
+      "passage_with_errors": "Sarojini Naidu are known as the Nightingale of India.",
+      "identified_errors": [
+        "are -> is"
+      ],
+      "corrected_passage": "Sarojini Naidu is known as the Nightingale of India.",
+      "rule_applied": "Singular subject takes singular verb 'is'."
+    },
+    {
+      "checker_id": "edit_ch11_3",
+      "passage_with_errors": "The farmers offers garlands to the Sun and Rain.",
+      "identified_errors": [
+        "offers -> offer"
+      ],
+      "corrected_passage": "The farmers offer garlands to the Sun and Rain.",
+      "rule_applied": "Plural subject 'farmers' takes base verb 'offer'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch11",
+    "filename": "ch11_harvest_hymn_deities.png",
+    "title": "Tri-Partite Natural Pillars in 'Harvest Hymn'",
+    "local_url": "/assets/images/ch11_harvest_hymn_deities.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
+        "hotspot_id": "hs_11_1",
+        "label": "Surya (Sunlight)",
+        "x_percent": 20.0,
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Praising the sun for golden warmth and photosynthesis."
+      },
+      {
+        "hotspot_id": "hs_11_2",
+        "label": "Varuna (Rain/Water)",
         "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Praising monsoon rains for quenching soil thirst and filling granaries."
       },
       {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
-        "x_percent": 22.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
-        "y_percent": 50.0,
-        "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
-        "x_percent": 50.0,
-        "y_percent": 30.0,
-        "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "hotspot_id": "hs_11_3",
+        "label": "Prithvi (Earth/Soil)",
+        "x_percent": 80.0,
+        "y_percent": 57.5,
+        "w_percent": 26.0,
+        "h_percent": 45.0,
+        "annotation": "Praising mother earth for root anchorage and fertile crop nourishment."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U03-C11",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-ENG-U03-C11"
 }

@@ -1,15 +1,15 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "A Peek Beyond the Point",
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation in the Indian System of Numeration?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Lakh = 1,00,000 = 10^5. 1 Crore = 1,00,00,000 = 10^7.",
-      "graphic_description": "Vector visual illustrating What are the values of 1 Lakh and 1 Cror...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Sub-unit Measure",
+      "front_question": "Why are sub-units needed in length measurements?",
+      "phonetic_guide": "[Ch 3: Sub-units]",
+      "back_answer": "Standard whole units (like 1 cm) cannot measure exact fractional lengths; millimeters (0.1 cm) provide precision.",
+      "graphic_description": "Ruler zoomed in on mm marks.",
+      "mnemonic": "Ruler subdivisions measure fractions.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "How do 1 Million and 1 Billion in the International System relate to Lakhs and Crores in the Indian System?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Million = 1,000,000 = 10 Lakhs (10^6). 1 Billion = 1,000,000,000 = 100 Crores (10^9). 1 Crore = 10 Millions.",
-      "graphic_description": "Vector visual illustrating How do 1 Million and 1 Billion in the In...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Place Value Right of Point",
+      "front_question": "What are the first three place values to the right of a decimal point?",
+      "phonetic_guide": "[Ch 3: Place Values]",
+      "back_answer": "Tenths (1/10 = 0.1), Hundredths (1/100 = 0.01), and Thousandths (1/1000 = 0.001).",
+      "graphic_description": "Decimal place value chart.",
+      "mnemonic": "Tenths, Hundredths, Thousandths.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What shortcut algorithm allows mental multiplication of any number N by 5 and by 25?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "To multiply N by 5: N * 5 = (N / 2) * 10 (halve N and append 0). To multiply N by 25: N * 25 = (N / 4) * 100 (divide N by 4 and append 00).",
-      "graphic_description": "Vector visual illustrating What shortcut algorithm allows mental mu...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Unit Conversion",
+      "front_question": "Convert 1 millimeter to centimeters and meters.",
+      "phonetic_guide": "[Ch 3: mm Conversion]",
+      "back_answer": "1 mm = 0.1 cm = 0.001 m (since 10 mm = 1 cm and 1000 mm = 1 m).",
+      "graphic_description": "Metric conversion steps.",
+      "mnemonic": "1 mm = 0.1 cm = 0.001 m.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), how do you calculate the exact digit at position 100?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "Single-digit numbers (1-9) consume 9 digits. Remaining needed = 100 - 9 = 91 digits. Two-digit numbers take 2 digits each: 91 / 2 = 45 numbers with remainder 1. The 45th two-digit number after 9 is 9 + 45 = 54. The next number is 55, and its first digit is 5. Therefore, the 100th digit is 5.",
-      "graphic_description": "Vector visual illustrating If natural numbers 1, 2, 3, ... are writ...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Currency Conversion",
+      "front_question": "How is 45 Paise expressed in Rupees in decimal form?",
+      "phonetic_guide": "[Ch 3: Currency]",
+      "back_answer": "45 Paise = ₹0.45 (since 100 Paise = ₹1, 1 Paise = ₹0.01).",
+      "graphic_description": "Coin to rupee decimal notation.",
+      "mnemonic": "Paise / 100 = Rupees.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Equivalent Decimals",
+      "front_question": "Do trailing zeros change the value of a decimal, e.g. 0.2 vs 0.20 vs 0.200?",
+      "phonetic_guide": "[Ch 3: Trailing Zeros]",
+      "back_answer": "No! Trailing zeros right of the decimal point do not alter value: 0.2 = 0.20 = 0.200.",
+      "graphic_description": "Equal fraction grids showing 2/10 = 20/100.",
+      "mnemonic": "Trailing zeros keep value equal.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Decimal Alignment",
+      "front_question": "What is the crucial rule when adding or subtracting decimal numbers?",
+      "phonetic_guide": "[Ch 3: Vertical Alignment]",
+      "back_answer": "Align the decimal points vertically before adding or subtracting column by column.",
+      "graphic_description": "Column addition showing decimal dots aligned.",
+      "mnemonic": "Align the dots vertically.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Comparing Decimals",
+      "front_question": "Which is greater: 0.07 or 0.5?",
+      "phonetic_guide": "[Ch 3: Decimal Comparison]",
+      "back_answer": "0.5 is greater because its tenths place (5) is larger than 0.07's tenths place (0). 0.5 = 0.50 > 0.07.",
+      "graphic_description": "Comparing 50/100 vs 7/100 grids.",
+      "mnemonic": "Check tenths first!",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Expanded Notation",
+      "front_question": "Write 24.38 in expanded decimal notation.",
+      "phonetic_guide": "[Ch 3: Expanded Form]",
+      "back_answer": "24.38 = 2*10 + 4*1 + 3*(1/10) + 8*(1/100) = 20 + 4 + 0.3 + 0.08.",
+      "graphic_description": "Place value breakdown tree.",
+      "mnemonic": "Break into tens, ones, tenths, hundredths.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Unit Conversion",
+      "front_question": "How many millimeters are in 1 kilometer?",
+      "phonetic_guide": "[Ch 3: km to mm]",
+      "back_answer": "1 km = 1,000 m = 1,000,000 mm (10^6 mm).",
+      "graphic_description": "1 km -> 1000 m -> 1,000,000 mm ladder.",
+      "mnemonic": "1 km = 1 million mm.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "Subtract 3.75 from 10.2.",
+      "phonetic_guide": "[Ch 3: Decimal Subtraction]",
+      "back_answer": "10.20 - 3.75 = 6.45.",
+      "graphic_description": "Vertical alignment: 10.20 - 3.75 = 6.45.",
+      "mnemonic": "Pad with 0 -> 10.20 - 3.75 = 6.45.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -60,59 +144,19 @@
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch3_decimals_measurement_grid",
+    "chapter_number": 3,
+    "chapter_title": "A Peek Beyond the Point",
+    "title": "A Peek Beyond the Point Diagram",
+    "file_name": "ch3_decimals_measurement_grid.png",
+    "local_url": "/assets/images/ch3_decimals_measurement_grid.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 3.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C03",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C03"
 }

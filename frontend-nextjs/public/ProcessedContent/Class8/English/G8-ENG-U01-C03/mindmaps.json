@@ -120,53 +120,173 @@
           }
         }
       ]
+    },
+    {
+      "theme": "Vocabulary & Grammar Mastery",
+      "icon": "spell-check",
+      "node_color": "#f59e0b",
+      "sub_branches": [
+        {
+          "concept": "Key Term: Inference (Noun)",
+          "icon": "tag",
+          "details": [
+            "A logical conclusion reached on the basis of evidence and reasoning."
+          ],
+          "evidence_or_examples": [
+            "Each brother made a sharp inference from trail clues."
+          ],
+          "key_terms": [
+            "Inference",
+            "Noun"
+          ],
+          "tooltip_popover": {
+            "title": "Inference",
+            "content": "(Noun) A logical conclusion reached on the basis of evidence and reasoning."
+          }
+        },
+        {
+          "concept": "Key Term: Empirical (Adjective)",
+          "icon": "tag",
+          "details": [
+            "Based on observation or experience rather than pure guesswork."
+          ],
+          "evidence_or_examples": [
+            "The King demanded empirical proof of their innocence."
+          ],
+          "key_terms": [
+            "Empirical",
+            "Adjective"
+          ],
+          "tooltip_popover": {
+            "title": "Empirical",
+            "content": "(Adjective) Based on observation or experience rather than pure guesswork."
+          }
+        },
+        {
+          "concept": "Key Term: Acquit (Verb)",
+          "icon": "tag",
+          "details": [
+            "To free someone from a criminal charge by a verdict of not guilty."
+          ],
+          "evidence_or_examples": [
+            "The King acquitted the four brothers after hearing their logic."
+          ],
+          "key_terms": [
+            "Acquit",
+            "Verb"
+          ],
+          "tooltip_popover": {
+            "title": "Acquit",
+            "content": "(Verb) To free someone from a criminal charge by a verdict of not guilty."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Interactive Lab & Rule Engine",
+      "icon": "flask",
+      "node_color": "#ec4899",
+      "sub_branches": [
+        {
+          "concept": "Lab Step 1: Forensic Trail Simulation",
+          "icon": "check-circle",
+          "details": [
+            "Examine physical trace evidence (footprint depth, nibbled foliage, spilled grain)."
+          ],
+          "evidence_or_examples": [
+            "Physical Trace + Biological/Physical Law = Verifiable Deduction"
+          ],
+          "key_terms": [
+            "Deductive Evidence Chain"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 1",
+            "content": "Examine physical trace evidence (footprint depth, nibbled foliage, spilled grain)."
+          }
+        },
+        {
+          "concept": "Lab Step 2: Forensic Trail Simulation",
+          "icon": "check-circle",
+          "details": [
+            "Separate direct observation from assumption."
+          ],
+          "evidence_or_examples": [
+            "Physical Trace + Biological/Physical Law = Verifiable Deduction"
+          ],
+          "key_terms": [
+            "Deductive Evidence Chain"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 2",
+            "content": "Separate direct observation from assumption."
+          }
+        },
+        {
+          "concept": "Lab Step 3: Forensic Trail Simulation",
+          "icon": "check-circle",
+          "details": [
+            "Present a structured cause-and-effect defense."
+          ],
+          "evidence_or_examples": [
+            "Physical Trace + Biological/Physical Law = Verifiable Deduction"
+          ],
+          "key_terms": [
+            "Deductive Evidence Chain"
+          ],
+          "tooltip_popover": {
+            "title": "Lab Step 3",
+            "content": "Present a structured cause-and-effect defense."
+          }
+        }
+      ]
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch3_trail",
+    "asset_id": "img_ch3",
+    "filename": "ch3_camel_trail_evidence.png",
     "title": "The Roadside Trail Clues Map",
     "local_url": "/assets/images/ch3_camel_trail_evidence.png",
     "aspect_ratio": "16:9",
-    "description": "Forensic trail evidence analysis by the four observant brothers on the road to Ujjain",
     "hotspots": [
       {
-        "hotspot_id": "hs_3_1",
+        "hotspot_id": "hs1",
         "label": "Lame Leg Drag",
         "x_percent": 15.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Shiv Datt from faint ground marks"
+        "annotation": "Deducted by Shiv Datt from faint ground marks on one side indicating lameness."
       },
       {
-        "hotspot_id": "hs_3_2",
+        "hotspot_id": "hs2",
         "label": "Blind Eye Leaves",
         "x_percent": 38.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Ram Datt from right-side leaves eaten"
+        "annotation": "Deducted by Ram Datt from leaves nibbled only on the right side of the trail."
       },
       {
-        "hotspot_id": "hs_3_3",
+        "hotspot_id": "hs3",
         "label": "Missing Tooth Gaps",
         "x_percent": 62.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Dev Datt from un-bitten leaf gaps"
+        "annotation": "Deducted by Dev Datt from un-bitten leaf gaps in eaten leaf clusters."
       },
       {
-        "hotspot_id": "hs_3_4",
-        "label": "Wheat & Honey Ants/Bees",
+        "hotspot_id": "hs4",
+        "label": "Wheat & Honey Insects",
         "x_percent": 85.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Har Datt from insect gatherings"
+        "annotation": "Deducted by Har Datt from ants and bees swarming spilled wheat and honey."
       }
     ]
   },
+  "mermaid_syntax": "mindmap\n  root((Wisdom Paves the Way))\n    Narrative Structure & Literary Themes\n      Main Narrative Arc of Wisdom Paves the Way\n    Linguistic, Grammatical & Conceptual Principles\n      Master Glossary & Vocabulary\n    Experiential Learning & Practical Methodology\n    Visual Architecture & Comparative Analytics\n      Visual Representation\n    Critical Reasoning & Common Misconceptions\n      Analytical Precision & Exam Insights\n    Vocabulary & Grammar Mastery\n      Key Term: Inference (Noun)\n      Key Term: Empirical (Adjective)\n      Key Term: Acquit (Verb)\n    Interactive Lab & Rule Engine\n      Lab Step 1: Forensic Trail Simulation\n      Lab Step 2: Forensic Trail Simulation\n      Lab Step 3: Forensic Trail Simulation",
   "grade": "8",
   "subject": "English",
   "chapter_id": "G8-ENG-U01-C03"

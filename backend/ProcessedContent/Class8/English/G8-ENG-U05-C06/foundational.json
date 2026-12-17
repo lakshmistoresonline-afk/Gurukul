@@ -1,9 +1,9 @@
 {
   "chapter_number": 6,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "Verghese Kurien — I Too Had A Dream",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch6",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,40 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch6_2",
+      "scrambled_tokens": [
+        "Dr.",
+        "Kurien",
+        "led",
+        "the",
+        "White",
+        "Revolution",
+        "in",
+        "India"
+      ],
+      "target_sentence": "Dr. Kurien led the White Revolution in India.",
+      "grammar_rule_hint": "Subject + verb + proper noun object + location."
+    },
+    {
+      "drill_id": "scramble_ch6_3",
+      "scrambled_tokens": [
+        "Cooperatives",
+        "empower",
+        "farmers",
+        "to",
+        "earn",
+        "fair",
+        "profits"
+      ],
+      "target_sentence": "Cooperatives empower farmers to earn fair profits.",
+      "grammar_rule_hint": "Plural subject + verb + object + infinitive."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch6",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +65,114 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Empowerment",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Exploitation",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Self-reliance",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch6_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Verghese Kurien — I Too Had A Dream",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Cooperative Impact Formula",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Dr. Verghese Kurien",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "H.M. Dalaya",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch6",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch6_2",
+      "passage_with_errors": "Dr. Kurien write a inspiring letter to his grandson.",
+      "identified_errors": [
+        "write -> wrote",
+        "a -> an"
+      ],
+      "corrected_passage": "Dr. Kurien wrote an inspiring letter to his grandson.",
+      "rule_applied": "Past tense 'wrote' and article 'an' before vowel sound."
+    },
+    {
+      "checker_id": "edit_ch6_3",
+      "passage_with_errors": "Farmers was no longer cheated by local traders.",
+      "identified_errors": [
+        "was -> were"
+      ],
+      "corrected_passage": "Farmers were no longer cheated by local traders.",
+      "rule_applied": "Plural subject agreement."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch6",
+    "filename": "ch6_amul_cooperative_structure.png",
+    "title": "3-Tier Amul Cooperative Architecture",
+    "local_url": "/assets/images/ch6_amul_cooperative_structure.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
-        "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
-        "x_percent": 22.5,
+        "hotspot_id": "hs1",
+        "label": "Village Cooperatives",
+        "x_percent": 15.0,
         "y_percent": 50.0,
         "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
+        "h_percent": 30.0,
+        "annotation": "Primary dairy farmers pooling milk at village level, removing middleman exploitation."
       },
       {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
+        "hotspot_id": "hs2",
+        "label": "District Milk Union",
+        "x_percent": 50.0,
         "y_percent": 50.0,
         "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
+        "h_percent": 30.0,
+        "annotation": "Processing plants converting buffalo milk to powder (Dalaya & Kurien breakthrough)."
       },
       {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
-        "x_percent": 50.0,
-        "y_percent": 30.0,
-        "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "hotspot_id": "hs3",
+        "label": "State Federation",
+        "x_percent": 85.0,
+        "y_percent": 50.0,
+        "w_percent": 25.0,
+        "h_percent": 30.0,
+        "annotation": "Amul brand marketing returning maximum financial profits directly to rural producers."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U05-C06",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G8-ENG-U05-C06"
 }

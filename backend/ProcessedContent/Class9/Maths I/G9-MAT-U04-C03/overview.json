@@ -1,91 +1,120 @@
 {
   "chapter_number": 3,
-  "chapter_title": "Orienting Yourself: The Use of Coordinates",
+  "chapter_title": "The World of Numbers",
   "summary": "",
   "key_takeaways": [
-    "A point's position in 2D space requires two perpendicular reference lines, defined relative to origin (0,0).",
-    "Points on the x-axis have coordinates (x, 0), while points on the y-axis have coordinates (0, y).",
-    "Order matters in coordinates: (x, y) != (y, x) unless x = y.",
-    "Geometrical distance between any two points (x1, y1) and (x2, y2) is derived directly from the Baudhāyana-Pythagoras theorem as sqrt((x2 - x1)^2 + (y2 - y1)^2).",
-    "Reflection of point (x, y) across y-axis yields (-x, y), and across x-axis yields (x, -y), preserving lengths and shapes.",
-    "Algebraic representations allow pinpoint accurate geometric proofs and real-world spatial planning (such as architectural layout analysis)."
+    "Rational numbers are written as p/q (q != 0) and always produce terminating or recurring decimal expansions.",
+    "Between any two rational numbers lie infinitely many other rational (and irrational) numbers.",
+    "Irrational numbers cannot be expressed as p/q, and their decimals never terminate or repeat.",
+    "Irrational lengths like sqrt(2), sqrt(3), sqrt(n) can be constructed geometrically using right-angled triangles (Baudhāyana-Pythagoras theorem / Square Root Spiral).",
+    "Combining rational and irrational numbers fills every gap, creating the continuous Real Number Line (R).",
+    "Modern mathematics extends beyond real numbers to Imaginary Numbers (i = sqrt(-1)) to solve square roots of negative values."
   ],
-  "essential_terms": [],
+  "essential_terms": [
+    {
+      "term": "Natural Numbers (ℕ)",
+      "definition": "Counting numbers starting from 1, 2, 3...",
+      "ncert_context": "Chapter 3, Section 3.1"
+    },
+    {
+      "term": "Whole Numbers (W)",
+      "definition": "Natural numbers including zero: 0, 1, 2, 3...",
+      "ncert_context": "Chapter 3, Section 3.1"
+    },
+    {
+      "term": "Integers (ℤ)",
+      "definition": "All positive and negative whole numbers: ...-2, -1, 0, 1, 2...",
+      "ncert_context": "Chapter 3, Section 3.1"
+    },
+    {
+      "term": "Rational Numbers (ℚ)",
+      "definition": "Numbers expressible in form p/q where p, q ∈ ℤ and q ≠ 0.",
+      "ncert_context": "Chapter 3, Section 3.2"
+    },
+    {
+      "term": "Irrational Numbers",
+      "definition": "Real numbers that cannot be expressed as p/q, possessing non-terminating, non-recurring decimal expansions.",
+      "ncert_context": "Chapter 3, Section 3.3"
+    },
+    {
+      "term": "Real Number Line (ℝ)",
+      "definition": "A continuous geometric line where every point corresponds to a unique real number.",
+      "ncert_context": "Chapter 3, Section 3.3"
+    },
+    {
+      "term": "Wheel of Theodorus",
+      "definition": "A spiral of right triangles with unit outer legs constructing exact lengths sqrt(2), sqrt(3), sqrt(4)...",
+      "ncert_context": "Chapter 3, Section 3.3"
+    },
+    {
+      "term": "Decimal Expansion",
+      "definition": "Representation of numbers in base 10, classified into terminating, non-terminating recurring, and non-terminating non-recurring.",
+      "ncert_context": "Chapter 3, Section 3.2"
+    }
+  ],
   "image_asset": {
-    "title": "Orienting Yourself: The Use of Coordinates Concept Diagram",
-    "asset_url": "/assets/images/18-ch1_cartesian_coordinates.png",
-    "url": "/assets/images/18-ch1_cartesian_coordinates.png",
-    "filename": "18-ch1_cartesian_coordinates.png",
+    "title": "The World of Numbers Concept Diagram",
+    "asset_url": "/assets/images/03-ch3_global_world.png",
+    "url": "/assets/images/03-ch3_global_world.png",
+    "filename": "03-ch3_global_world.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_1_1",
+        "id": "hs_3_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Orienting Yourself: The Use of Coordinates."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of The World of Numbers."
       },
       {
-        "id": "hs_1_2",
+        "id": "hs_3_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Orienting Yourself: The Use of Coordinates."
+        "tooltip_explanation": "Real-world application and exam synthesis for The World of Numbers."
       }
     ]
   },
   "hotspot_overlays": [
     {
-      "id": "hs_origin",
-      "label": "Origin O(0,0)",
-      "x_percent": 50.0,
-      "y_percent": 50.0,
-      "w_percent": 6.0,
-      "h_percent": 6.0,
-      "tooltip": "Point of perpendicular intersection of x and y axes."
+      "id": "hs_sqrt2",
+      "label": "Hypotenuse sqrt(2)",
+      "x_percent": 45.0,
+      "y_percent": 45.0,
+      "w_percent": 10.0,
+      "h_percent": 10.0,
+      "tooltip": "First irrational hypotenuse derived from unit right triangle legs 1 and 1."
     },
     {
-      "id": "hs_q1",
-      "label": "Quadrant I (+,+)",
-      "x_percent": 75.0,
-      "y_percent": 25.0,
-      "w_percent": 20.0,
-      "h_percent": 20.0,
-      "tooltip": "Region where both abscissa x > 0 and ordinate y > 0."
-    },
-    {
-      "id": "hs_q3",
-      "label": "Quadrant III (-,-)",
-      "x_percent": 25.0,
-      "y_percent": 75.0,
-      "w_percent": 20.0,
-      "h_percent": 20.0,
-      "tooltip": "Region where both abscissa x < 0 and ordinate y < 0."
+      "id": "hs_sqrt3",
+      "label": "Hypotenuse sqrt(3)",
+      "x_percent": 55.0,
+      "y_percent": 35.0,
+      "w_percent": 10.0,
+      "h_percent": 10.0,
+      "tooltip": "Second hypotenuse constructed by erecting unit perpendicular on sqrt(2)."
     }
   ],
   "storyboard_panels": [
     {
       "step_number": 1,
-      "title": "Introduction to Orienting Yourself: The Use of Coordinates",
-      "narrative": "Exploring foundational concepts and practical context of Orienting Yourself: The Use of Coordinates.",
-      "visual_prompt": "Initial conceptual breakdown for Chapter 1"
+      "title": "Introduction to The World of Numbers",
+      "narrative": "Exploring foundational concepts and practical context of The World of Numbers.",
+      "visual_prompt": "Initial conceptual breakdown for Chapter 3"
     },
     {
       "step_number": 2,
       "title": "Core Formulae & Proofs",
       "narrative": "Detailed rigorous mathematical formulation and geometric modeling.",
-      "visual_prompt": "Mathematical equations and visual proofs for Chapter 1"
+      "visual_prompt": "Mathematical equations and visual proofs for Chapter 3"
     },
     {
       "step_number": 3,
       "title": "Real-World Application & Problem Solving",
       "narrative": "Applying mathematical principles to practical real-world scenarios.",
-      "visual_prompt": "Application scenario and problem grid for Chapter 1"
+      "visual_prompt": "Application scenario and problem grid for Chapter 3"
     }
   ],
   "grade": "9",
   "subject": "Maths I",
   "chapter_id": "G9-MAT-U04-C03",
-  "title": "Orienting Yourself: The Use of Coordinates - Chapter Overview",
-  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths i&chapter=1",
-  "video_title": "Orienting Yourself: The Use of Coordinates Interactive Video Studio",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "title": "The World of Numbers - Chapter Overview",
+  "video_url": "https://notebooklm.google.com/studio?grade=9&subject=maths i&chapter=3",
+  "video_title": "The World of Numbers Interactive Video Studio"
 }

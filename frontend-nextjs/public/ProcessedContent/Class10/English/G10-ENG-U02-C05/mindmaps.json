@@ -92,36 +92,121 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Regional Geography & Eco-Symbolism Synthesis",
+        "sub_branches": [
+          {
+            "concept": "Route Logistics & Botanical Imagery",
+            "details": [
+              "Bangalore to Coorg: 250-260 km via Mysore or Neelamangal-Kunigal-Chanrayanapatna.",
+              "Assam tea etymology: 'chai' and 'chini' traced to Chinese origins.",
+              "Rich's 'The Trees' contrasts indoor glass confinement with nocturnal forest renewal."
+            ],
+            "evidence_or_examples": [
+              "'Long-cramped boughs shuffling under the roof like newly discharged patients.'"
+            ],
+            "key_terms": [
+              "Chai & Chini",
+              "Bylakuppe",
+              "Botanical Imagery"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_5",
-      "label": "Glimpses of India (I. A Baker from Goa, II. Coorg, III. Tea from Assam, with 'The Trees')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch5_root",
+      "label": "Chapter 5: Regional Cultures, Geography & Environmental Freedom",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "Glimpses of India (I. A Baker from Goa, II. Coorg, III. Tea from Assam, with 'The Trees')",
       "parent_id": null
     },
     {
-      "id": "node_b1_5",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_5"
+      "id": "ch5_b1",
+      "label": "Part I: A Baker from Goa by Lucio Rodrigues",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Part I: A Baker from Goa by Lucio Rodrigues",
+      "parent_id": "ch5_root"
     },
     {
-      "id": "node_b2_5",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_5"
+      "id": "ch5_b1_s1",
+      "label": "Goan Village Baker (Pader) Heritage",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Traditional Goan baking preserves colonial Portuguese bread-making culture. | Bakers (*pader*) announced their morning arrival with the thud and jingle of a bamboo staff.",
+      "parent_id": "ch5_b1"
+    },
+    {
+      "id": "ch5_b2",
+      "label": "Part II: Coorg by Lokesh Abrol",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Part II: Coorg by Lokesh Abrol",
+      "parent_id": "ch5_root"
+    },
+    {
+      "id": "ch5_b2_s1",
+      "label": "Geography, Martial Culture & Wildlife",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Coorg (Kodagu) is Karnataka's smallest district, famous for coffee plantations, spice estates, and evergreen rainforests. | The martial Kodavu people are believed to be of Greek (Alexander's army) or Arab descent.",
+      "parent_id": "ch5_b2"
+    },
+    {
+      "id": "ch5_b3",
+      "label": "Part III: Tea from Assam by Arup Kumar Datta",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Part III: Tea from Assam by Arup Kumar Datta",
+      "parent_id": "ch5_root"
+    },
+    {
+      "id": "ch5_b3_s1",
+      "label": "Tea Estates and Origin Folklore",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Pranjol and Rajvir travel to Dhekiabari Tea Estate in Assam, the world's largest tea-growing concentration. | Rajvir shares two tea origin legends: 1) Chinese Emperor Shennong (2700 BC) whose boiling water was accidentally flavored by tea leaves 2) Indian Buddhist monk Bodhidharma who cut off eyelids during meditation, causing 10 tea plants to sprout to ward off sleep.",
+      "parent_id": "ch5_b3"
+    },
+    {
+      "id": "ch5_b4",
+      "label": "Poetic Study: The Trees by Adrienne Rich",
+      "node_color": "#7C3AED",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: The Trees by Adrienne Rich",
+      "parent_id": "ch5_root"
+    },
+    {
+      "id": "ch5_b4_s1",
+      "label": "Eco-Feminist Allegory of Freedom",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Indoor decorative trees extend roots through floor cracks, stretch boughs toward glass windows, and break roofs to escape back into the empty forest. | Serves as an eco-feminist allegory representing women breaking out of stifling domestic spaces to reclaim public society and natural liberty.",
+      "parent_id": "ch5_b4"
+    },
+    {
+      "id": "ch5_b5",
+      "label": "Regional Geography & Eco-Symbolism Synthesis",
+      "node_color": "#BE123C",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Regional Geography & Eco-Symbolism Synthesis",
+      "parent_id": "ch5_root"
+    },
+    {
+      "id": "ch5_b5_s1",
+      "label": "Route Logistics & Botanical Imagery",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Bangalore to Coorg: 250-260 km via Mysore or Neelamangal-Kunigal-Chanrayanapatna. | Assam tea etymology: 'chai' and 'chini' traced to Chinese origins.",
+      "parent_id": "ch5_b5"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_5[Glimpses of India (I. A Baker from Goa, II. Coorg, III. Tea from Assam, with 'The Trees')] --> B1_5[Key Concepts];\n  Root_5 --> B2_5[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch5_root[\"Chapter 5: Regional Cultures, Geography & Environmental Freedom\"]\n  ch5_root --> ch5_b1[\"Part I: A Baker from Goa by Lucio Rodrigues\"]\n  ch5_b1 --> ch5_b1_s1[\"Goan Village Baker (Pader) Heritage\"]\n  ch5_root --> ch5_b2[\"Part II: Coorg by Lokesh Abrol\"]\n  ch5_b2 --> ch5_b2_s1[\"Geography, Martial Culture & Wildlife\"]\n  ch5_root --> ch5_b3[\"Part III: Tea from Assam by Arup Kumar Datta\"]\n  ch5_b3 --> ch5_b3_s1[\"Tea Estates and Origin Folklore\"]\n  ch5_root --> ch5_b4[\"Poetic Study: The Trees by Adrienne Rich\"]\n  ch5_b4 --> ch5_b4_s1[\"Eco-Feminist Allegory of Freedom\"]\n  ch5_root --> ch5_b5[\"Regional Geography & Eco-Symbolism Synthesis\"]\n  ch5_b5 --> ch5_b5_s1[\"Route Logistics & Botanical Imagery\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U02-C05"

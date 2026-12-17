@@ -2,42 +2,105 @@
   "chapter_number": 8,
   "chapter_title": "Nature of Matter: Elements, Compounds, and Mixtures",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch8",
+    "label": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Classifies matter into pure substances (elements, chemical compounds in fixed mass ratios) and mixtures (homogeneous solutions, heterogeneous suspensions, alloys). Details physical and chemical separation methods.",
+    "children": [
+      {
+        "id": "branch_ch8_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Nature of Matter: Elements, Compounds, and Mixtures",
+        "children": [
+          {
+            "id": "leaf_ch8_1_1",
+            "label": "Element",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Pure chemical substance consisting of only one type of atom that cannot be broken down simpler."
+          },
+          {
+            "id": "leaf_ch8_1_2",
+            "label": "Chemical Compound",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Substance formed by chemically bonding two or more elements in fixed definite mass proportions."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch8_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 8.2: Distinguishing Iron-Sulfur Mixture vs Iron Sulfide Compound",
+        "children": [
+          {
+            "id": "leaf_ch8_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Mix iron filings and sulfur powder (Part A); test with magnet. Heat mixture strongly in test tube to synthesize Iron Sulfide (Part B); test with magnet."
+          },
+          {
+            "id": "leaf_ch8_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Part A (mixture): Magnet extracts iron filings easily. Part B (compound FeS): Magnet fails to extract iron."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch8_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch8_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Pure substances comprise Elements (single atom type) and Compounds (two or more elements chemically combined)."
+          },
+          {
+            "id": "leaf_ch8_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Chemical compounds combine elements in fixed stoichiometric mass ratios with properties distinct from constituent elements."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Nature of Matter: Elements, Compounds, and Mixtures] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Element]\n  C1 --> V2[Chemical Compound]\n  C2 --> L1[Activity 8.2: Distinguishing Iron-Sulfur Mixture vs Iron Sulfide Compound]",
   "image_asset": {
     "asset_id": "ch8_media_01",
     "chapter_number": 8,
     "chapter_title": "Nature of Matter: Elements, Compounds, and Mixtures",
-    "title": "Elements, Compounds, and Mixtures Classification Tree",
+    "title": "Nature of Matter: Elements, Compounds, and Mixtures Visual Map",
     "url": "/assets/images/ch8_nature_of_matter.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Elements",
-      "Compounds",
-      "Mixtures",
-      "Purification"
+      "Chemical Composition & Taxonomy",
+      "Mindmap"
     ],
     "hotspots": [
       {
         "hotspot_id": "hs_ch8_01",
-        "title": "Component A: Elements Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Elements and Compounds."
-      },
-      {
-        "hotspot_id": "hs_ch8_02",
-        "title": "Component B: Mixtures Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Mixtures and Purification."
+        "title": "Element",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Pure chemical substance consisting of only one type of atom that cannot be broken down simpler."
       }
     ]
   },

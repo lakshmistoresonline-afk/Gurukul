@@ -1,9 +1,9 @@
 {
   "chapter_number": 4,
-  "chapter_title": "The Wit that Won Hearts",
+  "chapter_title": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
   "drag_and_drop_unscramblers": [
     {
-      "drill_id": "scramble_ch1",
+      "drill_id": "scramble_ch4",
       "scrambled_tokens": [
         "Tenali",
         "outwitted",
@@ -14,11 +14,41 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch4_2",
+      "scrambled_tokens": [
+        "Major",
+        "Sharma",
+        "refused",
+        "to",
+        "withdraw",
+        "an",
+        "inch"
+      ],
+      "target_sentence": "Major Sharma refused to withdraw an inch.",
+      "grammar_rule_hint": "Subject + verb + infinitive complement."
+    },
+    {
+      "drill_id": "scramble_ch4_3",
+      "scrambled_tokens": [
+        "He",
+        "was",
+        "the",
+        "first",
+        "recipient",
+        "of",
+        "Param",
+        "Vir",
+        "Chakra"
+      ],
+      "target_sentence": "He was the first recipient of Param Vir Chakra.",
+      "grammar_rule_hint": "Linking verb + superlative/ordinal noun phrase."
     }
   ],
   "multi_bin_sorting_matrices": [
     {
-      "matrix_id": "sort_ch1",
+      "matrix_id": "sort_ch4",
       "bins": [
         "Nouns",
         "Verbs",
@@ -36,70 +66,113 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Combat",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Unfounded",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Eerily",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch4_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Strategic Holding Principle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Major Somnath Sharma",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Brigade HQ",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
   ],
   "editing_checkers": [
     {
-      "checker_id": "edit_ch1",
+      "checker_id": "edit_ch4",
       "passage_with_errors": "Tenali Rama was a most cleverer courtier in Vijayanagara.",
       "identified_errors": [
         "cleverer -> clever / most clever"
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch4_2",
+      "passage_with_errors": "Major Somnath was commission into the 19th Hyderabad Regiment in 1942.",
+      "identified_errors": [
+        "commission -> commissioned"
+      ],
+      "corrected_passage": "Major Somnath was commissioned into the 19th Hyderabad Regiment in 1942.",
+      "rule_applied": "Passive past tense requires past participle."
+    },
+    {
+      "checker_id": "edit_ch4_3",
+      "passage_with_errors": "Despite his broken arm, he volunteer to lead his company.",
+      "identified_errors": [
+        "volunteer -> volunteered"
+      ],
+      "corrected_passage": "Despite his broken arm, he volunteered to lead his company.",
+      "rule_applied": "Past tense verb agreement."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch1_court",
-    "title": "King Krishnadeva Raya's Court Layout",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch4",
+    "filename": "ch4_badgam_battle_map.png",
+    "title": "Battle of Badgam Defense Vector (1947)",
+    "local_url": "/assets/images/ch4_badgam_battle_map.png",
     "aspect_ratio": "16:9",
-    "description": "Spatial dynamics of royal court debate showing Tenali Rama and visiting scholar",
     "hotspots": [
       {
-        "hotspot_id": "hs_1_1",
-        "label": "King's Throne",
-        "x_percent": 50.0,
-        "y_percent": 76.0,
-        "w_percent": 20.0,
-        "h_percent": 12.0,
-        "annotation": "Krishnadeva Raya presiding over the assembly"
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "label": "Visiting Scholar",
+        "hotspot_id": "hs1",
+        "label": "Infiltrator Line",
         "x_percent": 22.5,
         "y_percent": 50.0,
         "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Arrogant scholar with silk-wrapped bundle"
+        "h_percent": 30.0,
+        "annotation": "Over 500 tribal raiders advancing toward Srinagar during Operation Gulmarg."
       },
       {
-        "hotspot_id": "hs_1_3",
-        "label": "Tenali Rama",
-        "x_percent": 77.5,
+        "hotspot_id": "hs2",
+        "label": "D Company Post",
+        "x_percent": 55.0,
         "y_percent": 50.0,
         "w_percent": 25.0,
-        "h_percent": 20.0,
-        "annotation": "Clever courtier presenting counter-bundle"
+        "h_percent": 30.0,
+        "annotation": "Major Somnath Sharma leading 90 men under 7-to-1 odds with an arm in plaster."
       },
       {
-        "hotspot_id": "hs_1_4",
-        "label": "Silk Bundle",
-        "x_percent": 50.0,
-        "y_percent": 30.0,
-        "w_percent": 16.0,
-        "h_percent": 16.0,
-        "annotation": "Tilakashtatishthamahisha (Sesame sticks + buffalo rope)"
+        "hotspot_id": "hs3",
+        "label": "Srinagar Airfield",
+        "x_percent": 85.0,
+        "y_percent": 50.0,
+        "w_percent": 20.0,
+        "h_percent": 30.0,
+        "annotation": "Strategic airfield 6 km away saved by D Company's courageous holding stand."
       }
     ]
   },
   "grade": "8",
   "subject": "English",
-  "chapter_id": "G8-ENG-U03-C04",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-ENG-U03-C04"
 }

@@ -1,50 +1,110 @@
 {
   "chapter_number": 6,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "Pressure, Winds, Storms, and Cyclones",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch6",
+    "label": "Pressure, Winds, Storms, and Cyclones",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Defines pressure as force per unit area (P=F/A). Demonstrates hydrostatic pressure increasing with liquid depth, atmospheric pressure, thermal wind generation, and cyclone eye low-pressure systems.",
+    "children": [
+      {
+        "id": "branch_ch6_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Pressure, Winds, Storms, and Cyclones",
+        "children": [
+          {
+            "id": "leaf_ch6_1_1",
+            "label": "Pressure",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Force acting perpendicularly per unit surface area: P = F / A."
+          },
+          {
+            "id": "leaf_ch6_1_2",
+            "label": "Pascal (Pa)",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "SI unit of pressure equal to one Newton per square meter (1 N/m²)."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch6_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 6.3: Liquid Pressure Variation with Depth in a Water Column",
+        "children": [
+          {
+            "id": "leaf_ch6_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Puncture three small vertical holes at different heights in a plastic bottle. Cover holes and fill bottle completely with water. Uncover holes simultaneously and measure horizontal jet distance."
+          },
+          {
+            "id": "leaf_ch6_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Water stream from the lowest hole spurts out farthest; top hole stream falls closest to bottle base."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch6_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch6_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Pressure is defined as force per unit area: P = Force / Area (N/m² or Pascal Pa)."
+          },
+          {
+            "id": "leaf_ch6_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Concentrating force over a smaller surface area produces significantly higher pressure."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Pressure, Winds, Storms, and Cyclones] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Pressure]\n  C1 --> V2[Pascal (Pa)]\n  C2 --> L1[Activity 6.3: Liquid Pressure Variation with Depth in a Water Column]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch6_media_01",
+    "chapter_number": 6,
+    "chapter_title": "Pressure, Winds, Storms, and Cyclones",
+    "title": "Pressure, Winds, Storms, and Cyclones Visual Map",
+    "url": "/assets/images/ch6_pressure_and_cyclones.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Fluid Dynamics & Atmospheric Physics",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch6_01",
+        "title": "Pressure",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Force acting perpendicularly per unit surface area: P = F / A."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U03-C06",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G8-SCI-U03-C06"
 }

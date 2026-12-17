@@ -72,6 +72,76 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 14: Math of Space] --> B[2D Nets to 3D Surfaces]\n    A --> C[Volume Derivations]\n    A --> D[Archimedes 1:2:3 Ratio]\n    \n    B --> B1[Cylinder CSA = 2*pi*r*h | Cone CSA = pi*r*l]\n    C --> C1[Sphere Volume = 4/3 * pi * r^3]\n    D --> D1[Cone : Sphere : Cylinder = 1 : 2 : 3]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_14_root",
+      "label": "Chapter 14: Surface Area & Volume",
+      "node_color": "#818cf8",
+      "icon": "box",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "3D Mensuration",
+        "description": "Surface areas and volumes of 3D solids.",
+        "formula": "V, CSA, TSA",
+        "example": "Cylinders, Cones, Spheres"
+      }
+    },
+    {
+      "id": "node_14_net",
+      "label": "2D Net Unfolding",
+      "node_color": "#38bdf8",
+      "icon": "maximize-2",
+      "position": {
+        "x": 200,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Net Transformation",
+        "description": "Unfolding 3D curved surfaces into flat 2D shapes.",
+        "formula": "\\text{CSA}_{\\text{Cone}} = \\pi r l",
+        "example": "Unrolling cylinder to rectangle"
+      }
+    },
+    {
+      "id": "node_14_arch",
+      "label": "Archimedes 1:2:3 Ratio",
+      "node_color": "#c084fc",
+      "icon": "award",
+      "position": {
+        "x": 600,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Archimedean Ratio",
+        "description": "Volume ratio of Cone : Sphere : Cylinder when h = 2r.",
+        "formula": "1 : 2 : 3",
+        "example": "V_cone = 1/3, V_sphere = 2/3, V_cyl = 3/3"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e14_1",
+      "source": "node_14_root",
+      "target": "node_14_net",
+      "label": "derives surface area",
+      "animated": true
+    },
+    {
+      "id": "e14_2",
+      "source": "node_14_root",
+      "target": "node_14_arch",
+      "label": "derives volume ratio",
+      "animated": true
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U02-C14"

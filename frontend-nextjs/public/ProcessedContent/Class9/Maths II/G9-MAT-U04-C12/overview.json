@@ -57,6 +57,81 @@
     "Connecting the midpoints of ANY quadrilateral always yields a parallelogram (Varignon's Theorem).",
     "Every single quadrilateral can tile a flat surface seamlessly because its four internal angles sum to exactly 360 degrees."
   ],
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#fbbf24",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 50,
+      "competency_tag": "Geometric Midpoints & Tessellation"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_12_1",
+      "frame_title": "Classification of Quadrilaterals",
+      "visual_description": "Venn diagram showing Convex, Non-Convex, Parallelogram, Rhombus, Rectangle, and Square hierarchies.",
+      "narration_script": "Quadrilaterals are 4-sided polygons classified by side parallelism, angle congruence, and diagonal properties.",
+      "interactive_hotspot_trigger": "hs12_1"
+    },
+    {
+      "frame_id": "frame_12_2",
+      "frame_title": "The Midpoint Theorem",
+      "visual_description": "Segment connecting midpoints of two triangle sides drawn parallel to base and half its length.",
+      "narration_script": "The Midpoint Theorem states that the line segment joining midpoints of two sides of a triangle is parallel to the third side and half its length.",
+      "interactive_hotspot_trigger": "hs12_2"
+    },
+    {
+      "frame_id": "frame_12_3",
+      "frame_title": "Varignon's Universal Parallelogram",
+      "visual_description": "Connecting side midpoints of ANY arbitrary 4-sided polygon always yields a parallelogram.",
+      "narration_script": "Varignon's Theorem proves that connecting consecutive side midpoints of any quadrilateral forms a parallelogram whose area is exactly half the outer polygon.",
+      "interactive_hotspot_trigger": "hs12_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Hidden Quadrilateral Order",
+    "local_video_url": "/studio/videos/hidden_quadrilateral_order.mp4",
+    "duration": "08:30",
+    "presenter_persona": "Geometry Specialist",
+    "topics_covered": [
+      "Parallelogram Theorems",
+      "Midpoint Theorem",
+      "Varignon Parallelograms",
+      "Universal Plane Tessellation"
+    ],
+    "thumbnail_asset": "ch12_varignon_quadrilateral.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch12_varignon_quadrilateral.png",
+    "hotspots": [
+      {
+        "id": "hs12_1",
+        "label": "Outer Quadrilateral ABCD",
+        "x_percent": 10.0,
+        "y_percent": 10.0,
+        "w_percent": 80.0,
+        "h_percent": 80.0,
+        "popover_tooltip": "Arbitrary 4-sided polygon with vertices A, B, C, D."
+      },
+      {
+        "id": "hs12_2",
+        "label": "Varignon Parallelogram PQRS",
+        "x_percent": 30.0,
+        "y_percent": 30.0,
+        "w_percent": 40.0,
+        "h_percent": 40.0,
+        "popover_tooltip": "Inscribed parallelogram formed by connecting side midpoints P, Q, R, S."
+      }
+    ]
+  },
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U04-C12",

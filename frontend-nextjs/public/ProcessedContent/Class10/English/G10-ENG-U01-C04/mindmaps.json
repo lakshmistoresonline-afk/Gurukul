@@ -76,36 +76,105 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Language Skills: Phrasal Verbs, Idioms & Contractions",
+        "sub_branches": [
+          {
+            "concept": "Diary Voice & Conversational Syntax",
+            "details": [
+              "Phrasal verbs: plunge in, kept back, ramble on, hand in, calm down.",
+              "Idioms: quaking in its boots, heart goes out, not to be on speaking terms.",
+              "Contracted forms (I've, doesn't, won't) create informal intimacy."
+            ],
+            "evidence_or_examples": [
+              "'Our entire class is quaking in its boots.'"
+            ],
+            "key_terms": [
+              "Phrasal Verbs",
+              "Contractions",
+              "Diary Register"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_4",
-      "label": "From the Diary of Anne Frank (including 'Amanda!')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch4_root",
+      "label": "Chapter 4: Youthful Expression, Conflict & Escapism",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "From the Diary of Anne Frank (including 'Amanda!')",
       "parent_id": null
     },
     {
-      "id": "node_b1_4",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_4"
+      "id": "ch4_b1",
+      "label": "Prose Excerpts: From the Diary of Anne Frank",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Excerpts: From the Diary of Anne Frank",
+      "parent_id": "ch4_root"
     },
     {
-      "id": "node_b2_4",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_4"
+      "id": "ch4_b1_s1",
+      "label": "Motivation for Journaling",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "13-year-old Anne Frank feels that despite having a loving family, sister Margot, and 30 acquaintances, she lacks a true confidant. | She asserts 'paper has more patience than people', believing a diary absorbs deep feelings silently without judgment.",
+      "parent_id": "ch4_b1"
+    },
+    {
+      "id": "ch4_b1_s2",
+      "label": "Classroom Discipline and Punitive Essays",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Anne describes her class waiting nervously for exam results. | Her math teacher Mr. Keesing is annoyed by her perpetual talking during class.",
+      "parent_id": "ch4_b1"
+    },
+    {
+      "id": "ch4_b1_s3",
+      "label": "Wit and Teacher Rapport",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "For the third essay, Anne enlists her friend Sanne to help write a poem. | The poem tells of a father swan who bites his three ducklings to death because they quack too much.",
+      "parent_id": "ch4_b1"
+    },
+    {
+      "id": "ch4_b2",
+      "label": "Poetic Study: Amanda! by Robin Klein",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: Amanda! by Robin Klein",
+      "parent_id": "ch4_root"
+    },
+    {
+      "id": "ch4_b2_s1",
+      "label": "Parental Control vs Adolescent Mental Escapism",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Direct stanzas feature a parent nagging Amanda about biting nails, hunching shoulders, eating chocolate, cleaning shoes, and finishing homework. | Parenthetical stanzas represent Amanda's silent mental withdrawal into daydreams of absolute solitude: 1) A sole green mermaid drifting peacefully in sea 2) An orphan roaming barefoot making dusty street patterns 3) Rapunzel living a tranquil, undisturbed life in a high tower.",
+      "parent_id": "ch4_b2"
+    },
+    {
+      "id": "ch4_b3",
+      "label": "Language Skills: Phrasal Verbs, Idioms & Contractions",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Language Skills: Phrasal Verbs, Idioms & Contractions",
+      "parent_id": "ch4_root"
+    },
+    {
+      "id": "ch4_b3_s1",
+      "label": "Diary Voice & Conversational Syntax",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Phrasal verbs: plunge in, kept back, ramble on, hand in, calm down. | Idioms: quaking in its boots, heart goes out, not to be on speaking terms.",
+      "parent_id": "ch4_b3"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_4[From the Diary of Anne Frank (including 'Amanda!')] --> B1_4[Key Concepts];\n  Root_4 --> B2_4[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch4_root[\"Chapter 4: Youthful Expression, Conflict & Escapism\"]\n  ch4_root --> ch4_b1[\"Prose Excerpts: From the Diary of Anne Frank\"]\n  ch4_b1 --> ch4_b1_s1[\"Motivation for Journaling\"]\n  ch4_b1 --> ch4_b1_s2[\"Classroom Discipline and Punitive Essays\"]\n  ch4_b1 --> ch4_b1_s3[\"Wit and Teacher Rapport\"]\n  ch4_root --> ch4_b2[\"Poetic Study: Amanda! by Robin Klein\"]\n  ch4_b2 --> ch4_b2_s1[\"Parental Control vs Adolescent Mental Escapism\"]\n  ch4_root --> ch4_b3[\"Language Skills: Phrasal Verbs, Idioms & Contractions\"]\n  ch4_b3 --> ch4_b3_s1[\"Diary Voice & Conversational Syntax\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U01-C04"

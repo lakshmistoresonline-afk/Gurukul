@@ -1,50 +1,110 @@
 {
   "chapter_number": 5,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "Exploring Forces",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch5",
+    "label": "Exploring Forces",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Defines force as a vector interaction (push or pull) measured in Newtons (N). Classifies contact forces (muscular, friction) and non-contact forces (magnetic, electrostatic, gravitational) and their effects on motion and shape.",
+    "children": [
+      {
+        "id": "branch_ch5_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Exploring Forces",
+        "children": [
+          {
+            "id": "leaf_ch5_1_1",
+            "label": "Force",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "An interaction (push or pull) that changes or tends to change the motion or shape of an object."
+          },
+          {
+            "id": "leaf_ch5_1_2",
+            "label": "Friction",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Contact force that opposes relative motion between two touching surfaces."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch5_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 5.4: Electrostatic Force Demonstration using Charged Balloons",
+        "children": [
+          {
+            "id": "leaf_ch5_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Inflate balloons and suspend them with threads. Rub both balloons with woolen cloth to induce electric charge. Bring charged balloons close together without touching."
+          },
+          {
+            "id": "leaf_ch5_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "The two charged balloons repel each other without direct physical touch."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch5_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch5_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "A force is a push or pull resulting from interaction between two or more physical objects."
+          },
+          {
+            "id": "leaf_ch5_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "SI unit of force is the Newton (N); force possesses both magnitude and direction (vector quantity)."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Exploring Forces] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Force]\n  C1 --> V2[Friction]\n  C2 --> L1[Activity 5.4: Electrostatic Force Demonstration using Charged Balloons]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch5_media_01",
+    "chapter_number": 5,
+    "chapter_title": "Exploring Forces",
+    "title": "Exploring Forces Visual Map",
+    "url": "/assets/images/ch5_exploring_forces.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Mechanics & Vector Dynamics",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch5_01",
+        "title": "Force",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "An interaction (push or pull) that changes or tends to change the motion or shape of an object."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U04-C05",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_id": "G8-SCI-U04-C05"
 }

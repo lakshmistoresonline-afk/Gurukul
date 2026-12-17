@@ -186,10 +186,152 @@
       "correct_approach": "Test the converse independently with potential counterexamples before assuming its truth."
     }
   ],
+  "scripted_multi_character_dialogues": [
+    {
+      "scene_title": "The Fallacy of the Converse",
+      "setting": "Logic & Proofs Seminar Room",
+      "characters": [
+        {
+          "name": "Ananya",
+          "role": "Curious Student"
+        },
+        {
+          "name": "Dr. Raman",
+          "role": "Mathematics Architect"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "speaker": "Ananya",
+          "speech_text": "Dr. Raman, if 'If a figure is a square, then it has 4 equal sides' is true, isn't 'If a figure has 4 equal sides, then it is a square' automatically true as well?",
+          "concept_highlight": "Conditional Statement vs Converse"
+        },
+        {
+          "speaker": "Dr. Raman",
+          "speech_text": "An excellent question, Ananya! Let's test it. Consider a rhombus with non-90-degree angles. It has 4 equal sides, but is it a square?",
+          "concept_highlight": "Counterexample Search"
+        },
+        {
+          "speaker": "Ananya",
+          "speech_text": "No, because its angles aren't right angles! Ah, so a rhombus acts as a counterexample disproving the converse!",
+          "concept_highlight": "Disproof by Counterexample"
+        },
+        {
+          "speaker": "Dr. Raman",
+          "speech_text": "Precisely! A proposition and its converse are logically distinct statements. The truth of P implies Q never guarantees Q implies P.",
+          "concept_highlight": "Logical Independence"
+        }
+      ]
+    }
+  ],
+  "toggleable_stem_lab_drawers": [
+    {
+      "drawer_id": "lab_drawer_9_1",
+      "drawer_title": "Truth Value Tree & Counterexample Generator",
+      "is_expanded_default": true,
+      "interactive_controls": [
+        {
+          "control_id": "premise_p",
+          "label": "Premise P",
+          "type": "toggle",
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "control_id": "conclusion_q",
+          "label": "Conclusion Q",
+          "type": "toggle",
+          "options": [
+            "True",
+            "False"
+          ]
+        }
+      ],
+      "realtime_engine_output": {
+        "implication_p_to_q": "P -> Q is True except when P=True and Q=False",
+        "converse_q_to_p": "Q -> P is True except when Q=True and P=False",
+        "equivalence_verdict": "P -> Q and Q -> P are logically equivalent ONLY if P <-> Q (Bi-conditional)."
+      }
+    }
+  ],
+  "formula_rule_engine": [
+    {
+      "rule_id": "f_rule_9_1",
+      "rule_name": "Conditional Implication Truth Table",
+      "latex_expression": "P \\implies Q \\equiv \\neg P \\lor Q",
+      "variables": [
+        {
+          "symbol": "P",
+          "description": "Premise / Antecedent",
+          "type": "Boolean"
+        },
+        {
+          "symbol": "Q",
+          "description": "Conclusion / Consequent",
+          "type": "Boolean"
+        }
+      ],
+      "edge_cases": "Vacuous Truth: When P is False, P -> Q is always True regardless of Q."
+    },
+    {
+      "rule_id": "f_rule_9_2",
+      "rule_name": "Counterexample Disproof Rule",
+      "latex_expression": "\\exists x \\in S : \\neg P(x)",
+      "variables": [
+        {
+          "symbol": "S",
+          "description": "Universal domain set",
+          "type": "Set"
+        },
+        {
+          "symbol": "P(x)",
+          "description": "Predicate function",
+          "type": "Boolean"
+        }
+      ],
+      "edge_cases": "A single valid counterexample x_0 is sufficient to invalidate \\forall x, P(x)."
+    }
+  ],
+  "comparison_tables": [
+    {
+      "table_title": "Propositions vs Converses vs Contrapositives",
+      "headers": [
+        "Type",
+        "Logical Form",
+        "Truth Relationship to P -> Q",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Original Proposition",
+          "P -> Q",
+          "Base Statement",
+          "If x=2, then x^2=4 (True)"
+        ],
+        [
+          "Converse",
+          "Q -> P",
+          "Logically Independent",
+          "If x^2=4, then x=2 (False, x=-2)"
+        ],
+        [
+          "Inverse",
+          "¬P -> ¬Q",
+          "Equivalent to Converse",
+          "If x!=2, then x^2!=4 (False, x=-2)"
+        ],
+        [
+          "Contrapositive",
+          "¬Q -> ¬P",
+          "Logically Equivalent to P -> Q",
+          "If x^2!=4, then x!=2 (True)"
+        ]
+      ]
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
-  "chapter_id": "G9-MAT-U05-C09",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G9-MAT-U05-C09"
 }

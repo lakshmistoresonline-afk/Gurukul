@@ -1,15 +1,15 @@
 {
   "chapter_number": 4,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Expressions using Letter-Numbers",
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation in the Indian System of Numeration?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Lakh = 1,00,000 = 10^5. 1 Crore = 1,00,00,000 = 10^7.",
-      "graphic_description": "Vector visual illustrating What are the values of 1 Lakh and 1 Cror...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Definition",
+      "front_question": "What is a 'letter-number' or variable in algebra?",
+      "phonetic_guide": "[Ch 4: Variables]",
+      "back_answer": "A letter (like x, y, s, w) used to represent an unknown or changing numerical value.",
+      "graphic_description": "Letter 'x' inside a box holding numbers.",
+      "mnemonic": "Letter = Variable number.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "How do 1 Million and 1 Billion in the International System relate to Lakhs and Crores in the Indian System?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Million = 1,000,000 = 10 Lakhs (10^6). 1 Billion = 1,000,000,000 = 100 Crores (10^9). 1 Crore = 10 Millions.",
-      "graphic_description": "Vector visual illustrating How do 1 Million and 1 Billion in the In...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Polygon Perimeter",
+      "front_question": "What is the formula for the perimeter of a regular polygon with n sides of length s?",
+      "phonetic_guide": "[Ch 4: Perimeter Formula]",
+      "back_answer": "Perimeter = n * s (Equilateral Triangle = 3s, Square = 4s, Regular Pentagon = 5s, Regular Hexagon = 6s).",
+      "graphic_description": "Polygons labeled with side 's'.",
+      "mnemonic": "P = n * s.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What shortcut algorithm allows mental multiplication of any number N by 5 and by 25?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "To multiply N by 5: N * 5 = (N / 2) * 10 (halve N and append 0). To multiply N by 25: N * 25 = (N / 4) * 100 (divide N by 4 and append 00).",
-      "graphic_description": "Vector visual illustrating What shortcut algorithm allows mental mu...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Matchstick Pattern",
+      "front_question": "What is the matchstick rule for building w connected squares?",
+      "phonetic_guide": "[Ch 4: Matchstick Squares]",
+      "back_answer": "Matchsticks = 3w + 1 (1st square takes 4 matchsticks; each added square takes 3 more).",
+      "graphic_description": "Square 1 (4 sticks), Square 2 (7 sticks), Square 3 (10 sticks).",
+      "mnemonic": "3w + 1 for connected squares.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), how do you calculate the exact digit at position 100?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "Single-digit numbers (1-9) consume 9 digits. Remaining needed = 100 - 9 = 91 digits. Two-digit numbers take 2 digits each: 91 / 2 = 45 numbers with remainder 1. The 45th two-digit number after 9 is 9 + 45 = 54. The next number is 55, and its first digit is 5. Therefore, the 100th digit is 5.",
-      "graphic_description": "Vector visual illustrating If natural numbers 1, 2, 3, ... are writ...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Matrix Grid Formula",
+      "front_question": "In an endless 4-column grid, what formula gives the number N at row r and column c?",
+      "phonetic_guide": "[Ch 4: 4-Column Grid]",
+      "back_answer": "N = 4(r - 1) + c = 4r - 4 + c.",
+      "graphic_description": "Grid diagram with rows and columns.",
+      "mnemonic": "N = 4r - 4 + c.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Matrix Grid Application",
+      "front_question": "In an endless 4-column grid, in which row and column does number 143 lie?",
+      "phonetic_guide": "[Ch 4: Grid Position]",
+      "back_answer": "143 / 4 = 35 with remainder 3 => Row 36, Column 3 (since 4*35 + 3 = 143).",
+      "graphic_description": "143 mapped to Row 36, Col 3.",
+      "mnemonic": "Divide by 4: Quotient+1 = Row, Remainder = Col.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Like vs Unlike Terms",
+      "front_question": "What is the difference between like terms and unlike terms?",
+      "phonetic_guide": "[Ch 4: Like Terms]",
+      "back_answer": "Like terms have identical variable parts (e.g., 5y and 2y) and can be combined (7y). Unlike terms (3x and 4y) cannot be merged.",
+      "graphic_description": "Grouping 5y + 2y = 7y vs 3x + 4y.",
+      "mnemonic": "Combine like variables only.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Operation Convention",
+      "front_question": "How is multiplication written in algebraic shorthand?",
+      "phonetic_guide": "[Ch 4: Shorthand]",
+      "back_answer": "The multiplication symbol is omitted: 4 * x is written as 4x, and a * b is written as ab.",
+      "graphic_description": "4 * x -> 4x.",
+      "mnemonic": "Omit * in algebra.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Evaluating Expressions",
+      "front_question": "Evaluate 3x + 5 when x = 4.",
+      "phonetic_guide": "[Ch 4: Evaluation]",
+      "back_answer": "3*(4) + 5 = 12 + 5 = 17.",
+      "graphic_description": "Substitute 4 for x -> 12+5=17.",
+      "mnemonic": "Substitute and solve.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Distributive Simplification",
+      "front_question": "Simplify 2(3x + 4) - 5x.",
+      "phonetic_guide": "[Ch 4: Simplification]",
+      "back_answer": "Distribute: 6x + 8 - 5x = (6x - 5x) + 8 = x + 8.",
+      "graphic_description": "2*(3x+4)-5x -> 6x+8-5x -> x+8.",
+      "mnemonic": "Distribute then combine like terms.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Real-World Shorthand",
+      "front_question": "Write an expression for: 'Rohan's age 5 years from now, if his present age is y years.'",
+      "phonetic_guide": "[Ch 4: Word Shorthand]",
+      "back_answer": "y + 5.",
+      "graphic_description": "Age timeline y -> y+5.",
+      "mnemonic": "Present age + 5 = y + 5.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -60,59 +144,19 @@
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch4_variables_matchstick_grid",
+    "chapter_number": 4,
+    "chapter_title": "Expressions using Letter-Numbers",
+    "title": "Expressions using Letter-Numbers Diagram",
+    "file_name": "ch4_variables_matchstick_grid.png",
+    "local_url": "/assets/images/ch4_variables_matchstick_grid.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 4.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U02-C04",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G7-MAT-U02-C04"
 }

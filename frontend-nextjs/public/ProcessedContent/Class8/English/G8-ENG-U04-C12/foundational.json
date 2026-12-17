@@ -14,6 +14,35 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch12_2",
+      "scrambled_tokens": [
+        "Velu",
+        "waited",
+        "anxiously",
+        "for",
+        "the",
+        "monsoon",
+        "clouds"
+      ],
+      "target_sentence": "Velu waited anxiously for the monsoon clouds.",
+      "grammar_rule_hint": "Subject + verb + adverb of manner + prepositional phrase."
+    },
+    {
+      "drill_id": "scramble_ch12_3",
+      "scrambled_tokens": [
+        "The",
+        "hot",
+        "sun",
+        "destroys",
+        "harmful",
+        "pests",
+        "in",
+        "soil"
+      ],
+      "target_sentence": "The hot sun destroys harmful pests in soil.",
+      "grammar_rule_hint": "Subject + present verb + object + location."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +65,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Petrichor",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Fallow",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Vagaries",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch12_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Waiting for the Rain",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Natural Regeneration Cycle",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Velu",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Old Woman",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,23 +115,68 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch12_2",
+      "passage_with_errors": "If it do not rain, no crop will grow.",
+      "identified_errors": [
+        "do -> does"
+      ],
+      "corrected_passage": "If it does not rain, no crop will grow.",
+      "rule_applied": "Third-person singular 'it' requires 'does'."
+    },
+    {
+      "checker_id": "edit_ch12_3",
+      "passage_with_errors": "The pleasant smell of petrichor fill the evening air.",
+      "identified_errors": [
+        "fill -> fills"
+      ],
+      "corrected_passage": "The pleasant smell of petrichor fills the evening air.",
+      "rule_applied": "Singular head noun 'smell' takes 'fills'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch12_overview",
-    "title": "Chapter 12 Visual Conceptual Diagram: Waiting for the Rain",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch12",
+    "filename": "ch12_drought_rain_cycle.png",
+    "title": "Agrarian Drought & Renewal Cycle in 'Waiting for the Rain'",
+    "local_url": "/assets/images/ch12_drought_rain_cycle.png",
     "aspect_ratio": "16:9",
-    "description": "Conceptual diagram illustrating Foundational skill drill",
     "hotspots": [
       {
-        "hotspot_id": "hs_ch12_1",
-        "label": "Core Focus: Waiting for the Rain",
-        "x_percent": 50.0,
-        "y_percent": 50.0,
-        "w_percent": 30.0,
-        "h_percent": 20.0,
-        "annotation": "Key learning concept for Chapter 12"
+        "hotspot_id": "hs_12_1",
+        "label": "Severe Drought",
+        "x_percent": 14.5,
+        "y_percent": 57.5,
+        "w_percent": 19.0,
+        "h_percent": 45.0,
+        "annotation": "Cracked earth and Velu's intense emotional & economic anxiety."
+      },
+      {
+        "hotspot_id": "hs_12_2",
+        "label": "Elder Wisdom",
+        "x_percent": 37.5,
+        "y_percent": 57.5,
+        "w_percent": 19.0,
+        "h_percent": 45.0,
+        "annotation": "Understanding that dry heat bakes soil and destroys pests."
+      },
+      {
+        "hotspot_id": "hs_12_3",
+        "label": "Pre-Monsoon Signs",
+        "x_percent": 60.5,
+        "y_percent": 57.5,
+        "w_percent": 19.0,
+        "h_percent": 45.0,
+        "annotation": "Cool breeze, darkening clouds, and aroma of Petrichor."
+      },
+      {
+        "hotspot_id": "hs_12_4",
+        "label": "Life Restored",
+        "x_percent": 83.5,
+        "y_percent": 57.5,
+        "w_percent": 19.0,
+        "h_percent": 45.0,
+        "annotation": "Monsoon rain validates human patience and restores farmland."
       }
     ]
   },

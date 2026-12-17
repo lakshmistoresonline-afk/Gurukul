@@ -1,15 +1,15 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "A Tale of Three Intersecting Lines",
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation in the Indian System of Numeration?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Lakh = 1,00,000 = 10^5. 1 Crore = 1,00,00,000 = 10^7.",
-      "graphic_description": "Vector visual illustrating What are the values of 1 Lakh and 1 Cror...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Triangle Definition",
+      "front_question": "What is a triangle?",
+      "phonetic_guide": "[Ch 7: Triangle Definition]",
+      "back_answer": "A 3-sided closed polygon formed by 3 line segments intersecting at 3 non-collinear vertices.",
+      "graphic_description": "3-vertex polygon ABC.",
+      "mnemonic": "3 sides, 3 vertices, 3 angles.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "How do 1 Million and 1 Billion in the International System relate to Lakhs and Crores in the Indian System?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Million = 1,000,000 = 10 Lakhs (10^6). 1 Billion = 1,000,000,000 = 100 Crores (10^9). 1 Crore = 10 Millions.",
-      "graphic_description": "Vector visual illustrating How do 1 Million and 1 Billion in the In...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Direct Path vs Detour",
+      "front_question": "How does the direct path vs detour analogy explain triangle formation?",
+      "phonetic_guide": "[Ch 7: Direct Path]",
+      "back_answer": "A straight direct path c is strictly shorter than a 2-segment detour path a + b (c < a + b).",
+      "graphic_description": "Straight path c vs detour a + b.",
+      "mnemonic": "Direct path < Detour path.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What shortcut algorithm allows mental multiplication of any number N by 5 and by 25?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "To multiply N by 5: N * 5 = (N / 2) * 10 (halve N and append 0). To multiply N by 25: N * 25 = (N / 4) * 100 (divide N by 4 and append 00).",
-      "graphic_description": "Vector visual illustrating What shortcut algorithm allows mental mu...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Triangle Inequality Theorem",
+      "front_question": "State the Triangle Inequality Theorem.",
+      "phonetic_guide": "[Ch 7: Triangle Inequality]",
+      "back_answer": "The sum of the lengths of any two sides of a triangle must be strictly GREATER than the third side (a+b > c, b+c > a, c+a > b).",
+      "graphic_description": "Formula box: a + b > c.",
+      "mnemonic": "Sum of 2 sides > 3rd side.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), how do you calculate the exact digit at position 100?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "Single-digit numbers (1-9) consume 9 digits. Remaining needed = 100 - 9 = 91 digits. Two-digit numbers take 2 digits each: 91 / 2 = 45 numbers with remainder 1. The 45th two-digit number after 9 is 9 + 45 = 54. The next number is 55, and its first digit is 5. Therefore, the 100th digit is 5.",
-      "graphic_description": "Vector visual illustrating If natural numbers 1, 2, 3, ... are writ...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Efficiency Test",
+      "front_question": "What is the quickest way to test if 3 side lengths can form a triangle?",
+      "phonetic_guide": "[Ch 7: Inequality Test]",
+      "back_answer": "Check if the sum of the TWO SMALLEST sides is strictly greater than the LONGEST side.",
+      "graphic_description": "Smallest 2 sides adding up > Longest.",
+      "mnemonic": "Smallest + Medium > Longest.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Compass Arc Feasibility",
+      "front_question": "Why do compass arcs of radii a and b fail to intersect if a + b <= c?",
+      "phonetic_guide": "[Ch 7: Compass Construction]",
+      "back_answer": "If a + b < c, the arcs fall short; if a + b = c, they meet on the line segment (degenerate line, no triangle).",
+      "graphic_description": "Compass arcs failing to meet.",
+      "mnemonic": "Arcs must overlap off the line.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Classification by Sides",
+      "front_question": "Define Equilateral, Isosceles, and Scalene triangles.",
+      "phonetic_guide": "[Ch 7: Side Classification]",
+      "back_answer": "Equilateral: all 3 sides equal (a=b=c); Isosceles: 2 sides equal (a=b!=c); Scalene: all 3 sides unequal (a!=b!=c).",
+      "graphic_description": "3 triangle types side-by-side.",
+      "mnemonic": "Equilateral (3=), Isosceles (2=), Scalene (0=).",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Angle Sum Property",
+      "front_question": "What is the sum of interior angles in any triangle?",
+      "phonetic_guide": "[Ch 7: Angle Sum]",
+      "back_answer": "Interior angles always sum to 180° (∠A + ∠B + ∠C = 180°).",
+      "graphic_description": "Triangle with angles tearing to form 180° straight line.",
+      "mnemonic": "Triangle angles = 180°.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Equilateral Angle Measure",
+      "front_question": "What is the measure of each interior angle in an equilateral triangle?",
+      "phonetic_guide": "[Ch 7: Equilateral Angle]",
+      "back_answer": "Each angle measures 60° (180° / 3 = 60°).",
+      "graphic_description": "Triangle with three 60° angles.",
+      "mnemonic": "Equilateral = 60°-60°-60°.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Inequality Application",
+      "front_question": "Can side lengths 4 cm, 5 cm, and 10 cm form a triangle?",
+      "phonetic_guide": "[Ch 7: Test Example]",
+      "back_answer": "NO! 4 + 5 = 9, which is NOT greater than 10 (9 < 10). Arcs do not meet.",
+      "graphic_description": "Arcs of 4 and 5 failing to bridge 10.",
+      "mnemonic": "4 + 5 = 9 < 10 -> IMPOSSIBLE.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Third Side Range",
+      "front_question": "If a triangle has side lengths 6 cm and 9 cm, what is the range of possible lengths for the 3rd side x?",
+      "phonetic_guide": "[Ch 7: Side Range]",
+      "back_answer": "Difference < x < Sum => (9 - 6) < x < (9 + 6) => 3 cm < x < 15 cm.",
+      "graphic_description": "Number line from 3 to 15.",
+      "mnemonic": "Difference < 3rd side < Sum.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -60,59 +144,19 @@
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch7_triangle_inequality_detour",
+    "chapter_number": 7,
+    "chapter_title": "A Tale of Three Intersecting Lines",
+    "title": "A Tale of Three Intersecting Lines Diagram",
+    "file_name": "ch7_triangle_inequality_detour.png",
+    "local_url": "/assets/images/ch7_triangle_inequality_detour.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 7.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U02-C07",
-  "unit": "U02",
-  "unit_number": 2,
-  "unit_title": "Unit 2"
+  "chapter_id": "G7-MAT-U02-C07"
 }

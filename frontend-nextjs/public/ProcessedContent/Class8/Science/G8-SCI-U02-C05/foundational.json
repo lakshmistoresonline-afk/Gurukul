@@ -3,100 +3,114 @@
   "chapter_title": "Exploring Forces",
   "skill_drills": [
     {
-      "drill_type": "drag_and_drop_unscrambler",
-      "title": "Scientific Method Sequence Unscrambler - Ch 5",
+      "drill_id": "drill_ch5_01",
+      "type": "scrambled_tile_sets",
+      "title": "Unscramble Force Definition",
+      "instruction": "Drag and drop tiles in correct sequential order to form the definition of Force.",
       "scrambled_tile_sets": [
         {
-          "id": "t3",
-          "text": "Formulate Testable Hypothesis"
-        },
-        {
           "id": "t1",
-          "text": "Observe Natural Phenomenon"
-        },
-        {
-          "id": "t5",
-          "text": "Draw Evidence-Based Conclusion"
+          "text": "Force"
         },
         {
           "id": "t2",
-          "text": "Ask Investigative Question"
+          "text": "is the"
+        },
+        {
+          "id": "t3",
+          "text": "An interaction (push"
         },
         {
           "id": "t4",
-          "text": "Conduct Controlled Experiment"
-        }
-      ],
-      "correct_sequence_ids": [
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
-      ]
-    },
-    {
-      "drill_type": "multi_bin_sorting_matrix",
-      "title": "Concept Categorization Matrix - Ch 5",
-      "bins": [
-        "Category A",
-        "Category B",
-        "Category C"
-      ],
-      "items": [
-        {
-          "text": "Component 1 of Exploring Forces",
-          "bin": "Category A"
-        },
-        {
-          "text": "Component 2 of Exploring Forces",
-          "bin": "Category B"
-        },
-        {
-          "text": "Component 3 of Exploring Forces",
-          "bin": "Category C"
+          "text": " or pull) that changes or tends to change the motion or shape of an object."
         }
       ]
     },
     {
-      "drill_type": "editing_checker",
-      "title": "Misconception Corrector - Ch 5",
-      "erroneous_statement": "Common student misconception regarding Exploring Forces.",
-      "corrected_statement": "Scientifically verified fact correcting the misconception in Exploring Forces."
+      "drill_id": "drill_ch5_02",
+      "type": "multi_bin_sorting",
+      "title": "Classification Matrix for Exploring Forces",
+      "instruction": "Sort the items into their correct scientific bin category.",
+      "sorting_matrix": {
+        "categories": [
+          "Category A: Core Terms",
+          "Category B: Lab Variables"
+        ],
+        "items": [
+          {
+            "item_id": "i1",
+            "label": "Force",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i2",
+            "label": "Friction",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i3",
+            "label": "Independent Variable",
+            "correct_category": "Category B: Lab Variables"
+          },
+          {
+            "item_id": "i4",
+            "label": "Controlled Variable",
+            "correct_category": "Category B: Lab Variables"
+          }
+        ]
+      }
+    },
+    {
+      "drill_id": "drill_ch5_03",
+      "type": "editing_checker",
+      "title": "Scientific Misconception Editing Checker for Exploring Forces",
+      "instruction": "Identify and correct false scientific statements.",
+      "editing_checker_items": [
+        {
+          "original_flawed_text": "Misconception: Force is just a subjective guess with no empirical facts.",
+          "corrected_text": "Correction: Force is An interaction (push or pull) that changes or tends to change the motion or shape of an object.",
+          "explanation": "Scientific explanations must be grounded in empirical data."
+        }
+      ]
+    },
+    {
+      "drill_id": "drill_ch5_04",
+      "type": "combo_multiplier_quiz",
+      "title": "Speed Recall Drill for Exploring Forces",
+      "instruction": "Answer rapid-fire questions correctly to build your combo score multiplier!",
+      "questions": [
+        {
+          "q": "What is the SI unit or notation for Force?",
+          "a": "N/A or Standard Units"
+        },
+        {
+          "q": "What is the primary variable in Activity 5.4: Electrostatic Force Demonstration using Charged Balloons?",
+          "a": "Independent Variable"
+        }
+      ]
     }
   ],
   "image_asset": {
     "asset_id": "ch5_media_01",
     "chapter_number": 5,
     "chapter_title": "Exploring Forces",
-    "title": "Contact/Non-Contact Forces & Electrostatic Induction",
+    "title": "Exploring Forces Visual Map",
     "url": "/assets/images/ch5_exploring_forces.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Forces",
-      "Friction",
-      "Electrostatic",
-      "Newtons"
+      "Mechanics & Vector Dynamics",
+      "Foundational Playground"
     ],
     "hotspots": [
       {
         "hotspot_id": "hs_ch5_01",
-        "title": "Component A: Forces Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Forces and Friction."
-      },
-      {
-        "hotspot_id": "hs_ch5_02",
-        "title": "Component B: Electrostatic Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Electrostatic and Newtons."
+        "title": "Force",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "An interaction (push or pull) that changes or tends to change the motion or shape of an object."
       }
     ]
   },

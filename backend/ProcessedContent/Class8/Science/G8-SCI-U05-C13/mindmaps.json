@@ -1,50 +1,110 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "Our Home: Earth, a Unique Life Sustaining Planet",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch13",
+    "label": "Our Home: Earth, a Unique Life Sustaining Planet",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Investigates planetary habitability factors: circumstellar Goldilocks zone, surface liquid water oceans, gravitational retention of N2-O2 atmosphere, and stratospheric ozone UV shield.",
+    "children": [
+      {
+        "id": "branch_ch13_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of Our Home: Earth, a Unique Life Sustaining Planet",
+        "children": [
+          {
+            "id": "leaf_ch13_1_1",
+            "label": "Goldilocks Zone",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Circumstellar habitable orbital region where surface temperatures allow liquid water to exist."
+          },
+          {
+            "id": "leaf_ch13_1_2",
+            "label": "Ozone Shield",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Stratospheric layer of O3 gas that absorbs harmful solar ultraviolet (UV) radiation."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch13_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 13.1: Greenhouse Heat Trapping Model using Sealed Glass Jar",
+        "children": [
+          {
+            "id": "leaf_ch13_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Place Beaker A in open sunlight. Place Beaker B under inverted sealed glass jar in sunlight. Record temperature after 60 minutes."
+          },
+          {
+            "id": "leaf_ch13_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Beaker B inside sealed glass jar records significantly higher temperature than open Beaker A."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch13_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch13_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Earth orbits within the circumstellar Goldilocks Habitable Zone where temperatures permit liquid surface water."
+          },
+          {
+            "id": "leaf_ch13_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Optimal planetary mass produces surface gravity sufficient to retain an atmospheric envelope (78% N2, 21% O2)."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[Our Home: Earth, a Unique Life Sustaining Planet] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Goldilocks Zone]\n  C1 --> V2[Ozone Shield]\n  C2 --> L1[Activity 13.1: Greenhouse Heat Trapping Model using Sealed Glass Jar]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch13_media_01",
+    "chapter_number": 13,
+    "chapter_title": "Our Home: Earth, a Unique Life Sustaining Planet",
+    "title": "Our Home: Earth, a Unique Life Sustaining Planet Visual Map",
+    "url": "/assets/images/ch13_life_sustaining_earth.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Planetary Science & Habitability",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch13_01",
+        "title": "Goldilocks Zone",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Circumstellar habitable orbital region where surface temperatures allow liquid water to exist."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U05-C13",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G8-SCI-U05-C13"
 }

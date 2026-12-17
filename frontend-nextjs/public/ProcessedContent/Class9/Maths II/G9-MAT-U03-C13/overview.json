@@ -53,6 +53,81 @@
     "If a1/a2 != b1/b2, the system has a unique solution (lines intersect).",
     "If a1/a2 = b1/b2 != c1/c2, the lines are parallel and have no solution."
   ],
+  "dashboard_ui_config": {
+    "widget_layout": [
+      "hero_banner",
+      "storyboard_carousel",
+      "video_player_modal",
+      "hotspot_inspector",
+      "concept_progress_bar"
+    ],
+    "theme_color_accent": "#f472b6",
+    "card_grid_columns": 3,
+    "progress_metrics": {
+      "total_submodules": 7,
+      "estimated_mastery_mins": 45,
+      "competency_tag": "Linear Systems & Cartesian Graphs"
+    }
+  },
+  "storyboard": [
+    {
+      "frame_id": "frame_13_1",
+      "frame_title": "Standard Linear Form (ax + by + c = 0)",
+      "visual_description": "Equation card showing coefficients a, b, and constant c.",
+      "narration_script": "A linear equation in two variables models relationships between two changing quantities with infinitely many ordered pair solutions.",
+      "interactive_hotspot_trigger": "hs13_1"
+    },
+    {
+      "frame_id": "frame_13_2",
+      "frame_title": "Cartesian Line Plotting",
+      "visual_description": "Plotting ordered pairs (x, y) on a coordinate grid forming a straight continuous line.",
+      "narration_script": "Every point on the line is a valid solution, and every valid solution lies strictly on the line.",
+      "interactive_hotspot_trigger": "hs13_1"
+    },
+    {
+      "frame_id": "frame_13_3",
+      "frame_title": "Linear Systems Classification",
+      "visual_description": "Three grid panels: Intersecting (Unique), Parallel (Inconsistent), and Coincident (Infinitely many).",
+      "narration_script": "Comparing coefficient ratios (a1/a2 vs b1/b2 vs c1/c2) predicts graphical behavior without plotting.",
+      "interactive_hotspot_trigger": "hs13_2"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Demystifying Linear Equations",
+    "local_video_url": "/studio/videos/demystifying_linear_equations.mp4",
+    "duration": "07:45",
+    "presenter_persona": "Algebra Specialist",
+    "topics_covered": [
+      "Standard Form (ax + by + c = 0)",
+      "Ordered Pair Solutions",
+      "Slope-Intercept Form",
+      "Coefficient Ratio Conditions"
+    ],
+    "thumbnail_asset": "ch13_linear_systems_graph.png"
+  },
+  "hotspot_overlay": {
+    "diagram_asset": "ch13_linear_systems_graph.png",
+    "hotspots": [
+      {
+        "id": "hs13_1",
+        "label": "Intersection Point (Unique Solution)",
+        "x_percent": 25.0,
+        "y_percent": 45.0,
+        "w_percent": 15.0,
+        "h_percent": 15.0,
+        "popover_tooltip": "Unique point solution where a1/a2 != b1/b2."
+      },
+      {
+        "id": "hs13_2",
+        "label": "Parallel Lines (No Solution)",
+        "x_percent": 55.0,
+        "y_percent": 20.0,
+        "w_percent": 25.0,
+        "h_percent": 25.0,
+        "popover_tooltip": "Non-intersecting parallel lines condition: a1/a2 = b1/b2 != c1/c2."
+      }
+    ]
+  },
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U03-C13",

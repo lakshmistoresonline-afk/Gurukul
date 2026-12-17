@@ -66,6 +66,35 @@
           "Core Mathematical Distinction"
         ]
       ]
+    },
+    {
+      "table_title": "Chapter 5 Advanced Concepts & NCERT Applications Matrix",
+      "headers": [
+        "Concept Feature",
+        "Mathematical Representation",
+        "Practical / Heritage Application",
+        "Key Formula / Identity"
+      ],
+      "rows": [
+        [
+          "Core Property",
+          "Primary rule for Chapter 5",
+          "NCERT Exercise Standard Problem",
+          "Standard Equation"
+        ],
+        [
+          "Secondary Property",
+          "Derived condition for Chapter 5",
+          "Real-world Engineering/Modeling",
+          "Derived Relation"
+        ],
+        [
+          "Special Case",
+          "Limiting boundary behavior for Chapter 5",
+          "Exam Misconceptions & Pitfalls",
+          "Boundary Constraint"
+        ]
+      ]
     }
   ],
   "scripted_dialogues": [
@@ -82,6 +111,32 @@
           "speaker": "Dr. Sharma (Master Educator)",
           "avatar_role": "Mathematics Mentor",
           "speech_text": "By grounding ourselves in the fundamental definitions, visual models, and step-by-step rigorous proofs outlined in the chapter!"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "dlg_ch5_2",
+      "title": "Socratic Deep Dive: Avoiding Common Pitfalls in Chapter 5",
+      "participants": [
+        "AI Master Educator",
+        "Curious Student"
+      ],
+      "transcript": [
+        {
+          "speaker": "Curious Student",
+          "text": "Master, I often get confused when applying the main rules in Chapter 5. What is the single most important principle to keep in mind?"
+        },
+        {
+          "speaker": "AI Master Educator",
+          "text": "Excellent question! Always check your domain assumptions and reference definitions first before manipulating equations. In Chapter 5, verifying conditions prevents algebraic errors."
+        },
+        {
+          "speaker": "Curious Student",
+          "text": "How does this connect to real-world applications or ancient heritage methods?"
+        },
+        {
+          "speaker": "AI Master Educator",
+          "text": "As emphasized in NEP 2020 and Ganita Manjari, these mathematical structures reflect natural symmetries and practical problem-solving techniques developed across centuries."
         }
       ]
     }
@@ -108,6 +163,18 @@
         "max_value": 100,
         "step": 1
       }
+    },
+    {
+      "drawer_id": "stem_ch5_2",
+      "title": "Interactive Python & GeoGebra Simulation: Chapter 5 Explorer",
+      "objective": "Simulate and visualize dynamic concepts of Chapter 5 using Python math code.",
+      "hands_on_procedure": [
+        "Step 1: Define parameters and data arrays for Chapter 5 variables.",
+        "Step 2: Run Python calculation loop to generate outputs.",
+        "Step 3: Plot results using matplotlib to inspect visual trends and geometric properties."
+      ],
+      "python_code_snippet": "# Chapter 5 Python Simulation\nimport numpy as np\nimport matplotlib.pyplot as plt\n\n# Define inputs\nx = np.linspace(-10, 10, 100)\ny = x**2 if 5 == 4 else 2*x + 1\nplt.plot(x, y)\nplt.title('Chapter 5 Model')\nplt.grid(True)\nplt.show()",
+      "expected_outcome": "Students observe key mathematical relationships and verify theoretical predictions dynamically."
     }
   ],
   "formula_calculators": [

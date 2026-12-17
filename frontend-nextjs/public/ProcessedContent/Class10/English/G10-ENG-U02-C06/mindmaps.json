@@ -75,36 +75,104 @@
             ]
           }
         ]
+      },
+      {
+        "theme": "Language Skills: Past Habituals & Noun Modifiers",
+        "sub_branches": [
+          {
+            "concept": "Grammar Precision in Animal Narratives",
+            "details": [
+              "Past habitual markers: 'used to' (states/habits) vs 'would' (repeated narrative actions).",
+              "Noun modifiers ('ping-pong ball', 'zinc lining') and quantifiers ('a stream of guesses')."
+            ],
+            "evidence_or_examples": [
+              "'Mijbil would plunge and roll in the water.'"
+            ],
+            "key_terms": [
+              "Would vs Used To",
+              "Noun Modifiers",
+              "Quantifiers"
+            ]
+          }
+        ]
       }
     ]
   },
   "d3_react_flow_nodes": [
     {
-      "id": "node_root_6",
-      "label": "Mijbil the Otter (including 'Fog')",
-      "node_color": "#38bdf8",
-      "icon": "book",
-      "hover_popover": "Root Chapter Theme",
+      "id": "ch6_root",
+      "label": "Chapter 6: Exotic Animal Companion & Atmospheric Metaphor",
+      "node_color": "#0F172A",
+      "icon": "book-open",
+      "hover_popover": "Mijbil the Otter (including 'Fog')",
       "parent_id": null
     },
     {
-      "id": "node_b1_6",
-      "label": "Key Concepts",
-      "node_color": "#4ade80",
-      "icon": "tree",
-      "hover_popover": "Core thematic breakdown",
-      "parent_id": "node_root_6"
+      "id": "ch6_b1",
+      "label": "Prose Narrative: Mijbil the Otter by Gavin Maxwell",
+      "node_color": "#1D4ED8",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Prose Narrative: Mijbil the Otter by Gavin Maxwell",
+      "parent_id": "ch6_root"
     },
     {
-      "id": "node_b2_6",
-      "label": "Literary Analysis",
-      "node_color": "#f472b6",
-      "icon": "feather",
-      "hover_popover": "Poetry & symbolism",
-      "parent_id": "node_root_6"
+      "id": "ch6_b1_s1",
+      "label": "Acquisition and Zoological Classification",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Maxwell travels to Basra, Iraq in 1956 and receives an otter from Arab friends as a replacement for his deceased dog. | The otter belonged to a previously unclassified subspecies later named *Lutrogale perspicillata maxwelli* (Maxwell's Otter) by zoologists.",
+      "parent_id": "ch6_b1"
+    },
+    {
+      "id": "ch6_b1_s2",
+      "label": "Behavioral Quirks and Play Enrichment",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Mijbil has a wild obsession with water: plunges into bathtubs, splashes static water, and turns on bathroom taps with his paws. | Invents a custom game with a ping-pong ball on the slanted lid of a damaged suitcase.",
+      "parent_id": "ch6_b1"
+    },
+    {
+      "id": "ch6_b1_s3",
+      "label": "Air Transportation Crisis",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Air regulations require boxing Mijbil for the flight from Basra to London. | Mijbil tears the box's zinc lining, cutting himself and bleeding.",
+      "parent_id": "ch6_b1"
+    },
+    {
+      "id": "ch6_b2",
+      "label": "Poetic Study: Fog by Carl Sandburg",
+      "node_color": "#047857",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Poetic Study: Fog by Carl Sandburg",
+      "parent_id": "ch6_root"
+    },
+    {
+      "id": "ch6_b2_s1",
+      "label": "Extended Feline Metaphor",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Sandburg presents a brief 6-line poem comparing fog to a cat. | Fog enters silently on 'little cat feet', sits looking over the harbor and city on quiet haunches, and glides away silently.",
+      "parent_id": "ch6_b2"
+    },
+    {
+      "id": "ch6_b3",
+      "label": "Language Skills: Past Habituals & Noun Modifiers",
+      "node_color": "#B45309",
+      "icon": "layers",
+      "hover_popover": "Major Theme: Language Skills: Past Habituals & Noun Modifiers",
+      "parent_id": "ch6_root"
+    },
+    {
+      "id": "ch6_b3_s1",
+      "label": "Grammar Precision in Animal Narratives",
+      "node_color": "#334155",
+      "icon": "sparkles",
+      "hover_popover": "Past habitual markers: 'used to' (states/habits) vs 'would' (repeated narrative actions). | Noun modifiers ('ping-pong ball', 'zinc lining') and quantifiers ('a stream of guesses').",
+      "parent_id": "ch6_b3"
     }
   ],
-  "mermaid_syntax": "graph TD;\n  Root_6[Mijbil the Otter (including 'Fog')] --> B1_6[Key Concepts];\n  Root_6 --> B2_6[Literary Devices];",
+  "mermaid_syntax": "graph TD\n  ch6_root[\"Chapter 6: Exotic Animal Companion & Atmospheric Metaphor\"]\n  ch6_root --> ch6_b1[\"Prose Narrative: Mijbil the Otter by Gavin Maxwell\"]\n  ch6_b1 --> ch6_b1_s1[\"Acquisition and Zoological Classification\"]\n  ch6_b1 --> ch6_b1_s2[\"Behavioral Quirks and Play Enrichment\"]\n  ch6_b1 --> ch6_b1_s3[\"Air Transportation Crisis\"]\n  ch6_root --> ch6_b2[\"Poetic Study: Fog by Carl Sandburg\"]\n  ch6_b2 --> ch6_b2_s1[\"Extended Feline Metaphor\"]\n  ch6_root --> ch6_b3[\"Language Skills: Past Habituals & Noun Modifiers\"]\n  ch6_b3 --> ch6_b3_s1[\"Grammar Precision in Animal Narratives\"]",
   "grade": "10",
   "subject": "English",
   "chapter_id": "G10-ENG-U02-C06"

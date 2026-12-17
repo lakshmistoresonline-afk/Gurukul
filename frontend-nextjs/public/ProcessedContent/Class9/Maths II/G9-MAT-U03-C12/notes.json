@@ -192,6 +192,172 @@
       "correct_approach": "Remember midpoint figure of rhombus is a RECTANGLE because rhombus diagonals are perpendicular."
     }
   ],
+  "scripted_multi_character_dialogues": [
+    {
+      "scene_title": "Unveiling Varignon's Magic",
+      "setting": "Geometry Interactive Studio",
+      "characters": [
+        {
+          "name": "Siddharth",
+          "role": "Student Explorer"
+        },
+        {
+          "name": "Ms. Roy",
+          "role": "Geometry Mentor"
+        }
+      ],
+      "dialogue_turns": [
+        {
+          "speaker": "Siddharth",
+          "speech_text": "Ms. Roy, I drew a completely skewed, irregular 4-sided polygon. If I connect its side midpoints, what shape do I get?",
+          "concept_highlight": "Arbitrary Quadrilateral"
+        },
+        {
+          "speaker": "Ms. Roy",
+          "speech_text": "Measure the opposite sides of your inner polygon, Siddharth!",
+          "concept_highlight": "Varignon Inscribed Polygon"
+        },
+        {
+          "speaker": "Siddharth",
+          "speech_text": "Opposite sides are equal and parallel! It's ALWAYS a parallelogram!",
+          "concept_highlight": "Varignon's Theorem Proof"
+        },
+        {
+          "speaker": "Ms. Roy",
+          "speech_text": "Yes! Because by the Midpoint Theorem, each pair of opposite sides is parallel to a diagonal of the outer quadrilateral!",
+          "concept_highlight": "Midpoint Theorem Application"
+        }
+      ]
+    }
+  ],
+  "toggleable_stem_lab_drawers": [
+    {
+      "drawer_id": "lab_drawer_12_1",
+      "drawer_title": "Interactive Varignon & Centroid Explorer",
+      "is_expanded_default": true,
+      "interactive_controls": [
+        {
+          "control_id": "vertex_a",
+          "label": "Vertex A Coordinates (x1, y1)",
+          "type": "point_drag"
+        },
+        {
+          "control_id": "vertex_b",
+          "label": "Vertex B Coordinates (x2, y2)",
+          "type": "point_drag"
+        },
+        {
+          "control_id": "vertex_c",
+          "label": "Vertex C Coordinates (x3, y3)",
+          "type": "point_drag"
+        },
+        {
+          "control_id": "vertex_d",
+          "label": "Vertex D Coordinates (x4, y4)",
+          "type": "point_drag"
+        }
+      ],
+      "realtime_engine_output": {
+        "outer_area": "Area(ABCD)",
+        "inner_varignon_area": "Area(PQRS) = 0.5 * Area(ABCD)",
+        "centroid_check": "Centroid G divides diagonals ratio 2:1"
+      }
+    }
+  ],
+  "formula_rule_engine": [
+    {
+      "rule_id": "f_rule_12_1",
+      "rule_name": "Midpoint Theorem Formula",
+      "latex_expression": "PQ \\parallel AC \\quad \\text{and} \\quad PQ = \\frac{1}{2} AC",
+      "variables": [
+        {
+          "symbol": "P, Q",
+          "description": "Midpoints of sides AB and BC in Triangle ABC",
+          "type": "Points"
+        },
+        {
+          "symbol": "AC",
+          "description": "Base side length of triangle",
+          "type": "Real"
+        }
+      ],
+      "edge_cases": "Applies universally to any triangle in 2D Euclidean plane."
+    },
+    {
+      "rule_id": "f_rule_12_2",
+      "rule_name": "Varignon Parallelogram Area Theorem",
+      "latex_expression": "\\text{Area}(PQRS) = \\frac{1}{2} \\text{Area}(ABCD)",
+      "variables": [
+        {
+          "symbol": "ABCD",
+          "description": "Arbitrary planar quadrilateral",
+          "type": "Polygon"
+        },
+        {
+          "symbol": "PQRS",
+          "description": "Varignon midpoint parallelogram",
+          "type": "Parallelogram"
+        }
+      ],
+      "edge_cases": "Holds true for convex, non-convex, and self-intersecting planar quadrilaterals."
+    }
+  ],
+  "comparison_tables": [
+    {
+      "table_title": "Quadrilateral Taxonomy & Diagonal Properties",
+      "headers": [
+        "Type",
+        "Opposite Sides Parallel?",
+        "Diagonals Equal?",
+        "Diagonals Perpendicular?",
+        "Diagonals Bisect Each Other?"
+      ],
+      "rows": [
+        [
+          "Parallelogram",
+          "Both Pairs",
+          "No (Unless Rectangle)",
+          "No (Unless Rhombus)",
+          "Yes"
+        ],
+        [
+          "Rectangle",
+          "Both Pairs",
+          "Yes",
+          "No",
+          "Yes"
+        ],
+        [
+          "Rhombus",
+          "Both Pairs",
+          "No",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Square",
+          "Both Pairs",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Trapezium",
+          "One Pair Only",
+          "No (Unless Isosceles)",
+          "No",
+          "No"
+        ],
+        [
+          "Kite",
+          "None",
+          "No",
+          "Yes (One diagonal bisected)",
+          "One diagonal bisected"
+        ]
+      ]
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U03-C12"

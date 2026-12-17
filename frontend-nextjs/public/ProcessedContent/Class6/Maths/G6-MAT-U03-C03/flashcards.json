@@ -49,6 +49,36 @@
       "level": "Method-Rule",
       "front_question": "What is Kaprekar's Routine for 2-digit numbers?",
       "back_answer": "ROUTINE STEPS:\n1. Pick a 2-digit number with distinct digits (e.g. 37).\n2. Arrange digits descending (73) and ascending (37).\n3. Subtract smaller from larger: 73 - 37 = 36.\n4. Repeat on result (63 - 36 = 27; 72 - 27 = 45; 54 - 45 = 09; 90 - 09 = 81; 81 - 18 = 63...).\nRESULT: Always enters a digital difference loop containing the magic number 9.\nMEMORY TRIGGER: 'Descending minus Ascending leads to 9!'\nCONTEXTUAL EXAMPLE: Discovery by Indian mathematician D.R. Kaprekar.\nVISUAL GRAPHIC: Cyclic number wheel showing 2-digit differences looping through 9."
+    },
+    {
+      "card_id": 9,
+      "level": "Number Mystery",
+      "front_question": "What is the Kaprekar Constant for 4-digit numbers, and what algorithm produces it?",
+      "back_answer": "KAPREKAR CONSTANT: 6174.\nALGORITHM: Take any 4-digit number (not all digits identical). Arrange digits in descending order, then ascending order, and subtract. Repeat the process. Within 7 steps, you always reach 6174."
+    },
+    {
+      "card_id": 10,
+      "level": "Rule / Algorithm",
+      "front_question": "What is the Reverse-and-Add Palindrome algorithm?",
+      "back_answer": "ALGORITHM: Take a number, reverse its digits, and add the reverse to the original. Repeat until a palindromic number (reads same forward and backward) is reached.\nEXAMPLE: 57 + 75 = 132; 132 + 231 = 363 (Palindrome!)."
+    },
+    {
+      "card_id": 11,
+      "level": "Divisibility Test",
+      "front_question": "What is the divisibility rule for 11?",
+      "back_answer": "RULE: Find the difference between the sum of digits at odd places and the sum of digits at even places. If the difference is 0 or divisible by 11, the number is divisible by 11.\nEXAMPLE: 1331 -> (1+3) - (3+1) = 4 - 4 = 0 (Divisible by 11)."
+    },
+    {
+      "card_id": 12,
+      "level": "Conjecture",
+      "front_question": "What is the Collatz Conjecture (3n + 1 problem)?",
+      "back_answer": "RULE: Start with any positive integer n. If n is even, compute n/2. If n is odd, compute 3n + 1. Repeat.\nCONJECTURE: Regardless of the starting integer, the sequence always reaches the repeating cycle 4 -> 2 -> 1."
+    },
+    {
+      "card_id": 13,
+      "level": "Divisibility Test",
+      "front_question": "What is the divisibility rule for 9?",
+      "back_answer": "RULE: Calculate the sum of all digits of the number. If the digit sum is divisible by 9, the original number is divisible by 9.\nEXAMPLE: 729 -> 7+2+9 = 18 (Divisible by 9)."
     }
   ],
   "grade": "6",

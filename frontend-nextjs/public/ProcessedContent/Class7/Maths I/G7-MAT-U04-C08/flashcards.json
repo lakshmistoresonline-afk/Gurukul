@@ -4,12 +4,12 @@
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "State Brahmagupta's ancient formula (628 CE) for multiplying two fractions.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 8 Key Mathematical Concept]",
-      "back_answer": "Brahmagupta's Rule: (a / b) * (c / d) = (a * c) / (b * d). Multiply numerators together and denominators together.",
-      "graphic_description": "Vector visual illustrating State Brahmagupta's ancient formula (628...",
-      "mnemonic": "Remember key formula / rule in Ch 8",
+      "level": "Brahmagupta Rule",
+      "front_question": "What is Brahmagupta's 628 CE rule for fraction multiplication?",
+      "phonetic_guide": "[Ch 8: Brahmagupta Rule]",
+      "back_answer": "(a/b) * (c/d) = (a * c) / (b * d). Multiply numerators together and denominators together.",
+      "graphic_description": "Formula box: (a*c)/(b*d).",
+      "mnemonic": "Top * Top over Bottom * Bottom.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "State the rule for dividing fractions and define reciprocal.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 8 Key Mathematical Concept]",
-      "back_answer": "Dividing by a fraction equals multiplying by its reciprocal: (a / b) / (c / d) = (a / b) * (d / c). The reciprocal of c/d is d/c (their product equals 1).",
-      "graphic_description": "Vector visual illustrating State the rule for dividing fractions an...",
-      "mnemonic": "Remember key formula / rule in Ch 8",
+      "level": "Area Grid Model",
+      "front_question": "How does a 1x1 area square model fraction multiplication (e.g., 2/3 * 3/4)?",
+      "phonetic_guide": "[Ch 8: Area Grid]",
+      "back_answer": "Divide unit square into 3 vertical strips (take 2) and 4 horizontal strips (take 3). Overlap region = 6/12 = 1/2.",
+      "graphic_description": "1x1 grid showing shaded overlapping rectangle.",
+      "mnemonic": "Overlapping shaded area = product.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "How does dividing a whole number by a proper fraction (<1) affect the size of the quotient?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 8 Key Mathematical Concept]",
-      "back_answer": "Dividing by a proper fraction enlarges the value because you are asking how many fractional parts fit inside the whole (e.g., 8 / (1/4) = 8 * 4 = 32 > 8).",
-      "graphic_description": "Vector visual illustrating How does dividing a whole number by a pr...",
-      "mnemonic": "Remember key formula / rule in Ch 8",
+      "level": "Scaling Effect",
+      "front_question": "What happens to a quantity when multiplied by a proper fraction (< 1) versus an improper fraction (> 1)?",
+      "phonetic_guide": "[Ch 8: Scaling Effect]",
+      "back_answer": "Multiplying by a proper fraction REDUCES the size; multiplying by an improper fraction ENLARGES the size.",
+      "graphic_description": "Shrinking vs enlarging arrows.",
+      "mnemonic": "x (<1) shrinks; x (>1) grows.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Evaluate the telescoping product (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/n) and prove its result.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 8 Key Mathematical Concept]",
-      "back_answer": "Rewrite terms as fractions: (1/2) * (2/3) * (3/4) * ... * ((n-1)/n). Intermediate numerators and denominators cancel pairwise across adjacent terms, leaving 1 / n.",
-      "graphic_description": "Vector visual illustrating Evaluate the telescoping product (1 - 1/...",
-      "mnemonic": "Remember key formula / rule in Ch 8",
+      "level": "Reciprocal Definition",
+      "front_question": "What is the reciprocal of a fraction a/b?",
+      "phonetic_guide": "[Ch 8: Reciprocal]",
+      "back_answer": "The inverted fraction b/a (where product (a/b) * (b/a) = 1). Reciprocal of 3/5 is 5/3.",
+      "graphic_description": "3/5 flipped to 5/3.",
+      "mnemonic": "Flip numerator and denominator.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Fraction Division Rule",
+      "front_question": "How is fraction division (a/b) / (c/d) calculated?",
+      "phonetic_guide": "[Ch 8: Division Rule]",
+      "back_answer": "Multiply by the reciprocal of the divisor: (a/b) / (c/d) = (a/b) * (d/c).",
+      "graphic_description": "Division sign turning to multiplication by reciprocal.",
+      "mnemonic": "Keep, Change, Flip!",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Division Scaling Paradox",
+      "front_question": "Why does dividing a number by a proper fraction (< 1) yield a LARGER quotient?",
+      "phonetic_guide": "[Ch 8: Division Scaling]",
+      "back_answer": "Because it measures how many small fractional pieces fit into the total (e.g. 8 / (1/4) = 32).",
+      "graphic_description": "Cutting 8 meters into 1/4 m bags.",
+      "mnemonic": "Dividing by fraction yields MORE pieces.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Telescoping Series",
+      "front_question": "What is the simplified product of (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/n)?",
+      "phonetic_guide": "[Ch 8: Telescoping Series]",
+      "back_answer": "(1/2) * (2/3) * (3/4) * ... * ((n-1)/n) = 1/n due to diagonal cancellation.",
+      "graphic_description": "Diagonal slash cancellation lines leaving 1/n.",
+      "mnemonic": "All middle terms cancel -> 1/n.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Mixed to Improper",
+      "front_question": "Convert the mixed fraction 3 2/5 into an improper fraction.",
+      "phonetic_guide": "[Ch 8: Fraction Conversion]",
+      "back_answer": "3 2/5 = (3*5 + 2) / 5 = 17/5.",
+      "graphic_description": "3*5+2 = 17 over 5.",
+      "mnemonic": "(Whole * Denom + Num) / Denom.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Real-World Application",
+      "front_question": "If a water pipe fills 7/10 of a tank in 1 hour, how long will it take to fill the entire tank?",
+      "phonetic_guide": "[Ch 8: Rate Problem]",
+      "back_answer": "Time = 1 / (7/10) = 10/7 hours = 1 3/7 hours.",
+      "graphic_description": "Tank filling diagram.",
+      "mnemonic": "Full tank = 1 / rate = 10/7 hrs.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Complex Multiplication",
+      "front_question": "Calculate 2 1/3 * 1 4/5.",
+      "phonetic_guide": "[Ch 8: Mixed Multiplication]",
+      "back_answer": "Convert to improper: (7/3) * (9/5) = (7 * 3) / 5 = 21/5 = 4 1/5.",
+      "graphic_description": "(7/3)*(9/5) = 21/5 = 4 1/5.",
+      "mnemonic": "Improper first -> (7*9)/(3*5) -> 21/5.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -63,51 +147,14 @@
     "asset_id": "ch8_fractions_area_telescoping",
     "chapter_number": 8,
     "chapter_title": "Working with Fractions",
-    "title": "Brahmagupta Area Model & Telescoping Series Diagram",
+    "title": "Working with Fractions Diagram",
     "file_name": "ch8_fractions_area_telescoping.png",
     "local_url": "/assets/images/ch8_fractions_area_telescoping.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Brahmagupta's fraction multiplication rule, 1x1 area grid model, reciprocal division, and telescoping series cancellation.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_8_1",
-        "title": "Brahmagupta's Rule (628 CE)",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "(a/b) * (c/d) = (a*c)/(b*d). Multiply numerators together and denominators together. Area model overlap."
-      },
-      {
-        "hotspot_id": "hs_8_2",
-        "title": "Reciprocal Division & Scaling",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "(a/b) / (c/d) = (a/b) * (d/c). Dividing by proper fraction (<1) ENLARGES the quotient value."
-      },
-      {
-        "hotspot_id": "hs_8_3",
-        "title": "Real-World Fraction Scaling",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Lace bags: 8 m / (1/4 m) = 32 bags. Tank fill time: 1 / (7/10) = 10/7 hours = 1 3/7 hrs."
-      },
-      {
-        "hotspot_id": "hs_8_4",
-        "title": "Telescoping Series Cancellation",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "(1 - 1/2)(1 - 1/3)...(1 - 1/n) = (1/2)*(2/3)*...*((n-1)/n) = 1/n via cross-cancellation."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 8.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",

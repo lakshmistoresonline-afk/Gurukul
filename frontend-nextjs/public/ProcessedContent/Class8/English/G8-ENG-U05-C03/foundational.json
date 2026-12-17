@@ -14,6 +14,35 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch3_2",
+      "scrambled_tokens": [
+        "The",
+        "four",
+        "brothers",
+        "observed",
+        "clues",
+        "along",
+        "the",
+        "road"
+      ],
+      "target_sentence": "The four brothers observed clues along the road.",
+      "grammar_rule_hint": "Subject + past tense verb + object + prepositional phrase."
+    },
+    {
+      "drill_id": "scramble_ch3_3",
+      "scrambled_tokens": [
+        "Bees",
+        "were",
+        "attracted",
+        "to",
+        "the",
+        "spilled",
+        "honey"
+      ],
+      "target_sentence": "Bees were attracted to the spilled honey.",
+      "grammar_rule_hint": "Passive voice past tense structure."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +65,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Inference",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Empirical",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Acquit",
+          "correct_bin": "Verbs"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch3_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Wisdom Paves the Way",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Deductive Evidence Chain",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Merchant",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "King of Ujjain",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,50 +115,68 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch3_2",
+      "passage_with_errors": "The merchant accuse the brothers of stealing his camel.",
+      "identified_errors": [
+        "accuse -> accused"
+      ],
+      "corrected_passage": "The merchant accused the brothers of stealing his camel.",
+      "rule_applied": "Consistent simple past tense in narrative."
+    },
+    {
+      "checker_id": "edit_ch3_3",
+      "passage_with_errors": "Ants was carrying grains of wheat on the left side.",
+      "identified_errors": [
+        "was -> were"
+      ],
+      "corrected_passage": "Ants were carrying grains of wheat on the left side.",
+      "rule_applied": "Plural subject 'Ants' requires plural auxiliary 'were'."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch3_trail",
+    "asset_id": "img_ch3",
+    "filename": "ch3_camel_trail_evidence.png",
     "title": "The Roadside Trail Clues Map",
     "local_url": "/assets/images/ch3_camel_trail_evidence.png",
     "aspect_ratio": "16:9",
-    "description": "Forensic trail evidence analysis by the four observant brothers on the road to Ujjain",
     "hotspots": [
       {
-        "hotspot_id": "hs_3_1",
+        "hotspot_id": "hs1",
         "label": "Lame Leg Drag",
         "x_percent": 15.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Shiv Datt from faint ground marks"
+        "annotation": "Deducted by Shiv Datt from faint ground marks on one side indicating lameness."
       },
       {
-        "hotspot_id": "hs_3_2",
+        "hotspot_id": "hs2",
         "label": "Blind Eye Leaves",
         "x_percent": 38.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Ram Datt from right-side leaves eaten"
+        "annotation": "Deducted by Ram Datt from leaves nibbled only on the right side of the trail."
       },
       {
-        "hotspot_id": "hs_3_3",
+        "hotspot_id": "hs3",
         "label": "Missing Tooth Gaps",
         "x_percent": 62.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Dev Datt from un-bitten leaf gaps"
+        "annotation": "Deducted by Dev Datt from un-bitten leaf gaps in eaten leaf clusters."
       },
       {
-        "hotspot_id": "hs_3_4",
-        "label": "Wheat & Honey Ants/Bees",
+        "hotspot_id": "hs4",
+        "label": "Wheat & Honey Insects",
         "x_percent": 85.0,
         "y_percent": 50.0,
         "w_percent": 20.0,
         "h_percent": 30.0,
-        "annotation": "Deducted by Har Datt from insect gatherings"
+        "annotation": "Deducted by Har Datt from ants and bees swarming spilled wheat and honey."
       }
     ]
   },

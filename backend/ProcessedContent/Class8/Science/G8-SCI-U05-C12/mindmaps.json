@@ -1,50 +1,110 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Exploring the Investigative World of Science",
+  "chapter_title": "How Nature Works in Harmony",
   "mindmap_tree": {
-    "node_color": "#38bdf8",
-    "icon": "book-open",
-    "tooltip_popover": "Key node: Concept"
+    "id": "root_ch12",
+    "label": "How Nature Works in Harmony",
+    "node_color": "#0F172A",
+    "icon": "science_root",
+    "tooltip_popover": "Analyzes ecosystem architecture, biotic and abiotic component interactions, food chains, trophic web dynamics, energy pyramids, and decomposer nutrient recycling.",
+    "children": [
+      {
+        "id": "branch_ch12_1",
+        "label": "Core Concepts",
+        "node_color": "#0284C7",
+        "icon": "lightbulb",
+        "tooltip_popover": "Foundational principles of How Nature Works in Harmony",
+        "children": [
+          {
+            "id": "leaf_ch12_1_1",
+            "label": "Ecosystem",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Structural ecological community of biotic organisms interacting with abiotic environment."
+          },
+          {
+            "id": "leaf_ch12_1_2",
+            "label": "Biotic Component",
+            "node_color": "#38BDF8",
+            "icon": "dot",
+            "tooltip_popover": "Living organisms within an ecosystem (plants, animals, microorganisms)."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch12_2",
+        "label": "Experimental Inquiry",
+        "node_color": "#16A34A",
+        "icon": "flask",
+        "tooltip_popover": "Activity 12.3: Modeling Decomposer Nutrient Recycling in Garden Compost",
+        "children": [
+          {
+            "id": "leaf_ch12_2_1",
+            "label": "Procedure & Setup",
+            "node_color": "#4ADE80",
+            "icon": "check",
+            "tooltip_popover": "Bury organic waste in Pot A with moist soil. Bury plastic scraps in Pot B with soil. Observe decomposition after 4 weeks."
+          },
+          {
+            "id": "leaf_ch12_2_2",
+            "label": "Empirical Observation",
+            "node_color": "#4ADE80",
+            "icon": "eye",
+            "tooltip_popover": "Organic waste in Pot A decomposes into dark humus soil; plastic in Pot B remains unchanged."
+          }
+        ]
+      },
+      {
+        "id": "branch_ch12_3",
+        "label": "Key Takeaways",
+        "node_color": "#D97706",
+        "icon": "star",
+        "tooltip_popover": "Essential takeaways and rules",
+        "children": [
+          {
+            "id": "leaf_ch12_3_1",
+            "label": "Takeaway 1",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "An Ecosystem consists of interacting Biotic (living organisms) and Abiotic (air, water, soil, sunlight) components."
+          },
+          {
+            "id": "leaf_ch12_3_2",
+            "label": "Takeaway 2",
+            "node_color": "#FBBF24",
+            "icon": "bookmark",
+            "tooltip_popover": "Biotic roles divide into Producers (autotroph plants), Consumers (herbivores, carnivores), and Decomposers (fungi, bacteria)."
+          }
+        ]
+      }
+    ]
   },
+  "mermaid_syntax": "graph TD;\n  Root[How Nature Works in Harmony] --> C1[Core Concepts]\n  Root --> C2[Lab Inquiry]\n  C1 --> V1[Ecosystem]\n  C1 --> V2[Biotic Component]\n  C2 --> L1[Activity 12.3: Modeling Decomposer Nutrient Recycling in Garden Compost]",
   "image_asset": {
-    "asset_id": "ch1_media_01",
-    "chapter_number": 1,
-    "chapter_title": "Exploring the Investigative World of Science",
-    "title": "Root & Kite Model & Puri Puffing Steam Expansion",
-    "url": "/assets/images/ch1_investigative_science.png",
+    "asset_id": "ch12_media_01",
+    "chapter_number": 12,
+    "chapter_title": "How Nature Works in Harmony",
+    "title": "How Nature Works in Harmony Visual Map",
+    "url": "/assets/images/ch12_ecosystem_harmony.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Inquiry",
-      "Hypothesis",
-      "Fair Test",
-      "Steam Expansion"
+      "Ecology & Environmental Systems",
+      "Mindmap"
     ],
     "hotspots": [
       {
-        "hotspot_id": "hs_ch1_01",
-        "title": "Component A: Inquiry Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Inquiry and Hypothesis."
-      },
-      {
-        "hotspot_id": "hs_ch1_02",
-        "title": "Component B: Fair Test Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Fair Test and Steam Expansion."
+        "hotspot_id": "hs_ch12_01",
+        "title": "Ecosystem",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Structural ecological community of biotic organisms interacting with abiotic environment."
       }
     ]
   },
   "grade": "8",
   "subject": "Science",
-  "chapter_id": "G8-SCI-U05-C12",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G8-SCI-U05-C12"
 }

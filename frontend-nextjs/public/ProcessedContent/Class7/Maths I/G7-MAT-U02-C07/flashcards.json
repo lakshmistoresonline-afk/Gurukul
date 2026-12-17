@@ -4,12 +4,12 @@
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "How is a triangle formed from intersecting lines, and how are triangles classified by side lengths?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 7 Key Mathematical Concept]",
-      "back_answer": "Three lines intersecting pairwise at three distinct points form a triangle. Classification: 1. Equilateral (all sides equal). 2. Isosceles (two sides equal). 3. Scalene (all sides unequal).",
-      "graphic_description": "Vector visual illustrating How is a triangle formed from intersecti...",
-      "mnemonic": "Remember key formula / rule in Ch 7",
+      "level": "Triangle Definition",
+      "front_question": "What is a triangle?",
+      "phonetic_guide": "[Ch 7: Triangle Definition]",
+      "back_answer": "A 3-sided closed polygon formed by 3 line segments intersecting at 3 non-collinear vertices.",
+      "graphic_description": "3-vertex polygon ABC.",
+      "mnemonic": "3 sides, 3 vertices, 3 angles.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "State the Triangle Inequality Theorem and its practical testing shortcut.",
-      "phonetic_guide": "[Phonetic Guide: Chapter 7 Key Mathematical Concept]",
-      "back_answer": "Triangle Inequality Theorem: A triangle exists if and only if the sum of any two side lengths is strictly greater than the third side (a + b > c, b + c > a, c + a > b). Shortcut test: The sum of the two smallest sides must be strictly greater than the longest side.",
-      "graphic_description": "Vector visual illustrating State the Triangle Inequality Theorem an...",
-      "mnemonic": "Remember key formula / rule in Ch 7",
+      "level": "Direct Path vs Detour",
+      "front_question": "How does the direct path vs detour analogy explain triangle formation?",
+      "phonetic_guide": "[Ch 7: Direct Path]",
+      "back_answer": "A straight direct path c is strictly shorter than a 2-segment detour path a + b (c < a + b).",
+      "graphic_description": "Straight path c vs detour a + b.",
+      "mnemonic": "Direct path < Detour path.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What happens during ruler and compass triangle construction if side lengths fail the triangle inequality (e.g. 3, 3, 7)?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 7 Key Mathematical Concept]",
-      "back_answer": "When drawing compass arcs of radii 3 cm from endpoints of base 7 cm, the arcs fail to intersect because 3 + 3 = 6 < 7, visually proving no triangle can be formed.",
-      "graphic_description": "Vector visual illustrating What happens during ruler and compass tr...",
-      "mnemonic": "Remember key formula / rule in Ch 7",
+      "level": "Triangle Inequality Theorem",
+      "front_question": "State the Triangle Inequality Theorem.",
+      "phonetic_guide": "[Ch 7: Triangle Inequality]",
+      "back_answer": "The sum of the lengths of any two sides of a triangle must be strictly GREATER than the third side (a+b > c, b+c > a, c+a > b).",
+      "graphic_description": "Formula box: a + b > c.",
+      "mnemonic": "Sum of 2 sides > 3rd side.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "Why is an equilateral triangle always constructible for any positive side length s > 0?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 7 Key Mathematical Concept]",
-      "back_answer": "For an equilateral triangle, all three sides equal s. The triangle inequality requires s + s > s => 2s > s. Since s > 0, 2s > s is universally true for all positive numbers s.",
-      "graphic_description": "Vector visual illustrating Why is an equilateral triangle always co...",
-      "mnemonic": "Remember key formula / rule in Ch 7",
+      "level": "Efficiency Test",
+      "front_question": "What is the quickest way to test if 3 side lengths can form a triangle?",
+      "phonetic_guide": "[Ch 7: Inequality Test]",
+      "back_answer": "Check if the sum of the TWO SMALLEST sides is strictly greater than the LONGEST side.",
+      "graphic_description": "Smallest 2 sides adding up > Longest.",
+      "mnemonic": "Smallest + Medium > Longest.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Compass Arc Feasibility",
+      "front_question": "Why do compass arcs of radii a and b fail to intersect if a + b <= c?",
+      "phonetic_guide": "[Ch 7: Compass Construction]",
+      "back_answer": "If a + b < c, the arcs fall short; if a + b = c, they meet on the line segment (degenerate line, no triangle).",
+      "graphic_description": "Compass arcs failing to meet.",
+      "mnemonic": "Arcs must overlap off the line.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Classification by Sides",
+      "front_question": "Define Equilateral, Isosceles, and Scalene triangles.",
+      "phonetic_guide": "[Ch 7: Side Classification]",
+      "back_answer": "Equilateral: all 3 sides equal (a=b=c); Isosceles: 2 sides equal (a=b!=c); Scalene: all 3 sides unequal (a!=b!=c).",
+      "graphic_description": "3 triangle types side-by-side.",
+      "mnemonic": "Equilateral (3=), Isosceles (2=), Scalene (0=).",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Angle Sum Property",
+      "front_question": "What is the sum of interior angles in any triangle?",
+      "phonetic_guide": "[Ch 7: Angle Sum]",
+      "back_answer": "Interior angles always sum to 180° (∠A + ∠B + ∠C = 180°).",
+      "graphic_description": "Triangle with angles tearing to form 180° straight line.",
+      "mnemonic": "Triangle angles = 180°.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Equilateral Angle Measure",
+      "front_question": "What is the measure of each interior angle in an equilateral triangle?",
+      "phonetic_guide": "[Ch 7: Equilateral Angle]",
+      "back_answer": "Each angle measures 60° (180° / 3 = 60°).",
+      "graphic_description": "Triangle with three 60° angles.",
+      "mnemonic": "Equilateral = 60°-60°-60°.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Inequality Application",
+      "front_question": "Can side lengths 4 cm, 5 cm, and 10 cm form a triangle?",
+      "phonetic_guide": "[Ch 7: Test Example]",
+      "back_answer": "NO! 4 + 5 = 9, which is NOT greater than 10 (9 < 10). Arcs do not meet.",
+      "graphic_description": "Arcs of 4 and 5 failing to bridge 10.",
+      "mnemonic": "4 + 5 = 9 < 10 -> IMPOSSIBLE.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Third Side Range",
+      "front_question": "If a triangle has side lengths 6 cm and 9 cm, what is the range of possible lengths for the 3rd side x?",
+      "phonetic_guide": "[Ch 7: Side Range]",
+      "back_answer": "Difference < x < Sum => (9 - 6) < x < (9 + 6) => 3 cm < x < 15 cm.",
+      "graphic_description": "Number line from 3 to 15.",
+      "mnemonic": "Difference < 3rd side < Sum.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -63,51 +147,14 @@
     "asset_id": "ch7_triangle_inequality_detour",
     "chapter_number": 7,
     "chapter_title": "A Tale of Three Intersecting Lines",
-    "title": "Direct Path vs Detour & Triangle Inequality Diagram",
+    "title": "A Tale of Three Intersecting Lines Diagram",
     "file_name": "ch7_triangle_inequality_detour.png",
     "local_url": "/assets/images/ch7_triangle_inequality_detour.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Direct path vs detour geometry, triangle inequality theorem, side classification, and compass arc feasibility.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_7_1",
-        "title": "Direct Path vs Detour",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Direct straight path c is strictly shorter than detour path a + b (c < a + b => a + b > c)."
-      },
-      {
-        "hotspot_id": "hs_7_2",
-        "title": "Triangle Inequality Theorem",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Sum of any 2 sides > 3rd side (a+b>c, b+c>a, c+a>b). Test: Smallest two sum > longest side."
-      },
-      {
-        "hotspot_id": "hs_7_3",
-        "title": "Side-Based Classification",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Equilateral (a=b=c, always valid for s>0), Isosceles (a=b!=c), Scalene (a!=b!=c)."
-      },
-      {
-        "hotspot_id": "hs_7_4",
-        "title": "Compass Arc Construction",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Compass arcs of radii a and b intersect to locate 3rd vertex iff a + b > c. Arcs fail if a + b <= c."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 7.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",

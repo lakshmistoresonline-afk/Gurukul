@@ -3,100 +3,114 @@
   "chapter_title": "The Invisible Living World: Beyond Our Naked Eye",
   "skill_drills": [
     {
-      "drill_type": "drag_and_drop_unscrambler",
-      "title": "Scientific Method Sequence Unscrambler - Ch 2",
+      "drill_id": "drill_ch2_01",
+      "type": "scrambled_tile_sets",
+      "title": "Unscramble Microorganism Definition",
+      "instruction": "Drag and drop tiles in correct sequential order to form the definition of Microorganism.",
       "scrambled_tile_sets": [
         {
-          "id": "t3",
-          "text": "Formulate Testable Hypothesis"
-        },
-        {
           "id": "t1",
-          "text": "Observe Natural Phenomenon"
-        },
-        {
-          "id": "t5",
-          "text": "Draw Evidence-Based Conclusion"
+          "text": "Microorganism"
         },
         {
           "id": "t2",
-          "text": "Ask Investigative Question"
+          "text": "is the"
+        },
+        {
+          "id": "t3",
+          "text": "Microscopic living o"
         },
         {
           "id": "t4",
-          "text": "Conduct Controlled Experiment"
-        }
-      ],
-      "correct_sequence_ids": [
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
-      ]
-    },
-    {
-      "drill_type": "multi_bin_sorting_matrix",
-      "title": "Concept Categorization Matrix - Ch 2",
-      "bins": [
-        "Category A",
-        "Category B",
-        "Category C"
-      ],
-      "items": [
-        {
-          "text": "Component 1 of The Invisible Living World: Beyond Our Naked Eye",
-          "bin": "Category A"
-        },
-        {
-          "text": "Component 2 of The Invisible Living World: Beyond Our Naked Eye",
-          "bin": "Category B"
-        },
-        {
-          "text": "Component 3 of The Invisible Living World: Beyond Our Naked Eye",
-          "bin": "Category C"
+          "text": "rganisms invisible to the unaided eye, measured in micrometers (µm)."
         }
       ]
     },
     {
-      "drill_type": "editing_checker",
-      "title": "Misconception Corrector - Ch 2",
-      "erroneous_statement": "Common student misconception regarding The Invisible Living World: Beyond Our Naked Eye.",
-      "corrected_statement": "Scientifically verified fact correcting the misconception in The Invisible Living World: Beyond Our Naked Eye."
+      "drill_id": "drill_ch2_02",
+      "type": "multi_bin_sorting",
+      "title": "Classification Matrix for The Invisible Living World: Beyond Our Naked Eye",
+      "instruction": "Sort the items into their correct scientific bin category.",
+      "sorting_matrix": {
+        "categories": [
+          "Category A: Core Terms",
+          "Category B: Lab Variables"
+        ],
+        "items": [
+          {
+            "item_id": "i1",
+            "label": "Microorganism",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i2",
+            "label": "Lactobacillus",
+            "correct_category": "Category A: Core Terms"
+          },
+          {
+            "item_id": "i3",
+            "label": "Independent Variable",
+            "correct_category": "Category B: Lab Variables"
+          },
+          {
+            "item_id": "i4",
+            "label": "Controlled Variable",
+            "correct_category": "Category B: Lab Variables"
+          }
+        ]
+      }
+    },
+    {
+      "drill_id": "drill_ch2_03",
+      "type": "editing_checker",
+      "title": "Scientific Misconception Editing Checker for The Invisible Living World: Beyond Our Naked Eye",
+      "instruction": "Identify and correct false scientific statements.",
+      "editing_checker_items": [
+        {
+          "original_flawed_text": "Misconception: Microorganism is just a subjective guess with no empirical facts.",
+          "corrected_text": "Correction: Microorganism is Microscopic living organisms invisible to the unaided eye, measured in micrometers (µm).",
+          "explanation": "Scientific explanations must be grounded in empirical data."
+        }
+      ]
+    },
+    {
+      "drill_id": "drill_ch2_04",
+      "type": "combo_multiplier_quiz",
+      "title": "Speed Recall Drill for The Invisible Living World: Beyond Our Naked Eye",
+      "instruction": "Answer rapid-fire questions correctly to build your combo score multiplier!",
+      "questions": [
+        {
+          "q": "What is the SI unit or notation for Microorganism?",
+          "a": "N/A or Standard Units"
+        },
+        {
+          "q": "What is the primary variable in Activity 2.9: Temperature Dependency of Lactobacillus Fermentation?",
+          "a": "Independent Variable"
+        }
+      ]
     }
   ],
   "image_asset": {
     "asset_id": "ch2_media_01",
     "chapter_number": 2,
     "chapter_title": "The Invisible Living World: Beyond Our Naked Eye",
-    "title": "Microscope Optics & Microorganism Classification",
+    "title": "The Invisible Living World: Beyond Our Naked Eye Visual Map",
     "url": "/assets/images/ch2_microscopic_world.png",
     "format": "PNG",
     "aspect_ratio": "16:9",
     "tags": [
-      "Microscope",
-      "Bacteria",
-      "Viruses",
-      "Leeuwenhoek"
+      "Microbiology & Cell Biology",
+      "Foundational Playground"
     ],
     "hotspots": [
       {
         "hotspot_id": "hs_ch2_01",
-        "title": "Component A: Microscope Setup",
-        "x_percent": 8.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Detailed visual representation of Microscope and Bacteria."
-      },
-      {
-        "hotspot_id": "hs_ch2_02",
-        "title": "Component B: Viruses Mechanics",
-        "x_percent": 54.0,
-        "y_percent": 15.0,
-        "w_percent": 38.0,
-        "h_percent": 58.0,
-        "description": "Experimental phenomenon illustrating Viruses and Leeuwenhoek."
+        "title": "Microorganism",
+        "x_percent": 10.0,
+        "y_percent": 20.0,
+        "w_percent": 35.0,
+        "h_percent": 50.0,
+        "description": "Microscopic living organisms invisible to the unaided eye, measured in micrometers (µm)."
       }
     ]
   },

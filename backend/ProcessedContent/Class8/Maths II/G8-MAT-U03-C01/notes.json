@@ -1,5 +1,5 @@
 {
-  "module_title": "Interactive Detailed Notes & STEM Calculators",
+  "module_title": "Notes Module",
   "subject": "Maths II",
   "chapters_notes": [
     {
@@ -8,89 +8,63 @@
       "detailed_notes": [
         {
           "section_number_and_title": "1.1 Understanding Percentages as Fractions per 100",
-          "full_notes": "A percentage expresses a part per hundred. Converting any fraction to a percentage involves setting up an equivalent fraction with denominator 100 or multiplying the fraction directly by 100.",
+          "full_notes": "A percentage expresses a part per hundred. The word 'percent' stems from the Latin 'per centum', meaning 'out of one hundred'. Converting any fraction to a percentage involves setting up an equivalent fraction with a denominator of 100 or multiplying the fraction directly by 100. For instance, 3/4 = (3/4)*100 = 75%. Conversely, converting a percentage to a simplified fraction requires writing the percentage value over 100 and reducing it to lowest terms (e.g., 40% = 40/100 = 2/5). Percentages provide a uniform baseline for comparing unequal fractions across different contexts.",
           "margin_notes_and_sidebars": [
             {
               "type": "Math Talk",
               "title": "Fractions vs Percentages",
-              "content": "A fraction is a part of a unit, whereas a percentage is a part per 100. Multiplying a fraction by 100 converts it directly to a percentage."
+              "content": "A fraction represents a part of a whole, whereas a percentage scales that fraction to a standardized base of 100."
+            },
+            {
+              "type": "Historical Note",
+              "title": "Origin of % Symbol",
+              "content": "The percent symbol '%' evolved from the Italian abbreviation 'p. cento' used in medieval trade documents."
             }
           ]
         },
         {
           "section_number_and_title": "1.2 Free-hand Computations and Mental Benchmarks",
-          "full_notes": "Complex percentages can be computed mentally by decomposing them into standard benchmark percentages (50%, 25%, 10%, 5%, 1%). Pre-computation estimation builds number sense and catches operational mistakes.",
+          "full_notes": "Mental math estimation relies on benchmark percentages: 50% (half), 25% (one quarter), 10% (one tenth), 5% (half of 10%), and 1% (one hundredth). Any complex percentage can be decomposed into combinations of these benchmarks. For example, to compute 15% of 240 mentally: 10% of 240 is 24, and 5% of 240 is 12; adding them yields 24 + 12 = 36. Similarly, 75% of 320 = 50% (160) + 25% (80) = 240. Free-hand estimations allow rapid checking of retail calculations and real-world numbers without paper or calculators.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Try This",
-              "title": "Algebraic Symmetry of Percentages",
-              "content": "Is x% of y equal to y% of x? Using algebra: (x/100)*y = (x*y)/100 = (y/100)*x = y% of x. Thus, x% of y always equals y% of x."
+              "type": "Mastery Tip",
+              "title": "Decomposition Rule",
+              "content": "Decompose any percentage p% into p% = a% + b% where a% and b% are standard benchmark fractions."
             }
           ]
         },
         {
           "section_number_and_title": "1.3 Percentages Exceeding 100% and Growth",
-          "full_notes": "Values greater than 100% represent quantities that exceed the baseline reference value, acting as scaling multiples or growth factors.",
+          "full_notes": "Percentages can exceed 100% whenever a final quantity exceeds the original baseline reference. A value of 100% corresponds to the exact original amount (1x). Thus, 200% represents double the original amount (2x), and 250% equals 2.5 times the original amount. When a quantity increases by 150%, the new value is 100% + 150% = 250% of the original (new = 2.5 * old). Percentage growth rate is calculated as Growth % = [(New Value - Old Value) / Old Value] * 100%.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Note",
-              "title": "Growth and Scaling",
-              "content": "A growth of 150% means the final amount is 250% (100% base + 150% increase) of the initial quantity."
+              "type": "Warning / Pitfall",
+              "title": "Growth vs Final Value",
+              "content": "A 200% increase means adding 2x to original (yielding 3x total). 200% OF original means 2x total."
             }
           ]
         },
         {
           "section_number_and_title": "1.4 Practical Applications: KYC (Know Your Contents) & Commerce",
-          "full_notes": "Analyzing food packaging labels requires converting proportional weight shares into standardized percentages to compare nutritional value accurately across products of different total weights.",
+          "full_notes": "In commercial transactions, Profit = SP - CP (when SP > CP) and Loss = CP - SP (when CP > SP). Profit Percentage = (Profit / CP) * 100% and Loss Percentage = (Loss / CP) * 100%. Discount is always calculated on the Marked Price (MP): Discount = MP - SP, and Discount % = (Discount / MP) * 100%. Tax (GST/VAT) is added to the Selling Price: Final Payable Price = SP + Tax Amount, where Tax Amount = (Tax % / 100) * SP. In nutritional label analysis (KYC), percentage values show how much of the Recommended Daily Allowance (RDA) of nutrients (protein, fats, carbohydrates) a single serving provides.",
           "margin_notes_and_sidebars": [
             {
-              "type": "KYC Focus",
-              "title": "Comparing Proportions",
-              "content": "Always compare ingredient proportions on a per-100g basis rather than comparing total weights directly."
+              "type": "Formula Deep Dive",
+              "title": "Commercial Rules",
+              "content": "Profit % = (Profit / CP)*100. Loss % = (Loss / CP)*100. Discount % = (Discount / MP)*100."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 1: Fractions in Disguise. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-1.1",
-          "aim_or_objective": "Determine which brand of drink mix contains a higher percentage of badam (almond) powder.",
-          "materials_or_prerequisites": [
-            "Two food mix packages with ingredient weights listed"
-          ],
-          "procedure_or_steps": [
-            "Record badam powder weight and total product weight for Mix A.",
-            "Calculate percentage of badam in Mix A: (badam_weight / total_weight) * 100.",
-            "Repeat steps 1 and 2 for Mix B.",
-            "Compare the two percentage values to identify the richer mixture."
-          ],
-          "observations_or_results": "Mix A: 12g out of 150g = 8%. Mix B: 40g out of 400g = 10%.",
-          "conclusion_or_principle": "Mix B has a higher proportion of badam powder (10% > 8%)."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 1 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "1.5 Mastery & Edge Cases: Successive Changes, Base Shifts & Reverse Percentages",
+          "full_notes": "Mastery concepts include: 1) Base Value Shifts: If quantity A is 20% greater than B, B is NOT 20% less than A. B is [20 / (100 + 20)] * 100% = 16.67% less than A. 2) Successive Percentage Changes: A 20% mark-up followed by a 20% discount results in a net loss of 4% because 1.20 * 0.80 = 0.96 (96% of original price). 3) Reverse Percentages: Finding original cost C from final price P after discount d%: C = P / (1 - d/100).",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "Base Shift Rule",
+              "content": "When quantity A increases by p%, to restore it to the original value, it must decrease by [p / (100 + p)] * 100%."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -126,90 +100,58 @@
       "detailed_notes": [
         {
           "section_number_and_title": "2.1 Doubling a Square and the Diagonal",
-          "full_notes": "Constructing a square on the diagonal of an existing square yields an area exactly double the original square's area.",
+          "full_notes": "Ancient Indian mathematicians, led by Baudhāyana in the Sulba Sutras (c. 800 BCE), discovered that the diagonal of a square constructs a new square with exactly double the area of the original square. If a square has side length s, its area is s^2. The square built on its diagonal d has an area d^2 = 2s^2. Taking the square root of both sides establishes d = s*sqrt(2). Paper-folding activities visually confirm this: folding the four corners of a square to meet at its center forms an inner square whose area is exactly half the outer square.",
           "margin_notes_and_sidebars": [
             {
               "type": "Historical Note",
-              "title": "Baudhāyana Śulba-Sūtra",
-              "content": "The cord stretched across the diagonal of a square produces an area double the size of the original square."
+              "title": "Baudhāyana Sulba Sutra",
+              "content": "'The diagonal of a square produces an area double that of the original square.' (Baudhāyana Sulba Sutra 1.45)."
             }
           ]
         },
         {
           "section_number_and_title": "2.2 Properties of sqrt(2)",
-          "full_notes": "The diagonal of a unit square is sqrt(2), a value bounded between 1.414 and 1.415 with a non-terminating, non-repeating decimal expansion.",
+          "full_notes": "The square root of 2 is an irrational number; it cannot be expressed as a ratio of two integers p/q. Its decimal expansion is non-terminating and non-repeating. Historically, Indian mathematicians approximated sqrt(2) using the fraction formula sqrt(2) approx 1 + 1/3 + 1/(3*4) - 1/(3*4*34) = 577/408 approx 1.41421568..., accurate to 5 decimal places. Modern bounds show 1.4142 < sqrt(2) < 1.4143.",
           "margin_notes_and_sidebars": [
             {
               "type": "Math Talk",
-              "title": "Irrationality Intuition",
-              "content": "sqrt(2) cannot be represented as an exact finite decimal or integer fraction."
+              "title": "Sulbasutra Approximation",
+              "content": "Baudhāyana gave sqrt(2) ≈ 1 + 1/3 + 1/12 - 1/408 = 577/408 = 1.41421568..."
             }
           ]
         },
         {
           "section_number_and_title": "2.3 Combining Two Squares of Different Sizes",
-          "full_notes": "Combining two squares of side lengths 'a' and 'b' creates a new square of side length 'c', where 'c' is the hypotenuse of a right triangle with legs 'a' and 'b'.",
+          "full_notes": "When two squares of side lengths a and b are combined, the total area a^2 + b^2 equals the area of a square constructed on the hypotenuse c of a right triangle with legs a and b. This is the Baudhāyana-Pythagoras Theorem: a^2 + b^2 = c^2. Geometric proof: Arranging 4 identical right triangles with legs a and b inside a square of side (a + b) leaves an inner tilted square of side c. Area of outer square = (a + b)^2 = a^2 + 2ab + b^2. Area of 4 triangles + inner square = 4*(1/2*a*b) + c^2 = 2ab + c^2. Equating both expressions gives a^2 + b^2 = c^2.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Theorem Statement",
-              "title": "Baudhāyana-Pythagoras Theorem",
-              "content": "In a right-angled triangle, the area of the square on the hypotenuse equals the sum of the areas of the squares on the other two sides: a^2 + b^2 = c^2."
+              "type": "Formula Deep Dive",
+              "title": "The Core Theorem",
+              "content": "In any right-angled triangle, a^2 + b^2 = c^2 where c is the hypotenuse opposite the 90° angle."
             }
           ]
         },
         {
           "section_number_and_title": "2.4 Baudhāyana Integer Triples",
-          "full_notes": "Integer sets (a, b, c) satisfying a^2 + b^2 = c^2 are called Baudhāyana triples. Scaling a primitive triple by integer factor k produces scaled triples (ka, kb, kc).",
+          "full_notes": "A Baudhāyana (or Pythagorean) triple consists of three positive integers (a, b, c) satisfying a^2 + b^2 = c^2. Standard primitive triples include (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (12, 35, 37), and (20, 21, 29). Scaling rule: If (a, b, c) is a primitive triple, then (ka, kb, kc) for any positive integer scalar k is also a valid right-triangle triple (e.g., k=2 gives (6, 8, 10); k=3 gives (9, 12, 15)).",
           "margin_notes_and_sidebars": [
             {
-              "type": "Historical Fact",
-              "title": "Verse 1.13 Triples",
-              "content": "Baudhāyana listed triples such as (3,4,5), (5,12,13), (8,15,17), (7,24,25), and (12,35,37)."
+              "type": "Mastery Tip",
+              "title": "Triple Scaling",
+              "content": "Multiply any primitive triple by scalar k to create infinitely many similar right triangles."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 2: The Baudhāyana-Pythagoras Theorem. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-2.1",
-          "aim_or_objective": "Prove geometrically that a^2 + b^2 = c^2 using four identical right-angled triangles.",
-          "materials_or_prerequisites": [
-            "Paper, scissors, ruler, pencil"
-          ],
-          "procedure_or_steps": [
-            "Cut four congruent right-angled triangles with legs a and b, and hypotenuse c.",
-            "Arrange them inside a square of side (a + b).",
-            "Observe that the unshaded central region forms a tilted square of side c and area c^2.",
-            "Rearrange the four triangles into two rectangles of dimensions a x b within the same outer square.",
-            "Observe that the remaining unshaded area forms two separate squares of areas a^2 and b^2."
-          ],
-          "observations_or_results": "Total outer area (a+b)^2 remains constant; unshaded area c^2 equals unshaded area a^2 + b^2.",
-          "conclusion_or_principle": "The area c^2 is equal to a^2 + b^2."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 2 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "2.5 Mastery & Edge Cases: Converse Theorem, Coordinate Distance & 3D Diagonals",
+          "full_notes": "Mastery concepts include: 1) Converse Baudhāyana Theorem: If sides a, b, c of a triangle satisfy a^2 + b^2 = c^2, then the triangle is right-angled opposite c. 2) 2D Coordinate Distance: Distance between (x1, y1) and (x2, y2) is d = sqrt((x2 - x1)^2 + (y2 - y1)^2). 3) 3D Space Diagonal: For a rectangular box with dimensions l, w, h, main space diagonal d = sqrt(l^2 + w^2 + h^2). 4) Rhombus Diagonals: Rhombus side s = sqrt((d1/2)^2 + (d2/2)^2).",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "3D Distance Rule",
+              "content": "Apply the Baudhāyana theorem twice in perpendicular planes to find 3D space diagonals."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -245,90 +187,58 @@
       "detailed_notes": [
         {
           "section_number_and_title": "3.1 Multi-term Ratios and Partitioning",
-          "full_notes": "Extending two-term ratios to multi-term ratios allows dividing a given total quantity into multiple proportional parts by summing proportional shares.",
+          "full_notes": "Multi-term ratios extend two-part comparisons to three or more quantities (a : b : c). To divide a total quantity T into a ratio a : b : c, first sum the ratio parts: Total Parts S = a + b + c. Then compute individual shares: Share A = (a / S) * T, Share B = (b / S) * T, Share C = (c / S) * T. Example: Dividing $1200 in ratio 2 : 3 : 5 gives S = 10; Share A = (2/10)*1200 = $240; Share B = (3/10)*1200 = $360; Share C = (5/10)*1200 = $600. Verification: 240 + 360 + 600 = 1200.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Rule",
-              "title": "Partitioning Total Quantity",
-              "content": "To divide Q in ratio a:b:c, total parts = a+b+c. Shares are (a/total)*Q, (b/total)*Q, and (c/total)*Q."
+              "type": "Math Talk",
+              "title": "Multi-part Shares",
+              "content": "Sum the ratio terms first to find total fractional parts before multiplying by the total quantity."
             }
           ]
         },
         {
           "section_number_and_title": "3.2 Ratios in Maps: Representative Fraction (RF)",
-          "full_notes": "Representative Fraction is the unitless ratio of distance on a map to actual distance on the ground.",
+          "full_notes": "Representative Fraction (RF) is a unitless ratio expressing map distance to ground distance: RF = Map Distance / Ground Distance. Both distances must be converted to the identical measurement unit before simplifying. Example: 1 cm on map representing 5 km on ground: Ground Distance = 5 km = 500,000 cm. Thus RF = 1 : 500,000. Area Scaling Rule: If linear RF scale is 1 : k, then 1 cm^2 on map represents k^2 cm^2 on ground.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Definition Box",
-              "title": "RF Formula",
-              "content": "RF = Map Distance / Ground Distance (measured in identical units)."
+              "type": "Formula Deep Dive",
+              "title": "Map RF & Area Factor",
+              "content": "Linear scale 1 : k implies Area scale 1 : k^2."
             }
           ]
         },
         {
           "section_number_and_title": "3.3 Pie Charts (Circle Graphs)",
-          "full_notes": "Pie charts display proportional categorical data as circular sectors where sector angle is proportional to category frequency relative to 360 degrees.",
+          "full_notes": "A pie chart represents data as sector slices of a circle. The total angle around the center of a circle is 360 degrees. The central angle theta for any category is calculated as: Central Angle = (Category Value / Total Value) * 360 degrees. Alternatively, if category percentage P% is known: Central Angle = P * 3.6 degrees. Example: A category representing 25% of total has a central angle of 25 * 3.6 = 90 degrees.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Math Talk",
-              "title": "Sector Angle Calculation",
-              "content": "Central Angle = (Category Value / Total Value) * 360 degrees."
+              "type": "Mastery Tip",
+              "title": "Angle Formula",
+              "content": "Central Angle = Percentage * 3.6°."
             }
           ]
         },
         {
           "section_number_and_title": "3.4 Inverse Proportion",
-          "full_notes": "Two variables x and y are in inverse proportion when an increase in x produces a proportional decrease in y such that x * y = k (constant).",
+          "full_notes": "Two quantities x and y are inversely proportional if an increase in x produces a proportional decrease in y, maintaining a constant product: x * y = k (or x1 * y1 = x2 * y2). Examples include: 1) Speed and Travel Time for a fixed distance; 2) Workers and Days required to complete a fixed project. Graphing inverse proportion yields a hyperbola in the first quadrant.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Key Distinction",
-              "title": "Direct vs Inverse Proportion",
-              "content": "Direct: x/y = constant. Inverse: x * y = constant."
+              "type": "Warning / Pitfall",
+              "title": "Direct vs Inverse",
+              "content": "In direct proportion, quotient x/y is constant. In inverse proportion, product x*y is constant."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 3: Proportional Reasoning-2. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-3.1",
-          "aim_or_objective": "Construct an accurate pie chart from assessment grade data.",
-          "materials_or_prerequisites": [
-            "Compass, protractor, ruler, data table (40 students total: A=12, B=10, C=8, D=6, E=4)"
-          ],
-          "procedure_or_steps": [
-            "Sum total student count (N = 40).",
-            "Calculate central angle for each grade: Angle = (Count / 40) * 360°.",
-            "A: (12/40)*360° = 108°; B: (10/40)*360° = 90°; C: (8/40)*360° = 72°; D: (6/40)*360° = 54°; E: (4/40)*360° = 36°.",
-            "Draw a circle with a compass, draw a radius line, and measure consecutive sector angles using a protractor.",
-            "Label each sector with its grade and shade accordingly."
-          ],
-          "observations_or_results": "Sum of sector angles = 108 + 90 + 72 + 54 + 36 = 360°.",
-          "conclusion_or_principle": "Pie charts visualize proportional partitions accurately when central angles sum to 360°."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 3 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "3.5 Mastery & Edge Cases: Compound Multi-Variable Work Equations",
+          "full_notes": "Mastery concepts include: 1) Multi-Variable Work Relation: (W1 * D1 * H1) / Work1 = (W2 * D2 * H2) / Work2 where W=workers, D=days, H=hours/day. 2) Map Scale Area Conversions: If RF is 1 : 50,000, 4 cm^2 on map represents 4 * (50,000)^2 cm^2 = 4 * 2.5*10^9 cm^2 = 1,000,000 m^2 = 1 km^2 on ground.",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "Compound Work Formula",
+              "content": "Keep direct work in denominator and inverse variables (workers, days, hours) in numerator."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -355,78 +265,47 @@
       "detailed_notes": [
         {
           "section_number_and_title": "4.1 Natural and Mathematical Fractals",
-          "full_notes": "Fractals exhibit self-similarity where small parts resemble the whole shape, seen naturally in ferns, trees, and coastlines.",
+          "full_notes": "Fractals are geometric patterns exhibiting self-similarity, meaning smaller sub-sections replicate the structure of the whole shape across multiple scales of magnification. Natural fractals include fern fronds, branching trees, broccoli, snowflakes, and river networks. Human architecture, such as traditional Indian temple towers (shikharas), incorporates self-similar repeating motifs to create visual depth and structural harmony.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Concept Box",
-              "title": "Self-Similarity",
-              "content": "A geometric property where an object is exactly or approximately similar to a part of itself."
+              "type": "Historical Note",
+              "title": "Self-Similarity in Heritage",
+              "content": "Traditional Indian temple architecture incorporates self-similar miniature towers on main spires."
             }
           ]
         },
         {
           "section_number_and_title": "4.2 Mathematical Fractals: Carpet, Gasket, Snowflake",
-          "full_notes": "Mathematical fractals are formed by infinite iterative shape replacement rules. At step n, remaining area, square/triangle counts, and hole numbers follow exponential sequence formulas.",
+          "full_notes": "1) Sierpinski Carpet: Formed by dividing a square into a 3x3 grid of 9 sub-squares and removing the central sub-square. At step n, the number of holes added is 8^(n-1), and total holes H_n = (8^n - 1)/7. Remaining filled area A_n = (8/9)^n * A0. 2) Sierpinski Gasket: Formed by removing the central upside-down triangle from an equilateral triangle. 3) Koch Snowflake: Formed by adding equilateral triangles to middle thirds of sides. It has an infinite perimeter (P_n -> infinity) while enclosing a strictly bounded finite area (A_n -> 1.6 * A0).",
           "margin_notes_and_sidebars": [
             {
-              "type": "Formula Box",
-              "title": "Sierpinski Carpet Sequence",
-              "content": "Remaining squares Rn = 8^n; remaining area An = (8/9)^n."
+              "type": "Math Talk",
+              "title": "The Infinite Paradox",
+              "content": "Koch snowflake demonstrates that infinite perimeter can enclose a strictly finite surface area."
             }
           ]
         },
         {
           "section_number_and_title": "4.3 Visualizing 3D Solids and Folding Nets",
-          "full_notes": "3D solids (cuboids, tetrahedrons, prisms) can be unfolded into 2D planar nets. Unfolding nets allows finding the shortest distance between points on a solid surface via straight line segments.",
+          "full_notes": "A 2D net is a flat pattern of connected polygons that folds to form a 3D polyhedral solid without overlapping faces. A cube has 6 square faces. Out of 35 possible hexomino arrangements, exactly 11 distinct nets can fold into a closed 3D cube. Shortest surface paths on 3D cuboids are computed by flattening relevant adjacent 2D faces into a net plane and drawing straight-line hypotenuse segments.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Math Talk",
-              "title": "Surface Shortest Path",
-              "content": "The shortest path between two points on a 3D surface corresponds to a straight line segment on its unfolded 2D net."
+              "type": "Mastery Tip",
+              "title": "Cube Nets Count",
+              "content": "There are exactly 11 distinct hexomino nets that fold into a closed cube."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 4: Exploring Some Geometric Themes. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-4.1",
-          "aim_or_objective": "Construct the first two steps of the Sierpinski Triangle fractal on paper.",
-          "materials_or_prerequisites": [
-            "Equilateral triangle template, ruler, pencil"
-          ],
-          "procedure_or_steps": [
-            "Draw an initial solid equilateral triangle (Step 0).",
-            "Mark the midpoints of all 3 sides and join them to form 4 smaller identical equilateral triangles.",
-            "Remove/shade out the central inverted triangle (Step 1; 3 upright triangles remain).",
-            "Repeat the midpoint construction and central removal on each of the 3 remaining upright triangles (Step 2; 9 smaller triangles remain)."
-          ],
-          "observations_or_results": "Step 0: 1 triangle; Step 1: 3 triangles, 1 hole; Step 2: 9 triangles, 4 holes.",
-          "conclusion_or_principle": "At step n, the number of remaining triangles is 3^n."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 4 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "4.4 Mastery & Edge Cases: Koch Snowflake Area Limit & Net Surface Routing",
+          "full_notes": "Mastery concepts include: 1) Koch Snowflake Area Limit Proof: Area at step n is A_n = A0 * [1 + (3/5)*(1 - (4/9)^n)], which as n -> infinity approaches 1.6 * A0. 2) Sierpinski Carpet Hole Count: Total cumulative holes H_4 = (8^4 - 1)/7 = 4095/7 = 585 holes. 3) Surface Geodesic Routing: Shortest distance across 2 adjacent cuboid faces of dimensions x, y, z is d = sqrt((x + y)^2 + z^2).",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "Surface Shortest Path",
+              "content": "Flatten adjacent faces onto a 2D plane to apply 2D Baudhāyana theorem for surface shortest paths."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -453,78 +332,47 @@
       "detailed_notes": [
         {
           "section_number_and_title": "5.1 The Mean as a Visual Fulcrum Point",
-          "full_notes": "Placing data points as dots on a horizontal number line reveals the arithmetic mean as the unique balance point (fulcrum) where sum of left distances equals sum of right distances.",
+          "full_notes": "The arithmetic mean of a data set is not just an abstract formula sum(x)/n; it represents the unique physical fulcrum balance point of a dot plot. On a dot plot number line, positive distance moments to the right of the mean precisely balance negative distance moments to the left. The fundamental mathematical property is that the sum of signed deviations from the mean is zero: sum(x_i - mean) = 0.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Fulcrum Principle",
-              "title": "Balance Condition",
-              "content": "Sum of (Mean - x_i) for x_i < Mean equals Sum of (x_j - Mean) for x_j > Mean."
+              "type": "Formula Deep Dive",
+              "title": "Zero Deviation Property",
+              "content": "sum(x_i - mean) = 0 is the defining property of the arithmetic mean."
             }
           ]
         },
         {
           "section_number_and_title": "5.2 Effects of Adding, Removing, or Shifting Data",
-          "full_notes": "Adding a data point above the mean shifts the mean upward; adding a point below shifts it downward; adding a point equal to the mean leaves it unchanged.",
+          "full_notes": "Shift Property: 1) Adding a constant c to every data point increases the mean by c (new_mean = old_mean + c). 2) Multiplying every data point by k scales the mean by k (new_mean = k * old_mean). 3) Adding a new data point equal to the current mean leaves the mean unchanged. 4) Adding a point greater than the mean shifts the mean rightward; adding a point smaller shifts it leftward.",
           "margin_notes_and_sidebars": [
             {
               "type": "Math Talk",
-              "title": "Uniform Transformations",
-              "content": "Adding constant k to every data point increases the mean by k. Multiplying every point by k scales the mean by k."
+              "title": "Fulcrum Shift",
+              "content": "An outlier far to the right pulls the fulcrum pivot rightward to restore balance."
             }
           ]
         },
         {
           "section_number_and_title": "5.3 Data Visualization with Line Graphs",
-          "full_notes": "Line graphs connect discrete data coordinates sequentially to reveal trend directions, rate of change slopes, and temporal patterns.",
+          "full_notes": "Line graphs track continuous data variations over sequential time intervals. Key features: 1) Height above horizontal axis indicates data value magnitude. 2) Slope steepness indicates rate of change (steeper slope = faster rate of change). 3) Horizontal line segments indicate zero change (constant value). 4) Multiple lines allow comparative trend analysis across categories.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Graphing Tip",
-              "title": "Choosing Axis Scales",
-              "content": "Uniform axis spacing is essential to accurately represent rates of change without visual distortion."
+              "type": "Mastery Tip",
+              "title": "Slope Interpretation",
+              "content": "Slope = Change in Y / Change in X = Rate of change per unit time."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 5: Tales by Dots and Lines. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-5.1",
-          "aim_or_objective": "Demonstrate physically that the arithmetic mean balances distance moments on a beam.",
-          "materials_or_prerequisites": [
-            "Meter stick, uniform weight washers, fulcrum pivot wedge"
-          ],
-          "procedure_or_steps": [
-            "Place washers at positions 20 cm, 30 cm, and 70 cm on the meter stick.",
-            "Calculate mean position: (20 + 30 + 70) / 3 = 120 / 3 = 40 cm.",
-            "Place the pivot wedge exactly at 40 cm.",
-            "Observe whether the meter stick balances horizontally."
-          ],
-          "observations_or_results": "Left distances = (40-20) + (40-30) = 20 + 10 = 30 cm. Right distance = (70-40) = 30 cm. Beam balances perfectly.",
-          "conclusion_or_principle": "The arithmetic mean corresponds precisely to the physical center of mass / fulcrum."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 5 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "5.4 Mastery & Edge Cases: Weighted Mean, Outliers & Data Correction",
+          "full_notes": "Mastery concepts include: 1) Weighted Arithmetic Mean: x_bar_w = sum(w_i * x_i) / sum(w_i), used when data items carry different weights. 2) Combined Group Mean: x_bar = (n1*x1 + n2*x2) / (n1 + n2). 3) Misrecorded Data Correction: Correct Sum = Old Sum - Misread Value + True Value; Correct Mean = Correct Sum / n.",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "Correcting Data Sum",
+              "content": "Correct Sum = (Old Mean * n) - Wrong Value + Correct Value."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -551,82 +399,47 @@
       "detailed_notes": [
         {
           "section_number_and_title": "6.1 Deconstructing 'Think of a Number' Tricks",
-          "full_notes": "Representing an unknown starting number with a variable 'x' proves why performing a specific sequence of operations always yields a predictable constant result regardless of the initial choice.",
+          "full_notes": "Algebraic variables allow general proofs of mind-reading tricks. Example: 'Think of a number x, double it (2x), add 10 (2x + 10), divide by 2 (x + 5), subtract original number x'. Result: (x + 5) - x = 5. Regardless of starting number x, the final result is always 5 because variable x cancels out completely. Position expansions: 2-digit number = 10x + y; reversing digits = 10y + x; difference = (10x + y) - (10y + x) = 9(x - y), universally divisible by 9.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Algebraic Proof",
-              "title": "Number Trick Mechanics",
-              "content": "Think of x -> Add 5 (x+5) -> Multiply by 2 (2x+10) -> Subtract 10 (2x) -> Divide by 2 (x). Returns starting number x."
+              "type": "Math Talk",
+              "title": "Variable Cancellation",
+              "content": "Mind-reading tricks succeed because inverse operations eliminate the user's initial secret variable x."
             }
           ]
         },
         {
           "section_number_and_title": "6.2 Number Pyramids and Grid Equations",
-          "full_notes": "In number pyramids, each upper cell is the sum of two lower adjacent cells. Modeling bottom row cells with variables sets up linear equations to solve missing entries.",
+          "full_notes": "In an additive number pyramid, each upper cell is the sum of the two cells directly below it. Base row (a, b, c): Tier 2 = (a+b, b+c); Top Cell = (a+b) + (b+c) = a + 2b + c. Notice coefficients (1, 2, 1) match Row 2 of Pascal's Triangle. For a 4-tier pyramid with base (a, b, c, d), Top = a + 3b + 3c + d (coefficients 1, 3, 3, 1). This binomial coefficient relationship C(n-1, k) allows instant modeling of pyramid top cell values.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Pyramid Rule",
-              "title": "Additive Grid Rule",
-              "content": "If bottom cells are a, b, c, then middle cells are (a+b), (b+c), and top cell is a + 2b + c."
+              "type": "Formula Deep Dive",
+              "title": "Pascal Pyramid Link",
+              "content": "Cell contribution weights in additive pyramids correspond to rows of Pascal's Triangle."
             }
           ]
         },
         {
           "section_number_and_title": "6.3 Optimization: Maximizing Products of Digits",
-          "full_notes": "Arranging given digits into two numbers to maximize their product requires making higher place-value digits as large as possible while minimizing the absolute difference between the two numbers.",
+          "full_notes": "Given a set of distinct digits to form two multi-digit numbers, maximizing their product requires: 1) Placing the largest available digits in the highest place value positions (leftmost). 2) Minimizing the absolute difference between the two numbers. Example: Using digits {2, 3, 4, 5} to form two 2-digit numbers: options are 52 * 43 = 2236 vs 53 * 42 = 2226. The maximum product is 52 * 43 = 2236 because |52 - 43| = 9 is smaller than |53 - 42| = 11.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Optimization Principle",
-              "title": "Max Product Rule",
-              "content": "For a fixed sum, two numbers produce the maximum product when they are as close to equal as possible."
+              "type": "Mastery Tip",
+              "title": "Product Maximization Rule",
+              "content": "To maximize product of two numbers with fixed digit sum, minimize their absolute difference."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 6: Algebra Play. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-6.1",
-          "aim_or_objective": "Create an algebraic step procedure that decodes a secret birth month and day.",
-          "materials_or_prerequisites": [
-            "Paper and pencil"
-          ],
-          "procedure_or_steps": [
-            "Ask peer to take birth month number M (1-12).",
-            "Multiply M by 5 (5M).",
-            "Add 6 (5M + 6).",
-            "Multiply result by 4 (20M + 24).",
-            "Add 9 (20M + 33).",
-            "Multiply result by 5 (100M + 165).",
-            "Add birth day D (100M + D + 165).",
-            "Ask peer for final total T. Subtract 165 from T."
-          ],
-          "observations_or_results": "Result T - 165 = 100M + D. Hundreds digits give Month M; remaining two digits give Day D.",
-          "conclusion_or_principle": "Algebraic expansion guarantees complete recovery of two secret variables."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 6 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "6.4 Mastery & Edge Cases: 3-Digit Palindromic Differences & Binomial Pyramids",
+          "full_notes": "Mastery concepts include: 1) 3-Digit Reversal Difference: (100x + 10y + z) - (100z + 10y + x) = 99(x - z), universally divisible by 99, 9, and 11. 2) Binary Guessing Efficiency: n yes/no questions can resolve 1 secret number out of 2^n choices (e.g., 7 questions resolve 1 out of 128 numbers because 2^7 = 128 > 100).",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "3-Digit Reversal Rule",
+              "content": "Difference between a 3-digit number and its reverse is always 99 * (first digit - last digit)."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -653,79 +466,47 @@
       "detailed_notes": [
         {
           "section_number_and_title": "7.1 Area of Rectangles, Squares, and Parallelograms",
-          "full_notes": "Area measures the 2D surface enclosed inside a boundary. Transforming a parallelogram into an equivalent rectangle of identical base and height shows Area = Base * Height.",
+          "full_notes": "Rectangle Area = length * width (l * w). Square Area = side^2 (s^2). Parallelogram Area = base * perpendicular height (b * h). Geometric Proof: A parallelogram with base b and altitude h can be sliced along a perpendicular height line, moving the cut right triangle to the opposite side to form a rectangle of identical base b and height h. Thus Parallelogram Area = b * h.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Shear Principle",
-              "title": "Parallelogram to Rectangle",
-              "content": "Cutting a right triangle off one side of a parallelogram and translating it to the opposite side forms a rectangle with Area = base * height."
+              "type": "Math Talk",
+              "title": "Shear Transformation",
+              "content": "Shearing a parallelogram changes its perimeter but preserves its base, height, and area."
             }
           ]
         },
         {
           "section_number_and_title": "7.2 Area of Triangles and Trapeziums",
-          "full_notes": "Any triangle is exactly half of a parallelogram with the same base and height (Area = 1/2 * b * h). A trapezium splits into two triangles or a rectangle and triangles, yielding Area = 1/2 * (a + b) * h.",
+          "full_notes": "1) Triangle Area = 1/2 * base * height (1/2 * b * h), derived because any triangle is half of a parallelogram with the same base and height. 2) Trapezium Area = 1/2 * (parallel base 1 + parallel base 2) * height = 1/2 * (a + b) * h. Proof: Slicing a trapezium along a diagonal divides it into two triangles with bases a and b and common altitude h. Total Area = (1/2 * a * h) + (1/2 * b * h) = 1/2 * (a + b) * h.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Formula Box",
-              "title": "Trapezium Area",
-              "content": "Area of trapezium = 0.5 * (Sum of parallel sides) * (Perpendicular distance between them)."
+              "type": "Formula Deep Dive",
+              "title": "Trapezium Derivation",
+              "content": "Area = Triangle 1 + Triangle 2 = 1/2*a*h + 1/2*b*h = 1/2*(a+b)*h."
             }
           ]
         },
         {
           "section_number_and_title": "7.3 Area vs Perimeter Misconceptions",
-          "full_notes": "Shapes with identical perimeters can enclose drastically different surface areas, and shapes with identical areas can have vastly different perimeters.",
+          "full_notes": "Area measures 2D surface region (square units); Perimeter measures 1D boundary path length (linear units). They are independent: 1) Equal perimeters do NOT imply equal areas. For rectangles with perimeter 20 cm: (9x1 -> Area 9), (8x2 -> Area 16), (7x3 -> Area 21), (6x4 -> Area 24), (5x5 -> Area 25). The square maximizes area for a fixed perimeter. 2) Equal areas do NOT imply equal perimeters.",
           "margin_notes_and_sidebars": [
             {
-              "type": "Key Distinction",
-              "title": "Area vs Perimeter",
-              "content": "Perimeter is 1D boundary length; Area is 2D enclosed surface size. One does not dictate the other."
+              "type": "Warning / Pitfall",
+              "title": "Area-Perimeter Independence",
+              "content": "Shapes with equal perimeters can have completely different areas."
             }
           ]
-        }
-      ],
-      "scripted_dialogues": [
-        {
-          "speaker": "Teacher",
-          "speech_text": "Welcome to Chapter 7: Area and Perimeter. Let's explore its core concepts!"
         },
         {
-          "speaker": "Student",
-          "speech_text": "How do we apply these formulas to real-world math problems?"
-        },
-        {
-          "speaker": "Teacher",
-          "speech_text": "We break down the data into key variables and follow step-by-step algebraic reasoning."
-        }
-      ],
-      "stem_lab_drawers": [
-        {
-          "activity_or_method_id": "ACT-7.1",
-          "aim_or_objective": "Determine the exact area of an irregular polygon drawn on a square grid.",
-          "materials_or_prerequisites": [
-            "1 cm dot grid paper, ruler, pencil"
-          ],
-          "procedure_or_steps": [
-            "Draw polygon on 1 cm grid paper.",
-            "Count full unit grid squares completely enclosed inside shape.",
-            "Count half unit grid squares (take every two half squares as 1 full sq cm).",
-            "Decompose remaining triangular or trapezoidal regions into standard base-height formulas.",
-            "Sum partial areas to compute total surface area."
-          ],
-          "observations_or_results": "Combining grid counts and sub-shape dissection gives precise square centimeter total.",
-          "conclusion_or_principle": "Irregular polygon areas equal the sum of their non-overlapping component sub-areas."
-        }
-      ],
-      "formula_calculators": [
-        {
-          "calculator_name": "Ch 7 Interactive Solver",
-          "inputs": [
-            "Variable A",
-            "Variable B"
-          ],
-          "formula_expression": "A * B",
-          "description": "Interactive parameter calculator for quick problem-solving."
+          "section_number_and_title": "7.4 Mastery & Edge Cases: Pick's Theorem for Grid Polygons & Pathway Area Geometry",
+          "full_notes": "Mastery concepts include: 1) Pick's Theorem: Area = I + (B / 2) - 1 where I = interior grid dots and B = boundary grid dots. Example: Polygon with I=14 and B=8 has Area = 14 + (8/2) - 1 = 14 + 4 - 1 = 17 cm^2. 2) Concentric Pathway Area: Area of a path of uniform width w surrounding a rectangular park (L x W) is Area = 2w(L + W + 2w).",
+          "margin_notes_and_sidebars": [
+            {
+              "type": "Mastery Tip",
+              "title": "Pick's Formula",
+              "content": "Pick's Theorem: Area = Interior Dots + (Boundary Dots / 2) - 1."
+            }
+          ]
         }
       ],
       "image_asset": {
@@ -750,8 +531,5 @@
   "grade": "8",
   "chapter_id": "G8-MAT-U03-C01",
   "chapter_number": 1,
-  "chapter_title": "Rational Numbers",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_title": "Rational Numbers"
 }

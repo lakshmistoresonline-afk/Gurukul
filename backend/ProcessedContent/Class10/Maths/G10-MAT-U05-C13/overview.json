@@ -1,66 +1,66 @@
 {
   "chapter_number": 13,
-  "chapter_title": "Real Numbers",
+  "chapter_title": "Statistics",
   "storyboard_summary": "",
   "key_terms": [
-    "Fundamental Theorem of Arithmetic states that every composite number can be uniquely factorised into a product of prime numbers, regardless of order.",
-    "Relationship between HCF and LCM for two positive integers: HCF(a, b) * LCM(a, b) = a * b.",
-    "Divisibility property: If a prime number p divides a^2 for a positive integer a, then p also divides a.",
-    "Proof by contradiction technique used to formally prove the irrationality of numbers such as square root of 2, square root of 3, and square root of 5."
+    "Mean of grouped data:",
+    "1. Direct Method: mean = sum(fi * xi) / sum(fi).",
+    "2. Assumed Mean Method: mean = a + sum(fi * di) / sum(fi), where di = xi - a.",
+    "3. Step-Deviation Method: mean = a + h * (sum(fi * ui) / sum(fi)), where ui = (xi - a) / h.",
+    "Mode of grouped data: Mode = l + ((f1 - f0) / (2*f1 - f0 - f2)) * h, where f1 is frequency of modal class.",
+    "Median of grouped data: Median = l + (((n / 2) - cf) / f) * h, using cumulative frequencies.",
+    "Empirical relationship between measures of central tendency: 3 * Median = Mode + 2 * Mean."
   ],
   "takeaways": [],
   "video_embed": {
-    "title": "Video Overview - Chapter 1: Real Numbers",
-    "url": "media/ch1_overview.mp4",
+    "title": "Video Overview - Chapter 13: Statistics",
+    "url": "media/ch13_overview.mp4",
     "duration_minutes": 15
   },
-  "visual_asset": "ch1_real_numbers.png",
+  "visual_asset": "ch13_statistics.png",
   "hotspot_overlays": [
     {
-      "id": "hs_1_1",
+      "id": "hs_13_1",
       "x_percent": 5.0,
       "y_percent": 15.0,
       "w_percent": 42.0,
       "h_percent": 62.0,
       "label": "Key Principles & Theorems",
-      "popover_tooltip": "Core theoretical foundation for Chapter 1: Real Numbers."
+      "popover_tooltip": "Core theoretical foundation for Chapter 13: Statistics."
     },
     {
-      "id": "hs_1_2",
+      "id": "hs_13_2",
       "x_percent": 53.0,
       "y_percent": 15.0,
       "w_percent": 42.0,
       "h_percent": 62.0,
       "label": "Formulas & Applications",
-      "popover_tooltip": "Mathematical formulas and practical applications for Chapter 1: Real Numbers."
+      "popover_tooltip": "Mathematical formulas and practical applications for Chapter 13: Statistics."
     }
   ],
   "grade": "10",
   "subject": "Maths",
   "chapter_id": "G10-MAT-U05-C13",
-  "title": "Real Numbers - Chapter Overview",
-  "video_url": "https://notebooklm.google.com/studio?grade=10&subject=maths&chapter=1",
-  "video_title": "Real Numbers Interactive Video Studio",
+  "title": "Statistics - Chapter Overview",
+  "video_url": "https://notebooklm.google.com/studio?grade=10&subject=maths&chapter=13",
+  "video_title": "Statistics Interactive Video Studio",
   "image_asset": {
-    "title": "Real Numbers Concept Diagram",
-    "asset_url": "/assets/images/14-ch1_real_numbers.png",
-    "url": "/assets/images/14-ch1_real_numbers.png",
-    "filename": "14-ch1_real_numbers.png",
+    "title": "Statistics Concept Diagram",
+    "asset_url": "/assets/images/12-ch13_statistics.png",
+    "url": "/assets/images/12-ch13_statistics.png",
+    "filename": "12-ch13_statistics.png",
     "type": "16:9 Diagram",
     "hotspots": [
       {
-        "id": "hs_1_1",
+        "id": "hs_13_1",
         "label": "Core Mechanism",
-        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Real Numbers."
+        "tooltip_explanation": "Interactive concept hotspot detailing key mechanisms and conceptual architecture of Statistics."
       },
       {
-        "id": "hs_1_2",
+        "id": "hs_13_2",
         "label": "Practical Application",
-        "tooltip_explanation": "Real-world application and exam synthesis for Real Numbers."
+        "tooltip_explanation": "Real-world application and exam synthesis for Statistics."
       }
     ]
-  },
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  }
 }

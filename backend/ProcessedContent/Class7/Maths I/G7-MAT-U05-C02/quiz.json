@@ -1,128 +1,217 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Arithmetic Expressions",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "Which operations partition an arithmetic expression into individual terms?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) Multiplication and Division",
+        "B) Addition and Subtraction",
+        "C) Brackets and Exponents",
+        "D) Equal signs"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "B) Addition and Subtraction",
+      "hint_modal": "+ and - separate terms.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "Expression structure.",
+        "part2_method": "Identify term boundary signs.",
+        "part3_conclusion": "Addition and Subtraction partition terms."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "According to order of operations, which part of an expression is evaluated first?",
+      "options": [
+        "A) Addition",
+        "B) Subtraction",
+        "C) Operations inside brackets",
+        "D) Multiplication from right to left"
+      ],
+      "correct_answer": "C) Operations inside brackets",
+      "hint_modal": "Brackets have top priority.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "BODMAS priority.",
+        "part2_method": "Evaluate highest priority level.",
+        "part3_conclusion": "Brackets first."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "Which property states that a * (b + c) = a * b + a * c?",
+      "options": [
+        "A) Commutative Law",
+        "B) Associative Law",
+        "C) Distributive Law",
+        "D) Identity Law"
+      ],
+      "correct_answer": "C) Distributive Law",
+      "hint_modal": "The factor 'a' distributes to 'b' and 'c'.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "Algebraic identity.",
+        "part2_method": "Identify law name.",
+        "part3_conclusion": "Distributive Law."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Evaluate the expression: 15 - 2 * (3 + 4).",
+      "options": [
+        "A) 91",
+        "B) 1",
+        "C) 13",
+        "D) 26"
+      ],
+      "correct_answer": "B) 1",
+      "hint_modal": "Brackets first: 3+4=7. Then 2*7=14. 15-14=1.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "15 - 2 * (3 + 4).",
+        "part2_method": "3+4=7 -> 2*7=14 -> 15-14=1.",
+        "part3_conclusion": "1."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "What is the result of negating a bracket: -(5 - 3x)?",
+      "options": [
+        "A) -5 - 3x",
+        "B) -5 + 3x",
+        "C) 5 + 3x",
+        "D) 5 - 3x"
+      ],
+      "correct_answer": "B) -5 + 3x",
+      "hint_modal": "Minus outside flips every sign inside.",
+      "solution_key": {
+        "part1_given": "-(5 - 3x).",
+        "part2_method": "-1 * 5 + (-1)*(-3x) = -5 + 3x.",
+        "part3_conclusion": "-5 + 3x."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In the zero-pair token model, if you have 18 blue (+1) tokens and 10 red (-1) tokens, what is the net value?",
+      "options": [
+        "A) +28",
+        "B) -8",
+        "C) +8",
+        "D) 0"
+      ],
+      "correct_answer": "C) +8",
+      "hint_modal": "10 red cancel 10 blue, leaving 8 blue.",
+      "solution_key": {
+        "part1_given": "18 (+1) and 10 (-1).",
+        "part2_method": "18 - 10 = +8.",
+        "part3_conclusion": "+8."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which of the following is equivalent to a - b?",
+      "options": [
+        "A) a + b",
+        "B) a + (-b)",
+        "C) -a + b",
+        "D) -(a + b)"
+      ],
+      "correct_answer": "B) a + (-b)",
+      "hint_modal": "Subtraction is adding the additive inverse.",
+      "solution_key": {
+        "part1_given": "a - b definition.",
+        "part2_method": "Additive inverse property.",
+        "part3_conclusion": "a + (-b)."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Evaluate: (12 / 4) + 3 * (8 - 5) - 2.",
+      "options": [
+        "A) 10",
+        "B) 8",
+        "C) 12",
+        "D) 14"
+      ],
+      "correct_answer": "A) 10",
+      "hint_modal": "12/4=3; 8-5=3 -> 3*3=9; 3+9-2=10.",
+      "solution_key": {
+        "part1_given": "Expression evaluation.",
+        "part2_method": "3 + 9 - 2 = 10.",
+        "part3_conclusion": "10."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "What is the additive inverse of -14?",
+      "options": [
+        "A) -14",
+        "B) 1/14",
+        "C) +14",
+        "D) 0"
+      ],
+      "correct_answer": "C) +14",
+      "hint_modal": "The number that adds to -14 to give 0.",
+      "solution_key": {
+        "part1_given": "Additive inverse definition.",
+        "part2_method": "-14 + x = 0 => x = +14.",
+        "part3_conclusion": "+14."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Simplify: 4 * (x + 3) - 2 * (x - 1).",
+      "options": [
+        "A) 2x + 10",
+        "B) 2x + 14",
+        "C) 6x + 10",
+        "D) 2x + 5"
+      ],
+      "correct_answer": "B) 2x + 14",
+      "hint_modal": "Distribute: 4x + 12 - 2x + 2 = 2x + 14.",
+      "solution_key": {
+        "part1_given": "4(x+3) - 2(x-1).",
+        "part2_method": "4x + 12 - 2x + 2 = 2x + 14.",
+        "part3_conclusion": "2x + 14."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch2_expressions_token_model",
+    "chapter_number": 2,
+    "chapter_title": "Arithmetic Expressions",
+    "title": "Arithmetic Expressions Diagram",
+    "file_name": "ch2_expressions_token_model.png",
+    "local_url": "/assets/images/ch2_expressions_token_model.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 2.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U05-C02",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G7-MAT-U05-C02"
 }

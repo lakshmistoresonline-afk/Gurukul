@@ -14,6 +14,35 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch7_2",
+      "scrambled_tokens": [
+        "Leroy",
+        "noticed",
+        "the",
+        "straight",
+        "torn",
+        "edge",
+        "of",
+        "paper"
+      ],
+      "target_sentence": "Leroy noticed the straight torn edge of paper.",
+      "grammar_rule_hint": "Subject + verb + noun phrase."
+    },
+    {
+      "drill_id": "scramble_ch7_3",
+      "scrambled_tokens": [
+        "Critical",
+        "thinking",
+        "helps",
+        "us",
+        "solve",
+        "hidden",
+        "mysteries"
+      ],
+      "target_sentence": "Critical thinking helps us solve hidden mysteries.",
+      "grammar_rule_hint": "Gerund subject + verb + object + bare infinitive."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +65,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Truncated",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Cryptic",
+          "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Lateral Thinking",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch7_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "The Case of the Fifth Word",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Physical-Context Decoding Rule",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Chief Brown",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "Encyclopedia Brown",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,23 +115,52 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch7_2",
+      "passage_with_errors": "Rina used too much force on the break, causing the car to brake down.",
+      "identified_errors": [
+        "break -> brake",
+        "brake -> break"
+      ],
+      "corrected_passage": "Rina used too much force on the brake, causing the car to break down.",
+      "rule_applied": "Correct homophone usage: 'brake' (stopping device) vs 'break' (malfunction)."
+    },
+    {
+      "checker_id": "edit_ch7_3",
+      "passage_with_errors": "She was busy dying her hair not caring about the dyeing flowers.",
+      "identified_errors": [
+        "dying -> dyeing",
+        "dyeing -> dying"
+      ],
+      "corrected_passage": "She was busy dyeing her hair not caring about the dying flowers.",
+      "rule_applied": "Homophones: 'dyeing' (coloring) vs 'dying' (withering)."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch7_overview",
-    "title": "Chapter 7 Visual Conceptual Diagram: The Case of the Fifth Word",
-    "local_url": "/assets/images/ch1_tenali_court_map.png",
+    "asset_id": "img_ch7",
+    "filename": "ch7_fifth_word_calendar_puzzle.png",
+    "title": "Lateral Cryptanalysis in 'The Case of the Fifth Word'",
+    "local_url": "/assets/images/ch7_fifth_word_calendar_puzzle.png",
     "aspect_ratio": "16:9",
-    "description": "Conceptual diagram illustrating Foundational skill drill",
     "hotspots": [
       {
-        "hotspot_id": "hs_ch7_1",
-        "label": "Core Focus: The Case of the Fifth Word",
-        "x_percent": 50.0,
-        "y_percent": 50.0,
-        "w_percent": 30.0,
-        "h_percent": 20.0,
-        "annotation": "Key learning concept for Chapter 7"
+        "hotspot_id": "hs_7_1",
+        "label": "Adult Misinterpretation",
+        "x_percent": 27.0,
+        "y_percent": 56.0,
+        "w_percent": 38.0,
+        "h_percent": 48.0,
+        "annotation": "Police search dictionaries for obscure foreign word meanings like 'Sweden'."
+      },
+      {
+        "hotspot_id": "hs_7_2",
+        "label": "Encyclopedia's Physical Clue",
+        "x_percent": 73.0,
+        "y_percent": 56.0,
+        "w_percent": 38.0,
+        "h_percent": 48.0,
+        "annotation": "Noticing torn right edge from daily desk calendar pad (Nov, Tues, Wednes, Thurs)."
       }
     ]
   },

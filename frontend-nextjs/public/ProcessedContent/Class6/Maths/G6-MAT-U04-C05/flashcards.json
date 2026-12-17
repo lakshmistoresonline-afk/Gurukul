@@ -49,6 +49,36 @@
       "level": "Application",
       "front_question": "Why are any two consecutive integers always co-prime?",
       "back_answer": "PROOF: Let two consecutive integers be n and n+1. Any common factor d must divide their difference (n+1) - n = 1. Since the only positive factor of 1 is 1, HCF(n, n+1) = 1. Thus, consecutive integers are ALWAYS co-prime.\nEXAMPLES: (8, 9), (14, 15), (99, 100).\nMEMORY TRIGGER: 'Consecutive numbers share no factors except 1!'\nCONTEXTUAL EXAMPLE: Simplifying fractions with consecutive numerator/denominator."
+    },
+    {
+      "card_id": 9,
+      "level": "Core Definition",
+      "front_question": "Why is the number 1 classified as neither Prime nor Composite?",
+      "back_answer": "REASON: A prime number has EXACTLY two distinct factors (1 and itself). A composite number has MORE than two factors. The number 1 has only ONE factor (itself), failing both definitions."
+    },
+    {
+      "card_id": 10,
+      "level": "Algorithm",
+      "front_question": "What is the Sieve of Eratosthenes and how does it find prime numbers?",
+      "back_answer": "ALGORITHM: Write numbers 1 to N. Cross out 1. Circle 2 (first prime) and cross out all its multiples. Circle next uncrossed number (3) and cross out its multiples. Repeat. All circled numbers are primes."
+    },
+    {
+      "card_id": 11,
+      "level": "Mathematical Relationship",
+      "front_question": "What is the fundamental relationship between HCF, LCM, and two numbers a and b?",
+      "back_answer": "PROPERTY: HCF(a, b) x LCM(a, b) = a x b.\nEXPLANATION: The product of the Highest Common Factor and Lowest Common Multiple of two numbers equals the product of the two numbers."
+    },
+    {
+      "card_id": 12,
+      "level": "Definition",
+      "front_question": "What are Co-prime numbers?",
+      "back_answer": "DEFINITION: Two numbers whose only common factor is 1 (i.e., HCF(a, b) = 1).\nEXAMPLE: 8 and 15 are co-primes (Factors of 8: 1, 2, 4, 8; Factors of 15: 1, 3, 5, 15; Common factor: 1)."
+    },
+    {
+      "card_id": 13,
+      "level": "Theorem",
+      "front_question": "What is the Fundamental Theorem of Arithmetic (Prime Factorisation)?",
+      "back_answer": "THEOREM: Every composite number can be uniquely expressed as a product of prime numbers, regardless of the order of prime factors.\nEXAMPLE: 60 = 2^2 x 3 x 5."
     }
   ],
   "grade": "6",

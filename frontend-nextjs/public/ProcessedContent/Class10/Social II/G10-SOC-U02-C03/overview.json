@@ -1,55 +1,100 @@
 {
   "chapter_number": 3,
   "chapter_title": "Money and Credit",
-  "executive_summary": "Money eliminates barter friction by acting as a universal medium of exchange. Commercial banks intermediate between depositors and borrowers, while credit can yield virtuous growth or vicious debt traps.",
-  "storyboard": [
+  "unit_or_theme": "Financial Systems & Banking Intermediation",
+  "executive_summary": "Money eliminates barter's Double Coincidence of Wants. Modern money includes RBI-issued paper currency, coins, and demand deposits. Commercial banks keep ~15% liquid reserves and lend ~85%, earning income from interest rate spreads. Credit can create virtuous profit cycles (Salim) or vicious debt traps (Swapna). Self-Help Groups (SHGs) help rural poor women secure collateral-free credit.",
+  "storyboards": [
     {
-      "frame_id": 1,
-      "title": "Barter vs Modern Currency",
-      "description": "Comparing double coincidence barter struggles with RBI-backed currency and demand deposit cheque transactions.",
-      "key_takeaway": "Money acts as an accepted intermediate payment tool."
-    }
-  ],
-  "video_embeds": [
+      "scene_number": 1,
+      "title": "Barter Friction vs Modern Currency",
+      "visual_description": "Shoemaker trying to find a wheat farmer wanting shoes vs using RBI-issued currency notes.",
+      "narration_script": "Money serves as a universal medium of exchange, eliminating the need for matching double desires.",
+      "interactive_hotspot_ref": "h3_1"
+    },
     {
-      "video_id": "vid_ch3_01",
-      "title": "Formal Banking & Self-Help Groups (SHGs)",
-      "duration": "04:30",
-      "video_url": "media/video_ch3_credit.mp4",
-      "transcript_summary": "Explains RBI bank supervision and how SHGs grant micro-loans without individual collateral."
+      "scene_number": 2,
+      "title": "Bank Intermediation Engine",
+      "visual_description": "Bank receiving depositor savings, holding 15% cash reserve, and extending 85% as business loans.",
+      "narration_script": "Banks channel idle savings into productive loans, capturing profit from the interest spread.",
+      "interactive_hotspot_ref": "h3_2"
+    },
+    {
+      "scene_number": 3,
+      "title": "Virtuous Credit vs Debt Trap",
+      "visual_description": "Salim completing 3,000 shoe order on credit vs Swapna selling farm land after crop pest attack.",
+      "narration_script": "Credit accelerates productive earnings when successful, but leads to debt traps when crop failure strikes under high interest rates.",
+      "interactive_hotspot_ref": "h3_3"
+    },
+    {
+      "scene_number": 4,
+      "title": "Self-Help Groups (SHGs) in Action",
+      "visual_description": "20 rural women pooling ₹50 weekly savings to grant small micro-loans and secure collateral-free bank credit.",
+      "narration_script": "SHGs substitute physical land collateral with joint group responsibility, freeing poor women from moneylender exploitation.",
+      "interactive_hotspot_ref": "h3_4"
     }
-  ],
-  "hotspot_overlays": {
-    "image_url": "ch3_money_credit.png",
-    "aspect_ratio": "16:9",
-    "hotspots": [
-      {
-        "id": "h3_1",
-        "x_percent": 5.0,
-        "y_percent": 22.0,
-        "w_percent": 40.0,
-        "h_percent": 32.0,
-        "popover_title": "Medium of Exchange",
-        "popover_content": "Money eliminates double coincidence of wants. RBI authorizes legal tender in India."
-      }
-    ]
-  },
-  "key_terms": [
-    "Medium of Exchange",
-    "Double Coincidence of Wants",
-    "Demand Deposits",
-    "Collateral",
-    "Terms of Credit",
-    "Formal Credit",
-    "Informal Credit",
-    "Self-Help Groups"
   ],
   "key_takeaways": [
-    "Banks keep 15% cash reserve and lend 85% as credit.",
-    "Credit can be virtuous (Salim) or lead to debt traps (Swapna).",
-    "Formal credit requires collateral; informal credit charges exorbitant rates.",
-    "SHGs empower poor women by providing collateral-free bank loans."
+    "Money functions as a medium of exchange, overcoming barter's double coincidence of wants.",
+    "Currency is issued solely by Reserve Bank of India (RBI); demand deposits facilitate cashless cheque payments.",
+    "Banks hold ~15% cash reserves and lend ~85%, earning net interest spread income.",
+    "Terms of credit include interest rate, collateral, documentation, and repayment schedule.",
+    "Formal loans (banks/cooperatives) are RBI-regulated with low interest (8-12%); Informal loans (moneylenders) charge 36-60%.",
+    "Self-Help Groups (SHGs) empower poor rural women by providing collateral-free micro-credit."
   ],
+  "hotspot_overlays": [
+    {
+      "id": "h3_1",
+      "label": "1. Evolution of Money & Payments",
+      "x_percent": 5.0,
+      "y_percent": 22.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Barter to Modern Demand Deposits",
+      "tooltip_explanation": "Double Coincidence of Wants eliminated by currency authorized by RBI; Cheques"
+    },
+    {
+      "id": "h3_2",
+      "label": "2. Loan Intermediation & Spread",
+      "x_percent": 55.0,
+      "y_percent": 22.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Bank Financial Intermediation",
+      "tooltip_explanation": "15% Cash Reserve Ratio; 85% credit lending; Net Interest Spread income"
+    },
+    {
+      "id": "h3_3",
+      "label": "3. Credit Outcomes & Terms of Credit",
+      "x_percent": 5.0,
+      "y_percent": 62.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "Virtuous Credit vs Vicious Debt Trap",
+      "tooltip_explanation": "Salim's footwear order profit vs Swapna's groundnut crop failure debt trap"
+    },
+    {
+      "id": "h3_4",
+      "label": "4. Formal/Informal Sectors & SHGs",
+      "x_percent": 55.0,
+      "y_percent": 62.0,
+      "w_percent": 40.0,
+      "h_percent": 32.0,
+      "popover_title": "RBI Supervision & Self-Help Groups",
+      "tooltip_explanation": "Formal (RBI regulated, low rate) vs Informal (36-60%); SHG collateral-free micro-loans"
+    }
+  ],
+  "video_embed": {
+    "video_title": "Evolution of Money & Credit",
+    "duration": "05:00",
+    "source_pdf": "jess203.pdf",
+    "key_topics": [
+      "Double Coincidence of Wants",
+      "Demand Deposits & RBI Reserve Supervision",
+      "Terms of Credit & Collateral",
+      "Virtuous Credit vs Vicious Debt Trap",
+      "Self-Help Groups (SHGs)"
+    ]
+  },
   "grade": "10",
   "subject": "Social II",
   "chapter_id": "G10-SOC-U02-C03",

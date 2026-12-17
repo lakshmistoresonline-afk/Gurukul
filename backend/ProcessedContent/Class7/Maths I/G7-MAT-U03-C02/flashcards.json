@@ -1,15 +1,15 @@
 {
   "chapter_number": 2,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Arithmetic Expressions",
   "flashcards": [
     {
       "card_id": 1,
-      "level": "Basic Recall",
-      "front_question": "What are the values of 1 Lakh and 1 Crore in power-of-ten notation in the Indian System of Numeration?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Lakh = 1,00,000 = 10^5. 1 Crore = 1,00,00,000 = 10^7.",
-      "graphic_description": "Vector visual illustrating What are the values of 1 Lakh and 1 Cror...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Definition",
+      "front_question": "What is an arithmetic expression?",
+      "phonetic_guide": "[Ch 2: Expressions]",
+      "back_answer": "A mathematical phrase involving numbers, operations (+, -, *, /), and brackets that evaluates to a single numerical value.",
+      "graphic_description": "Expression evaluation tree.",
+      "mnemonic": "Numbers + Operations = Expression.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -18,12 +18,12 @@
     },
     {
       "card_id": 2,
-      "level": "Conceptual Understanding",
-      "front_question": "How do 1 Million and 1 Billion in the International System relate to Lakhs and Crores in the Indian System?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "1 Million = 1,000,000 = 10 Lakhs (10^6). 1 Billion = 1,000,000,000 = 100 Crores (10^9). 1 Crore = 10 Millions.",
-      "graphic_description": "Vector visual illustrating How do 1 Million and 1 Billion in the In...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Term Partitioning",
+      "front_question": "Which operation signs partition an expression into separate terms?",
+      "phonetic_guide": "[Ch 2: Term Signs]",
+      "back_answer": "Addition (+) and Subtraction (-) signs partition expressions into individual terms.",
+      "graphic_description": "Highlighting + and - as term splitters.",
+      "mnemonic": "+ and - separate terms.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -32,12 +32,12 @@
     },
     {
       "card_id": 3,
-      "level": "Experimental / Observational Insights",
-      "front_question": "What shortcut algorithm allows mental multiplication of any number N by 5 and by 25?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "To multiply N by 5: N * 5 = (N / 2) * 10 (halve N and append 0). To multiply N by 25: N * 25 = (N / 4) * 100 (divide N by 4 and append 00).",
-      "graphic_description": "Vector visual illustrating What shortcut algorithm allows mental mu...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Order of Operations",
+      "front_question": "What is the priority rule for evaluating arithmetic expressions?",
+      "phonetic_guide": "[Ch 2: Operation Priority]",
+      "back_answer": "1. Inside Brackets first; 2. Multiplication & Division (left-to-right); 3. Addition & Subtraction (left-to-right).",
+      "graphic_description": "BODMAS / PEMDAS hierarchy pyramid.",
+      "mnemonic": "Brackets first, then Multiply/Divide, then Add/Subtract.",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -46,12 +46,96 @@
     },
     {
       "card_id": 4,
-      "level": "Scientific Reasoning & Application",
-      "front_question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), how do you calculate the exact digit at position 100?",
-      "phonetic_guide": "[Phonetic Guide: Chapter 1 Key Mathematical Concept]",
-      "back_answer": "Single-digit numbers (1-9) consume 9 digits. Remaining needed = 100 - 9 = 91 digits. Two-digit numbers take 2 digits each: 91 / 2 = 45 numbers with remainder 1. The 45th two-digit number after 9 is 9 + 45 = 54. The next number is 55, and its first digit is 5. Therefore, the 100th digit is 5.",
-      "graphic_description": "Vector visual illustrating If natural numbers 1, 2, 3, ... are writ...",
-      "mnemonic": "Remember key formula / rule in Ch 1",
+      "level": "Commutative Law",
+      "front_question": "State the Commutative Law for addition and multiplication.",
+      "phonetic_guide": "[Ch 2: Commutativity]",
+      "back_answer": "Order does not change the result: a + b = b + a and a * b = b * a.",
+      "graphic_description": "Swapping 3+5 to 5+3.",
+      "mnemonic": "Commute = Swap order.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 5,
+      "level": "Associative Law",
+      "front_question": "State the Associative Law for addition and multiplication.",
+      "phonetic_guide": "[Ch 2: Associativity]",
+      "back_answer": "Grouping does not change the result: (a + b) + c = a + (b + c) and (a * b) * c = a * (b * c).",
+      "graphic_description": "Grouping parentheses shift.",
+      "mnemonic": "Associate = Re-group.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 6,
+      "level": "Distributive Law",
+      "front_question": "State the Distributive Law of multiplication over addition.",
+      "phonetic_guide": "[Ch 2: Distributivity]",
+      "back_answer": "a * (b + c) = a * b + a * c. The factor outside multiplies each term inside.",
+      "graphic_description": "Arrows distributing 'a' to 'b' and 'c'.",
+      "mnemonic": "Distribute factor into brackets.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 7,
+      "level": "Zero-Pair Token Model",
+      "front_question": "How does the Zero-Pair Token Model represent additive inverses?",
+      "phonetic_guide": "[Ch 2: Tokens]",
+      "back_answer": "A positive token (+1, blue) and a negative token (-1, red) pair up to equal zero (+1 + (-1) = 0).",
+      "graphic_description": "Blue (+1) and Red (-1) tokens canceling out.",
+      "mnemonic": "Blue + Red = 0.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 8,
+      "level": "Subtraction Rule",
+      "front_question": "How is subtraction defined using additive inverses?",
+      "phonetic_guide": "[Ch 2: Subtraction as Addition]",
+      "back_answer": "Subtracting b is equivalent to adding its additive inverse (-b): a - b = a + (-b).",
+      "graphic_description": "a - b = a + (-b) transform.",
+      "mnemonic": "Subtracting is adding the negative.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 9,
+      "level": "Bracket Negation",
+      "front_question": "What happens when a negative sign precedes a bracket, e.g. -(a + b) and -(a - b)?",
+      "phonetic_guide": "[Ch 2: Negation]",
+      "back_answer": "All internal signs flip: -(a + b) = -a - b and -(a - b) = -a + b.",
+      "graphic_description": "Sign flipping diagram inside brackets.",
+      "mnemonic": "Minus outside flips every sign inside.",
+      "sm2_grading_buttons": {
+        "easy": "Review in 4 days (Grading: 5)",
+        "medium": "Review in 1 day (Grading: 3)",
+        "hard": "Review in 10 minutes (Grading: 1)"
+      }
+    },
+    {
+      "card_id": 10,
+      "level": "Application",
+      "front_question": "Evaluate 18 - 3 * (4 + 2) / 9.",
+      "phonetic_guide": "[Ch 2: Expression Evaluation]",
+      "back_answer": "Brackets: 4+2=6. Multiply: 3*6=18. Divide: 18/9=2. Subtract: 18-2 = 16.",
+      "graphic_description": "Step-by-step tree to 16.",
+      "mnemonic": "Brackets (6) -> Mult (18) -> Div (2) -> Sub (16).",
       "sm2_grading_buttons": {
         "easy": "Review in 4 days (Grading: 5)",
         "medium": "Review in 1 day (Grading: 3)",
@@ -60,59 +144,19 @@
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch2_expressions_token_model",
+    "chapter_number": 2,
+    "chapter_title": "Arithmetic Expressions",
+    "title": "Arithmetic Expressions Diagram",
+    "file_name": "ch2_expressions_token_model.png",
+    "local_url": "/assets/images/ch2_expressions_token_model.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 2.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U03-C02",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G7-MAT-U03-C02"
 }

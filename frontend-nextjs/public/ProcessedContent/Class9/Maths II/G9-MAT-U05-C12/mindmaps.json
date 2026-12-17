@@ -82,6 +82,76 @@
       }
     ]
   },
+  "mermaid_syntax": "graph TD\n    A[Chapter 12: Quadrilaterals] --> B[Midpoint Theorem]\n    A --> C[Varignon Parallelogram]\n    A --> D[Plane Tiling / Tessellation]\n    \n    B --> B1[Segment parallel to base & half length]\n    C --> C1[Connecting side midpoints yields Parallelogram]\n    C --> C2[Area(PQRS) = 0.5 * Area(ABCD)]\n    D --> D1[Universal 2D Tiling without gaps]\n",
+  "react_flow_nodes": [
+    {
+      "id": "node_12_root",
+      "label": "Chapter 12: Quadrilaterals",
+      "node_color": "#fbbf24",
+      "icon": "square",
+      "position": {
+        "x": 400,
+        "y": 50
+      },
+      "zoom_level": 1.0,
+      "hover_popover": {
+        "title": "Quadrilateral Geometry",
+        "description": "4-sided polygon properties and theorems.",
+        "formula": "\\sum \\text{Angles} = 360^\\circ",
+        "example": "Parallelograms and tessellations"
+      }
+    },
+    {
+      "id": "node_12_mid",
+      "label": "Midpoint Theorem",
+      "node_color": "#3b82f6",
+      "icon": "git-commit",
+      "position": {
+        "x": 200,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Midpoint Theorem",
+        "description": "Midpoint line segment is parallel to third side and half its length.",
+        "formula": "PQ \\parallel AC, PQ = 0.5 AC",
+        "example": "Triangle midpoint proof"
+      }
+    },
+    {
+      "id": "node_12_var",
+      "label": "Varignon Theorem",
+      "node_color": "#ec4899",
+      "icon": "grid",
+      "position": {
+        "x": 600,
+        "y": 180
+      },
+      "zoom_level": 1.2,
+      "hover_popover": {
+        "title": "Varignon Parallelogram",
+        "description": "Midpoints of any quadrilateral form a parallelogram.",
+        "formula": "\\text{Area}(PQRS) = 0.5 \\text{Area}(ABCD)",
+        "example": "Inscribed midpoint parallelogram"
+      }
+    }
+  ],
+  "react_flow_edges": [
+    {
+      "id": "e12_1",
+      "source": "node_12_root",
+      "target": "node_12_mid",
+      "label": "foundational theorem",
+      "animated": true
+    },
+    {
+      "id": "e12_2",
+      "source": "node_12_root",
+      "target": "node_12_var",
+      "label": "derived theorem",
+      "animated": true
+    }
+  ],
   "grade": "9",
   "subject": "Maths II",
   "chapter_id": "G9-MAT-U05-C12"

@@ -11,11 +11,44 @@
     {
       "chapter_number": 1,
       "chapter_title": "Fractions in Disguise",
-      "storyboard_summary": "Chapter 1 establishes percentages as fractions disguised with a denominator of 100. It covers inter-conversions between fractions, decimals, ratios, and percentages; mental calculation strategies; estimation techniques; visual bar models; percentages greater than 100%; and practical applications such as profit, loss, and food nutritional label analysis.",
+      "source_document": "hegp201.pdf",
+      "storyboard_summary": "Chapter 1 establishes percentages as fractions disguised with a constant denominator of 100. It provides rigorous coverage of inter-conversions between fractions, decimals, ratios, and percentages; mental calculation strategies using benchmark fractions; estimation techniques; visual bar models; handling percentages greater than 100%; and practical applications including profit/loss, discount, tax/GST, successive percentage changes, base shift adjustments, and Know Your Contents (KYC) nutritional label analysis.",
       "key_takeaways": [
-        "Master core concepts of Fractions in Disguise",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "A percentage is fundamentally a fraction per hundred (p/100), serving as a standard scale for comparative numerical analysis.",
+        "Equivalence benchmarks (e.g., 10% = 1/10, 25% = 1/4, 50% = 1/2, 75% = 3/4) enable rapid mental computations without written division.",
+        "Percentages exceeding 100% represent multi-fold growth, scaling, or quantities greater than the original baseline reference value.",
+        "In commercial transactions, Profit % = (Profit/CP)*100, Loss % = (Loss/CP)*100, and Discount % = (Discount/Marked Price)*100.",
+        "Successive percentage changes are multiplicative: a 20% mark-up followed by a 20% discount yields a net 4% loss, not zero.",
+        "Base value shifts require adjusting the denominator: if A is p% greater than B, B is [p/(100+p)]*100% less than A."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Adding percentage increases and decreases directly (e.g., +20% then -20% returns to original value).",
+          "clarification": "Percentage changes are multiplicative and depend on the current base value. Marked up price is 1.20*CP; discount of 20% on 1.20*CP yields 0.96*CP (a net 4% loss)."
+        },
+        {
+          "misconception": "Calculating profit or loss percentage on the Selling Price instead of the Cost Price.",
+          "clarification": "Unless explicitly stated otherwise, profit and loss percentages are always calculated relative to the Cost Price baseline."
+        },
+        {
+          "misconception": "Thinking percentages cannot exceed 100%.",
+          "clarification": "Percentages above 100% indicate growth beyond the original amount (e.g., 250% means 2.5 times the original quantity)."
+        },
+        {
+          "misconception": "Assuming a 50% discount plus a 20% discount equals a 70% total discount.",
+          "clarification": "Successive discounts apply sequentially: 100 * (1 - 0.50) * (1 - 0.20) = 100 * 0.50 * 0.80 = 40, which is a net discount of 60%."
+        }
+      ],
+      "prerequisites": [
+        "Understanding basic fraction arithmetic, equivalent fractions, and simplifying ratios.",
+        "Decimal representation of numbers and place value systems.",
+        "Basic linear equations and solving for an unknown variable x."
+      ],
+      "real_world_applications": [
+        "Retail discount evaluations and comparing promotional sales schemes during shopping.",
+        "Financial literacy: calculating Goods and Services Tax (GST), simple interest, and profit margins in commerce.",
+        "Nutritional label evaluation: analyzing Recommended Dietary Allowance (RDA) percentages on food packaging.",
+        "Demographic and economic statistical reporting: population growth, inflation rates, and yield increases."
       ],
       "image_asset": {
         "image_id": "img_ch1_percentages",
@@ -30,7 +63,7 @@
             "y_percent": 50,
             "w_percent": 20,
             "h_percent": 17,
-            "tooltip": "Represents 1/4 of total value"
+            "tooltip": "Represents 1/4 of total value (25 out of 100)"
           },
           {
             "id": "hs_ch1_2",
@@ -39,7 +72,7 @@
             "y_percent": 50,
             "w_percent": 20,
             "h_percent": 17,
-            "tooltip": "Represents 1/2 of total value"
+            "tooltip": "Represents 1/2 of total value (50 out of 100)"
           }
         ]
       }
@@ -47,11 +80,44 @@
     {
       "chapter_number": 2,
       "chapter_title": "The Baudhāyana-Pythagoras Theorem",
-      "storyboard_summary": "Chapter 2 explores the fundamental geometric relationship a^2 + b^2 = c^2 in right-angled triangles, tracing its historical formulation in Baudhāyana's Śulba-Sūtras. It investigates square diagonals, the non-terminating decimal sqrt(2), Baudhāyana triples, geometric dissection proofs, and real-world applications.",
+      "source_document": "hegp202.pdf",
+      "storyboard_summary": "Chapter 2 explores ancient geometric principles regarding doubling and halving square areas, tracing how early mathematicians like Baudhāyana determined that the diagonal of a square creates a region with twice the area. It rigorous establishes the Baudhāyana-Pythagoras Theorem (a^2 + b^2 = c^2), geometric proofs, paper-folding derivations, the irrationality of sqrt(2) with decimal bounds, Baudhāyana integer triples, primitive scaling, 2D coordinate distance, 3D space diagonals, and the converse theorem.",
       "key_takeaways": [
-        "Master core concepts of The Baudhāyana-Pythagoras Theorem",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "The diagonal d of a square with side s divides it into two right isosceles triangles and creates a square of area 2s^2, establishing d = s*sqrt(2).",
+        "The Baudhāyana-Pythagoras theorem states that in any right-angled triangle, the area of the square on the hypotenuse equals the sum of areas of squares on the other two sides (a^2 + b^2 = c^2).",
+        "Irrational numbers like sqrt(2) cannot be expressed as exact fractions of integers; its value lies strictly between 1.4142 and 1.4143.",
+        "Baudhāyana primitive triples are sets of positive integers (a, b, c) satisfying a^2 + b^2 = c^2 (e.g., 3-4-5, 5-12-13, 8-15-17, 7-24-25, 12-35-37, 20-21-29).",
+        "Multiplying any primitive triple (a, b, c) by a positive integer scalar k yields a similar scaled right triangle triple (ka, kb, kc).",
+        "The 2D distance formula d = sqrt((x2-x1)^2 + (y2-y1)^2) and 3D space diagonal formula d = sqrt(l^2 + w^2 + h^2) directly generalize the Baudhāyana theorem."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Believing that sqrt(a^2 + b^2) equals a + b.",
+          "clarification": "The square root does not distribute over addition: sqrt(3^2 + 4^2) = sqrt(9+16) = sqrt(25) = 5, whereas 3 + 4 = 7."
+        },
+        {
+          "misconception": "Applying the theorem a^2 + b^2 = c^2 to acute or obtuse non-right triangles.",
+          "clarification": "The Baudhāyana-Pythagoras relation holds strictly if and only if the triangle contains a right angle (90 degrees)."
+        },
+        {
+          "misconception": "Assuming sqrt(2) is a rational number that terminates or repeats in decimal expansion.",
+          "clarification": "sqrt(2) is proven irrational; its decimal expansion is non-terminating and non-repeating (1.41421356...)."
+        },
+        {
+          "misconception": "Thinking only integers can be sides of right triangles.",
+          "clarification": "Right triangle sides can be non-integers, fractions, or irrational lengths like 1, 1, and sqrt(2)."
+        }
+      ],
+      "prerequisites": [
+        "Properties of squares, rectangles, and right-angled triangles.",
+        "Square numbers, square roots, and basic exponent arithmetic.",
+        "Basic geometric constructions, angles, and area of composite shapes."
+      ],
+      "real_world_applications": [
+        "Architecture, carpentry, and construction: using the 3-4-5 rule to ensure walls meet at precise 90-degree right angles.",
+        "Navigation, map reading, and GPS distance calculations across 2D coordinate planes.",
+        "Screen size dimensions: measuring television, monitor, and smartphone displays along their diagonal length.",
+        "3D structural design: calculating maximum rod lengths fit inside rectangular containers using space diagonals."
       ],
       "image_asset": {
         "image_id": "img_ch2_baudhayana",
@@ -83,11 +149,44 @@
     {
       "chapter_number": 3,
       "chapter_title": "Proportional Reasoning-2",
-      "storyboard_summary": "Chapter 3 advances proportional reasoning by examining multi-term ratios (a:b:c:d), map scale representations via Representative Fractions (RF), circular pie charts, and inverse proportional relationships where the product x * y remains constant.",
+      "source_document": "hegp203.pdf",
+      "storyboard_summary": "Chapter 3 advances proportional reasoning to multi-variable relationships, map scales, pie charts, and inverse proportion. It details how multi-term ratios (a:b:c) partition total quantities; Representative Fractions (RF) map real geographical distances; linear vs area scale factors operate (1:k linear yields 1:k^2 area); pie charts convert values to central angles (degree = % * 3.6); and inverse proportion models compound work equations (W1*D1*H1 = W2*D2*H2).",
       "key_takeaways": [
-        "Master core concepts of Proportional Reasoning-2",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "Multi-term ratios a:b:c divide a total quantity T into parts: Part A = [a/(a+b+c)]*T, Part B = [b/(a+b+c)]*T, Part C = [c/(a+b+c)]*T.",
+        "Representative Fraction (RF) is a unitless map scale ratio (Map Distance / Ground Distance) enabling exact real-world distance calculations.",
+        "Area scaling obeys a quadratic relationship: if linear map scale is 1:k, 1 cm^2 on map represents k^2 cm^2 on ground.",
+        "Pie chart central angles are proportional to data categories: Central Angle = (Category Value / Total Value) * 360 degrees = Percentage * 3.6 degrees.",
+        "Two quantities x and y are inversely proportional if their product is constant (x*y = k or x1*y1 = x2*y2).",
+        "Compound work problems use the multi-variable inverse invariant: (W1 * D1 * H1) / Work1 = (W2 * D2 * H2) / Work2."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Assuming that doubling map linear distance doubles the enclosed map land area.",
+          "clarification": "Linear scale factor k scales surface area by k^2. Doubling map linear distance increases ground area by 2^2 = 4 times."
+        },
+        {
+          "misconception": "Confusing direct proportion with inverse proportion in work and time problems.",
+          "clarification": "More workers decrease the time required to complete a fixed task (inverse relationship, product W*D is constant)."
+        },
+        {
+          "misconception": "Dividing pie chart angles by 100 instead of 360 when converting from percentages.",
+          "clarification": "A complete circle contains 360 degrees, so 1% corresponds to 3.6 degrees, not 1 degree."
+        },
+        {
+          "misconception": "Adding ratios directly without accounting for total fraction parts.",
+          "clarification": "In a 2:3:5 ratio, the total shares are 2+3+5=10, so the first portion is 2/10, not 2/3."
+        }
+      ],
+      "prerequisites": [
+        "Basic ratios, equivalent ratios, and unit rates.",
+        "Angle measurement, protractor usage, and circle properties.",
+        "Solving one-step and two-step linear algebraic equations."
+      ],
+      "real_world_applications": [
+        "Cartography and GIS map navigation: converting scale ratios (RF 1:50,000) to actual ground kilometers.",
+        "Culinary recipes and industrial mixing: scaling multi-part ingredient ratios (concrete, paint mixtures, spice blends).",
+        "Business statistics and budget visualization: constructing sectoral pie charts for revenue breakdowns.",
+        "Project management and workforce estimation: calculating labor-hours required for construction and software development."
       ],
       "image_asset": {
         "image_id": "img_ch3_proportional",
@@ -110,11 +209,44 @@
     {
       "chapter_number": 4,
       "chapter_title": "Exploring Some Geometric Themes",
-      "storyboard_summary": "Chapter 4 investigates fractals—self-similar geometric figures repeating identical structures across scales—such as the Sierpinski Carpet, Sierpinski Triangle, and Koch Snowflake. It also explores 3D solid visual representations, paper nets, shortest surface paths, and isometric perspective illusions.",
+      "source_document": "hegp204.pdf",
+      "storyboard_summary": "Chapter 4 investigates mathematical fractals, self-similarity, recursive growth, and 3D solid geometry. It highlights fractal patterns in nature (ferns, trees, broccoli) and Indian temple architecture; details recursive construction of the Sierpinski Carpet, Sierpinski Triangle, and Koch Snowflake; proves infinite perimeter vs finite area limits; enumerates the 11 distinct nets of a cube; and calculates shortest surface routing across 3D cuboid faces.",
       "key_takeaways": [
-        "Master core concepts of Exploring Some Geometric Themes",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "Fractals are geometric figures exhibiting self-similarity, where sub-parts mirror the structural pattern of the whole shape across multiple scales.",
+        "The Sierpinski Carpet at iteration n removes a central sub-square, creating a cumulative hole count of H_n = (8^n - 1)/7 and remaining area A_n = (8/9)^n * A0.",
+        "The Koch Snowflake paradoxically demonstrates that an infinite perimeter (P_n -> infinity) can enclose a strictly bounded, finite area (A_n -> 1.6 * A0).",
+        "A 3D cube net is a 2D arrangement of 6 connected squares; exactly 11 distinct valid hexomino nets fold into a closed 3D cube without overlap.",
+        "Shortest paths along the surface of a 3D cuboid are calculated by flattening adjacent faces into a 2D net and drawing a straight line distance.",
+        "Self-similar geometric principles bridge natural structures (tree branching, river networks) with human architectural designs (traditional temple towers)."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Believing that an infinite boundary line must enclose an infinitely large area.",
+          "clarification": "The Koch Snowflake proves an infinite perimeter line can surround a strictly finite, bounded area."
+        },
+        {
+          "misconception": "Assuming any arrangement of 6 connected squares forms a valid cube net.",
+          "clarification": "Only 11 specific hexomino arrangements out of 35 possible polyominoes fold into a closed 3D cube."
+        },
+        {
+          "misconception": "Measuring shortest surface paths on a 3D box by taking 3D space interior diagonals.",
+          "clarification": "Surface paths are restricted to outer faces; they must be computed by unfolding relevant adjacent faces onto a 2D plane."
+        },
+        {
+          "misconception": "Thinking fractal iteration area increases with step count.",
+          "clarification": "In cut-out fractals like the Sierpinski Carpet, remaining filled area decreases with each recursive iteration."
+        }
+      ],
+      "prerequisites": [
+        "Basic 2D shapes (triangles, squares, polygons) and 3D solids (cubes, cuboids).",
+        "Exponents, geometric progressions, and sequence pattern recognition.",
+        "Spatial visualization and net unfolding of 3D geometric figures."
+      ],
+      "real_world_applications": [
+        "Computer graphics and procedural terrain generation: rendering mountains, clouds, and coastlines using fractal algorithms.",
+        "Architectural design and structural engineering: designing space frames, temple spires, and self-similar truss towers.",
+        "Packaging engineering: designing fold-out sheet metal and cardboard nets for containers and boxes.",
+        "Antenna technology: utilizing fractal curves to design compact multi-band cellular antennas."
       ],
       "image_asset": {
         "image_id": "img_ch4_fractals",
@@ -137,11 +269,44 @@
     {
       "chapter_number": 5,
       "chapter_title": "Tales by Dots and Lines",
-      "storyboard_summary": "Chapter 5 reimagines the arithmetic mean beyond procedural calculation by introducing a visual dot-plot balance model. It models the mean as a physical fulcrum where total leftward deviation distances equal total rightward deviation distances, and introduces line graphs to track continuous temporal trend data.",
+      "source_document": "hegp205.pdf",
+      "storyboard_summary": "Chapter 5 presents a visual, physical model of data statistics, defining the arithmetic mean as the unique fulcrum balance point of a dot plot. It explores how positive and negative distance moments balance to zero (sum of deviations = 0); examines the effects of data shifts, additions, and removals; introduces weighted arithmetic means and combined averages; models data correction algorithms; and interprets trends in line graphs.",
       "key_takeaways": [
-        "Master core concepts of Tales by Dots and Lines",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "The arithmetic mean is the visual balance point (fulcrum) of a dot plot, where total leftward distance moments equal total rightward moments.",
+        "The fundamental property of the mean is that the sum of signed deviations from the mean is identically zero: sum(x_i - mean) = 0.",
+        "Adding a constant c to every data point increases the mean by c; multiplying every point by k scales the mean by k.",
+        "Weighted mean accounts for item importance: x_bar_w = sum(w_i * x_i) / sum(w_i).",
+        "Combined mean of two groups with sizes n1, n2 and means x1_bar, x2_bar is x_bar = (n1*x1_bar + n2*x2_bar) / (n1 + n2).",
+        "Correcting misrecorded data requires adjusting the total sum: Correct Sum = Old Sum - Incorrect Value + True Value."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Thinking the arithmetic mean must always be one of the actual numbers in the data set.",
+          "clarification": "The mean is a calculated central balance point and frequently takes a fractional or decimal value not present in the raw data."
+        },
+        {
+          "misconception": "Averaging group means directly without weighting by group size n.",
+          "clarification": "If Section A has 40 students (mean 80) and Section B has 10 students (mean 60), combined mean is (40*80 + 10*60)/50 = 76, not (80+60)/2 = 70."
+        },
+        {
+          "misconception": "Believing extreme outliers do not affect the mean.",
+          "clarification": "The mean is sensitive to extreme values; a single large outlier shifts the fulcrum balance point significantly toward itself."
+        },
+        {
+          "misconception": "Confusing line graph slope steepness with absolute data value magnitude.",
+          "clarification": "Line graph slope represents rate of change over time, whereas height above the axis represents value magnitude."
+        }
+      ],
+      "prerequisites": [
+        "Basic addition, division, and arithmetic operations.",
+        "Plotting points on a 1D number line and 2D Cartesian coordinate grid.",
+        "Basic understanding of data tables, tally charts, and bar charts."
+      ],
+      "real_world_applications": [
+        "Academic grading and weighted GPA evaluation across assignments with different credit weights.",
+        "Meteorology and climate science: tracking monthly temperature variations and annual rainfall line graph trends.",
+        "Financial analysis and stock market tracking: computing moving averages and portfolio returns.",
+        "Quality control in manufacturing: detecting process shifts and correcting measurement data recording errors."
       ],
       "image_asset": {
         "image_id": "img_ch5_dot_plot",
@@ -164,11 +329,44 @@
     {
       "chapter_number": 6,
       "chapter_title": "Algebra Play",
-      "storyboard_summary": "Chapter 6 demonstrates how symbolic algebraic notation unlocks the mechanics of number tricks, secret-date guessing games, grid cell puzzles, digit-arrangement product optimizations, and divisibility rules.",
+      "source_document": "hegp206.pdf",
+      "storyboard_summary": "Chapter 6 demonstrates the power of algebraic symbolic reasoning in uncovering the mechanics behind mind-reading tricks, date games, number pyramids, optimization puzzles, and divisibility rules. It proves why 'think of a number' games yield predictable outcomes; formulates 3-digit number reversal differences (99(x-z)); models additive number pyramids using binomial coefficients C(n-1, k); solves digit product optimization problems; and explains binary search efficiency (2^n).",
       "key_takeaways": [
-        "Master core concepts of Algebra Play",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "Algebraic symbols (variables like x, y, n) allow general mathematical proof of number tricks and date guessing games.",
+        "Subtracting a reversed 3-digit number (100z + 10y + x) from its original (100x + 10y + z) yields 99(x - z), universally divisible by 99, 9, and 11.",
+        "In an n-tier additive number pyramid, the top cell value is a linear combination of base cells weighted by Binomial Coefficients C(n-1, k).",
+        "To maximize the product of two multi-digit numbers formed from a set of digits, place the largest available digits in the highest place value positions and minimize their absolute difference.",
+        "Two-digit numbers 10x + y and their reversals 10y + x have a sum of 11(x + y), universally divisible by 11.",
+        "Binary search guessing games use 2^n decision boundaries: n yes/no questions can resolve 1 number out of 2^n choices."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Treating a two-digit written number 'xy' as x * y in algebraic equations.",
+          "clarification": "In positional base-10 notation, 'xy' represents 10x + y, not x * y."
+        },
+        {
+          "misconception": "Thinking number pyramid cell values are simple unweighted sums of base elements.",
+          "clarification": "Higher tier cells accumulate contributions from lower cells with Pascal's triangle binomial weights."
+        },
+        {
+          "misconception": "Assuming that to maximize the product of two numbers with a fixed digit set, one number should be as large as possible.",
+          "clarification": "Product is maximized when the two numbers are close in value (e.g., 52 * 43 = 2236 > 54 * 32 = 1728)."
+        },
+        {
+          "misconception": "Believing mind-reading tricks rely on magic or complex arithmetic memorization.",
+          "clarification": "Tricks are direct algebraic identities where intermediate variable terms cancel out completely."
+        }
+      ],
+      "prerequisites": [
+        "Expanding algebraic terms, distributive property, and combining like terms.",
+        "Base-10 place value expansion of multi-digit numbers.",
+        "Solving linear equations in one and two variables."
+      ],
+      "real_world_applications": [
+        "Computer science and algorithm design: binary search algorithms, decision trees, and cryptographic hashing.",
+        "Data compression and error-detection codes using modular arithmetic and divisibility rules.",
+        "Financial optimization: allocating assets to maximize combined portfolio product returns under linear constraints.",
+        "Recreational mathematics, puzzle design, and logic game programming."
       ],
       "image_asset": {
         "image_id": "img_ch6_algebra",
@@ -191,11 +389,44 @@
     {
       "chapter_number": 7,
       "chapter_title": "Area and Perimeter",
-      "storyboard_summary": "Chapter 7 explores surface area and perimeter for 2D figures (rectangles, squares, triangles, parallelograms, trapeziums). It uses grid unit-square counting, geometric shear transformations, and dissection methods, addressing common misconceptions regarding area versus perimeter.",
+      "source_document": "hegp207.pdf",
+      "storyboard_summary": "Chapter 7 establishes rigorous visual derivations and geometric proofs for surface area and perimeter across 2D polygons. It covers rectangle/square area formulas; shear transformations proving parallelogram area (b*h); triangle area (1/2*b*h) and trapezium area (1/2*(a+b)*h); Pick's Theorem for grid lattice polygons (Area = I + B/2 - 1); area vs perimeter independence proofs; concentric pathway border geometry (2w(L+W+2w)); and area optimization (square maximizes area for fixed perimeter).",
       "key_takeaways": [
-        "Master core concepts of Area and Perimeter",
-        "Apply analytical formulas to textbook and practical scenarios",
-        "Understand visual representations and geometric relationships"
+        "Area measures 2D enclosed surface region in square units; Perimeter measures 1D boundary boundary path length in linear units.",
+        "Parallelogram area = base * perpendicular height (b*h), proven by shearing triangles to form an equivalent rectangle of identical base and height.",
+        "Triangle area = 1/2 * base * height, derived by splitting a parallelogram along its diagonal into two congruent triangles.",
+        "Trapezium area = 1/2 * (parallel base 1 + parallel base 2) * height = 1/2*(a + b)*h, derived by diagonal decomposition into two triangles.",
+        "Pick's Theorem computes exact lattice polygon area on square grid dot paper: Area = I + (B / 2) - 1, where I = interior dots and B = boundary dots.",
+        "Area and perimeter are independent: shapes with equal perimeters can have vastly different areas; a square maximizes area among rectangles of fixed perimeter."
+      ],
+      "misconceptions_and_pitfalls": [
+        {
+          "misconception": "Confusing side slant height with perpendicular height when calculating parallelogram or triangle area.",
+          "clarification": "Height h must always be measured along a line strictly perpendicular (90 degrees) to the chosen base b."
+        },
+        {
+          "misconception": "Believing that shapes with larger perimeters automatically have larger surface areas.",
+          "clarification": "Perimeter and area are independent. A long thin rectangle (10m x 1m, perimeter 22m, area 10m^2) has less area than a square (5m x 5m, perimeter 20m, area 25m^2)."
+        },
+        {
+          "misconception": "Applying rectangle area formula (length * width) directly to trapeziums without taking average of parallel sides.",
+          "clarification": "Trapeziums have unequal parallel bases; area requires averaging parallel sides: 1/2 * (a + b) * h."
+        },
+        {
+          "misconception": "Forgetting to subtract 1 in Pick's Theorem formula.",
+          "clarification": "Pick's Theorem is Area = I + B/2 - 1. Forgetting the -1 constant leads to an overestimation of area."
+        }
+      ],
+      "prerequisites": [
+        "Basic properties of quadrilaterals, parallelograms, triangles, and trapeziums.",
+        "Coordinate grids, dot paper drawing, and measuring perpendicular lines.",
+        "Solving linear equations and evaluating algebraic formulas."
+      ],
+      "real_world_applications": [
+        "Civil engineering, land surveying, and real estate: measuring irregular plot boundaries and property surface areas.",
+        "Architecture and interior design: calculating flooring tile counts, wall paint coverage, and roofing material costs.",
+        "Urban planning and landscaping: designing uniform walking pathways around public parks and sports fields.",
+        "Agricultural field planning: optimizing fencing wire perimeter for maximum crop yield acreage."
       ],
       "image_asset": {
         "image_id": "img_ch7_area",
@@ -241,8 +472,5 @@
         "tooltip_explanation": "Real-world application and exam synthesis for Rational Numbers."
       }
     ]
-  },
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  }
 }

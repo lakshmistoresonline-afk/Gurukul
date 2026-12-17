@@ -14,6 +14,35 @@
       ],
       "target_sentence": "Tenali Rama outwitted the proud scholar.",
       "grammar_rule_hint": "Subject + Verb + Object word order."
+    },
+    {
+      "drill_id": "scramble_ch6_2",
+      "scrambled_tokens": [
+        "Dr.",
+        "Kurien",
+        "led",
+        "the",
+        "White",
+        "Revolution",
+        "in",
+        "India"
+      ],
+      "target_sentence": "Dr. Kurien led the White Revolution in India.",
+      "grammar_rule_hint": "Subject + verb + proper noun object + location."
+    },
+    {
+      "drill_id": "scramble_ch6_3",
+      "scrambled_tokens": [
+        "Cooperatives",
+        "empower",
+        "farmers",
+        "to",
+        "earn",
+        "fair",
+        "profits"
+      ],
+      "target_sentence": "Cooperatives empower farmers to earn fair profits.",
+      "grammar_rule_hint": "Plural subject + verb + object + infinitive."
     }
   ],
   "multi_bin_sorting_matrices": [
@@ -36,6 +65,43 @@
         {
           "item": "arrogant",
           "correct_bin": "Adjectives"
+        },
+        {
+          "item": "Empowerment",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Exploitation",
+          "correct_bin": "Nouns"
+        },
+        {
+          "item": "Self-reliance",
+          "correct_bin": "Nouns"
+        }
+      ]
+    },
+    {
+      "matrix_id": "sort_ch6_concepts",
+      "bins": [
+        "Key Characters / Figures",
+        "Core Concepts / Devices"
+      ],
+      "draggable_items": [
+        {
+          "item": "Verghese Kurien — I Too Had A Dream",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Cooperative Impact Formula",
+          "correct_bin": "Core Concepts / Devices"
+        },
+        {
+          "item": "Dr. Verghese Kurien",
+          "correct_bin": "Key Characters / Figures"
+        },
+        {
+          "item": "H.M. Dalaya",
+          "correct_bin": "Key Characters / Figures"
         }
       ]
     }
@@ -49,41 +115,60 @@
       ],
       "corrected_passage": "Tenali Rama was the most clever courtier in Vijayanagara.",
       "rule_applied": "Superlative degree comparison requires 'the most'."
+    },
+    {
+      "checker_id": "edit_ch6_2",
+      "passage_with_errors": "Dr. Kurien write a inspiring letter to his grandson.",
+      "identified_errors": [
+        "write -> wrote",
+        "a -> an"
+      ],
+      "corrected_passage": "Dr. Kurien wrote an inspiring letter to his grandson.",
+      "rule_applied": "Past tense 'wrote' and article 'an' before vowel sound."
+    },
+    {
+      "checker_id": "edit_ch6_3",
+      "passage_with_errors": "Farmers was no longer cheated by local traders.",
+      "identified_errors": [
+        "was -> were"
+      ],
+      "corrected_passage": "Farmers were no longer cheated by local traders.",
+      "rule_applied": "Plural subject agreement."
     }
   ],
   "image_asset": {
-    "asset_id": "img_ch6_amul",
+    "asset_id": "img_ch6",
+    "filename": "ch6_amul_cooperative_structure.png",
     "title": "3-Tier Amul Cooperative Architecture",
     "local_url": "/assets/images/ch6_amul_cooperative_structure.png",
     "aspect_ratio": "16:9",
-    "description": "Operation Flood cooperative structure designed by Dr. Verghese Kurien",
     "hotspots": [
       {
-        "hotspot_id": "hs_6_1",
+        "hotspot_id": "hs1",
         "label": "Village Cooperatives",
         "x_percent": 15.0,
         "y_percent": 50.0,
-        "w_percent": 24.0,
-        "h_percent": 40.0,
-        "annotation": "Primary dairy farmers pooling milk"
+        "w_percent": 25.0,
+        "h_percent": 30.0,
+        "annotation": "Primary dairy farmers pooling milk at village level, removing middleman exploitation."
       },
       {
-        "hotspot_id": "hs_6_2",
-        "label": "District Union",
+        "hotspot_id": "hs2",
+        "label": "District Milk Union",
         "x_percent": 50.0,
         "y_percent": 50.0,
-        "w_percent": 24.0,
-        "h_percent": 40.0,
-        "annotation": "Processing milk powder at Anand plant"
+        "w_percent": 25.0,
+        "h_percent": 30.0,
+        "annotation": "Processing plants converting buffalo milk to powder (Dalaya & Kurien breakthrough)."
       },
       {
-        "hotspot_id": "hs_6_3",
+        "hotspot_id": "hs3",
         "label": "State Federation",
         "x_percent": 85.0,
         "y_percent": 50.0,
-        "w_percent": 24.0,
-        "h_percent": 40.0,
-        "annotation": "Amul national marketing and brand management"
+        "w_percent": 25.0,
+        "h_percent": 30.0,
+        "annotation": "Amul brand marketing returning maximum financial profits directly to rural producers."
       }
     ]
   },

@@ -2,8 +2,8 @@
   "subject": "Maths",
   "grade_level": "Class 10",
   "title": "Comprehensive Class 10 Mathematics Assessment Question-Bank Quiz",
-  "total_chapters": 14,
-  "total_questions": 84,
+  "total_chapters": 16,
+  "total_questions": 96,
   "quiz_questions": [
     {
       "question_id": 1,
@@ -1837,6 +1837,318 @@
       "hotspot_choice": {
         "has_visual_hotspot": false,
         "asset_ref": "ch14_real_numbers.png"
+      }
+    },
+    {
+      "question_id": 85,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 1 (Easy)",
+      "question_type": "MCQ",
+      "question": "Which of the following is a valid mathematical statement?",
+      "options": [
+        "A) Mathematics is an interesting subject.",
+        "B) Every square is a rectangle.",
+        "C) Open the door quickly.",
+        "D) Today is a pleasant day."
+      ],
+      "correct_answer": "B) Every square is a rectangle.",
+      "explanation": "A mathematical statement must be unambiguously True or False. Option B is a universally true geometrical fact, whereas options A, C, and D are subjective opinions or commands.",
+      "hint_modal": "Look for an assertion that is objectively True or False.",
+      "solution_key_3part": {
+        "step1_given": "Identify the option with unambiguous truth value.",
+        "step2_formula": "Mathematical Statement criteria: True XOR False.",
+        "step3_conclusion": "Verified answer: B) Every square is a rectangle."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 86,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 2 (Moderate)",
+      "question_type": "MCQ",
+      "question": "In a proof by contradiction for the irrationality of √5, what is the initial assumption?",
+      "options": [
+        "A) Assume √5 is an integer.",
+        "B) Assume √5 is a rational number p/q with co-prime p, q.",
+        "C) Assume √5 is irrational.",
+        "D) Assume √5 = 0."
+      ],
+      "correct_answer": "B) Assume √5 is a rational number p/q with co-prime p, q.",
+      "explanation": "Proof by contradiction begins by assuming the negation of the proposition: assuming √5 is rational (p/q, co-prime integers).",
+      "hint_modal": "State the negation of '√5 is irrational'.",
+      "solution_key_3part": {
+        "step1_given": "Proposition P: √5 is irrational.",
+        "step2_formula": "Negation ~P: √5 is rational = p/q (co-prime).",
+        "step3_conclusion": "Verified answer: B."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 87,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 2 (Moderate)",
+      "question_type": "MCQ",
+      "question": "What is the converse of the statement: 'If x = 3, then x^2 = 9'?",
+      "options": [
+        "A) If x^2 = 9, then x = 3.",
+        "B) If x ≠ 3, then x^2 ≠ 9.",
+        "C) If x^2 ≠ 9, then x ≠ 3.",
+        "D) x^2 is always equal to 9."
+      ],
+      "correct_answer": "A) If x^2 = 9, then x = 3.",
+      "explanation": "The converse of 'If P then Q' is 'If Q then P'. Note that the converse is false when x = -3.",
+      "hint_modal": "Swap the hypothesis and the conclusion.",
+      "solution_key_3part": {
+        "step1_given": "P: x = 3, Q: x^2 = 9.",
+        "step2_formula": "Converse: Q -> P.",
+        "step3_conclusion": "Verified answer: A) If x^2 = 9, then x = 3."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 88,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 3 (Hard)",
+      "question_type": "MCQ",
+      "question": "Which logical statement is ALWAYS logically equivalent to the original statement 'If P then Q'?",
+      "options": [
+        "A) Converse: If Q then P.",
+        "B) Inverse: If NOT P then NOT Q.",
+        "C) Contrapositive: If NOT Q then NOT P.",
+        "D) Negation: P and NOT Q."
+      ],
+      "correct_answer": "C) Contrapositive: If NOT Q then NOT P.",
+      "explanation": "A conditional statement (P -> Q) and its contrapositive (~Q -> ~P) always share identical truth tables.",
+      "hint_modal": "Recall which form is logically equivalent to conditional P -> Q.",
+      "solution_key_3part": {
+        "step1_given": "Statement P -> Q.",
+        "step2_formula": "Contrapositive ~Q -> ~P.",
+        "step3_conclusion": "Verified answer: C."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 89,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 1 (Easy)",
+      "question_type": "MCQ",
+      "question": "What is the truth value of the negation of a FALSE statement?",
+      "options": [
+        "A) False",
+        "B) True",
+        "C) Ambiguous",
+        "D) Undefined"
+      ],
+      "correct_answer": "B) True",
+      "explanation": "By definition of negation, if statement P is False, its negation ~P is True.",
+      "hint_modal": "Negation flips truth values.",
+      "solution_key_3part": {
+        "step1_given": "P is False.",
+        "step2_formula": "~(False) = True.",
+        "step3_conclusion": "Verified answer: B) True."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 90,
+      "chapter_number": 15,
+      "chapter_title": "Appendix 1: Proofs in Mathematics",
+      "cognitive_level": "Level 4 (Competency)",
+      "question_type": "MCQ",
+      "question": "In proving Theorem 10.1 (Radius ⊥ Tangent), why do we show that point Q (other than P) on tangent line lies OUTSIDE the circle?",
+      "options": [
+        "A) To show OP is the longest distance.",
+        "B) To establish that OP is the shortest distance from center O to tangent line, proving OP ⊥ tangent.",
+        "C) To calculate the area of triangle OPQ.",
+        "D) To find the radius length."
+      ],
+      "correct_answer": "B) To establish that OP is the shortest distance from center O to tangent line, proving OP ⊥ tangent.",
+      "explanation": "Since Q lies outside the circle, OQ > OP. Thus OP is the shortest distance from O to the line, which implies OP is perpendicular to the tangent.",
+      "hint_modal": "Recall that the shortest distance from a point to a line is perpendicular.",
+      "solution_key_3part": {
+        "step1_given": "OQ > radius OP for all Q ≠ P on tangent.",
+        "step2_formula": "Shortest line segment from point to line is perpendicular.",
+        "step3_conclusion": "Verified answer: B."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app1_proofs.png"
+      }
+    },
+    {
+      "question_id": 91,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 1 (Easy)",
+      "question_type": "MCQ",
+      "question": "What is the primary objective of mathematical modelling?",
+      "options": [
+        "A) To generate complex formulas without practical use.",
+        "B) To convert real-world situations into mathematical terms to analyze, predict, and solve problems.",
+        "C) To memorize textbook proofs.",
+        "D) To draw perfect geometrical figures."
+      ],
+      "correct_answer": "B) To convert real-world situations into mathematical terms to analyze, predict, and solve problems.",
+      "explanation": "Mathematical modelling provides a quantitative bridge between practical real-world problems and mathematical equations.",
+      "hint_modal": "Focus on real-world problem solving.",
+      "solution_key_3part": {
+        "step1_given": "Definition of modelling.",
+        "step2_formula": "Real world -> Equations -> Solutions -> Decisions.",
+        "step3_conclusion": "Verified answer: B."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app2_modelling.png"
+      }
+    },
+    {
+      "question_id": 92,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 2 (Moderate)",
+      "question_type": "MCQ",
+      "question": "Which phase of the modelling cycle involves testing mathematical predictions against real-world observations?",
+      "options": [
+        "A) Problem Simplification",
+        "B) Equation Solving",
+        "C) Model Validation",
+        "D) Parameter Definition"
+      ],
+      "correct_answer": "C) Model Validation",
+      "explanation": "Model validation checks whether model predictions match real-world empirical test data.",
+      "hint_modal": "Identify the step that checks model accuracy against empirical data.",
+      "solution_key_3part": {
+        "step1_given": "Testing predicted outputs vs real world.",
+        "step2_formula": "Validation Step.",
+        "step3_conclusion": "Verified answer: C."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app2_modelling.png"
+      }
+    },
+    {
+      "question_id": 93,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 2 (Moderate)",
+      "question_type": "MCQ",
+      "question": "In modelling vehicle braking distance d under speed v, why is a quadratic term v^2 included?",
+      "options": [
+        "A) Friction is independent of speed.",
+        "B) Kinetic Energy E_k = 1/2 m v^2 must be dissipated by braking work W = F * d.",
+        "C) Reaction time scales quadratically.",
+        "D) Speed is always constant."
+      ],
+      "correct_answer": "B) Kinetic Energy E_k = 1/2 m v^2 must be dissipated by braking work W = F * d.",
+      "explanation": "Work-energy theorem dictates F * d = 1/2 m v^2, making braking distance proportional to v^2.",
+      "hint_modal": "Relate braking work to kinetic energy formula.",
+      "solution_key_3part": {
+        "step1_given": "Braking energy dissipation.",
+        "step2_formula": "F * d = (1/2) m v^2 => d ∝ v^2.",
+        "step3_conclusion": "Verified answer: B."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app2_modelling.png"
+      }
+    },
+    {
+      "question_id": 94,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 3 (Hard)",
+      "question_type": "MCQ",
+      "question": "What should a modeler do if model predictions deviate significantly from validated experimental data?",
+      "options": [
+        "A) Ignore the experimental data.",
+        "B) Falsify experimental results.",
+        "C) Re-examine simplifying assumptions and adjust model parameters iteratively.",
+        "D) Abandon mathematical modelling completely."
+      ],
+      "correct_answer": "C) Re-examine simplifying assumptions and adjust model parameters iteratively.",
+      "explanation": "Modelling is an iterative feedback cycle. Deviation requires refining assumptions or adding essential variables.",
+      "hint_modal": "Iterative feedback loop requirement.",
+      "solution_key_3part": {
+        "step1_given": "Model output ≠ Real world data.",
+        "step2_formula": "Iterative Feedback Loop.",
+        "step3_conclusion": "Verified answer: C."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": true,
+        "asset_ref": "app2_modelling.png"
+      }
+    },
+    {
+      "question_id": 95,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 1 (Easy)",
+      "question_type": "MCQ",
+      "question": "What is the first step in constructing any mathematical model?",
+      "options": [
+        "A) Solving differential equations.",
+        "B) Understanding the real-world problem and making simplifying assumptions.",
+        "C) Plotting graphs.",
+        "D) Calculating standard deviations."
+      ],
+      "correct_answer": "B) Understanding the real-world problem and making simplifying assumptions.",
+      "explanation": "Step 1 is defining the real-life problem clearly and identifying key variables while simplifying non-essential factors.",
+      "hint_modal": "What must you do before writing equations?",
+      "solution_key_3part": {
+        "step1_given": "Modelling cycle start.",
+        "step2_formula": "Step 1: Problem Definition & Simplification.",
+        "step3_conclusion": "Verified answer: B."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app2_modelling.png"
+      }
+    },
+    {
+      "question_id": 96,
+      "chapter_number": 16,
+      "chapter_title": "Appendix 2: Mathematical Modelling",
+      "cognitive_level": "Level 4 (Competency)",
+      "question_type": "MCQ",
+      "question": "A model estimates population growth using P(t) = P0 * (1 + r)^t. What simplifying assumption does this model make?",
+      "options": [
+        "A) Growth rate r is constant and resources are unlimited.",
+        "B) Population dies out instantly.",
+        "C) Time t is discrete negative integers.",
+        "D) Growth rate is zero."
+      ],
+      "correct_answer": "A) Growth rate r is constant and resources are unlimited.",
+      "explanation": "Exponential compound model assumes fixed growth percentage r and unlimited environmental carrying capacity.",
+      "hint_modal": "Identify the assumption behind constant compounding rate r.",
+      "solution_key_3part": {
+        "step1_given": "Formula P(t) = P0 * (1+r)^t.",
+        "step2_formula": "Constant percentage rate assumption.",
+        "step3_conclusion": "Verified answer: A."
+      },
+      "hotspot_choice": {
+        "has_visual_hotspot": false,
+        "asset_ref": "app2_modelling.png"
       }
     }
   ],

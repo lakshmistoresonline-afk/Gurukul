@@ -1,128 +1,217 @@
 {
   "chapter_number": 8,
-  "chapter_title": "Large Numbers Around Us",
+  "chapter_title": "Working with Fractions",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "What is Brahmagupta's 628 CE rule for multiplying fractions (a/b) * (c/d)?",
       "options": [
-        "A) 1 Lakh",
-        "B) 10 Lakhs",
-        "C) 100 Lakhs",
-        "D) 1000 Lakhs"
+        "A) (a + c) / (b + d)",
+        "B) (a * c) / (b * d)",
+        "C) (a * d) / (b * c)",
+        "D) (a - c) / (b - d)"
       ],
-      "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "correct_answer": "B) (a * c) / (b * d)",
+      "hint_modal": "Multiply numerators together, denominators together.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "Fraction multiplication rule.",
+        "part2_method": "Multiply top by top, bottom by bottom.",
+        "part3_conclusion": "(a * c) / (b * d)."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "What is the reciprocal of 4/7?",
+      "options": [
+        "A) -4/7",
+        "B) 7/4",
+        "C) 1/4",
+        "D) 4/1"
+      ],
+      "correct_answer": "B) 7/4",
+      "hint_modal": "Flip numerator and denominator.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "4/7.",
+        "part2_method": "Invert fraction.",
+        "part3_conclusion": "7/4."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "Calculate: (2/3) * (9/10).",
+      "options": [
+        "A) 3/5",
+        "B) 18/30",
+        "C) Both A and B",
+        "D) 11/13"
+      ],
+      "correct_answer": "C) Both A and B",
+      "hint_modal": "18/30 simplifies to 3/5.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "(2/3) * (9/10).",
+        "part2_method": "(2*9)/(3*10) = 18/30 = 3/5.",
+        "part3_conclusion": "Both A and B."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Evaluate: (3/4) / (1/2).",
+      "options": [
+        "A) 3/8",
+        "B) 1 1/2 (or 3/2)",
+        "C) 2/3",
+        "D) 3/4"
+      ],
+      "correct_answer": "B) 1 1/2 (or 3/2)",
+      "hint_modal": "(3/4) * (2/1) = 6/4 = 3/2.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "(3/4) / (1/2).",
+        "part2_method": "(3/4) * (2/1) = 6/4 = 3/2 = 1 1/2.",
+        "part3_conclusion": "1 1/2."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Why does dividing 8 meters by (1/4 meter) yield 32 bags?",
+      "options": [
+        "A) Dividing by a proper fraction enlarges the quotient value",
+        "B) 8 * 4 = 32",
+        "C) It counts how many 1/4 m pieces fit into 8 m",
+        "D) All of the above"
+      ],
+      "correct_answer": "D) All of the above",
+      "hint_modal": "Reciprocal multiplication: 8 / (1/4) = 8 * 4 = 32.",
+      "solution_key": {
+        "part1_given": "8 / (1/4).",
+        "part2_method": "8 * 4 = 32.",
+        "part3_conclusion": "All of the above."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "What is the simplified value of the telescoping series (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/50)?",
+      "options": [
+        "A) 1/50",
+        "B) 49/50",
+        "C) 1/25",
+        "D) 1"
+      ],
+      "correct_answer": "A) 1/50",
+      "hint_modal": "(1/2)*(2/3)*(3/4)...*(49/50) = 1/50.",
+      "solution_key": {
+        "part1_given": "Telescoping product series.",
+        "part2_method": "All intermediate numerators and denominators cancel out, leaving 1/n = 1/50.",
+        "part3_conclusion": "1/50."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "If a water tank takes 1 3/7 hours to fill completely, what fraction of the tank is filled per hour?",
+      "options": [
+        "A) 7/10",
+        "B) 3/7",
+        "C) 10/7",
+        "D) 1/7"
+      ],
+      "correct_answer": "A) 7/10",
+      "hint_modal": "1 3/7 = 10/7. Rate = 1 / (10/7) = 7/10.",
+      "solution_key": {
+        "part1_given": "Time = 10/7 hours.",
+        "part2_method": "Hourly rate = 1 / (10/7) = 7/10.",
+        "part3_conclusion": "7/10."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Convert 3 4/5 into an improper fraction.",
+      "options": [
+        "A) 12/5",
+        "B) 19/5",
+        "C) 15/4",
+        "D) 20/5"
+      ],
+      "correct_answer": "B) 19/5",
+      "hint_modal": "(3*5 + 4) / 5.",
+      "solution_key": {
+        "part1_given": "3 4/5.",
+        "part2_method": "(3*5 + 4) / 5 = 19/5.",
+        "part3_conclusion": "19/5."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In a 1x1 area grid model for (2/5) * (3/4), into how many total equal smaller rectangles is the unit square divided?",
+      "options": [
+        "A) 9",
+        "B) 12",
+        "C) 20",
+        "D) 25"
+      ],
+      "correct_answer": "C) 20",
+      "hint_modal": "5 vertical * 4 horizontal = 20 grid cells.",
+      "solution_key": {
+        "part1_given": "(2/5) * (3/4).",
+        "part2_method": "Denominator product = 5 * 4 = 20.",
+        "part3_conclusion": "20."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Calculate: (5/6) * (3/10) / (1/4).",
+      "options": [
+        "A) 1",
+        "B) 1/2",
+        "C) 2",
+        "D) 3/4"
+      ],
+      "correct_answer": "A) 1",
+      "hint_modal": "(5/6)*(3/10) = 15/60 = 1/4. (1/4)/(1/4) = 1.",
+      "solution_key": {
+        "part1_given": "(5/6)*(3/10)/(1/4).",
+        "part2_method": "(15/60) / (1/4) = (1/4) * (4/1) = 1.",
+        "part3_conclusion": "1."
       }
     }
   ],
   "image_asset": {
-    "asset_id": "ch1_place_value_shortcuts",
-    "chapter_number": 1,
-    "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
-    "file_name": "ch1_place_value_shortcuts.png",
-    "local_url": "/assets/images/ch1_place_value_shortcuts.png",
+    "asset_id": "ch8_fractions_area_telescoping",
+    "chapter_number": 8,
+    "chapter_title": "Working with Fractions",
+    "title": "Working with Fractions Diagram",
+    "file_name": "ch8_fractions_area_telescoping.png",
+    "local_url": "/assets/images/ch8_fractions_area_telescoping.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 8.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U04-C08",
-  "unit": "U04",
-  "unit_number": 4,
-  "unit_title": "Unit 4"
+  "chapter_id": "G7-MAT-U04-C08"
 }

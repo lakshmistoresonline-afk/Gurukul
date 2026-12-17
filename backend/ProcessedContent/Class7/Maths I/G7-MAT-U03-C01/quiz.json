@@ -3,15 +3,15 @@
   "chapter_title": "Large Numbers Around Us",
   "quiz_config": {
     "timer_seconds": 600,
-    "total_questions": 4,
-    "passing_score_percent": 75
+    "total_questions": 10,
+    "passing_score_percent": 80
   },
   "questions": [
     {
       "question_id": 1,
       "level": "Level 1 (Easy)",
       "question_type": "MCQ",
-      "question": "How many Lakhs are equal to 1 Million in the International System of Numeration?",
+      "question": "How many Lakhs are equal to 1 Million in the International System?",
       "options": [
         "A) 1 Lakh",
         "B) 10 Lakhs",
@@ -19,53 +19,182 @@
         "D) 1000 Lakhs"
       ],
       "correct_answer": "B) 10 Lakhs",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 *...",
+      "hint_modal": "1 Million = 1,000,000; 1 Lakh = 100,000.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Million = 1,000,000. In the Indian System, 10 Lakhs = 10 * 100,000 = 1,000,000. Thus, 1 Million equals 10 Lakhs."
+        "part1_given": "1 Million = 10^6, 1 Lakh = 10^5.",
+        "part2_method": "10^6 / 10^5 = 10.",
+        "part3_conclusion": "1 Million = 10 Lakhs."
       }
     },
     {
       "question_id": 2,
       "level": "Level 1 (Easy)",
-      "question_type": "Fill-in-the-Blank",
-      "question": "In power-of-ten exponential notation, 1 Crore is represented as ____.",
-      "options": [],
-      "correct_answer": "10^7",
-      "hint_modal": "Recall core principles from Chapter 1: 1 Crore = 1,00,00,000, which has 7 zeros following 1, so it ...",
+      "question_type": "MCQ",
+      "question": "How many Millions are equal to 1 Crore in the Indian System?",
+      "options": [
+        "A) 1 Million",
+        "B) 5 Millions",
+        "C) 10 Millions",
+        "D) 100 Millions"
+      ],
+      "correct_answer": "C) 10 Millions",
+      "hint_modal": "1 Crore = 10,000,000; 1 Million = 1,000,000.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "1 Crore = 1,00,00,000, which has 7 zeros following 1, so it is written as 10^7."
+        "part1_given": "1 Crore = 10^7, 1 Million = 10^6.",
+        "part2_method": "10^7 / 10^6 = 10.",
+        "part3_conclusion": "1 Crore = 10 Millions."
       }
     },
     {
       "question_id": 3,
       "level": "Level 2 (Medium)",
-      "question_type": "Short Answer / Calculation",
-      "question": "Using the factor decomposition shortcut method, calculate 824 * 25 step by step.",
-      "options": [],
-      "correct_answer": "20,600",
-      "hint_modal": "Recall core principles from Chapter 1: Since 25 = 100 / 4, we quarter the number 824 and scale by 1...",
+      "question_type": "MCQ",
+      "question": "Using the factor halving shortcut, what is 64 * 5?",
+      "options": [
+        "A) 300",
+        "B) 320",
+        "C) 340",
+        "D) 360"
+      ],
+      "correct_answer": "B) 320",
+      "hint_modal": "Halve 64, then multiply by 10.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Since 25 = 100 / 4, we quarter the number 824 and scale by 100: Step 1: 824 / 4 = 206. Step 2: 206 * 100 = 20,600."
+        "part1_given": "64 * 5.",
+        "part2_method": "(64 / 2) * 10 = 32 * 10 = 320.",
+        "part3_conclusion": "64 * 5 = 320."
       }
     },
     {
       "question_id": 4,
-      "level": "Level 3 (Hard)",
-      "question_type": "Critical Thinking & Reasoning",
-      "question": "If natural numbers 1, 2, 3, ... are written sequentially (123456789101112...), determine the exact digit present at position 100.",
-      "options": [],
-      "correct_answer": "5",
-      "hint_modal": "Recall core principles from Chapter 1: Single-digit numbers 1-9 occupy 9 positions. Remaining posit...",
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "Using the factor quartering shortcut, what is 48 * 25?",
+      "options": [
+        "A) 1100",
+        "B) 1200",
+        "C) 1300",
+        "D) 1400"
+      ],
+      "correct_answer": "B) 1200",
+      "hint_modal": "Quarter 48, then multiply by 100.",
       "solution_key": {
-        "part1_given": "Given problem context from Chapter 1",
-        "part2_method": "Apply exact mathematical formula or logical deduction step",
-        "part3_conclusion": "Single-digit numbers 1-9 occupy 9 positions. Remaining positions needed = 100 - 9 = 91 positions. Two-digit numbers occupy 2 positions each: 91 / 2 = 45 complete numbers with a remainder of 1 position. The 45th two-digit number after 9 is 9 + 45 = 54. The next two-digit number is 55. The 1st digit of 55 is '5', which sits at the 100th digit position."
+        "part1_given": "48 * 25.",
+        "part2_method": "(48 / 4) * 100 = 12 * 100 = 1200.",
+        "part3_conclusion": "48 * 25 = 1200."
+      }
+    },
+    {
+      "question_id": 5,
+      "level": "Level 2 (Medium)",
+      "question_type": "MCQ",
+      "question": "How many total digit positions are occupied by all 2-digit numbers (10 to 99)?",
+      "options": [
+        "A) 90",
+        "B) 180",
+        "C) 200",
+        "D) 189"
+      ],
+      "correct_answer": "B) 180",
+      "hint_modal": "There are 90 two-digit numbers.",
+      "solution_key": {
+        "part1_given": "Numbers 10 to 99.",
+        "part2_method": "Count = 99 - 10 + 1 = 90 numbers. Total digits = 90 * 2 = 180.",
+        "part3_conclusion": "180 digit positions."
+      }
+    },
+    {
+      "question_id": 6,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "In a continuous sequence of digits 123456789101112..., what single digit occupies position 100?",
+      "options": [
+        "A) 3",
+        "B) 5",
+        "C) 7",
+        "D) 9"
+      ],
+      "correct_answer": "B) 5",
+      "hint_modal": "Subtract 9 single-digit positions from 100.",
+      "solution_key": {
+        "part1_given": "Target position 100.",
+        "part2_method": "First 9 positions are digits 1-9. Remaining = 91 positions. 91 / 2 = 45 with remainder 1. 45th two-digit number after 9 is 9 + 45 = 54. The 46th two-digit number is 55. Remainder 1 takes the first digit of 55, which is 5.",
+        "part3_conclusion": "Position 100 contains digit 5."
+      }
+    },
+    {
+      "question_id": 7,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which of the following represents 1 Billion in standard power of 10 form?",
+      "options": [
+        "A) 10^6",
+        "B) 10^8",
+        "C) 10^9",
+        "D) 10^12"
+      ],
+      "correct_answer": "C) 10^9",
+      "hint_modal": "1 Billion = 1,000,000,000.",
+      "solution_key": {
+        "part1_given": "International System 1 Billion.",
+        "part2_method": "Count zeros: 9 zeros.",
+        "part3_conclusion": "10^9."
+      }
+    },
+    {
+      "question_id": 8,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Which real-world landmark or biodiversity figure is used in Chapter 1 to contextualize 1 Lakh?",
+      "options": [
+        "A) 1 Lakh varieties of rice in India",
+        "B) Height of Mount Everest in meters",
+        "C) Number of rivers in India",
+        "D) Weight of an elephant"
+      ],
+      "correct_answer": "A) 1 Lakh varieties of rice in India",
+      "hint_modal": "Recall the farming story in gegp101.pdf.",
+      "solution_key": {
+        "part1_given": "Chapter 1 narrative context.",
+        "part2_method": "Identify the anchor fact for scale.",
+        "part3_conclusion": "India historically cultivated 1 lakh (100,000) rice varieties."
+      }
+    },
+    {
+      "question_id": 9,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "What is the correct placement of commas in the Indian System for 12345678?",
+      "options": [
+        "A) 1,234,567,8",
+        "B) 12,345,678",
+        "C) 1,23,45,678",
+        "D) 123,456,78"
+      ],
+      "correct_answer": "C) 1,23,45,678",
+      "hint_modal": "Comma after 3 digits from right, then every 2 digits.",
+      "solution_key": {
+        "part1_given": "Number 12345678.",
+        "part2_method": "Right to left: 678 -> 1,23,45,678.",
+        "part3_conclusion": "1,23,45,678 (1 Crore 23 Lakhs 45 Thousand 678)."
+      }
+    },
+    {
+      "question_id": 10,
+      "level": "Level 3 (Advanced)",
+      "question_type": "MCQ",
+      "question": "Calculate 124 * 25 using mental factor scaling.",
+      "options": [
+        "A) 3000",
+        "B) 3100",
+        "C) 3200",
+        "D) 3300"
+      ],
+      "correct_answer": "B) 3100",
+      "hint_modal": "124 / 4 = 31.",
+      "solution_key": {
+        "part1_given": "124 * 25.",
+        "part2_method": "(124 / 4) * 100 = 31 * 100 = 3100.",
+        "part3_conclusion": "3100."
       }
     }
   ],
@@ -73,56 +202,16 @@
     "asset_id": "ch1_place_value_shortcuts",
     "chapter_number": 1,
     "chapter_title": "Large Numbers Around Us",
-    "title": "Place Value Systems & Shortcut Factor Scaling Diagram",
+    "title": "Large Numbers Around Us Diagram",
     "file_name": "ch1_place_value_shortcuts.png",
     "local_url": "/assets/images/ch1_place_value_shortcuts.png",
     "aspect_ratio": "16:9",
     "width_px": 1600,
     "height_px": 900,
-    "description": "Comparative chart of Indian vs International numeration systems with factor shortcuts for multiplying by 5 and 25.",
-    "hotspots": [
-      {
-        "hotspot_id": "hs_1_1",
-        "title": "Indian Place Value System",
-        "x_percent": 3.125,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Lakh = 10^5, Crore = 10^7. Commas placed after 3 digits from right, then every 2 digits."
-      },
-      {
-        "hotspot_id": "hs_1_2",
-        "title": "International Place Value System",
-        "x_percent": 51.875,
-        "y_percent": 53.33,
-        "w_percent": 45.0,
-        "h_percent": 32.22,
-        "popover_content": "Million = 10^6, Billion = 10^9. Commas placed every 3 digits. 1 Crore = 10 Millions."
-      },
-      {
-        "hotspot_id": "hs_1_3",
-        "title": "Factor Shortcuts (x5 and x25)",
-        "x_percent": 3.125,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "N * 5 = (N / 2) * 10. N * 25 = (N / 4) * 100. Halve and scale by 10, or quarter and scale by 100."
-      },
-      {
-        "hotspot_id": "hs_1_4",
-        "title": "Sequential Digit Position Analytics",
-        "x_percent": 51.875,
-        "y_percent": 11.11,
-        "w_percent": 45.0,
-        "h_percent": 37.78,
-        "popover_content": "Digits 1-9 take 9 positions; 10-99 take 180 positions. Finding position 100 yields digit 5."
-      }
-    ]
+    "description": "Visual reference diagram for Chapter 1.",
+    "hotspots": []
   },
   "grade": "7",
   "subject": "Maths I",
-  "chapter_id": "G7-MAT-U03-C01",
-  "unit": "U03",
-  "unit_number": 3,
-  "unit_title": "Unit 3"
+  "chapter_id": "G7-MAT-U03-C01"
 }

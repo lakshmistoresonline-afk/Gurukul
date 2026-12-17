@@ -15,7 +15,7 @@
         "Na2SO4(aq) + BaCl2(aq) -> BaSO4(s) + 2NaCl(aq)"
       ],
       "correct_answer": "CaO(s) + H2O(l) -> Ca(OH)2(aq)",
-      "explanation": "In a combination reaction, two or more substances combine to form a single product. Calcium oxide reacts vigorously with water to form calcium hydroxide."
+      "explanation": "In a combination reaction, two or more reactants unite to form a single product."
     },
     {
       "question_id": "CH01_L1_Q02",
@@ -25,7 +25,7 @@
       "question": "Chemical equations must be balanced to satisfy the Law of Conservation of _______.",
       "options": [],
       "correct_answer": "Mass",
-      "explanation": "The Law of Conservation of Mass states that mass can neither be created nor destroyed in a chemical reaction, requiring equal atom counts of each element on both sides of the equation."
+      "explanation": "The Law of Conservation of Mass states that mass can neither be created nor destroyed in a chemical reaction."
     },
     {
       "question_id": "CH01_L1_Q03",
@@ -35,7 +35,7 @@
       "question": "True or False: Respiration is an endothermic process.",
       "options": [],
       "correct_answer": "False",
-      "explanation": "Respiration is an exothermic process because glucose combines with oxygen in cells to release energy for body processes."
+      "explanation": "Respiration is exothermic because glucose oxidation releases ATP energy for biological processes."
     },
     {
       "question_id": "CH01_L2_Q01",
@@ -44,28 +44,78 @@
       "type": "Short Answer",
       "question": "Why does the blue color of copper sulphate solution fade when an iron nail is immersed in it?",
       "options": [],
-      "correct_answer": "Iron is more reactive than copper and displaces copper from CuSO4 solution to form pale green ferrous sulphate (FeSO4).",
-      "explanation": "The displacement reaction Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s) replaces blue Cu2+ ions with pale green Fe2+ ions while reddish-brown copper deposits on the iron nail."
+      "correct_answer": "Iron displaces copper from CuSO4 to form pale green FeSO4 solution, depositing brown copper on the nail.",
+      "explanation": "Displacement reaction: Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s)."
     },
     {
       "question_id": "CH01_L2_Q02",
       "level": "Level 2 (Medium)",
       "category": "Conceptual Understanding & Application",
       "type": "Diagram/Flowchart Analysis",
-      "question": "In the electrolysis of water experiment, why is the volume of gas collected at one electrode double the volume collected at the other?",
+      "question": "In the electrolysis of water experiment, why is the gas volume collected at one electrode double the other?",
       "options": [],
-      "correct_answer": "Water (H2O) consists of hydrogen and oxygen in a 2:1 atomic ratio. Electrolysis produces 2 volumes of Hydrogen gas at the cathode for every 1 volume of Oxygen gas at the anode.",
-      "explanation": "The balanced chemical decomposition equation 2H2O(l) -> 2H2(g) + O2(g) explicitly shows a 2:1 molar and volumetric ratio between hydrogen gas at the cathode (-) and oxygen gas at the anode (+)."
+      "correct_answer": "Water (H2O) contains 2 hydrogen atoms for every 1 oxygen atom. Electrolysis yields 2 volumes of H2 at cathode for 1 volume of O2 at anode.",
+      "explanation": "2H2O(l) -> 2H2(g) + O2(g)."
+    },
+    {
+      "question_id": "CH01_L2_Q03",
+      "level": "Level 2 (Medium)",
+      "category": "Conceptual Understanding & Application",
+      "type": "MCQ",
+      "question": "What type of reaction occurs when lead nitrate powder is heated in a test tube emitting brown fumes?",
+      "options": [
+        "Combination",
+        "Thermal Decomposition",
+        "Displacement",
+        "Double Displacement"
+      ],
+      "correct_answer": "Thermal Decomposition",
+      "explanation": "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g). Brown fumes are Nitrogen Dioxide (NO2)."
     },
     {
       "question_id": "CH01_L3_Q01",
       "level": "Level 3 (Hard)",
       "category": "Advanced Analysis & Competency",
       "type": "Case-Study Scenario",
-      "question": "A shiny brown element 'X' on heating in air turns black, forming compound 'Y'. When hydrogen gas is passed over heated 'Y', element 'X' is regenerated. Identify X and Y and write balanced equations for both steps.",
+      "question": "A shiny brown element 'X' turns black compound 'Y' in air. Passing H2 over heated 'Y' regenerates 'X'. Identify X, Y and write equations.",
       "options": [],
-      "correct_answer": "Element X is Copper (Cu); Compound Y is Copper(II) Oxide (CuO). Step 1: 2Cu + O2 -> 2CuO (Oxidation). Step 2: CuO + H2 -> Cu + H2O (Reduction).",
-      "explanation": "Copper oxidises in air upon heating to form black copper oxide (CuO). Passing H2 gas over heated CuO reduces it back to brown copper metal, demonstrating a reversible redox mechanism."
+      "correct_answer": "X = Copper (Cu), Y = Copper(II) Oxide (CuO). 2Cu + O2 -> 2CuO; CuO + H2 -> Cu + H2O.",
+      "explanation": "Demonstrates oxidation of copper and reduction of copper oxide."
+    },
+    {
+      "question_id": "CH01_L3_Q02",
+      "level": "Level 3 (Hard)",
+      "category": "Advanced Analysis & Competency",
+      "type": "Give Reasons",
+      "question": "Why are oil and fat containing food items flushed with nitrogen gas?",
+      "options": [],
+      "correct_answer": "Nitrogen gas creates an inert atmosphere, replacing oxygen to prevent aerial oxidation and rancidity of fats/oils.",
+      "explanation": "Prevents alteration of taste and foul odor."
+    },
+    {
+      "question_id": "CH01_L3_Q03",
+      "level": "Level 3 (Hard)",
+      "category": "Advanced Analysis & Competency",
+      "type": "Short Answer",
+      "question": "Differentiate between Exothermic and Endothermic reactions with one chemical equation for each.",
+      "options": [],
+      "correct_answer": "Exothermic releases heat (CaO + H2O -> Ca(OH)2 + Heat). Endothermic absorbs energy (CaCO3 + Heat -> CaO + CO2).",
+      "explanation": "Energy transfer distinguishes exothermic from endothermic process."
+    },
+    {
+      "question_id": "CH01_L3_Q04",
+      "level": "Level 3 (Hard)",
+      "category": "Advanced Analysis & Competency",
+      "type": "MCQ",
+      "question": "In the reaction CuO + H2 -> Cu + H2O, which substance is oxidized and which is reduced?",
+      "options": [
+        "CuO oxidized, H2 reduced",
+        "H2 oxidized, CuO reduced",
+        "Cu oxidized, H2O reduced",
+        "H2O oxidized, Cu reduced"
+      ],
+      "correct_answer": "H2 oxidized, CuO reduced",
+      "explanation": "H2 gains oxygen (oxidized); CuO loses oxygen (reduced)."
     }
   ],
   "grade": "10",

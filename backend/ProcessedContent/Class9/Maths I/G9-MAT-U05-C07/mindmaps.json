@@ -1,110 +1,247 @@
 {
   "chapter_number": 7,
-  "chapter_title": "Orienting Yourself: The Use of Coordinates",
+  "chapter_title": "The Mathematics of Maybe: Introduction to Probability",
   "image_asset": {
-    "title": "2D Cartesian Coordinate Plane showing axes, origin O(0,0), four quadrants, and plotted points P(3,4) & Q(-3,-4).",
-    "local_url": "/assets/images/ch1_cartesian_coordinates.png"
+    "title": "Tree diagram for 2-coin tosses and geometric probability target board.",
+    "local_url": "/assets/images/ch7_probability_tree.png"
   },
   "mind_map": {
-    "root_topic": "Orienting Yourself: The Use of Coordinates",
-    "node_color": "#3b82f6",
+    "root_topic": "The Mathematics of Maybe: Introduction to Probability",
+    "node_color": "#14b8a6",
     "icon": "root",
     "branches": [
       {
-        "theme": "1.1 Historical Context & Grid Systems",
-        "node_color": "#3b82f6",
+        "theme": "7.1 Random Experiments & Probability Axioms",
+        "node_color": "#14b8a6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Ancient Urban Orthogonal Layouts",
-            "node_color": "#3b82f6",
+            "concept": "Quantifying Uncertainty",
+            "node_color": "#14b8a6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "Harappa and Mohenjo-daro (Sindhu-Sarasvatī Civilisation) utilized planned grid networks with streets intersecting at right angles.",
-              "Baudhāyana's Śhulbasūtras (c. 800 BCE) defined orthogonal reference axes to construct Vedic altars (Vedis)."
+              "Random experiment: outcomes known, individual trial result unpredictable.",
+              "Probability scale ranges strictly from 0 (impossible event) to 1 (certain event): 0 <= P(E) <= 1.",
+              "Complementary events: P(E) + P(not E) = 1 => P(not E) = 1 - P(E)."
             ],
             "evidence_or_examples": [
-              "Baudhāyana used Prāchī (East-West reference line) and Tiryak (North-South reference line) for altar alignment."
+              "If P(E) = 0.35, then P(not E) = 0.65."
             ],
             "key_terms": [
-              "Prāchī",
-              "Tiryak",
-              "Śhulbasūtras",
-              "Orthogonal Grid"
+              "Random Experiment",
+              "Sample Space S",
+              "Probability Bounds",
+              "Complementary Event"
             ],
             "tooltip_popover": {
-              "header": "Ancient Urban Orthogonal Layouts",
-              "body": "Harappa and Mohenjo-daro (Sindhu-Sarasvatī Civilisation) utilized planned grid networks with streets intersecting at right angles. Baudhāyana's Śhulbasūtras (c. 800 BCE) defined orthogonal reference axes to construct Vedic altars (Vedis).",
-              "key_takeaway": "Baudhāyana used Prāchī (East-West reference line) and Tiryak (North-South reference line) for altar alignment."
+              "header": "Quantifying Uncertainty",
+              "body": "Random experiment: outcomes known, individual trial result unpredictable. Probability scale ranges strictly from 0 (impossible event) to 1 (certain event): 0 <= P(E) <= 1. Complementary events: P(E) + P(not E) = 1 => P(not E) = 1 - P(E).",
+              "key_takeaway": "If P(E) = 0.35, then P(not E) = 0.65."
+            }
+          },
+          {
+            "concept": "NCERT Standard Examples & Theorem Derivations for 7.1 Random Experiments & Probability Axioms",
+            "node_color": "#14b8a6",
+            "icon": "file-text",
+            "expanded": true,
+            "details": [
+              "Step-by-step NCERT textbook proof and worked examples for Chapter 7.",
+              "Connection between algebraic manipulation and visual spatial intuition."
+            ],
+            "evidence_or_examples": [
+              "NCERT Exercise problem set applications for Chapter 7 core rules."
+            ],
+            "key_terms": [
+              "NCERT Derivation",
+              "Standard Proof",
+              "Exercise Problem"
+            ],
+            "tooltip_popover": {
+              "header": "Standard Derivation: 7.1 Random Experiments & Probability Axioms",
+              "body": "Rigorous step-by-step mathematical derivation supporting 7.1 Random Experiments & Probability Axioms concepts in Grade 9 Ganita Manjari.",
+              "key_takeaway": "Mastering the underlying proof builds representational fluency and exam readiness."
+            }
+          },
+          {
+            "concept": "Heritage, Real-World Applications & Misconceptions (7.1 Random Experiments & Probability Axioms)",
+            "node_color": "#14b8a6",
+            "icon": "zap",
+            "expanded": true,
+            "details": [
+              "Historical Indian heritage roots (Śhulbasūtras/Āryabhaṭa/Brahmagupta) tied to Chapter 7.",
+              "Common student pitfalls, sign errors, and conceptual traps to avoid in exams."
+            ],
+            "evidence_or_examples": [
+              "Real-world engineering, architecture, or data modeling application for Chapter 7."
+            ],
+            "key_terms": [
+              "Indian Heritage",
+              "Real-World STEM",
+              "Misconceptions"
+            ],
+            "tooltip_popover": {
+              "header": "Heritage & Real-World Context: 7.1 Random Experiments & Probability Axioms",
+              "body": "Illustrates how ancient Indian mathematical insights and modern STEM applications utilize 7.1 Random Experiments & Probability Axioms.",
+              "key_takeaway": "Connecting theory to history and practice enhances long-term retention."
             }
           }
         ]
       },
       {
-        "theme": "1.2 The Cartesian Plane and Quadrant Structure",
-        "node_color": "#3b82f6",
+        "theme": "7.2 Experimental vs Theoretical Probability",
+        "node_color": "#14b8a6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Two-Dimensional Coordinate Axes & Origin",
-            "node_color": "#3b82f6",
+            "concept": "Law of Large Numbers & Fair Trials",
+            "node_color": "#14b8a6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "The horizontal reference line is the x-axis, and vertical reference line is the y-axis.",
-              "Axes intersect perpendicularly at Origin O(0,0).",
-              "Plane is divided into 4 counter-clockwise quadrants: QI (+,+), QII (-,+), QIII (-,-), QIV (+,-)."
+              "Empirical (experimental) probability: P_exp(E) = (favorable trial count) / (total trial count).",
+              "Theoretical probability: P_th(E) = n(E) / n(S) assuming equally likely outcomes.",
+              "Law of Large Numbers: empirical relative frequency converges to theoretical probability as trial count n -> infinity."
             ],
             "evidence_or_examples": [
-              "Point P(3, -4) lies in Quadrant IV with positive abscissa and negative ordinate.",
-              "Points on x-axis take form (x, 0); points on y-axis take form (0, y)."
+              "Karl Pearson tossed a coin 24,000 times, getting 12,012 heads (P_exp = 0.5005)."
             ],
             "key_terms": [
-              "Abscissa (x-coordinate)",
-              "Ordinate (y-coordinate)",
-              "Origin O(0,0)",
-              "Cartesian Plane",
-              "Quadrants I-IV"
+              "Empirical Probability",
+              "Theoretical Probability",
+              "Law of Large Numbers",
+              "Equally Likely Outcomes"
             ],
             "tooltip_popover": {
-              "header": "Two-Dimensional Coordinate Axes & Origin",
-              "body": "The horizontal reference line is the x-axis, and vertical reference line is the y-axis. Axes intersect perpendicularly at Origin O(0,0). Plane is divided into 4 counter-clockwise quadrants: QI (+,+), QII (-,+), QIII (-,-), QIV (+,-).",
-              "key_takeaway": "Point P(3, -4) lies in Quadrant IV with positive abscissa and negative ordinate. Points on x-axis take form (x, 0); points on y-axis take form (0, y)."
+              "header": "Law of Large Numbers & Fair Trials",
+              "body": "Empirical (experimental) probability: P_exp(E) = (favorable trial count) / (total trial count). Theoretical probability: P_th(E) = n(E) / n(S) assuming equally likely outcomes. Law of Large Numbers: empirical relative frequency converges to theoretical probability as trial count n -> infinity.",
+              "key_takeaway": "Karl Pearson tossed a coin 24,000 times, getting 12,012 heads (P_exp = 0.5005)."
+            }
+          },
+          {
+            "concept": "NCERT Standard Examples & Theorem Derivations for 7.2 Experimental vs Theoretical Probability",
+            "node_color": "#14b8a6",
+            "icon": "file-text",
+            "expanded": true,
+            "details": [
+              "Step-by-step NCERT textbook proof and worked examples for Chapter 7.",
+              "Connection between algebraic manipulation and visual spatial intuition."
+            ],
+            "evidence_or_examples": [
+              "NCERT Exercise problem set applications for Chapter 7 core rules."
+            ],
+            "key_terms": [
+              "NCERT Derivation",
+              "Standard Proof",
+              "Exercise Problem"
+            ],
+            "tooltip_popover": {
+              "header": "Standard Derivation: 7.2 Experimental vs Theoretical Probability",
+              "body": "Rigorous step-by-step mathematical derivation supporting 7.2 Experimental vs Theoretical Probability concepts in Grade 9 Ganita Manjari.",
+              "key_takeaway": "Mastering the underlying proof builds representational fluency and exam readiness."
+            }
+          },
+          {
+            "concept": "Heritage, Real-World Applications & Misconceptions (7.2 Experimental vs Theoretical Probability)",
+            "node_color": "#14b8a6",
+            "icon": "zap",
+            "expanded": true,
+            "details": [
+              "Historical Indian heritage roots (Śhulbasūtras/Āryabhaṭa/Brahmagupta) tied to Chapter 7.",
+              "Common student pitfalls, sign errors, and conceptual traps to avoid in exams."
+            ],
+            "evidence_or_examples": [
+              "Real-world engineering, architecture, or data modeling application for Chapter 7."
+            ],
+            "key_terms": [
+              "Indian Heritage",
+              "Real-World STEM",
+              "Misconceptions"
+            ],
+            "tooltip_popover": {
+              "header": "Heritage & Real-World Context: 7.2 Experimental vs Theoretical Probability",
+              "body": "Illustrates how ancient Indian mathematical insights and modern STEM applications utilize 7.2 Experimental vs Theoretical Probability.",
+              "key_takeaway": "Connecting theory to history and practice enhances long-term retention."
             }
           }
         ]
       },
       {
-        "theme": "1.3 Distance, Midpoint & Segment Transformations",
-        "node_color": "#3b82f6",
+        "theme": "7.3 Compound Events & Geometric Probability",
+        "node_color": "#14b8a6",
         "icon": "folder",
         "expanded": true,
         "sub_branches": [
           {
-            "concept": "Baudhāyana-Pythagoras Distance Formula",
-            "node_color": "#3b82f6",
+            "concept": "Multi-Stage Sample Spaces & Target Regions",
+            "node_color": "#14b8a6",
             "icon": "box",
             "expanded": true,
             "details": [
-              "Distance between P1(x1, y1) and P2(x2, y2) is d = sqrt((x2 - x1)^2 + (y2 - y1)^2).",
-              "Distance from origin O(0,0) to P(x, y) is d = sqrt(x^2 + y^2).",
-              "Horizontal distance = |x2 - x1| when y1 = y2; Vertical distance = |y2 - y1| when x1 = x2."
+              "Tree diagrams and 2D coordinate matrices organize compound outcome spaces (2 coins: 4 outcomes; 2 dice: 36 outcomes).",
+              "Geometric probability = (Target Region Area) / (Total Enclosing Region Area)."
             ],
             "evidence_or_examples": [
-              "Distance between A(-3, 4) and B(3, -4) is sqrt(6^2 + (-8)^2) = sqrt(100) = 10 units."
+              "Dart hitting radius 7 cm circular ring on 20x20 cm square board: P = 154 / 400 = 0.385."
             ],
             "key_terms": [
-              "Distance Formula",
-              "Midpoint M = ((x1+x2)/2, (y1+y2)/2)",
-              "Reflection Across Axes"
+              "Tree Diagram",
+              "Sample Space Matrix",
+              "Geometric Probability",
+              "Compound Event"
             ],
             "tooltip_popover": {
-              "header": "Baudhāyana-Pythagoras Distance Formula",
-              "body": "Distance between P1(x1, y1) and P2(x2, y2) is d = sqrt((x2 - x1)^2 + (y2 - y1)^2). Distance from origin O(0,0) to P(x, y) is d = sqrt(x^2 + y^2). Horizontal distance = |x2 - x1| when y1 = y2; Vertical distance = |y2 - y1| when x1 = x2.",
-              "key_takeaway": "Distance between A(-3, 4) and B(3, -4) is sqrt(6^2 + (-8)^2) = sqrt(100) = 10 units."
+              "header": "Multi-Stage Sample Spaces & Target Regions",
+              "body": "Tree diagrams and 2D coordinate matrices organize compound outcome spaces (2 coins: 4 outcomes; 2 dice: 36 outcomes). Geometric probability = (Target Region Area) / (Total Enclosing Region Area).",
+              "key_takeaway": "Dart hitting radius 7 cm circular ring on 20x20 cm square board: P = 154 / 400 = 0.385."
+            }
+          },
+          {
+            "concept": "NCERT Standard Examples & Theorem Derivations for 7.3 Compound Events & Geometric Probability",
+            "node_color": "#14b8a6",
+            "icon": "file-text",
+            "expanded": true,
+            "details": [
+              "Step-by-step NCERT textbook proof and worked examples for Chapter 7.",
+              "Connection between algebraic manipulation and visual spatial intuition."
+            ],
+            "evidence_or_examples": [
+              "NCERT Exercise problem set applications for Chapter 7 core rules."
+            ],
+            "key_terms": [
+              "NCERT Derivation",
+              "Standard Proof",
+              "Exercise Problem"
+            ],
+            "tooltip_popover": {
+              "header": "Standard Derivation: 7.3 Compound Events & Geometric Probability",
+              "body": "Rigorous step-by-step mathematical derivation supporting 7.3 Compound Events & Geometric Probability concepts in Grade 9 Ganita Manjari.",
+              "key_takeaway": "Mastering the underlying proof builds representational fluency and exam readiness."
+            }
+          },
+          {
+            "concept": "Heritage, Real-World Applications & Misconceptions (7.3 Compound Events & Geometric Probability)",
+            "node_color": "#14b8a6",
+            "icon": "zap",
+            "expanded": true,
+            "details": [
+              "Historical Indian heritage roots (Śhulbasūtras/Āryabhaṭa/Brahmagupta) tied to Chapter 7.",
+              "Common student pitfalls, sign errors, and conceptual traps to avoid in exams."
+            ],
+            "evidence_or_examples": [
+              "Real-world engineering, architecture, or data modeling application for Chapter 7."
+            ],
+            "key_terms": [
+              "Indian Heritage",
+              "Real-World STEM",
+              "Misconceptions"
+            ],
+            "tooltip_popover": {
+              "header": "Heritage & Real-World Context: 7.3 Compound Events & Geometric Probability",
+              "body": "Illustrates how ancient Indian mathematical insights and modern STEM applications utilize 7.3 Compound Events & Geometric Probability.",
+              "key_takeaway": "Connecting theory to history and practice enhances long-term retention."
             }
           }
         ]
@@ -113,8 +250,5 @@
   },
   "grade": "9",
   "subject": "Maths I",
-  "chapter_id": "G9-MAT-U05-C07",
-  "unit": "U05",
-  "unit_number": 5,
-  "unit_title": "Unit 5"
+  "chapter_id": "G9-MAT-U05-C07"
 }
