@@ -243,10 +243,10 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
                   {/* Examples / Key Points */}
                   {Array.isArray(examples) && examples.length > 0 && !catLower.includes('word_form') && (
                     <div className="pt-1 space-y-1">
-                      <div className="text-[11px] font-bold text-slate-500 uppercase">Examples / Key Points:</div>
+                      <div className="text-[11px] font-mono font-black text-slate-400 uppercase tracking-wider">Examples / Key Points:</div>
                       <div className="flex flex-wrap gap-1.5">
                         {examples.map((ex: any, eIdx: number) => (
-                          <span key={eIdx} className="px-2.5 py-1 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700">
+                          <span key={eIdx} className="px-3 py-1 bg-white/10 border border-white/15 rounded-xl text-xs font-semibold text-slate-200">
                             {renderSafeText(ex)}
                           </span>
                         ))}
@@ -256,10 +256,10 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
 
                   {/* Extra Properties to ensure 100% word fidelity */}
                   {extraEntries.length > 0 && (
-                    <div className="pt-2 border-t border-slate-100 space-y-1">
+                    <div className="pt-2 border-t border-white/10 space-y-1">
                       {extraEntries.map(([k, v], eIdx: number) => (
-                        <div key={eIdx} className="text-[11px] text-slate-600">
-                          <strong className="capitalize text-slate-800">{k.replace(/_/g, ' ')}:</strong> {renderSafeText(v)}
+                        <div key={eIdx} className="text-[11px] text-slate-300">
+                          <strong className="capitalize text-teal-300">{k.replace(/_/g, ' ')}:</strong> {renderSafeText(v)}
                         </div>
                       ))}
                     </div>
@@ -267,19 +267,19 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
 
                   {/* Hideable Answer Toggle */}
                   {answerText && (
-                    <div className="pt-2 border-t border-slate-100 mt-2">
+                    <div className="pt-2 border-t border-white/10 mt-2">
                       <button
                         type="button"
                         onClick={() => toggleAnswer(idx)}
-                        className="text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors"
+                        className="text-xs font-bold text-teal-300 hover:text-teal-200 transition-colors cursor-pointer"
                       >
                         {isAnswerVisible ? 'Hide Answer ▴' : 'Show Answer ▾'}
                       </button>
 
                       {isAnswerVisible && (
-                        <div className="mt-2 p-3.5 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-900 flex items-center justify-between shadow-sm animate-in fade-in duration-200">
-                          <span className="font-bold text-emerald-800">{answerLabel}:</span>
-                          <span className="font-black text-emerald-950 text-sm">{renderSafeText(answerText)}</span>
+                        <div className="mt-2 p-4 bg-emerald-500/20 border border-emerald-400/40 rounded-2xl text-xs text-emerald-200 flex items-center justify-between shadow-lg animate-in fade-in duration-200">
+                          <span className="font-bold text-emerald-300">{answerLabel}:</span>
+                          <span className="font-black text-white text-sm">{renderSafeText(answerText)}</span>
                         </div>
                       )}
                     </div>
