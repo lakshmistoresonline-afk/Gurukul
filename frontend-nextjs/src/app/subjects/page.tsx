@@ -151,7 +151,7 @@ export default function SubjectsPage() {
       const activeEmail = localStorage.getItem('gurukul_active_user_email');
       if (activeEmail) return getAuthoritativeClassForUser({ email: activeEmail }, 'guest');
     }
-    return '8';
+    return '5';
   });
   const [selectedSubjectFilter, setSelectedSubjectFilter] = useState<string>('all');
 
@@ -235,30 +235,26 @@ export default function SubjectsPage() {
 
   if (loading || !authLoaded) {
     return (
-      <div className="p-16 max-w-7xl mx-auto text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-2xl flex flex-col items-center justify-center my-12 space-y-3">
-        <Loader2 className="w-8 h-8 animate-spin text-teal-400" />
-        <span className="text-xs font-black text-white">Loading your NCERT Class Curriculum...</span>
+      <div className="p-16 max-w-7xl mx-auto text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm flex flex-col items-center justify-center my-12 space-y-3">
+        <Loader2 className="w-8 h-8 animate-spin text-teal-600" />
+        <span className="text-xs font-black text-slate-700">Loading your NCERT Class Curriculum...</span>
       </div>
     );
   }
 
   return (
-    <div className="p-4 sm:p-8 max-w-7xl mx-auto space-y-8 bg-slate-950 text-white min-h-screen relative select-none">
-      {/* Background Ambient Glow Effects */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-teal-500/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[140px] pointer-events-none" />
-
-      {/* Header Hero Banner */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 border border-white/10 p-6 sm:p-10 shadow-2xl space-y-6">
+    <div className="p-4 sm:p-8 max-w-7xl mx-auto space-y-8 bg-[#F8FAFC] text-slate-900 min-h-screen select-none">
+      {/* Header Hero Banner (Pristine High-Legibility Light Theme matching Screenshot 2) */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white p-6 sm:p-10 shadow-xl space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/20 text-teal-300 text-xs font-black border border-teal-400/40 shadow-lg">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-700/60 text-indigo-200 text-xs font-black border border-indigo-500/40 shadow-md">
               <Sparkles className="w-4 h-4 text-amber-300 animate-bounce" /> NCERT Interactive Curriculum
             </div>
             <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-              Subject Explorer — <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-indigo-200 bg-clip-text text-transparent">Class {selectedGrade}</span>
+              Subject Explorer — Class {selectedGrade}
             </h1>
-            <p className="text-slate-300 text-xs sm:text-sm font-semibold max-w-2xl">
+            <p className="text-indigo-200 text-xs sm:text-sm font-semibold max-w-2xl">
               Explore your Class {selectedGrade} subjects and tap any chapter to start learning immediately with zero-omission precision!
             </p>
           </div>
@@ -271,20 +267,20 @@ export default function SubjectsPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search chapters or topics..."
-              className="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/90 border border-white/20 text-xs text-white placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-400 shadow-xl transition-all"
+              className="w-full pl-11 pr-4 py-3 rounded-2xl bg-white border border-slate-200 text-xs text-slate-900 placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-500 shadow-sm transition-all"
             />
           </div>
         </div>
 
         {/* Subject Filter Pills Bar */}
         {allSubjectsList.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2 bg-slate-900/80 p-2.5 rounded-2xl border border-white/15 shadow-xl backdrop-blur-md">
+          <div className="flex flex-wrap items-center gap-2 bg-white/10 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 shadow-lg">
             <button
               onClick={() => setSelectedSubjectFilter('all')}
               className={`px-4 py-2.5 rounded-xl text-xs font-black transition-all cursor-pointer ${
                 selectedSubjectFilter === 'all'
-                  ? 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white shadow-lg shadow-teal-500/30'
-                  : 'bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10'
+                  ? 'bg-teal-400 text-slate-950 shadow-md'
+                  : 'bg-white/10 text-white hover:bg-white/20 border border-white/15'
               }`}
             >
               All Subjects ({allSubjectsList.length})
@@ -300,8 +296,8 @@ export default function SubjectsPage() {
                   onClick={() => setSelectedSubjectFilter(canon)}
                   className={`px-4 py-2.5 rounded-xl text-xs font-black transition-all flex items-center gap-2 cursor-pointer capitalize ${
                     isSel
-                      ? 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white shadow-lg shadow-teal-500/30'
-                      : 'bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10'
+                      ? 'bg-teal-400 text-slate-950 shadow-md'
+                      : 'bg-white/10 text-white hover:bg-white/20 border border-white/15'
                   }`}
                 >
                   <span>{theme.emoji}</span>
@@ -314,9 +310,9 @@ export default function SubjectsPage() {
 
         {/* Class Switcher Badge */}
         {currentUser?.email?.includes('admin') ? (
-          <div className="flex items-center gap-2 bg-slate-900/80 p-2 rounded-2xl border border-white/15 shadow-md w-fit">
-            <span className="text-xs font-black text-slate-300 px-2 flex items-center gap-1.5">
-              <GraduationCap className="w-4 h-4 text-teal-400" /> Admin Class Switcher:
+          <div className="flex items-center gap-2 bg-white/10 p-2 rounded-2xl border border-white/20 shadow-md w-fit">
+            <span className="text-xs font-black text-indigo-200 px-2 flex items-center gap-1.5">
+              <GraduationCap className="w-4 h-4 text-teal-300" /> Admin Class Switcher:
             </span>
             {['5', '6', '7', '8', '9'].map((g) => (
               <button
@@ -324,8 +320,8 @@ export default function SubjectsPage() {
                 onClick={() => handleGradeSelect(g)}
                 className={`px-4 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer ${
                   selectedGrade === g
-                    ? 'bg-teal-500 text-white shadow-md'
-                    : 'bg-white/5 hover:bg-white/10 text-slate-300'
+                    ? 'bg-teal-400 text-slate-950 shadow-md'
+                    : 'bg-white/10 hover:bg-white/20 text-white'
                 }`}
               >
                 Class {g}
@@ -333,31 +329,31 @@ export default function SubjectsPage() {
             ))}
           </div>
         ) : (
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-slate-900/80 border border-teal-400/40 text-teal-200 text-xs font-extrabold shadow-md">
-            <GraduationCap className="w-4 h-4 text-teal-400" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-white/10 border border-white/20 text-white text-xs font-extrabold shadow-md">
+            <GraduationCap className="w-4 h-4 text-teal-300" />
             <span>Assigned Class: <strong className="font-mono text-teal-300">Class {selectedGrade}</strong></span>
           </div>
         )}
       </div>
 
       {loading && (
-        <div className="p-16 text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-xl flex items-center justify-center gap-3">
-          <Loader2 className="w-7 h-7 animate-spin text-teal-400" />
-          <span className="text-sm font-black text-white">Loading Class {selectedGrade} Subject Workspaces...</span>
+        <div className="p-16 text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm flex items-center justify-center gap-3">
+          <Loader2 className="w-7 h-7 animate-spin text-teal-600" />
+          <span className="text-sm font-black text-slate-700">Loading Class {selectedGrade} Subject Workspaces...</span>
         </div>
       )}
 
       {hierarchyError && !loading && (
-        <div className="p-8 text-center bg-slate-900/80 rounded-3xl border border-amber-500/30 text-amber-200 shadow-xl space-y-3">
-          <AlertCircle className="w-10 h-10 text-amber-400 mx-auto" />
-          <h3 className="text-base font-black text-white">Curriculum Hierarchy Unavailable</h3>
-          <p className="text-xs text-amber-200/90 font-medium">{hierarchyError}</p>
+        <div className="p-8 text-center bg-amber-50 rounded-3xl border border-amber-200 text-amber-900 shadow-sm space-y-3">
+          <AlertCircle className="w-10 h-10 text-amber-600 mx-auto" />
+          <h3 className="text-base font-black text-slate-900">Curriculum Hierarchy Unavailable</h3>
+          <p className="text-xs text-slate-600 font-medium">{hierarchyError}</p>
         </div>
       )}
 
       {!loading && !hierarchyError && rawSubjects.length === 0 && (
-        <div className="p-16 text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-xl">
-          <p className="text-sm font-extrabold text-white">No subjects currently available for Class {selectedGrade} hierarchy.</p>
+        <div className="p-16 text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm">
+          <p className="text-sm font-extrabold text-slate-700">No subjects currently available for Class {selectedGrade} hierarchy.</p>
         </div>
       )}
 
@@ -440,33 +436,33 @@ export default function SubjectsPage() {
               return (
                 <div
                   key={subjectObj.cardKey || canonSubj}
-                  className="rounded-3xl border border-white/15 bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xl hover:border-teal-400 hover:shadow-teal-500/20 hover:-translate-y-2 transition-all duration-300 group"
+                  className="rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-sm hover:shadow-xl hover:border-teal-400 hover:-translate-y-1 transition-all duration-300 group"
                 >
                   <div className="space-y-5">
                     {/* Card Header */}
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
                       <div className="flex items-center gap-3.5">
-                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-600 text-white flex items-center justify-center text-2xl font-black shadow-lg shadow-teal-500/30 border border-white/20 shrink-0 group-hover:scale-110 transition-transform">
+                        <div className="w-14 h-14 rounded-2xl bg-teal-100 text-teal-900 flex items-center justify-center text-2xl font-black border border-teal-200 shadow-sm shrink-0 group-hover:scale-110 transition-transform">
                           <span>{theme.emoji}</span>
                         </div>
                         <div>
-                          <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight capitalize group-hover:text-teal-300 transition-colors">
+                          <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight capitalize group-hover:text-teal-700 transition-colors">
                             Class {selectedGrade} {displayName}
                           </h2>
-                          <p className="text-xs font-extrabold text-teal-300/90 mt-0.5">NCERT Standard Study Track</p>
+                          <p className="text-xs font-extrabold text-teal-700 mt-0.5">NCERT Standard Study Track</p>
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-2 px-3.5 py-1.5 bg-teal-500/20 rounded-full border border-teal-400/40 text-xs font-mono font-black text-teal-200 shadow-lg">
-                        <CheckCircle2 className="w-4 h-4 text-teal-300" />
+                      <div className="flex items-center gap-2 px-3.5 py-1.5 bg-teal-50 rounded-full border border-teal-200 text-xs font-mono font-black text-teal-800 shadow-2xs">
+                        <CheckCircle2 className="w-4 h-4 text-teal-600" />
                         <span>{allChapters.length} Modules Ready</span>
                       </div>
                     </div>
 
                     {/* Chapter Selector Grid */}
                     <div className="space-y-3">
-                      <h3 className="text-[11px] font-black uppercase tracking-wider text-slate-400 font-mono flex items-center gap-2">
-                        <Layers className="w-4 h-4 text-teal-400" /> SELECT A CHAPTER TO STUDY:
+                      <h3 className="text-[11px] font-black uppercase tracking-wider text-slate-600 font-mono flex items-center gap-2">
+                        <Layers className="w-4 h-4 text-slate-600" /> SELECT A CHAPTER TO STUDY:
                       </h3>
 
                       {filteredChs.length > 0 ? (
@@ -478,40 +474,40 @@ export default function SubjectsPage() {
                               <Link
                                 key={ch.chapter_id}
                                 href={chapterUrl}
-                                className="text-xs px-4 py-3 rounded-2xl border border-white/15 bg-white/10 hover:bg-gradient-to-r hover:from-teal-500 hover:to-emerald-600 hover:text-white text-slate-100 font-bold transition-all flex items-center justify-between group/link shadow-md hover:scale-[1.02] cursor-pointer"
+                                className="text-xs px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-teal-700 hover:text-white hover:border-teal-700 text-slate-900 font-bold transition-all flex items-center justify-between group/link shadow-2xs hover:scale-[1.02] cursor-pointer"
                               >
                                 <span className="flex items-center gap-2 truncate">
-                                  <span className="font-mono font-black text-teal-300 group-hover/link:text-white shrink-0">{chNumDisplay}.</span>
+                                  <span className="font-mono font-black text-teal-700 group-hover/link:text-white shrink-0">{chNumDisplay}.</span>
                                   <span className="truncate">{ch.chapter_title}</span>
                                 </span>
-                                <ChevronRight className="w-4 h-4 text-teal-300 group-hover/link:text-white shrink-0 ml-1 transition-transform group-hover/link:translate-x-0.5" />
+                                <ChevronRight className="w-4 h-4 text-slate-400 group-hover/link:text-white shrink-0 ml-1 transition-transform group-hover/link:translate-x-0.5" />
                               </Link>
                             );
                           })}
                         </div>
                       ) : (
-                        <p className="text-xs text-slate-400 font-bold italic p-3 bg-white/5 rounded-2xl border border-white/10">No chapters matching &ldquo;{searchQuery}&rdquo;</p>
+                        <p className="text-xs text-slate-500 font-bold italic p-3 bg-slate-50 rounded-2xl border border-slate-200">No chapters matching &ldquo;{searchQuery}&rdquo;</p>
                       )}
                     </div>
                   </div>
 
                   {/* Card Footer */}
-                  <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                    <div className="flex items-center gap-2 text-xs font-extrabold text-slate-300">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-2 text-xs font-extrabold text-slate-700">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                       <span>{allChapters.length} / {allChapters.length} Active Modules</span>
                     </div>
 
                     {launchUrl ? (
                       <Link
                         href={launchUrl}
-                        className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs uppercase tracking-wider shadow-xl hover:scale-105 transition-all cursor-pointer border border-white/30"
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-teal-700 hover:bg-teal-600 text-white font-black text-xs uppercase tracking-wider shadow-md hover:scale-105 transition-all cursor-pointer"
                       >
                         <span>Start Chapter 1</span>
                         <ArrowRight className="w-4 h-4" />
                       </Link>
                     ) : (
-                      <button disabled className="px-6 py-3.5 rounded-2xl bg-white/10 text-slate-500 font-black text-xs cursor-not-allowed">
+                      <button disabled className="px-6 py-3.5 rounded-2xl bg-slate-200 text-slate-400 font-black text-xs cursor-not-allowed">
                         Unavailable
                       </button>
                     )}
