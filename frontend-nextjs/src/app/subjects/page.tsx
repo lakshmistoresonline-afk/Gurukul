@@ -235,27 +235,31 @@ export default function SubjectsPage() {
 
   if (loading || !authLoaded) {
     return (
-      <div className="p-16 max-w-7xl mx-auto text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm flex flex-col items-center justify-center my-12 space-y-3">
-        <Loader2 className="w-8 h-8 animate-spin text-teal-600" />
-        <span className="text-xs font-black text-slate-700">Loading your NCERT Class Curriculum...</span>
+      <div className="p-16 max-w-7xl mx-auto text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-2xl flex flex-col items-center justify-center my-12 space-y-3">
+        <Loader2 className="w-8 h-8 animate-spin text-teal-400" />
+        <span className="text-xs font-black text-white">Loading your NCERT Class Curriculum...</span>
       </div>
     );
   }
 
   return (
-    <div className="p-4 sm:p-6 max-w-7xl mx-auto space-y-8 bg-[#F5F6F8] min-h-screen">
-      {/* Header & Class Badge */}
-      <div className="space-y-4">
+    <div className="p-4 sm:p-8 max-w-7xl mx-auto space-y-8 bg-slate-950 text-white min-h-screen relative select-none">
+      {/* Background Ambient Glow Effects */}
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-teal-500/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[140px] pointer-events-none" />
+
+      {/* Header Hero Banner */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 border border-white/10 p-6 sm:p-10 shadow-2xl space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-extrabold border border-teal-300/80 mb-2 shadow-2xs">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500 animate-pulse" /> NCERT Interactive Curriculum
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/20 text-teal-300 text-xs font-black border border-teal-400/40 shadow-lg">
+              <Sparkles className="w-4 h-4 text-amber-300 animate-bounce" /> NCERT Interactive Curriculum
             </div>
-            <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-              Subject Explorer — Class {selectedGrade}
+            <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+              Subject Explorer — <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-indigo-200 bg-clip-text text-transparent">Class {selectedGrade}</span>
             </h1>
-            <p className="text-slate-600 text-xs sm:text-sm mt-1 font-semibold">
-              Explore your Class {selectedGrade} subjects and tap any chapter to start learning immediately!
+            <p className="text-slate-300 text-xs sm:text-sm font-semibold max-w-2xl">
+              Explore your Class {selectedGrade} subjects and tap any chapter to start learning immediately with zero-omission precision!
             </p>
           </div>
 
@@ -267,20 +271,20 @@ export default function SubjectsPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search chapters or topics..."
-              className="w-full pl-11 pr-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-xs text-slate-900 placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-500 shadow-sm transition-all"
+              className="w-full pl-11 pr-4 py-3 rounded-2xl bg-slate-900/90 border border-white/20 text-xs text-white placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-400 shadow-xl transition-all"
             />
           </div>
         </div>
 
         {/* Subject Filter Pills Bar */}
         {allSubjectsList.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2 bg-white p-2.5 rounded-2xl border border-slate-200 shadow-sm">
+          <div className="flex flex-wrap items-center gap-2 bg-slate-900/80 p-2.5 rounded-2xl border border-white/15 shadow-xl backdrop-blur-md">
             <button
               onClick={() => setSelectedSubjectFilter('all')}
-              className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+              className={`px-4 py-2.5 rounded-xl text-xs font-black transition-all cursor-pointer ${
                 selectedSubjectFilter === 'all'
-                  ? 'bg-teal-600 text-white shadow-md'
-                  : 'bg-slate-50 text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  ? 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white shadow-lg shadow-teal-500/30'
+                  : 'bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10'
               }`}
             >
               All Subjects ({allSubjectsList.length})
@@ -294,10 +298,10 @@ export default function SubjectsPage() {
                 <button
                   key={canon}
                   onClick={() => setSelectedSubjectFilter(canon)}
-                  className={`px-4 py-2 rounded-xl text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer capitalize ${
+                  className={`px-4 py-2.5 rounded-xl text-xs font-black transition-all flex items-center gap-2 cursor-pointer capitalize ${
                     isSel
-                      ? 'bg-teal-600 text-white shadow-md'
-                      : 'bg-slate-50 text-slate-700 hover:bg-slate-100 border border-slate-200'
+                      ? 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white shadow-lg shadow-teal-500/30'
+                      : 'bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10'
                   }`}
                 >
                   <span>{theme.emoji}</span>
@@ -308,11 +312,11 @@ export default function SubjectsPage() {
           </div>
         )}
 
-        {/* Class Badge */}
+        {/* Class Switcher Badge */}
         {currentUser?.email?.includes('admin') ? (
-          <div className="flex items-center gap-2 bg-white p-1.5 rounded-2xl border border-slate-200/80 shadow-2xs w-fit">
-            <span className="text-xs font-black text-slate-600 px-2 flex items-center gap-1.5">
-              <GraduationCap className="w-4 h-4 text-teal-600" /> Admin Class Switcher:
+          <div className="flex items-center gap-2 bg-slate-900/80 p-2 rounded-2xl border border-white/15 shadow-md w-fit">
+            <span className="text-xs font-black text-slate-300 px-2 flex items-center gap-1.5">
+              <GraduationCap className="w-4 h-4 text-teal-400" /> Admin Class Switcher:
             </span>
             {['5', '6', '7', '8', '9'].map((g) => (
               <button
@@ -320,8 +324,8 @@ export default function SubjectsPage() {
                 onClick={() => handleGradeSelect(g)}
                 className={`px-4 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer ${
                   selectedGrade === g
-                    ? 'bg-teal-600 text-white shadow-md'
-                    : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
+                    ? 'bg-teal-500 text-white shadow-md'
+                    : 'bg-white/5 hover:bg-white/10 text-slate-300'
                 }`}
               >
                 Class {g}
@@ -329,31 +333,31 @@ export default function SubjectsPage() {
             ))}
           </div>
         ) : (
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-white border border-teal-200 text-teal-900 text-xs font-extrabold shadow-2xs">
-            <GraduationCap className="w-4 h-4 text-teal-600" />
-            <span>Assigned Class: <strong className="font-mono text-teal-700">Class {selectedGrade}</strong></span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-slate-900/80 border border-teal-400/40 text-teal-200 text-xs font-extrabold shadow-md">
+            <GraduationCap className="w-4 h-4 text-teal-400" />
+            <span>Assigned Class: <strong className="font-mono text-teal-300">Class {selectedGrade}</strong></span>
           </div>
         )}
       </div>
 
       {loading && (
-        <div className="p-16 text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm flex items-center justify-center gap-3">
-          <Loader2 className="w-7 h-7 animate-spin text-teal-600" />
-          <span className="text-sm font-black text-slate-700">Loading Class {selectedGrade} Subject Workspaces...</span>
+        <div className="p-16 text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-xl flex items-center justify-center gap-3">
+          <Loader2 className="w-7 h-7 animate-spin text-teal-400" />
+          <span className="text-sm font-black text-white">Loading Class {selectedGrade} Subject Workspaces...</span>
         </div>
       )}
 
       {hierarchyError && !loading && (
-        <div className="p-8 text-center bg-white rounded-3xl border border-slate-200 shadow-sm space-y-3">
-          <AlertCircle className="w-10 h-10 text-amber-500 mx-auto" />
-          <h3 className="text-base font-black text-slate-800">Curriculum Hierarchy Unavailable</h3>
-          <p className="text-xs text-slate-500 font-medium">{hierarchyError}</p>
+        <div className="p-8 text-center bg-slate-900/80 rounded-3xl border border-amber-500/30 text-amber-200 shadow-xl space-y-3">
+          <AlertCircle className="w-10 h-10 text-amber-400 mx-auto" />
+          <h3 className="text-base font-black text-white">Curriculum Hierarchy Unavailable</h3>
+          <p className="text-xs text-amber-200/90 font-medium">{hierarchyError}</p>
         </div>
       )}
 
       {!loading && !hierarchyError && rawSubjects.length === 0 && (
-        <div className="p-16 text-center text-slate-500 bg-white rounded-3xl border border-slate-200 shadow-sm">
-          <p className="text-sm font-extrabold text-slate-700">No subjects currently available for Class {selectedGrade} hierarchy.</p>
+        <div className="p-16 text-center text-slate-400 bg-slate-900/80 rounded-3xl border border-white/10 shadow-xl">
+          <p className="text-sm font-extrabold text-white">No subjects currently available for Class {selectedGrade} hierarchy.</p>
         </div>
       )}
 
@@ -385,7 +389,7 @@ export default function SubjectsPage() {
         });
 
         return (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {expandedSubjectCards.map((subjectObj: any) => {
               const canonSubj = (subjectObj.canonical_subject || subjectObj.subject || '').toLowerCase().replace(/\s+/g, '');
               const displayName = subjectObj.subject || canonSubj;
@@ -400,128 +404,124 @@ export default function SubjectsPage() {
                 const bookId = bookObj.book_id || canonSubj;
                 const partId = bookObj.part || 'main';
 
-              (bookObj.units || []).forEach((unitObj: any) => {
-                const unitId = unitObj.unit || 'U01';
+                (bookObj.units || []).forEach((unitObj: any) => {
+                  const unitId = unitObj.unit || 'U01';
 
-                (unitObj.chapters || []).forEach((chObj: any) => {
-                  const chItem = {
-                    grade: String(selectedGrade),
-                    subject: canonSubj,
-                    book: bookId,
-                    part: partId,
-                    unit: unitId,
-                    chapter_id: chObj.chapter_id,
-                    chapter_number: chObj.chapter_number,
-                    chapter_title: chObj.chapter_title || chObj.chapter_id
-                  };
-                  allChapters.push(chItem);
-                  if (!firstChapterItem) {
-                    firstChapterItem = chItem;
-                  }
+                  (unitObj.chapters || []).forEach((chObj: any) => {
+                    const chItem = {
+                      grade: String(selectedGrade),
+                      subject: canonSubj,
+                      book: bookId,
+                      part: partId,
+                      unit: unitId,
+                      chapter_id: chObj.chapter_id,
+                      chapter_number: chObj.chapter_number,
+                      chapter_title: chObj.chapter_title || chObj.chapter_id
+                    };
+                    allChapters.push(chItem);
+                    if (!firstChapterItem) {
+                      firstChapterItem = chItem;
+                    }
+                  });
                 });
               });
-            });
 
-            const filteredChs = searchQuery.trim()
-              ? allChapters.filter((c) =>
-                  c.chapter_title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                  c.chapter_id.toLowerCase().includes(searchQuery.toLowerCase())
-                )
-              : allChapters;
+              const filteredChs = searchQuery.trim()
+                ? allChapters.filter((c) =>
+                    c.chapter_title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                    c.chapter_id.toLowerCase().includes(searchQuery.toLowerCase())
+                  )
+                : allChapters;
 
-            const launchUrl = firstChapterItem
-              ? buildCurriculumUrl(firstChapterItem)
-              : null;
+              const launchUrl = firstChapterItem
+                ? buildCurriculumUrl(firstChapterItem)
+                : null;
 
-            return (
-              <div
-                key={canonSubj}
-                className={`rounded-3xl border bg-gradient-to-br ${theme.bgGradient} ${theme.borderColor} p-6 flex flex-col justify-between space-y-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300`}
-              >
-                <div className="space-y-4">
-                  {/* Card Header */}
-                  <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-3">
-                      <div className={`w-12 h-12 rounded-2xl ${theme.badgeBg} flex items-center justify-center text-2xl shadow-sm border border-black/5`}>
-                        <span>{theme.emoji}</span>
+              return (
+                <div
+                  key={subjectObj.cardKey || canonSubj}
+                  className="rounded-3xl border border-white/15 bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xl hover:border-teal-400 hover:shadow-teal-500/20 hover:-translate-y-2 transition-all duration-300 group"
+                >
+                  <div className="space-y-5">
+                    {/* Card Header */}
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+                      <div className="flex items-center gap-3.5">
+                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-600 text-white flex items-center justify-center text-2xl font-black shadow-lg shadow-teal-500/30 border border-white/20 shrink-0 group-hover:scale-110 transition-transform">
+                          <span>{theme.emoji}</span>
+                        </div>
+                        <div>
+                          <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight capitalize group-hover:text-teal-300 transition-colors">
+                            Class {selectedGrade} {displayName}
+                          </h2>
+                          <p className="text-xs font-extrabold text-teal-300/90 mt-0.5">NCERT Standard Study Track</p>
+                        </div>
                       </div>
-                      <div>
-                        <h2 className="text-2xl font-black text-slate-900 tracking-tight capitalize flex items-center gap-2">
-                          Class {selectedGrade} {displayName}
-                        </h2>
-                        <p className={`text-xs font-bold ${theme.accentText}`}>NCERT Standard Study Track</p>
+
+                      <div className="flex items-center gap-2 px-3.5 py-1.5 bg-teal-500/20 rounded-full border border-teal-400/40 text-xs font-mono font-black text-teal-200 shadow-lg">
+                        <CheckCircle2 className="w-4 h-4 text-teal-300" />
+                        <span>{allChapters.length} Modules Ready</span>
                       </div>
                     </div>
 
-                    {/* SVG Mastery Progress Ring Badge */}
-                    <div className="flex items-center gap-2 px-3 py-1 bg-white/80 rounded-full border border-slate-200 text-xs font-mono font-black text-teal-800 shadow-2xs">
-                      <div className="relative w-5 h-5 flex items-center justify-center">
-                        <svg className="w-5 h-5 -rotate-90" viewBox="0 0 36 36">
-                          <path className="text-slate-200" strokeWidth="4" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                          <path className="text-teal-600" strokeDasharray="85, 100" strokeWidth="4" strokeLinecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                        </svg>
-                      </div>
-                      <span>{allChapters.length} Modules Ready</span>
+                    {/* Chapter Selector Grid */}
+                    <div className="space-y-3">
+                      <h3 className="text-[11px] font-black uppercase tracking-wider text-slate-400 font-mono flex items-center gap-2">
+                        <Layers className="w-4 h-4 text-teal-400" /> SELECT A CHAPTER TO STUDY:
+                      </h3>
+
+                      {filteredChs.length > 0 ? (
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-64 overflow-y-auto pr-1 no-scrollbar">
+                          {filteredChs.map((ch) => {
+                            const chapterUrl = buildCurriculumUrl(ch);
+                            const chNumDisplay = ch.chapter_number || ch.chapter_id.slice(-2);
+                            return (
+                              <Link
+                                key={ch.chapter_id}
+                                href={chapterUrl}
+                                className="text-xs px-4 py-3 rounded-2xl border border-white/15 bg-white/10 hover:bg-gradient-to-r hover:from-teal-500 hover:to-emerald-600 hover:text-white text-slate-100 font-bold transition-all flex items-center justify-between group/link shadow-md hover:scale-[1.02] cursor-pointer"
+                              >
+                                <span className="flex items-center gap-2 truncate">
+                                  <span className="font-mono font-black text-teal-300 group-hover/link:text-white shrink-0">{chNumDisplay}.</span>
+                                  <span className="truncate">{ch.chapter_title}</span>
+                                </span>
+                                <ChevronRight className="w-4 h-4 text-teal-300 group-hover/link:text-white shrink-0 ml-1 transition-transform group-hover/link:translate-x-0.5" />
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      ) : (
+                        <p className="text-xs text-slate-400 font-bold italic p-3 bg-white/5 rounded-2xl border border-white/10">No chapters matching &ldquo;{searchQuery}&rdquo;</p>
+                      )}
                     </div>
                   </div>
 
-                  {/* Chapter Selector Grid */}
-                  <div className="space-y-2">
-                    <h3 className="text-[11px] font-black uppercase tracking-wider text-slate-500 font-mono flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-slate-600" /> SELECT A CHAPTER TO STUDY:
-                    </h3>
+                  {/* Card Footer */}
+                  <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-2 text-xs font-extrabold text-slate-300">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                      <span>{allChapters.length} / {allChapters.length} Active Modules</span>
+                    </div>
 
-                    {filteredChs.length > 0 ? (
-                      <div className="flex flex-wrap gap-2 max-h-52 overflow-y-auto pr-1">
-                        {filteredChs.map((ch) => {
-                          const chapterUrl = buildCurriculumUrl(ch);
-                          const chNumDisplay = ch.chapter_number || ch.chapter_id.slice(-2);
-                          return (
-                            <Link
-                              key={ch.chapter_id}
-                              href={chapterUrl}
-                              className={`text-xs px-3 py-1.5 rounded-xl border font-bold transition-all flex items-center gap-1.5 group shadow-2xs shrink-0 cursor-pointer ${theme.pillBg} ${theme.pillBorder} ${theme.pillHoverBg} ${theme.pillText}`}
-                            >
-                              <span className="font-mono font-black">{chNumDisplay}.</span>
-                              <span className="group-hover:underline">{ch.chapter_title}</span>
-                              <ChevronRight className="w-3 h-3 opacity-60 group-hover:opacity-100 transition-opacity" />
-                            </Link>
-                          );
-                        })}
-                      </div>
+                    {launchUrl ? (
+                      <Link
+                        href={launchUrl}
+                        className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs uppercase tracking-wider shadow-xl hover:scale-105 transition-all cursor-pointer border border-white/30"
+                      >
+                        <span>Start Chapter 1</span>
+                        <ArrowRight className="w-4 h-4" />
+                      </Link>
                     ) : (
-                      <p className="text-xs text-slate-400 font-bold italic p-2">No chapters matching &ldquo;{searchQuery}&rdquo;</p>
+                      <button disabled className="px-6 py-3.5 rounded-2xl bg-white/10 text-slate-500 font-black text-xs cursor-not-allowed">
+                        Unavailable
+                      </button>
                     )}
                   </div>
                 </div>
-
-                {/* Card Footer */}
-                <div className="pt-4 border-t border-slate-200/60 flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>{allChapters.length} Modules Ready</span>
-                  </div>
-
-                  {launchUrl ? (
-                    <Link
-                      href={launchUrl}
-                      className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl ${theme.btnBg} ${theme.btnHoverBg} text-white font-black text-xs shadow-md hover:shadow-lg transition-all cursor-pointer`}
-                    >
-                      <span>Start Chapter 1</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </Link>
-                  ) : (
-                    <button disabled className="px-5 py-2.5 rounded-2xl bg-slate-200 text-slate-400 font-black text-xs cursor-not-allowed">
-                      Unavailable
-                    </button>
-                  )}
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      );
-    })()}
+              );
+            })}
+          </div>
+        );
+      })()}
     </div>
   );
 }
