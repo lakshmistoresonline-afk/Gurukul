@@ -515,11 +515,11 @@ export default function CatchAllChapterClient({ segments }: Props) {
   }
 
   return (
-    <div className={`min-h-screen w-full max-w-full overflow-x-hidden bg-[#F5F6F8] text-slate-900 ${isZenFocusMode ? 'fixed inset-0 z-40 p-3 sm:p-6 overflow-y-auto bg-[#F5F6F8]' : 'p-2 sm:p-6 space-y-3 sm:space-y-6'}`}>
+    <div className={`min-h-screen w-full max-w-full overflow-x-hidden bg-[#090D16] text-white ${isZenFocusMode ? 'fixed inset-0 z-40 p-3 sm:p-6 overflow-y-auto bg-[#090D16]' : 'p-2 sm:p-6 space-y-3 sm:space-y-6'}`}>
       {/* Top Scroll Reading Progress Bar */}
-      <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-200">
+      <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-900">
         <div
-          className="h-full bg-gradient-to-r from-teal-500 via-indigo-500 to-amber-500 transition-all duration-150"
+          className="h-full bg-gradient-to-r from-teal-400 via-indigo-500 to-amber-400 transition-all duration-150"
           style={{ width: `${scrollProgress}%` }}
         />
       </div>
@@ -535,21 +535,21 @@ export default function CatchAllChapterClient({ segments }: Props) {
         content_type={activeTab}
       />
 
-      {/* Chapter Workspace Header Card (Decluttered & Streamlined for Maximum Reading Space) */}
-      <div className="bg-white border border-slate-200/90 rounded-3xl p-4 sm:p-6 shadow-sm space-y-3">
+      {/* Chapter Workspace Header Card (Ultra-Modern Dark Glassmorphic Card) */}
+      <div className="bg-slate-900/90 backdrop-blur-2xl border border-white/15 rounded-3xl p-4 sm:p-6 shadow-2xl space-y-4 text-white">
         {/* Top Title & Primary Actions Row */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-3">
           <div className="space-y-0.5">
-            <div className="flex items-center gap-2 text-[11px] font-bold text-slate-500 font-mono">
-              <Link href="/subjects" className="text-teal-700 hover:underline flex items-center gap-1">
+            <div className="flex items-center gap-2 text-[11px] font-bold text-slate-300 font-mono">
+              <Link href="/subjects" className="text-teal-300 hover:underline flex items-center gap-1">
                 <ArrowLeft className="w-3 h-3" /> All Subjects
               </Link>
               <span>/</span>
-              <span className="uppercase font-bold text-slate-800">Class {grade} {subject}</span>
+              <span className="uppercase font-bold text-teal-200">Class {grade} {subject}</span>
             </div>
-            <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+            <h1 className="text-xl sm:text-3xl font-black text-white tracking-tight flex items-center gap-2">
               {chapterTitle ? `${chapterTitle}` : `Chapter ${chapterId}`}
-              <span className="text-xs text-teal-700 font-mono ml-2 uppercase font-extrabold">({subject})</span>
+              <span className="text-xs text-teal-300 font-mono uppercase font-extrabold px-2.5 py-0.5 rounded-full bg-teal-500/20 border border-teal-400/30">({subject})</span>
             </h1>
           </div>
 
@@ -557,14 +557,14 @@ export default function CatchAllChapterClient({ segments }: Props) {
             {/* Prev & Next Chapter Navigation */}
             <button
               onClick={handleNavigatePrevChapter}
-              className="px-3 py-1.5 rounded-xl text-xs font-black bg-slate-100 text-slate-800 border border-slate-200 hover:bg-slate-200 transition-all flex items-center gap-1 cursor-pointer"
+              className="px-3.5 py-1.5 rounded-xl text-xs font-black bg-white/10 text-slate-200 border border-white/15 hover:bg-white/20 transition-all flex items-center gap-1 cursor-pointer shadow-md"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Prev
             </button>
 
             <button
               onClick={handleNavigateNextChapter}
-              className="px-3.5 py-1.5 rounded-xl text-xs font-black bg-teal-600 hover:bg-teal-500 text-white transition-all flex items-center gap-1 shadow-md cursor-pointer"
+              className="px-4 py-1.5 rounded-xl text-xs font-black bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 text-slate-950 transition-all flex items-center gap-1 shadow-lg hover:scale-105 cursor-pointer border border-white/30"
             >
               Next <ArrowRight className="w-3.5 h-3.5" />
             </button>
@@ -572,8 +572,8 @@ export default function CatchAllChapterClient({ segments }: Props) {
             {/* Collapsible Tools Drawer Toggle */}
             <button
               onClick={() => setShowToolsDrawer(!showToolsDrawer)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1 ${
-                showToolsDrawer ? 'bg-indigo-600 text-white border-indigo-700' : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1 ${
+                showToolsDrawer ? 'bg-indigo-600 text-white border-indigo-400' : 'bg-white/10 text-slate-200 border-white/15 hover:bg-white/20'
               }`}
               title="Toggle Tools"
             >
@@ -584,13 +584,13 @@ export default function CatchAllChapterClient({ segments }: Props) {
 
         {/* Collapsible Tools Drawer */}
         {showToolsDrawer && (
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-2xl space-y-3 animate-in fade-in duration-150">
+          <div className="p-4 bg-slate-950/90 border border-white/15 rounded-2xl space-y-3 animate-in fade-in duration-150">
             <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
               {/* Zen Focus Mode */}
               <button
                 onClick={() => setIsZenFocusMode(!isZenFocusMode)}
                 className={`px-3 py-1.5 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1 ${
-                  isZenFocusMode ? 'bg-purple-600 text-white border-purple-700' : 'bg-white text-indigo-700 border-slate-200 hover:bg-slate-100'
+                  isZenFocusMode ? 'bg-purple-600 text-white border-purple-400' : 'bg-white/10 text-teal-300 border-white/15 hover:bg-white/20'
                 }`}
               >
                 {isZenFocusMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
@@ -601,11 +601,11 @@ export default function CatchAllChapterClient({ segments }: Props) {
         )}
 
         {/* Content Tabs Bar (Sticky Glassmorphism Header Bar) */}
-        <div className="sticky top-0 z-30 backdrop-blur-md bg-white/90 p-2 rounded-2xl border border-slate-200/80 shadow-xs relative flex items-center">
+        <div className="sticky top-0 z-30 backdrop-blur-2xl bg-slate-950/90 p-2 rounded-2xl border border-white/15 shadow-2xl relative flex items-center">
             <button
               onClick={() => scrollStageBar('left')}
               title="Scroll Left"
-              className="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 mr-2 shrink-0 cursor-pointer"
+              className="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 border border-white/15 mr-2 shrink-0 cursor-pointer"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -614,8 +614,8 @@ export default function CatchAllChapterClient({ segments }: Props) {
               ref={stageBarRef}
               className="flex items-center gap-2 overflow-x-auto scroll-smooth no-scrollbar flex-1 py-1"
             >
-              <span className="text-xs font-black text-slate-500 flex items-center gap-1 px-1 shrink-0 uppercase font-mono">
-                <Compass className="w-4 h-4 text-teal-600" /> Module:
+              <span className="text-xs font-black text-slate-400 flex items-center gap-1 px-1 shrink-0 uppercase font-mono">
+                <Compass className="w-4 h-4 text-teal-400" /> Module:
               </span>
               {availableTabs.map((t, idx) => {
                 const isSelected = activeTab === t.tab;
@@ -624,10 +624,10 @@ export default function CatchAllChapterClient({ segments }: Props) {
                     id={`tab-btn-${idx}`}
                     key={t.tab}
                     onClick={() => handleTabSelect(t.tab, idx)}
-                    className={`flex items-center gap-1.5 px-4 py-2.5 rounded-2xl text-xs font-black transition-all shrink-0 border cursor-pointer ${
+                    className={`flex items-center gap-2 px-4 py-2.5 rounded-2xl text-xs font-black transition-all shrink-0 border cursor-pointer ${
                       isSelected
-                        ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-teal-500 shadow-md shadow-teal-500/25 scale-105'
-                        : 'bg-slate-100/90 text-slate-700 border-slate-200/80 hover:bg-slate-200/90 hover:text-slate-900'
+                        ? 'bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 text-slate-950 border-white/40 shadow-lg shadow-teal-500/30 scale-105'
+                        : 'bg-white/10 text-slate-200 border-white/15 hover:bg-white/20 hover:text-white'
                     }`}
                   >
                     <span>{t.icon}</span>
@@ -640,7 +640,7 @@ export default function CatchAllChapterClient({ segments }: Props) {
             <button
               onClick={() => scrollStageBar('right')}
               title="Scroll Right"
-              className="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 ml-2 shrink-0 cursor-pointer"
+              className="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 border border-white/15 ml-2 shrink-0 cursor-pointer"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
