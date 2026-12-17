@@ -98,6 +98,20 @@ def process_all_contents():
     print("GURUKUL AI — PRISTINE SOURCE INGESTION PIPELINE")
     print("=========================================================================")
 
+    print("🧹 Wiping existing processed content directories for a fresh re-ingestion...")
+    for base in PROCESSED_DIRS:
+        if os.path.exists(base):
+            for item in os.listdir(base):
+                item_path = os.path.join(base, item)
+                try:
+                    if os.path.isdir(item_path):
+                        shutil.rmtree(item_path)
+                    elif os.path.isfile(item_path):
+                        os.remove(item_path)
+                except Exception as e:
+                    print(f"Warning wiping {item_path}: {e}")
+    print("✨ Clean wipe completed!\n")
+
     # 1. Video Map
     video_map = {}
     link_files = glob.glob('Contents/**/studio_video_links*.json', recursive=True) + glob.glob('Contents/**/*video_links*.json', recursive=True)
@@ -143,8 +157,13 @@ def process_all_contents():
                             video_map[(grade_num, pc_subj.lower(), int(c_num))] = (v_link, v_title)
         except Exception: pass
 
-    # 2. Source JSON ingestion (Strictly Canonical .v2.json Envelopes from Contents/content/)
-    all_source_jsons = [f for f in glob.glob('Contents/content/**/*.v2.json', recursive=True)]
+    # 2. Source JSON ingestion (Strictly Canonical Source Files from Contents/content/)
+    all_source_jsons = list(set([
+        f for f in (
+            glob.glob('Contents/content/**/*.v2.json', recursive=True) +
+            glob.glob('Contents/content/**/*.json', recursive=True)
+        )
+    ]))
     ingested_modules = 0
 
     for s_path in all_source_jsons:
@@ -220,10 +239,15 @@ def process_all_contents():
                 s_data = s_data['source_data']
 
             top_self_eval = s_data.get('self_evaluation_criteria') if isinstance(s_data, dict) else None
+            portfolio_logs = None
+            if isinstance(s_data, dict) and isinstance(s_data.get('portfolio_evaluation_framework'), dict):
+                portfolio_logs = s_data['portfolio_evaluation_framework'].get('student_portfolio_logs')
 
             chapters = s_data if isinstance(s_data, list) else (
                 s_data.get('chapters') or
+                s_data.get('test_papers') or
                 s_data.get('chapters_master_data') or
+                portfolio_logs or
                 s_data.get('chapter_notes') or
                 s_data.get('chapter_quizzes') or
                 s_data.get('chapter_flashcards') or
