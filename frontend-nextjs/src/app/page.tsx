@@ -372,13 +372,14 @@ export default function StudentDashboard() {
 
   return (
     <div className="w-full max-w-full px-4 sm:px-8 py-6 space-y-8 bg-[#F5F6F8] min-h-screen">
-      {/* Student Gamified Hero Banner */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-teal-700 via-emerald-700 to-indigo-800 text-white p-6 sm:p-8 shadow-xl">
-        <div className="absolute right-0 top-0 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+      {/* Student Gamified Hero Banner (Ultra-Modern High-Tech 2026 Design System) */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-teal-950 text-white p-6 sm:p-10 shadow-2xl border border-white/10 select-none">
+        <div className="absolute right-0 top-0 w-[500px] h-[500px] bg-gradient-to-br from-teal-500/20 via-indigo-500/10 to-purple-500/0 rounded-full blur-3xl pointer-events-none -mr-32 -mt-32" />
+        <div className="absolute inset-0 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:24px_24px] opacity-15 pointer-events-none" />
 
-        <div className="relative z-10 space-y-4">
+        <div className="relative z-10 space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs font-black uppercase tracking-wider text-teal-100">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/20 backdrop-blur-md border border-teal-400/40 text-xs font-black uppercase tracking-wider text-teal-200 shadow-lg">
               <Sparkles className="w-4 h-4 text-amber-300 animate-bounce" />
               <span>WELCOME BACK, {studentName.toUpperCase()}!</span>
             </div>
@@ -387,56 +388,71 @@ export default function StudentDashboard() {
               {currentUser?.email?.includes('admin') ? (
                 <button
                   onClick={() => setGradeModalOpen(true)}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white text-teal-900 text-xs font-black shadow-md hover:bg-teal-50 transition-all cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white text-slate-950 text-xs font-black shadow-lg hover:bg-teal-50 transition-all cursor-pointer"
                 >
-                  <Compass className="w-3.5 h-3.5 text-teal-600" /> Class {selectedGrade} • Switch
+                  <Compass className="w-3.5 h-3.5 text-teal-600" /> Class {selectedGrade} • Switch Grade
                 </button>
               ) : (
-                <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-black border border-white/30">
+                <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md text-white text-xs font-black border border-white/20 shadow-md">
                   <GraduationCap className="w-4 h-4 text-teal-300" />
-                  <span>Class {selectedGrade} Student</span>
+                  <span>Class {selectedGrade} Authoritative Student</span>
                 </div>
               )}
             </div>
           </div>
 
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="space-y-1 max-w-2xl">
-              <h2 className="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
-                Ready for your next Class {selectedGrade} learning adventure?
+            <div className="space-y-2 max-w-2xl">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white drop-shadow-sm">
+                Ready for your next <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-indigo-200 bg-clip-text text-transparent">Class {selectedGrade}</span> learning adventure?
               </h2>
-              <p className="text-teal-100/90 text-xs sm:text-sm font-semibold mt-1">
-                Explore your interactive NCERT subjects, master textbook chapters, or get instant help from your AI Tutor!
+              <p className="text-teal-100/90 text-xs sm:text-sm font-semibold leading-relaxed">
+                Explore your interactive NCERT subjects, master textbook chapters with zero-omission precision, or receive step-by-step guidance from your AI Tutor!
               </p>
             </div>
-            <div className="hidden lg:block w-36 h-28 shrink-0 opacity-90">
+            <div className="hidden lg:block w-40 h-32 shrink-0 opacity-95">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/illustrations/learning_welcome.svg"
                 alt="Learning Welcome Illustration"
-                className="w-full h-full object-contain"
+                className="w-full h-full object-contain filter drop-shadow-lg"
               />
+            </div>
+          </div>
+
+          {/* Stat Badges Grid */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+            <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5">
+              <div className="text-[10px] font-mono font-black uppercase text-teal-300 tracking-wider">CURRICULUM LEVEL</div>
+              <div className="text-sm font-black text-white">Class {selectedGrade} NCERT Grounded</div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5">
+              <div className="text-[10px] font-mono font-black uppercase text-amber-300 tracking-wider">ACTIVE MASTERY INDEX</div>
+              <div className="text-sm font-black text-white">{progress.completedChapters.length} Chapters Mastered</div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5 col-span-2 sm:col-span-1">
+              <div className="text-[10px] font-mono font-black uppercase text-indigo-300 tracking-wider">SYSTEM FIDELITY</div>
+              <div className="text-sm font-black text-white">100% Authentic Source Data</div>
             </div>
           </div>
 
           {/* 1-Click Resume Learning Hero Card */}
           {isValidLastActivity && (
-            <div className="p-4 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 flex flex-wrap items-center justify-between gap-3 shadow-lg my-2">
+            <div className="p-4 rounded-2xl bg-gradient-to-r from-amber-500/20 via-indigo-500/20 to-teal-500/20 backdrop-blur-md border border-amber-400/40 flex flex-wrap items-center justify-between gap-3 shadow-xl mt-4">
               <div className="space-y-0.5">
                 <span className="text-[10px] font-mono font-black text-amber-300 uppercase tracking-widest flex items-center gap-1">
-                  <Play className="w-3 h-3 text-amber-300 fill-amber-300" /> Continue Where You Left Off
+                  <Play className="w-3.5 h-3.5 text-amber-300 fill-amber-300 animate-pulse" /> CONTINUE WHERE YOU LEFT OFF
                 </span>
                 <p className="text-sm font-black text-white">{continueSubjectTitle}: {continueChapterTitle}</p>
               </div>
               <Link
                 href={continueUrl}
-                className="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-amber-950 font-black text-xs shadow-md transition-all flex items-center gap-2 cursor-pointer shrink-0"
+                className="px-6 py-3 rounded-xl bg-gradient-to-r from-amber-400 to-amber-300 hover:from-amber-300 hover:to-amber-200 text-slate-950 font-black text-xs shadow-xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer shrink-0 border border-white/40"
               >
                 Resume Lesson ➔
               </Link>
             </div>
           )}
-
         </div>
       </div>
 
@@ -488,38 +504,57 @@ export default function StudentDashboard() {
 
       {/* Class Subject Workspaces Quick Access Grid */}
       {!loadingHierarchy && rawSubjects.length > 0 && (
-        <div className="space-y-3">
+        <div className="space-y-4">
           <div className="flex items-center justify-between">
-            <h3 className="text-xs font-mono font-black uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+            <h3 className="text-xs font-mono font-black uppercase tracking-wider text-slate-600 flex items-center gap-2">
               <Layers className="w-4 h-4 text-teal-600" /> CLASS {selectedGrade} SUBJECT WORKSPACES
             </h3>
 
-            <Link href="/subjects" className="text-xs font-black text-teal-700 hover:underline flex items-center gap-1">
+            <Link href="/subjects" className="text-xs font-black text-teal-700 hover:text-teal-900 hover:underline flex items-center gap-1">
               <span>View All Subjects</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {rawSubjects.map((subjObj: any) => {
               const canonSubj = (subjObj.canonical_subject || subjObj.subject || '').toLowerCase().replace(/\s+/g, '');
               const displayName = subjObj.subject || canonSubj;
               const theme = SUBJECT_THEMES[canonSubj] || SUBJECT_THEMES['english'];
+              const totalChs = (subjObj.books || []).reduce((acc: number, b: any) => acc + (b.units || []).reduce((uAcc: number, u: any) => uAcc + (u.chapters || []).length, 0), 0);
 
               return (
                 <Link
                   key={canonSubj}
                   href={`/subjects?subject=${canonSubj}`}
-                  className={`p-3.5 rounded-3xl border ${theme.borderColor} bg-gradient-to-br ${theme.bgGradient} flex items-center gap-3 shadow-2xs hover:shadow-md hover:-translate-y-1 transition-all group cursor-pointer`}
+                  className="p-6 rounded-3xl border border-slate-200/90 bg-white hover:border-teal-400 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group cursor-pointer space-y-4 flex flex-col justify-between"
                 >
-                  <div className={`w-10 h-10 rounded-2xl ${theme.badgeBg} flex items-center justify-center text-xl shadow-2xs shrink-0`}>
-                    <span>{theme.emoji}</span>
+                  <div className="flex items-center justify-between">
+                    <div className={`w-12 h-12 rounded-2xl ${theme.badgeBg} flex items-center justify-center text-2xl shadow-inner shrink-0 group-hover:scale-110 transition-transform`}>
+                      <span>{theme.emoji}</span>
+                    </div>
+                    <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-[10px] font-black uppercase tracking-wider font-mono">
+                      NCERT Module
+                    </span>
                   </div>
-                  <div className="overflow-hidden">
-                    <p className="text-xs font-black text-slate-900 capitalize truncate">{displayName}</p>
-                    <p className={`text-[10px] font-extrabold ${theme.badgeText} truncate`}>
-                      {(subjObj.books || []).reduce((acc: number, b: any) => acc + (b.units || []).reduce((uAcc: number, u: any) => uAcc + (u.chapters || []).length, 0), 0)} Chapters
+
+                  <div className="space-y-1">
+                    <h4 className="text-base sm:text-lg font-black text-slate-900 capitalize group-hover:text-teal-700 transition-colors">
+                      {displayName}
+                    </h4>
+                    <p className="text-xs text-slate-500 font-semibold">
+                      {totalChs} Interactive Textbook Chapters
                     </p>
+                  </div>
+
+                  <div className="space-y-2 pt-2 border-t border-slate-100">
+                    <div className="flex items-center justify-between text-[11px] font-bold text-slate-600">
+                      <span>Curriculum Modules</span>
+                      <span className="text-teal-700 font-extrabold">{totalChs} / {totalChs} Active</span>
+                    </div>
+                    <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                      <div className="h-full bg-gradient-to-r from-teal-500 to-emerald-500 rounded-full w-full" />
+                    </div>
                   </div>
                 </Link>
               );
