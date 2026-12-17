@@ -624,10 +624,10 @@ export default function CatchAllChapterClient({ segments }: Props) {
                     id={`tab-btn-${idx}`}
                     key={t.tab}
                     onClick={() => handleTabSelect(t.tab, idx)}
-                    className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black transition-all shrink-0 border cursor-pointer ${
+                    className={`flex items-center gap-1.5 px-4 py-2.5 rounded-2xl text-xs font-black transition-all shrink-0 border cursor-pointer ${
                       isSelected
-                        ? 'bg-teal-600 text-white border-teal-600 shadow-md'
-                        : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+                        ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-teal-500 shadow-md shadow-teal-500/25 scale-105'
+                        : 'bg-slate-100/90 text-slate-700 border-slate-200/80 hover:bg-slate-200/90 hover:text-slate-900'
                     }`}
                   >
                     <span>{t.icon}</span>
