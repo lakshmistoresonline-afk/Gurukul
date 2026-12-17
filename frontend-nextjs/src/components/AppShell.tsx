@@ -105,10 +105,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   if (initializing) {
     return (
-      <div className="min-h-screen bg-[#F5F6F8] flex items-center justify-center text-slate-900">
-        <div className="flex items-center gap-3 p-6 rounded-3xl bg-white border border-slate-200 shadow-xl">
-          <div className="w-6 h-6 border-2 border-teal-600 border-t-transparent rounded-full animate-spin" />
-          <span className="text-sm font-black tracking-wide text-slate-800">Opening Gurukul AI Workspace...</span>
+      <div className="min-h-screen bg-[#090D16] flex items-center justify-center text-white">
+        <div className="flex items-center gap-3 p-6 rounded-3xl bg-slate-900 border border-white/15 shadow-2xl">
+          <div className="w-6 h-6 border-2 border-teal-400 border-t-transparent rounded-full animate-spin" />
+          <span className="text-sm font-black tracking-wide text-white">Opening Gurukul AI Workspace...</span>
         </div>
       </div>
     );
@@ -131,17 +131,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const studentName = currentUser?.displayName || currentUser?.email?.split('@')[0] || (activeEmail ? (activeEmail.includes('admin') ? 'System Admin' : `Student ${getAuthoritativeClassForUser({ email: activeEmail }, 'guest')}`) : 'Student 10');
 
   return (
-    <div className="min-h-screen max-w-full overflow-x-hidden bg-[#F5F6F8] text-slate-900 flex flex-col md:flex-row antialiased selection:bg-teal-500 selection:text-white">
+    <div className="min-h-screen max-w-full overflow-x-hidden bg-[#090D16] text-white flex flex-col md:flex-row antialiased selection:bg-teal-500 selection:text-white">
       {/* Curved Sidebar Navigation */}
       <StudentNavigation />
 
       {/* Main Container with Top App Header Bar */}
-      <main className="flex-1 w-full max-w-full overflow-x-hidden flex flex-col min-w-0 pb-16 md:pb-0">
-        {/* Sticky Top Header Bar (100% Focused on Learning Area) */}
-        <header className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-3 sm:px-8 py-1.5 sm:py-2.5 flex items-center justify-between gap-2 shadow-2xs">
+      <main className="flex-1 w-full max-w-full overflow-x-hidden flex flex-col min-w-0 pb-16 md:pb-0 bg-[#090D16]">
+        {/* Sticky Top Header Bar */}
+        <header className="sticky top-0 z-30 bg-[#0F172A]/90 backdrop-blur-xl border-b border-white/10 px-3 sm:px-8 py-2.5 flex items-center justify-between gap-2 shadow-xl">
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100/80 text-teal-900 text-xs font-black border border-teal-300/80 shadow-2xs font-mono">
-              <GraduationCap className="w-3.5 h-3.5 text-teal-600" />
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-teal-500/20 text-teal-200 text-xs font-black border border-teal-400/40 shadow-md font-mono">
+              <GraduationCap className="w-3.5 h-3.5 text-teal-400" />
               <span>NCERT Class {selectedGrade}</span>
             </span>
 
@@ -149,21 +149,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             {canInstallPwa && (
               <button
                 onClick={handlePwaInstallHeaderClick}
-                className="px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-300 text-xs font-black transition-all flex items-center gap-1 cursor-pointer shadow-2xs"
+                className="px-3 py-1.5 rounded-xl bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/40 text-xs font-black transition-all flex items-center gap-1 cursor-pointer shadow-md"
                 title="Install Gurukul AI App"
               >
-                <Download className="w-3.5 h-3.5 text-teal-700" />
+                <Download className="w-3.5 h-3.5 text-teal-300" />
                 <span>📲 Install App</span>
               </button>
             )}
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-2 bg-slate-100/80 p-1 pl-2.5 rounded-xl border border-slate-200/80">
-              <div className="w-6 h-6 rounded-lg bg-teal-600 text-white flex items-center justify-center font-black text-xs shadow-2xs">
+            <div className="flex items-center gap-2 bg-white/10 p-1 pl-3 rounded-xl border border-white/15">
+              <div className="w-6 h-6 rounded-lg bg-gradient-to-br from-teal-400 to-emerald-600 text-white flex items-center justify-center font-black text-xs shadow-md">
                 {studentName.charAt(0).toUpperCase()}
               </div>
-              <span className="text-xs font-black text-slate-800 hidden sm:inline capitalize">{studentName}</span>
+              <span className="text-xs font-black text-white hidden sm:inline capitalize">{studentName}</span>
             </div>
 
             {/* Prominent Log Out Button */}
@@ -179,17 +179,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 setCurrentUser(null);
                 auth.signOut().catch(() => {});
               }}
-              className="px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-black transition-all flex items-center gap-1 cursor-pointer"
+              className="px-3 py-1 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-400/40 text-xs font-black transition-all flex items-center gap-1 cursor-pointer shadow-md"
               title="Log Out of Gurukul AI"
             >
-              <LogOut className="w-3.5 h-3.5 text-rose-600" />
+              <LogOut className="w-3.5 h-3.5 text-rose-400" />
               <span className="hidden sm:inline">Log Out</span>
             </button>
           </div>
         </header>
 
-        {/* Page Body - 100% Focused on Learning Area */}
-        <div className="flex-1">
+        {/* Page Body */}
+        <div className="flex-1 bg-[#090D16]">
           {children}
         </div>
       </main>

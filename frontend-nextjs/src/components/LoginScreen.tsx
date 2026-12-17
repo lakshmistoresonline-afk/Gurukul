@@ -54,14 +54,20 @@ export default function LoginScreen({ onLoginSuccess }: LoginScreenProps) {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 flex items-center justify-center p-4 selection:bg-indigo-500 selection:text-white">
-      <div className="w-full max-w-md bg-white/15 backdrop-blur-2xl border border-white/20 rounded-3xl p-8 shadow-2xl space-y-6">
-        <div className="text-center space-y-2">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-600/60 border border-indigo-400/40 text-indigo-200 text-xs font-bold uppercase tracking-wider">
+    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-indigo-950 to-teal-950 flex items-center justify-center p-4 selection:bg-teal-500 selection:text-white relative overflow-hidden select-none">
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-teal-500/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[140px] pointer-events-none" />
+
+      <div className="w-full max-w-md bg-slate-900/90 backdrop-blur-2xl border border-white/15 rounded-3xl p-8 sm:p-10 shadow-2xl space-y-6 relative z-10">
+        <div className="text-center space-y-3">
+          <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-400 via-emerald-500 to-indigo-600 flex items-center justify-center text-white text-3xl font-black mx-auto shadow-xl shadow-teal-500/25 border border-white/20">
+            <span>🎓</span>
+          </div>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/20 border border-teal-400/40 text-teal-200 text-xs font-black uppercase tracking-wider">
             <span>Gurukul AI Student Portal</span>
           </div>
-          <h2 className="text-3xl font-black text-white tracking-tight">Welcome Back</h2>
-          <p className="text-indigo-200 text-xs">Sign in to access your Class 5 - Class 10 NCERT curriculum & study modules.</p>
+          <h2 className="text-3xl sm:text-4xl font-black text-white tracking-tight">Welcome Back</h2>
+          <p className="text-slate-300 text-xs font-semibold">Sign in to access your Class 5 - Class 10 NCERT curriculum &amp; study modules.</p>
         </div>
 
         {error && (
@@ -71,78 +77,46 @@ export default function LoginScreen({ onLoginSuccess }: LoginScreenProps) {
         )}
 
         {/* Quick Student & Admin Fill Buttons */}
-        <div className="space-y-2">
-          <label className="text-[11px] font-black text-indigo-200 uppercase tracking-wider flex items-center gap-1">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" /> Quick Account Selector:
+        <div className="space-y-2.5">
+          <label className="text-[11px] font-black text-teal-300 uppercase tracking-wider flex items-center gap-1.5 font-mono">
+            <Sparkles className="w-3.5 h-3.5 text-amber-300 animate-pulse" /> QUICK ACCOUNT SELECTOR:
           </label>
-          <div className="grid grid-cols-4 gap-1.5">
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student5@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 5
-            </button>
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student6@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 6
-            </button>
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student7@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 7
-            </button>
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student8@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 8
-            </button>
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student9@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 9
-            </button>
-            <button
-              type="button"
-              onClick={() => handleQuickFill('student10@test.com', 'Test@123')}
-              className="py-1.5 px-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 rounded-xl text-xs font-black transition-all cursor-pointer"
-            >
-              Class 10
-            </button>
+          <div className="grid grid-cols-4 gap-2">
+            {['5', '6', '7', '8', '9', '10'].map((g) => (
+              <button
+                key={g}
+                type="button"
+                onClick={() => handleQuickFill(`student${g}@test.com`, 'Test@123')}
+                className="py-2 px-2 bg-white/10 hover:bg-gradient-to-r hover:from-teal-500 hover:to-emerald-600 hover:text-white text-slate-200 border border-white/15 rounded-xl text-xs font-black transition-all cursor-pointer shadow-sm hover:scale-105"
+              >
+                Class {g}
+              </button>
+            ))}
             <button
               type="button"
               onClick={() => handleQuickFill('admin@gurukul.com', 'Admin@123')}
-              className="py-1.5 px-2 bg-indigo-500/30 hover:bg-indigo-500/40 text-indigo-200 border border-indigo-400/40 rounded-xl text-xs font-black transition-all cursor-pointer col-span-2 flex items-center justify-center gap-1"
+              className="py-2 px-2 bg-indigo-600/40 hover:bg-indigo-600 text-white border border-indigo-400/40 rounded-xl text-xs font-black transition-all cursor-pointer col-span-2 flex items-center justify-center gap-1 shadow-md hover:scale-105"
             >
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-300" /> Admin
+              <ShieldCheck className="w-4 h-4 text-amber-300" /> Admin
             </button>
           </div>
         </div>
 
-        <form onSubmit={handleLogin} className="space-y-4">
-          <div className="space-y-1">
-            <label className="text-xs font-bold text-indigo-200">Email Address</label>
+        <form onSubmit={handleLogin} className="space-y-4 pt-2">
+          <div className="space-y-1.5">
+            <label className="text-xs font-black text-slate-300 uppercase tracking-wider">Email Address</label>
             <input
               type="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="e.g. student6@test.com"
-              className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-2xl text-sm text-white placeholder-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+              className="w-full px-4 py-3.5 bg-slate-950/80 border border-white/20 rounded-2xl text-sm text-white placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-400 shadow-inner"
             />
           </div>
 
-          <div className="space-y-1">
-            <label className="text-xs font-bold text-indigo-200">Password</label>
+          <div className="space-y-1.5">
+            <label className="text-xs font-black text-slate-300 uppercase tracking-wider">Password</label>
             <div className="relative">
               <input
                 type={showPassword ? 'text' : 'password'}
@@ -150,12 +124,12 @@ export default function LoginScreen({ onLoginSuccess }: LoginScreenProps) {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full px-4 py-3 pr-20 bg-white/10 border border-white/20 rounded-2xl text-sm text-white placeholder-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                className="w-full px-4 py-3.5 pr-20 bg-slate-950/80 border border-white/20 rounded-2xl text-sm text-white placeholder-slate-400 font-bold focus:outline-none focus:ring-2 focus:ring-teal-400 shadow-inner"
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 bg-white/15 hover:bg-white/25 rounded-xl text-[11px] font-extrabold text-indigo-200 transition-all cursor-pointer"
+                className="absolute right-3 top-1/2 -translate-y-1/2 px-3 py-1 bg-white/10 hover:bg-white/20 rounded-xl text-[11px] font-black text-slate-300 transition-all cursor-pointer border border-white/10"
               >
                 {showPassword ? 'Hide 👁️' : 'Show 👁️‍🗨️'}
               </button>
@@ -165,7 +139,7 @@ export default function LoginScreen({ onLoginSuccess }: LoginScreenProps) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white font-black text-xs uppercase tracking-wider rounded-2xl shadow-lg transition-all disabled:opacity-50 cursor-pointer"
+            className="w-full py-4 bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs uppercase tracking-wider rounded-2xl shadow-xl transition-all disabled:opacity-50 cursor-pointer hover:scale-[1.02] border border-white/30"
           >
             {loading ? 'Authenticating...' : 'Sign In'}
           </button>
