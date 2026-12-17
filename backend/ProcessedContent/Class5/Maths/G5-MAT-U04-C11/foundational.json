@@ -1,0 +1,362 @@
+{
+  "chapter_number": 11,
+  "chapter_title": "Data Handling and Bar Graphs",
+  "grade": "5",
+  "subject": "Maths",
+  "chapter_id": "G5-MAT-U04-C11",
+  "textbook_metadata": {
+    "curriculum_framework": "NCF-SE 2023 / NEP 2020",
+    "grade": "Class 5",
+    "textbook": "NCERT Class 5 Mathematics (Maths Mela - NEP 2020)",
+    "publisher": "NCERT"
+  },
+  "foundational_modules": [
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Perimeter",
+        "definition": "The total linear distance around the outer boundary of a 2D closed geometric shape.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Area",
+        "definition": "The total surface region enclosed inside the boundary of a two-dimensional closed figure, measured in square units.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Computational Fluency",
+        "definition": "Carrying out mathematical procedures flexibly, accurately, efficiently, and appropriately."
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Spatial Orientation",
+        "definition": "Understanding and navigating position, direction, and spatial relationships in 2D and 3D space."
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Estimation",
+        "definition": "Formulating a quick, reasonable approximation of a mathematical quantity or calculation result."
+      }
+    },
+    {
+      "category": "definitions",
+      "item": {
+        "concept_defined": "Area-Perimeter Independence",
+        "formal_definition": "The mathematical principle that shapes with the exact same perimeter can enclose different surface areas, and vice versa.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "concepts",
+      "item": {
+        "title": "1D Perimeter vs. 2D Area Distinction",
+        "description": "Distinguishing between boundary path length (perimeter, in linear units) and enclosed surface area (area, in square units).",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "properties",
+      "item": {
+        "property_name": "Square Area Optimization Property",
+        "statement": "For a fixed perimeter, a square shape encloses the maximum possible area among all rectangles.",
+        "explanation": "A square rectangle (Length = Breadth) yields maximum internal surface region compared to long narrow shapes.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Perimeter of Rectangle Formula",
+        "expression": "Perimeter = 2 × (Length + Breadth)",
+        "derived_forms": [
+          "Length + Breadth = Perimeter / 2"
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Perimeter of Square Formula",
+        "expression": "Perimeter = 4 × Side",
+        "derived_forms": [
+          "Side = Perimeter / 4"
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Area of Rectangle Formula",
+        "expression": "Area = Length × Breadth",
+        "derived_forms": [
+          "Length = Area / Breadth",
+          "Breadth = Area / Length"
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Area of Square Formula",
+        "expression": "Area = Side × Side (Side²)",
+        "derived_forms": [
+          "Side = √Area"
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "symbols_notation",
+      "item": {
+        "symbol_or_notation": "sq cm / sq m",
+        "meaning": "Square centimetres / square metres (units of 2D area measurement).",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt"
+      }
+    },
+    {
+      "category": "procedures",
+      "item": {
+        "procedure_name": "Grid Paper Irregular Area Measurement Procedure",
+        "steps": [
+          "Step 1: Trace the leaf, handprint, or shape onto a 1 cm grid paper.",
+          "Step 2: Count all fully covered 1 sq cm grid squares.",
+          "Step 3: Count all squares that are more than half covered as 1 full sq cm square.",
+          "Step 4: Combine every two exactly half-covered squares to count as 1 full sq cm square.",
+          "Step 5: Ignore squares that are less than half covered.",
+          "Step 6: Sum all counted squares to estimate total enclosed area."
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "relationships",
+      "item": {
+        "relationship_name": "Area-Perimeter Independence Relationship",
+        "expression_or_rule": "Same Perimeter ⇏ Same Area; Same Area ⇏ Same Perimeter",
+        "description": "Two 2D shapes can have identical boundary perimeters while enclosing different surface areas, or vice versa.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Length",
+        "units": [
+          {
+            "unit": "Millimetre",
+            "symbol": "mm",
+            "conversion": "1 cm = 10 mm"
+          },
+          {
+            "unit": "Centimetre",
+            "symbol": "cm",
+            "conversion": "1 m = 100 cm"
+          },
+          {
+            "unit": "Metre",
+            "symbol": "m",
+            "conversion": "1 m = 1,000 mm"
+          },
+          {
+            "unit": "Kilometre",
+            "symbol": "km",
+            "conversion": "1 km = 1,000 m"
+          }
+        ]
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Mass / Weight",
+        "units": [
+          {
+            "unit": "Milligram",
+            "symbol": "mg",
+            "conversion": "1 g = 1,000 mg"
+          },
+          {
+            "unit": "Gram",
+            "symbol": "g",
+            "conversion": "1 kg = 1,000 g"
+          },
+          {
+            "unit": "Kilogram",
+            "symbol": "kg",
+            "conversion": "1 Quintal = 100 kg"
+          },
+          {
+            "unit": "Quintal",
+            "symbol": "q",
+            "conversion": "1 Tonne = 10 Quintals = 1,000 kg"
+          },
+          {
+            "unit": "Tonne",
+            "symbol": "t",
+            "conversion": "1 Tonne = 1,000 kg"
+          }
+        ]
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Capacity / Liquid Volume",
+        "units": [
+          {
+            "unit": "Millilitre",
+            "symbol": "ml",
+            "conversion": "1 Litre = 1,000 ml"
+          },
+          {
+            "unit": "Litre",
+            "symbol": "L",
+            "conversion": "1 L = 1,000 ml"
+          }
+        ]
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Time",
+        "units": [
+          {
+            "unit": "Second",
+            "symbol": "sec",
+            "conversion": "1 min = 60 sec"
+          },
+          {
+            "unit": "Minute",
+            "symbol": "min",
+            "conversion": "1 hr = 60 min = 3,600 sec"
+          },
+          {
+            "unit": "Hour",
+            "symbol": "hr",
+            "conversion": "1 day = 24 hr"
+          }
+        ]
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Area",
+        "units": [
+          {
+            "unit": "Square Centimetre",
+            "symbol": "sq cm / cm²",
+            "conversion": "1 sq m = 10,000 sq cm"
+          },
+          {
+            "unit": "Square Metre",
+            "symbol": "sq m / m²",
+            "conversion": "1 sq m = 10,000 sq cm"
+          }
+        ]
+      }
+    },
+    {
+      "category": "units_measurements",
+      "item": {
+        "category": "Angles & Turn Rotations",
+        "units": [
+          {
+            "unit": "Degree",
+            "symbol": "°",
+            "conversion": "1 Full Turn = 360°; 1/2 Turn = 180°; 1/4 Turn = 90°"
+          }
+        ]
+      }
+    },
+    {
+      "category": "correction_editing_formatting_exercises",
+      "item": {
+        "exercise_id": "CE_001",
+        "category": "Structural Accuracy & Unit Statement Editing",
+        "incorrect_statement_or_expression": "The area of a rectangle with length 5 m and breadth 3 m is 16 m.",
+        "error_type": "Confused Perimeter with Area and missed square units",
+        "corrected_statement_or_expression": "The area of a rectangle with length 5 m and breadth 3 m is 15 sq m (15 m²).",
+        "rule_explanation": "Area is calculated as Length × Breadth (5 × 3 = 15) and measured in square units (sq m), whereas Perimeter is 2 × (L + B) = 16 m.",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "scrambled_tile_sets",
+      "item": {
+        "set_id": "ST_006",
+        "type": "Equation Unscrambling",
+        "scrambled_tiles": [
+          "Perimeter",
+          "=",
+          "2",
+          "×",
+          "(Length + Breadth)"
+        ],
+        "unscrambled_correct_sequence": "Perimeter = 2 × (Length + Breadth)",
+        "rule_or_concept": "Perimeter of Rectangle Formula",
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    },
+    {
+      "category": "classification_and_differentiation_matrices",
+      "item": {
+        "matrix_id": "DM_001",
+        "concept_pair_or_category": "Perimeter vs. Area",
+        "dimension_1_name": "Perimeter (1D Boundary Length)",
+        "dimension_2_name": "Area (2D Enclosed Surface Region)",
+        "comparison_points": [
+          {
+            "feature": "Definition",
+            "dimension_1_val": "Total boundary distance surrounding a 2D closed figure.",
+            "dimension_2_val": "Total surface region enclosed inside a 2D boundary."
+          },
+          {
+            "feature": "Unit of Measurement",
+            "dimension_1_val": "Linear units (mm, cm, m, km).",
+            "dimension_2_val": "Square units (sq cm, sq m, sq km)."
+          },
+          {
+            "feature": "Formula for Rectangle",
+            "dimension_1_val": "2 × (Length + Breadth)",
+            "dimension_2_val": "Length × Breadth"
+          },
+          {
+            "feature": "Dual-Usage Application",
+            "dimension_1_val": "Fencing wire around a garden or lace around a quilt.",
+            "dimension_2_val": "Floor tiling, carpet laying, or cloth patchwork covering."
+          }
+        ],
+        "chapter_context": "Chapter 11: Grandmother’s Quilt",
+        "source": "eemm111.pdf"
+      }
+    }
+  ]
+}

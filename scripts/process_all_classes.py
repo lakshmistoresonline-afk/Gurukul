@@ -264,6 +264,10 @@ def process_all_contents():
                 [s_data]
             )
 
+            tot_chs_val = s_data.get('chapter', {}).get('total_chapters') or s_data.get('total_chapters') if isinstance(s_data, dict) else None
+            if target_proc_name == 'foundational.json' and tot_chs_val and isinstance(tot_chs_val, int) and tot_chs_val > 1 and len(chapters) == 1:
+                chapters = [{"chapter_number": i, "chapter_title": MASTER_EXHAUSTIVE_TITLES.get((grade_num, s_code, i)) or f"{pc_subj} Chapter {i}"} for i in range(1, tot_chs_val + 1)]
+
             for ch_idx, ch_obj in enumerate(chapters):
                 if not isinstance(ch_obj, dict): continue
 
@@ -317,6 +321,14 @@ def process_all_contents():
                                     clean_ch_obj['scenes'] = parsed_parts['scenes']
 
                         if target_proc_name == 'foundational.json':
+                            tb_meta = s_data.get('chapter', {}) if isinstance(s_data.get('chapter'), dict) else {}
+                            clean_ch_obj['textbook_metadata'] = {
+                                "curriculum_framework": tb_meta.get('curriculum_framework') or "NCF-SE 2023 / NEP 2020",
+                                "grade": f"Class {grade_num}",
+                                "textbook": tb_meta.get('book_title') or tb_meta.get('textbook') or f"NCERT Class {grade_num} {pc_subj}",
+                                "publisher": tb_meta.get('publisher') or "NCERT"
+                            }
+
                             top_content = s_data.get('content') if isinstance(s_data, dict) else None
                             if top_content and isinstance(top_content, dict):
                                 all_foundational_items = []
@@ -324,10 +336,11 @@ def process_all_contents():
                                     if isinstance(cat_items, list):
                                         for item_obj in cat_items:
                                             if isinstance(item_obj, dict):
-                                                src_ctx = str(item_obj.get('source_context') or '').lower()
+                                                src_ctx = str(item_obj.get('source_context') or item_obj.get('chapter_context') or item_obj.get('context') or '').lower()
                                                 ch_marker_1 = f"chapter {ch_num_int}"
                                                 ch_marker_2 = f"ch {ch_num_int}"
-                                                if not src_ctx or ch_marker_1 in src_ctx or ch_marker_2 in src_ctx or real_title.lower() in src_ctx:
+                                                ch_marker_3 = f"chapter {ch_num_str}"
+                                                if not src_ctx or ch_marker_1 in src_ctx or ch_marker_2 in src_ctx or ch_marker_3 in src_ctx or real_title.lower() in src_ctx:
                                                     all_foundational_items.append({
                                                         "category": cat_name,
                                                         "item": item_obj

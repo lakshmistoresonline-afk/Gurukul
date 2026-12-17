@@ -18,10 +18,13 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
   const rawModules = chData.foundational_modules || chData.foundational || chData.modules || chData.rules || data.foundational_modules || data.foundational || (Array.isArray(data) ? data : [data]);
   const modules = Array.isArray(rawModules) ? rawModules : [rawModules];
 
+  const subjName = chData.subject || data.subject || 'Curriculum';
+  const gradeVal = chData.grade || data.grade || '5';
+
   const metadata = data.textbook_metadata || chData.textbook_metadata || {
     curriculum_framework: 'NCF-SE 2023 / NEP 2020',
-    grade: 'Class 5',
-    textbook: 'Santoor (NCERT Class 5 English)',
+    grade: `Class ${gradeVal}`,
+    textbook: `NCERT Class ${gradeVal} ${subjName}`,
     publisher: 'NCERT'
   };
 
@@ -29,9 +32,21 @@ export default function FoundationalComponent({ data }: FoundationalProps) {
     setShowAnswers(prev => ({ ...prev, [idx]: !prev[idx] }));
   };
 
-  const categories = ['All', ...Array.from(new Set(modules.map((m: any) => m.category || m.type || m.module_type || 'Module')))];
+  const validModules = modules.filter((m: any) => {
+    if (!m) return false;
+    const item = m.item || m;
+    if (typeof item === 'string') return true;
+    if (typeof item === 'object' && item !== null) {
+      const title = item.concept || item.term || item.title || item.name || item.word || item.idiom || item.root || item.device || item.type || item.phrase_or_word || item.item;
+      const exp = item.explanation || item.definition || item.description || item.meaning || item.structure_rule || item.rule || item.usage_example || item.rules || item.examples || item.meaning_hindi || item.synonyms || item.antonyms;
+      return Boolean(title || exp);
+    }
+    return false;
+  });
 
-  const filteredModules = modules.filter((m: any) => {
+  const categories = ['All', ...Array.from(new Set(validModules.map((m: any) => m.category || m.type || m.module_type || 'Module')))];
+
+  const filteredModules = validModules.filter((m: any) => {
     const cat = m.category || m.type || m.module_type || 'Module';
     if (selectedCategory !== 'All' && cat !== selectedCategory) return false;
     if (!searchQuery) return true;
