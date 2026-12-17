@@ -1,0 +1,74 @@
+{
+  "exam_id": "UT1_CH1_CH2",
+  "title": "Formative Assessment 1 (Unit Test 1)",
+  "syllabus_coverage": [
+    "Chapter 1: A Square and A Cube",
+    "Chapter 2: Power Play"
+  ],
+  "duration_minutes": 45,
+  "total_marks": 25,
+  "sections": [
+    {
+      "section_name": "Section A: Multiple Choice Questions",
+      "marks_per_question": 1,
+      "questions": [
+        {
+          "q_num": 1,
+          "text": "What is the smallest number by which 72 must be multiplied to make it a perfect square?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 6",
+            "D) 8"
+          ],
+          "correct_option": "A) 2",
+          "solution": "72 = 2^3 * 3^2 = (2^2 * 3^2) * 2. Multiplying by 2 gives 144 = 12^2."
+        },
+        {
+          "q_num": 2,
+          "text": "What is the value of 2^0 + 3^0 + 4^0?",
+          "options": [
+            "A) 0",
+            "B) 1",
+            "C) 3",
+            "D) 9"
+          ],
+          "correct_option": "C) 3",
+          "solution": "By exponent law a^0 = 1 for any non-zero a. 1 + 1 + 1 = 3."
+        }
+      ]
+    },
+    {
+      "section_name": "Section B: Short Answer Questions",
+      "marks_per_question": 3,
+      "questions": [
+        {
+          "q_num": 3,
+          "text": "Explain why lockers in Queen Ratnamanjuri's puzzle with perfect square numbers remain open while others close.",
+          "solution": "A locker changes state for every divisor it possesses. Numbers with distinct prime pairs have an even count of factors (toggled even times -> closed). Perfect squares have an odd number of total factors because one factor is multiplied by itself (toggled odd times -> remains open)."
+        },
+        {
+          "q_num": 4,
+          "text": "Simplify and express with a positive exponent: (3^-7 / 3^-10) * 3^-5.",
+          "solution": "(3^-7 / 3^-10) = 3^(-7 - (-10)) = 3^3. Then 3^3 * 3^-5 = 3^(3 - 5) = 3^-2 = 1 / 3^2 = 1/9."
+        }
+      ]
+    },
+    {
+      "section_name": "Section C: Long Answer & Case Study",
+      "marks_per_question": 5,
+      "questions": [
+        {
+          "q_num": 5,
+          "text": "A sheet of paper of thickness 0.1 mm is folded repeatedly in half. Write the expression for its thickness after n folds. Calculate its total thickness after 10 folds.",
+          "solution": "Initial thickness = 0.1 mm. After n folds, thickness T(n) = 0.1 * 2^n mm. For n = 10, T(10) = 0.1 * 2^10 = 0.1 * 1024 = 102.4 mm = 10.24 cm."
+        }
+      ]
+    }
+  ],
+  "grade": "8",
+  "subject": "Maths I",
+  "chapter_id": "G8-MAT-U03-C01",
+  "chapter_number": 1,
+  "chapter_title": "Formative Assessment 1 (Unit Test 1)"
+}

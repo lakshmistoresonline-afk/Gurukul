@@ -13,10 +13,13 @@ FILE_TYPE_RULES = [
     ('overview', 'overview.json'),
     ('notes', 'notes.json'),
     ('mindmap', 'mindmaps.json'),
+    ('flashcards', 'flashcards.json'),
     ('flashcard', 'flashcards.json'),
     ('quiz', 'quiz.json'),
     ('quizzes', 'quiz.json'),
+    ('questionpapers', 'question_papers.json'),
     ('question_paper', 'question_papers.json'),
+    ('questionpaper', 'question_papers.json'),
     ('foundational', 'foundational.json'),
     ('master', 'master.json')
 ]
@@ -246,6 +249,9 @@ def process_all_contents():
             chapters = s_data if isinstance(s_data, list) else (
                 s_data.get('chapters') or
                 s_data.get('test_papers') or
+                s_data.get('chapter_model_papers') or
+                s_data.get('chapters_question_papers') or
+                s_data.get('examinations') or
                 s_data.get('chapters_master_data') or
                 portfolio_logs or
                 s_data.get('chapter_notes') or
