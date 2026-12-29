@@ -516,8 +516,28 @@ export default function CatchAllChapterClient({ segments }: Props) {
 
   return (
     <div className={`min-h-screen w-full max-w-full overflow-x-hidden bg-[#090D16] text-white ${isZenFocusMode ? 'fixed inset-0 z-40 p-3 sm:p-6 overflow-y-auto bg-[#090D16]' : 'p-2 sm:p-6 space-y-3 sm:space-y-6'}`}>
+      {/* Printable School Header Block for Official PDF Worksheet Exports */}
+      <div className="hidden print:block p-6 mb-6 border-b-2 border-slate-900 text-slate-900 space-y-2 font-serif bg-white rounded-2xl">
+        <div className="flex justify-between items-center border-b pb-2">
+          <div>
+            <h1 className="text-xl font-bold uppercase tracking-wider">OFFICIAL CBSE / NCERT PRACTICE WORKSHEET</h1>
+            <p className="text-xs font-mono">Curriculum Edition 2024–25 | Class {grade} {subject} | Chapter {chapterId}</p>
+          </div>
+          <div className="text-right text-xs font-mono">
+            <p>Date: ______________</p>
+            <p>Score: ______ / ______</p>
+          </div>
+        </div>
+        <div className="grid grid-cols-2 gap-4 text-xs pt-2 font-mono">
+          <p>Student Name: ________________________________</p>
+          <p>Roll Number: ________________</p>
+          <p>School Name: ________________________________</p>
+          <p>Teacher Signature: ________________</p>
+        </div>
+      </div>
+
       {/* Top Scroll Reading Progress Bar */}
-      <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-900">
+      <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-900 print:hidden">
         <div
           className="h-full bg-gradient-to-r from-teal-400 via-indigo-500 to-amber-400 transition-all duration-150"
           style={{ width: `${scrollProgress}%` }}
