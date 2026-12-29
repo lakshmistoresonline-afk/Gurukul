@@ -404,10 +404,10 @@ export default function StudentDashboard() {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white drop-shadow-sm">
-                Ready for your next <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-indigo-200 bg-clip-text text-transparent">Class {selectedGrade}</span> learning adventure?
+                NCERT Class {selectedGrade} <span className="bg-gradient-to-r from-teal-300 via-emerald-300 to-indigo-200 bg-clip-text text-transparent">Curriculum &amp; Board Examination</span> Portal
               </h2>
               <p className="text-teal-100/90 text-xs sm:text-sm font-semibold leading-relaxed">
-                Explore your interactive NCERT subjects, master textbook chapters with zero-omission precision, or receive step-by-step guidance from your AI Tutor!
+                Study official NCERT textbook chapters, master literature &amp; STEM concepts, and practice CBSE board exam model papers with senior educator marking schemes.
               </p>
             </div>
             <div className="hidden lg:block w-40 h-32 shrink-0 opacity-95">
@@ -423,16 +423,16 @@ export default function StudentDashboard() {
           {/* Stat Badges Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
             <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5">
-              <div className="text-[10px] font-mono font-black uppercase text-teal-300 tracking-wider">CURRICULUM LEVEL</div>
-              <div className="text-sm font-black text-white">Class {selectedGrade} NCERT Grounded</div>
+              <div className="text-[10px] font-mono font-black uppercase text-teal-300 tracking-wider">BOARD COMPLIANCE</div>
+              <div className="text-sm font-black text-white">CBSE / NCERT 2024–25 Verified</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5">
-              <div className="text-[10px] font-mono font-black uppercase text-amber-300 tracking-wider">ACTIVE MASTERY INDEX</div>
-              <div className="text-sm font-black text-white">{progress.completedChapters.length} Chapters Mastered</div>
+              <div className="text-[10px] font-mono font-black uppercase text-amber-300 tracking-wider">CURRICULUM MASTERY</div>
+              <div className="text-sm font-black text-white">{progress.completedChapters.length} Chapters Completed</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-0.5 col-span-2 sm:col-span-1">
-              <div className="text-[10px] font-mono font-black uppercase text-indigo-300 tracking-wider">SYSTEM FIDELITY</div>
-              <div className="text-sm font-black text-white">100% Authentic Source Data</div>
+              <div className="text-[10px] font-mono font-black uppercase text-indigo-300 tracking-wider">PEDAGOGICAL FRAMEWORK</div>
+              <div className="text-sm font-black text-white">NCF-SE / NEP 2020 Level 4</div>
             </div>
           </div>
 

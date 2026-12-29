@@ -596,6 +596,17 @@ export default function CatchAllChapterClient({ segments }: Props) {
                 {isZenFocusMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
                 {isZenFocusMode ? 'Exit Zen Mode' : 'Zen Focus Mode'}
               </button>
+
+              {/* Print Chapter Worksheet */}
+              <button
+                onClick={() => {
+                  if (typeof window !== 'undefined') window.print();
+                }}
+                className="px-3.5 py-1.5 rounded-xl text-xs font-black bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 transition-all flex items-center gap-1.5 cursor-pointer shadow-md"
+              >
+                <Printer className="w-3.5 h-3.5 text-teal-300" />
+                <span>🖨️ Print / Export PDF Worksheet</span>
+              </button>
             </div>
           </div>
         )}
