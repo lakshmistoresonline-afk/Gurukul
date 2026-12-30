@@ -1522,7 +1522,7 @@ function resolveChapterTitle(grade: string, subjectCode: string, chapterNum: num
       const engTitles = [
         "Papa's Spectacles", "Gone with the Scooter", "The Rainbow", "The Wise Parrot",
         "My Frog's World", "What a Tank!", "Gilli Danda", "The Decision of the Panchayat",
-        "Vocation", "Glass Bangles", "Santoor Grade 5 Bridge & Review"
+        "Vocation", "Glass Bangles"
       ];
       if (engTitles[chapterNum - 1]) return engTitles[chapterNum - 1];
     }
@@ -1549,8 +1549,7 @@ function resolveChapterTitle(grade: string, subjectCode: string, chapterNum: num
         "Shapes and Spatial Understanding", "Numbers and Operations", "Multiplication and Division",
         "Shapes and Patterns", "Weight and Capacity", "Coconut Farm",
         "Symmetrical Designs", "Grandmother's Quilt", "Racing Seconds",
-        "Animal Jumps", "Maps and Locations", "Data Through Pictures",
-        "Ratio and Scale", "Mathematical Sequences", "Logic and Problem Solving"
+        "Animal Jumps", "Maps and Locations", "Data Through Pictures"
       ];
       if (matTitles[chapterNum - 1]) return matTitles[chapterNum - 1];
     }
@@ -1559,7 +1558,7 @@ function resolveChapterTitle(grade: string, subjectCode: string, chapterNum: num
         "Earth — Our Shared Home", "Journey of a River", "The Mystery of Food",
         "Our School — A Happy Place", "Our Vibrant Country", "Some Unique Places",
         "Energy — How Things Work", "Clothes — How Things Are Made", "Rhythms of Nature",
-        "Earth — Our Shared Home", "Science in Daily Life"
+        "Science in Daily Life"
       ];
       if (sciTitles[chapterNum - 1]) return sciTitles[chapterNum - 1];
     }
@@ -1741,7 +1740,7 @@ export function getFallbackHierarchy(): any[] {
           part: 'main',
           units: [{
             unit: 'U01',
-            chapters: Array.from({ length: isClass5 ? 11 : 10 }, (_, i) => ({
+            chapters: Array.from({ length: isClass5 ? 10 : 10 }, (_, i) => ({
               chapter_number: i + 1,
               chapter_id: `G${g}-ENG-U01-C${String(i + 1).padStart(2, '0')}`,
               chapter_title: resolveChapterTitle(g, 'ENG', i + 1)
@@ -1775,7 +1774,7 @@ export function getFallbackHierarchy(): any[] {
             part: 'main',
             units: [{
               unit: 'U01',
-              chapters: Array.from({ length: 18 }, (_, i) => ({
+              chapters: Array.from({ length: 15 }, (_, i) => ({
                 chapter_number: i + 1,
                 chapter_id: `G5-MAT-U01-C${String(i + 1).padStart(2, '0')}`,
                 chapter_title: resolveChapterTitle('5', 'MAT', i + 1)
