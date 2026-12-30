@@ -2266,9 +2266,9 @@ export function getFallbackHierarchy(): any[] {
             units: [{
               unit: 'U01',
               chapters: Array.from({ length: 7 }, (_, i) => ({
-                chapter_number: i + 8,
-                chapter_id: `G${g}-MAT-U01-C${String(i + 8).padStart(2, '0')}`,
-                chapter_title: resolveChapterTitle(g, 'MAT', i + 8)
+                chapter_number: i + 1,
+                chapter_id: `G${g}-MAT-U01-C${String(i + 1).padStart(2, '0')}`,
+                chapter_title: resolveChapterTitle(g, 'MAT', i + 1)
               }))
             }]
           }
