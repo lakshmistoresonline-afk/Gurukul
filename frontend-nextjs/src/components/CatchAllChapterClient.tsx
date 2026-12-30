@@ -266,16 +266,18 @@ export default function CatchAllChapterClient({ segments }: Props) {
         // 3. Robust Synthesis Fallback for Standard NCERT URLs
         if (!foundChapter && chapterId) {
           const chNum = chapterId.match(/C(\d+)/i)?.[1] || '1';
+          const subjFormatted = subject.toLowerCase().replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
           foundChapter = {
             chapter_id: chapterId,
             chapter_number: parseInt(chNum, 10),
-            chapter_title: `${subject.charAt(0).toUpperCase() + subject.slice(1)} Chapter ${chNum}`
+            chapter_title: `${subjFormatted} Chapter ${chNum}`
           };
           unitChapters = [foundChapter];
         }
 
-        const realTitle = activeContentRes?.data?.chapter_title || foundChapter?.chapter_title || foundChapter?.chapterTitle || chapterId;
-        setChapterTitle(realTitle);
+        const rawTitle = activeContentRes?.data?.chapter_title || foundChapter?.chapter_title || foundChapter?.chapterTitle || chapterId;
+        const cleanTitleDisplay = rawTitle.replace(/^[a-z_]+\s+lesson\s+/i, '').replace(/G\d+-[A-Z]+-U\d+-C\d+/g, '').trim() || rawTitle;
+        setChapterTitle(cleanTitleDisplay);
 
         // Previous and Next Chapter Links
         const chIdx = unitChapters.findIndex((c: any) => c.chapter_id?.toLowerCase() === chapterId.toLowerCase());
@@ -328,7 +330,7 @@ export default function CatchAllChapterClient({ segments }: Props) {
           part,
           unit,
           chapter_id: chapterId,
-          chapter_title: realTitle
+          chapter_title: cleanTitleDisplay
         }, currentUser?.uid || 'guest');
 
       } catch (err: any) {
