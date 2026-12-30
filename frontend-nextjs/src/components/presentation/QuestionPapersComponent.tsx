@@ -40,7 +40,7 @@ function shuffleOptions(options: string[]) {
 }
 
 export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
-  const [activePaperIdx, setActivePaperIdx] = useState<number>(0);
+  const [activeSetIdx, setActiveSetIdx] = useState<number>(-1); // -1 = All Unique Questions
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
   const [showAnswers, setShowAnswers] = useState<Record<string, boolean>>({});
@@ -91,11 +91,10 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
   const rawPapers = chData.question_papers || chData.papers || chData.questions || data.question_papers || data.papers || (Array.isArray(data) ? data : [data]);
   const papers = Array.isArray(rawPapers) ? rawPapers : [rawPapers];
-  const currentPaper = papers[0] || {};
 
   // Collect and deduplicate all questions across all paper sets
   const seenQuestionTexts = new Set<string>();
-  const allQuestions: Array<{ q: any; pIdx: number; sIdx: number; qIdx: number; sectionName: string; category: string }> = [];
+  const allUniqueQuestions: Array<{ q: any; pIdx: number; sIdx: number; qIdx: number; sectionName: string; category: string }> = [];
 
   papers.forEach((paper: any, pIdx: number) => {
     const sections = paper?.sections || paper?.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [paper]);
@@ -118,7 +117,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                 ...q,
                 question_text: (q.question_text || q.question || '').replace(/\[case study passage set \d+\]\s*/gi, '').trim()
               };
-              allQuestions.push({ q: cleanedQ, pIdx, sIdx, qIdx, sectionName: secName, category: cat });
+              allUniqueQuestions.push({ q: cleanedQ, pIdx, sIdx, qIdx, sectionName: secName, category: cat });
             }
           });
         }
@@ -126,10 +125,29 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
     }
   });
 
+  // Collect single set questions if specific set is selected
+  const singleSetQuestions: Array<{ q: any; pIdx: number; sIdx: number; qIdx: number; sectionName: string; category: string }> = [];
+  if (activeSetIdx >= 0 && papers[activeSetIdx]) {
+    const p = papers[activeSetIdx];
+    const sections = p?.sections || p?.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [p]);
+    if (Array.isArray(sections)) {
+      sections.forEach((sec: any, sIdx: number) => {
+        const secName = sec.section_name || sec.title || `Section ${sIdx + 1}`;
+        if (Array.isArray(sec.questions)) {
+          sec.questions.forEach((q: any, qIdx: number) => {
+            const cat = getQuestionCategory(q, secName);
+            singleSetQuestions.push({ q, pIdx: activeSetIdx, sIdx, qIdx, sectionName: secName, category: cat });
+          });
+        }
+      });
+    }
+  }
+
+  const questionsToDisplay = activeSetIdx >= 0 ? singleSetQuestions : allUniqueQuestions;
   const categories = ['All', 'MCQ', 'Short Answer', 'Long Answer', 'Fill in Blanks', 'True/False'];
   const filteredQuestions = selectedCategory === 'All'
-    ? allQuestions
-    : allQuestions.filter(item => item.category === selectedCategory);
+    ? questionsToDisplay
+    : questionsToDisplay.filter(item => item.category === selectedCategory);
 
   const handleSelectOption = (qKey: string, opt: string) => {
     setSelectedOptions(prev => ({ ...prev, [qKey]: opt }));
@@ -139,24 +157,55 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
     setShowAnswers(prev => ({ ...prev, [qKey]: !prev[qKey] }));
   };
 
+  const activeSetTitle = activeSetIdx >= 0
+    ? (papers[activeSetIdx]?.paper_title || papers[activeSetIdx]?.title || `Set ${activeSetIdx + 1} Examination Paper`)
+    : `CHAPTER UNIFIED QUESTION BANK (${allUniqueQuestions.length} UNIQUE QUESTIONS)`;
+
   return (
     <div className="space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
-      {/* Header */}
-
+      {/* Paper Set Selector Bar */}
+      {papers.length > 1 && (
+        <div className="flex flex-wrap items-center gap-2 p-3 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs">
+          <span className="text-xs font-mono font-black text-indigo-900 uppercase tracking-wider px-2">
+            📋 SELECT EXAMINATION SET:
+          </span>
+          <button
+            type="button"
+            onClick={() => { setActiveSetIdx(-1); setSelectedCategory('All'); }}
+            className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+              activeSetIdx === -1 ? 'bg-indigo-600 text-white shadow-md scale-105' : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+            }`}
+          >
+            All Unique Questions ({allUniqueQuestions.length})
+          </button>
+          {papers.map((p: any, pIdx: number) => (
+            <button
+              key={pIdx}
+              type="button"
+              onClick={() => { setActiveSetIdx(pIdx); setSelectedCategory('All'); }}
+              className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+                activeSetIdx === pIdx ? 'bg-indigo-600 text-white shadow-md scale-105' : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+              }`}
+            >
+              Set {pIdx + 1} ({p.sections?.reduce((acc: number, s: any) => acc + (s.questions?.length || 0), 0) || 15} Qs)
+            </button>
+          ))}
+        </div>
+      )}
       {/* Header */}
       <div className="border-b border-slate-100 pb-4 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <span className="px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-black uppercase tracking-wider">
-              {currentPaper.paper_title || currentPaper.title || currentPaper.paper_metadata?.title || 'Active Assessment Paper'}
+            <span className="px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-black uppercase tracking-wider font-mono">
+              {activeSetTitle}
             </span>
             <h3 className="text-2xl font-black text-slate-900 tracking-tight mt-2">
-              {currentPaper.subtitle || currentPaper.description || currentPaper.genre || 'Unified Practice Assessment'}
+              CBSE / NCERT Board Practice Assessment
             </h3>
           </div>
-          <div className="flex items-center gap-3 text-xs font-bold text-slate-500">
-            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Total Marks: {currentPaper.total_marks || currentPaper.paper_metadata?.total_marks || 50}</span>
-            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Time: {currentPaper.duration || currentPaper.paper_metadata?.duration || '90 mins'}</span>
+          <div className="flex items-center gap-3 text-xs font-bold text-slate-500 font-mono">
+            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Total Marks: 50</span>
+            <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Time: 90 mins</span>
           </div>
         </div>
       </div>
@@ -174,7 +223,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
 
         <div className="flex flex-wrap gap-2">
           {categories.map((cat) => {
-            const count = cat === 'All' ? allQuestions.length : allQuestions.filter(item => item.category === cat).length;
+            const count = cat === 'All' ? questionsToDisplay.length : questionsToDisplay.filter(item => item.category === cat).length;
             if (count === 0 && cat !== 'All') return null;
             return (
               <button
@@ -196,8 +245,8 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
       {/* Render Filtered Questions List */}
       <div className="space-y-6">
         {filteredQuestions.length > 0 ? (
-          filteredQuestions.map(({ q, sIdx, qIdx, sectionName }, index: number) => {
-            const qKey = `${activePaperIdx}-${sIdx}-${qIdx}`;
+          filteredQuestions.map(({ q, pIdx, sIdx, qIdx, sectionName }, index: number) => {
+            const qKey = `${pIdx}-${sIdx}-${qIdx}`;
             const isAnswerVisible = showAnswers[qKey];
 
             const modelAnswer = q.model_answer || q.marking_scheme_answer || q.solution || q.detailed_answer || q.answer || '';
