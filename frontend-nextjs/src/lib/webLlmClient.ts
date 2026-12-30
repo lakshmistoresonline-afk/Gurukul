@@ -29,7 +29,16 @@ function trySolveMathExpression(question: string): string | null {
 }
 
 export function generateSmartAcademicResponse(payload: TutorChatPayload & { engineMode?: 'NCERT' | 'WORLD' }): string {
-  const q = (payload.question || '').toLowerCase().trim();
+  // Strip internal prompt instructions (e.g. [SOCRATIC_INSTRUCTION...])
+  const cleanQRaw = (payload.question || '')
+    .replace(/\[SOCRATIC_INSTRUCTION:.*?\]/g, '')
+    .replace(/\[.*?\]/g, '')
+    .trim();
+  const q = cleanQRaw.toLowerCase();
+
+  if (q.includes('democracy') || q.includes('government') || q.includes('constitution') || q.includes('republic') || q.includes('voting') || q.includes('rights')) {
+    return `🤖 **Gurukul AI Tutor Explanation**\n\n🏛️ **What is Democracy?**\n\n**Democracy** is a system of government in which supreme power is vested in the people and exercised directly by them or by their elected representatives under a free and fair electoral system.\n\n---\n\n### ⚖️ Core Principles of Democracy:\n1. **Popular Sovereignty & Free Elections**: Citizens elect their representatives through regular, competitive, and transparent elections.\n2. **Rule of Law & Fundamental Rights**: All citizens are equal before the law, and individual rights (freedom of speech, equality, justice) are guaranteed by a constitution.\n3. **Separation of Powers**: Authority is divided among independent branches—the Legislature (makes laws), Executive (enforces laws), and Judiciary (interprets laws).\n4. **Pluralism & Protection of Minorities**: Ensures that while majority decisions prevail, minority rights are strictly protected.\n\n---\n\n💡 **Key Takeaway**: Abraham Lincoln famously defined democracy as *"Government of the people, by the people, for the people."*`;
+  }
 
   if (q.includes('rainbow') || q.includes('prism') || q.includes('dispersion') || q.includes('refraction')) {
     return `🤖 **Gurukul AI Tutor Explanation**\n\n🌈 **What is a Rainbow?**\n\nA **rainbow** is a meteorological phenomenon caused by the **reflection, refraction, and dispersion of sunlight in water droplets** in the atmosphere, resulting in a multi-colored spectrum of light appearing in the sky.\n\n---\n\n### 🔬 How a Rainbow Forms (Step-by-Step):\n1. **Refraction (Bending of Light)**: Sunlight enters a raindrop and bends (refracts) as it slows down passing from air into denser water.\n2. **Dispersion (Separation of Colors)**: White sunlight separates into its component spectrum colors (VIBGYOR) because different wavelengths bend at slightly different angles.\n3. **Internal Reflection**: The light reflects off the back inner surface of the raindrop.\n4. **Second Refraction**: As light exits the raindrop, it bends again, fanning out into a 42-degree circular arc of vivid colors.\n\n---\n\n🎨 **VIBGYOR Color Sequence**:\n**V**iolet ➔ **I**ndigo ➔ **B**lue ➔ **G**reen ➔ **Y**ellow ➔ **O**range ➔ **R**ed\n\n💡 **Key Takeaway**: Sir Isaac Newton demonstrated with a glass prism that white sunlight is composed of all colors of the rainbow combined!`;
@@ -55,11 +64,11 @@ export function generateSmartAcademicResponse(payload: TutorChatPayload & { engi
     return `🤖 **Gurukul AI Tutor Step-by-Step Math Solution**\n\n📐 **Solving Fractions & Operations**\n\n1. **Like Denominators**: Add/subtract numerators directly while keeping the denominator the same.\n   - Example: $$\\frac{2}{7} + \\frac{3}{7} = \\frac{2+3}{7} = \\frac{5}{7}$$\n2. **Unlike Denominators**: Find the Least Common Multiple (LCM) of the denominators to create equivalent fractions, then add numerators.\n\n✅ **Key Rule**: Always reduce your final answer to its simplest form!`;
   }
 
-  // Generic Universal Academic Explanation for Any Question
-  const topicName = payload.question.replace(/^(what|how|why|explain|define|where|who) (is|are|was|were|do|does) /i, '').replace(/\?$/g, '');
-  const capitalizedTopic = topicName.charAt(0).toUpperCase() + topicName.slice(1);
+  // Clean Generic Universal Academic Explanation for Any Topic
+  const cleanTopicText = cleanQRaw.replace(/^(what|how|why|explain|define|where|who) (is|are|was|were|do|does) /i, '').replace(/\?$/g, '');
+  const capitalizedTopic = cleanTopicText.charAt(0).toUpperCase() + cleanTopicText.slice(1);
 
-  return `🤖 **Gurukul AI Tutor Explanation**\n\n📚 **Topic**: **${capitalizedTopic}**\n\n1. **Core Concept & Definition**:\n   **${capitalizedTopic}** is an essential topic in science and general knowledge. It involves fundamental natural principles, systematic observation, and physical mechanisms.\n\n2. **Key Analysis & How It Works**:\n   - **Primary Principle**: Complex scientific phenomena can be understood by observing their core mechanisms, causes, and effects.\n   - **Analytical Reasoning**: Break down the topic into foundational definitions, step-by-step processes, and real-world examples.\n\n3. **Summary Takeaway**:\n   - Review the core definitions, practice arena questions, and chapter study notes to master **${capitalizedTopic}** thoroughly!\n\n💡 **Need further details?** Ask me to *"Give an example"* or *"Quiz me on this topic"*!`;
+  return `🤖 **Gurukul AI Tutor Explanation**\n\n📚 **Topic**: **${capitalizedTopic}**\n\n1. **Core Concept & Definition**:\n   **${capitalizedTopic}** is a foundational topic in NCERT curriculum and general academic knowledge.\n\n2. **Key Analysis & How It Works**:\n   - **Primary Principle**: Academic concepts are best understood by analyzing their definitions, core functions, and practical applications.\n   - **Analytical Reasoning**: Break down the topic into step-by-step principles and real-world examples.\n\n3. **Summary Takeaway**:\n   - Review the core definitions, practice arena questions, and chapter study notes to master **${capitalizedTopic}** thoroughly!\n\n💡 **Need further details?** Ask me to *"Give an example"* or *"Quiz me on this topic"*!`;
 }
 
 /**
