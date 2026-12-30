@@ -450,19 +450,19 @@ export default function AiTutorPage() {
   };
 
   return (
-    <div className="p-4 sm:p-6 max-w-7xl mx-auto space-y-6 bg-[#F5F6F8] min-h-screen">
-      {/* Header & Mode Switcher */}
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center border border-teal-300 shadow-sm overflow-hidden p-1">
+    <div className="p-4 sm:p-8 max-w-7xl mx-auto space-y-6 bg-[#F8FAFC] text-slate-900 min-h-screen select-none">
+      {/* Header & Mode Switcher (Pristine High-Legibility Light Mode) */}
+      <div className="flex flex-wrap items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white shadow-xl">
+        <div className="flex items-center gap-4">
+          <div className="w-14 h-14 rounded-2xl bg-teal-100 text-teal-900 flex items-center justify-center border border-teal-200 shadow-md shrink-0 p-1">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/illustrations/ai_tutor.svg" alt="AI Tutor Illustration" className="w-full h-full object-contain" />
           </div>
-          <div>
-            <h1 className="text-3xl font-black text-slate-900 flex items-center gap-2">
+          <div className="space-y-1">
+            <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight flex items-center gap-2">
               Gurukul AI Universal Tutor
             </h1>
-            <p className="text-xs text-slate-600 font-semibold">
+            <p className="text-indigo-200 text-xs sm:text-sm font-semibold">
               Ask any question across NCERT Class {selectedGrade} textbooks, step-by-step math, science, coding, or world knowledge!
             </p>
           </div>
@@ -470,14 +470,14 @@ export default function AiTutorPage() {
       </div>
 
       {/* Socratic Mode & Voice Control Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 bg-white p-3 sm:p-4 rounded-2xl border border-slate-200 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200 shadow-sm">
         <div className="flex flex-wrap items-center gap-3">
           <button
             onClick={() => setIsSocraticMode(!isSocraticMode)}
-            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border ${
+            className={`px-4 py-2 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer border ${
               isSocraticMode
-                ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
-                : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+                ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
             }`}
           >
             <span>🤔 Socratic Mode {isSocraticMode ? 'ON (Guiding Questions)' : 'OFF (Direct Answers)'}</span>
@@ -485,27 +485,25 @@ export default function AiTutorPage() {
 
           <button
             onClick={() => setAutoSpeak(!autoSpeak)}
-            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border ${
+            className={`px-4 py-2 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer border ${
               autoSpeak
-                ? 'bg-teal-600 text-white border-teal-600 shadow-xs'
-                : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+                ? 'bg-teal-700 text-white border-teal-700 shadow-sm'
+                : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
             }`}
           >
-            {autoSpeak ? <Volume2 className="w-3.5 h-3.5" /> : <VolumeX className="w-3.5 h-3.5" />}
+            {autoSpeak ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
             <span>Auto Voice Read {autoSpeak ? 'ON' : 'OFF'}</span>
           </button>
         </div>
 
-        <div className="text-[11px] font-bold text-slate-500 flex items-center gap-1.5">
-          <ShieldCheck className="w-3.5 h-3.5 text-teal-600" />
+        <div className="text-xs font-black text-slate-600 flex items-center gap-1.5 font-mono">
+          <ShieldCheck className="w-4 h-4 text-teal-700" />
           <span>NCERT Grade {selectedGrade} Aligned Socratic Tutor</span>
         </div>
       </div>
 
-
-
-      {/* Chat Conversation Box - Full Page Natural Scroll & Expanded Screen Width */}
-      <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 min-h-[500px] flex flex-col justify-between shadow-sm space-y-6">
+      {/* Chat Conversation Box */}
+      <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 min-h-[550px] flex flex-col justify-between shadow-sm space-y-6">
         <div className="space-y-4">
           {activeChatHistory.map((msg) => (
             <div
@@ -515,7 +513,7 @@ export default function AiTutorPage() {
               <div
                 className={`w-full ${msg.sender === 'user' ? 'max-w-lg' : 'w-full'} p-5 rounded-2xl text-sm leading-relaxed ${
                   msg.sender === 'user'
-                    ? 'bg-teal-700 text-white font-bold shadow-sm'
+                    ? 'bg-teal-700 text-white font-black shadow-md'
                     : 'bg-slate-50 text-slate-900 border border-slate-200'
                 }`}
               >
@@ -525,8 +523,8 @@ export default function AiTutorPage() {
           ))}
 
           {loading && (
-            <div className="flex items-center gap-2 text-xs font-bold text-teal-800 p-3 bg-teal-50 rounded-2xl border border-teal-200 w-fit">
-              <Loader2 className="w-4 h-4 animate-spin text-teal-600" />
+            <div className="flex items-center gap-2 text-xs font-black text-teal-900 p-3 bg-teal-50 rounded-2xl border border-teal-200 w-fit">
+              <Loader2 className="w-4 h-4 animate-spin text-teal-700" />
               <span>Gurukul AI Engine is thinking...</span>
             </div>
           )}
