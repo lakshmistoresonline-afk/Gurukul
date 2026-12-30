@@ -91,23 +91,40 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
   const rawPapers = chData.question_papers || chData.papers || chData.questions || data.question_papers || data.papers || (Array.isArray(data) ? data : [data]);
   const papers = Array.isArray(rawPapers) ? rawPapers : [rawPapers];
-  const currentPaper = papers[activePaperIdx] || papers[0] || {};
-  const sections = currentPaper.sections || currentPaper.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [currentPaper]);
+  const currentPaper = papers[0] || {};
 
-  // Collect all questions across all sections and assign categories
-  const allQuestions: Array<{ q: any; sIdx: number; qIdx: number; sectionName: string; category: string }> = [];
+  // Collect and deduplicate all questions across all paper sets
+  const seenQuestionTexts = new Set<string>();
+  const allQuestions: Array<{ q: any; pIdx: number; sIdx: number; qIdx: number; sectionName: string; category: string }> = [];
 
-  if (Array.isArray(sections)) {
-    sections.forEach((sec: any, sIdx: number) => {
-      const secName = sec.section_name || sec.title || `Section ${sIdx + 1}`;
-      if (Array.isArray(sec.questions)) {
-        sec.questions.forEach((q: any, qIdx: number) => {
-          const cat = getQuestionCategory(q, secName);
-          allQuestions.push({ q, sIdx, qIdx, sectionName: secName, category: cat });
-        });
-      }
-    });
-  }
+  papers.forEach((paper: any, pIdx: number) => {
+    const sections = paper?.sections || paper?.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [paper]);
+    if (Array.isArray(sections)) {
+      sections.forEach((sec: any, sIdx: number) => {
+        const secName = sec.section_name || sec.title || `Section ${sIdx + 1}`;
+        if (Array.isArray(sec.questions)) {
+          sec.questions.forEach((q: any, qIdx: number) => {
+            const rawText = q.question_text || q.question || '';
+            const cleanKey = cleanQuestionText(rawText)
+              .replace(/\[case study passage set \d+\]/gi, '')
+              .replace(/\[case study passage\]/gi, '')
+              .trim()
+              .toLowerCase();
+
+            if (cleanKey && !seenQuestionTexts.has(cleanKey)) {
+              seenQuestionTexts.add(cleanKey);
+              const cat = getQuestionCategory(q, secName);
+              const cleanedQ = {
+                ...q,
+                question_text: (q.question_text || q.question || '').replace(/\[case study passage set \d+\]\s*/gi, '').trim()
+              };
+              allQuestions.push({ q: cleanedQ, pIdx, sIdx, qIdx, sectionName: secName, category: cat });
+            }
+          });
+        }
+      });
+    }
+  });
 
   const categories = ['All', 'MCQ', 'Short Answer', 'Long Answer', 'Fill in Blanks', 'True/False'];
   const filteredQuestions = selectedCategory === 'All'
@@ -124,37 +141,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
 
   return (
     <div className="space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
-      {/* Multiple Paper Sets Selector Bar */}
-      {papers.length > 1 && (
-        <div className="flex flex-wrap items-center gap-2 p-3 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs">
-          <span className="text-xs font-mono font-black text-indigo-900 uppercase tracking-wider px-2">
-            📋 SELECT EXAMINATION SET ({papers.length} SETS AVAILABLE):
-          </span>
-          {papers.map((p: any, pIdx: number) => {
-            const isSel = activePaperIdx === pIdx;
-            const setLabel = p.paper_title || p.title || `Set ${pIdx + 1} Examination Paper`;
-            return (
-              <button
-                key={pIdx}
-                type="button"
-                onClick={() => {
-                  setActivePaperIdx(pIdx);
-                  setSelectedCategory('All');
-                  setSelectedOptions({});
-                  setShowAnswers({});
-                }}
-                className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
-                  isSel
-                    ? 'bg-indigo-600 text-white shadow-md scale-105'
-                    : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
-                }`}
-              >
-                {setLabel}
-              </button>
-            );
-          })}
-        </div>
-      )}
+      {/* Header */}
 
       {/* Header */}
       <div className="border-b border-slate-100 pb-4 space-y-2">
