@@ -200,10 +200,10 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             const qKey = `${activePaperIdx}-${sIdx}-${qIdx}`;
             const isAnswerVisible = showAnswers[qKey];
 
-            const modelAnswer = q.model_answer || q.answer || '';
+            const modelAnswer = q.model_answer || q.marking_scheme_answer || q.solution || q.detailed_answer || q.answer || '';
             const correctOption = (typeof q.correct_option === 'string' && q.correct_option) ||
                                  (typeof q.correct_answer === 'string' && q.correct_answer && q.correct_answer.length < 120 ? q.correct_answer : '');
-            const explanation = q.explanation || q.marking_scheme || q.marking_scheme_solution || '';
+            const explanation = q.explanation || q.marking_scheme_answer || q.marking_scheme || q.marking_scheme_solution || '';
             const keyMarkingPoints = q.key_marking_points || q.value_points || '';
             const rubric = q.rubric || null;
 
