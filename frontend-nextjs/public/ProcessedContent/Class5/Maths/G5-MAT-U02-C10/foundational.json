@@ -1,9 +1,12 @@
 {
   "chapter_number": 10,
-  "chapter_title": "Perimeter and Area",
+  "chapter_title": "Racing Seconds",
+  "unit": "U10",
+  "chapter_id": "G5-MAT-U02-C10",
+  "summary": "Exhaustive NCERT overview and foundational learning modules for Class 5 Maths Chapter 10 (Racing Seconds).",
+  "description": "Comprehensive NCERT curriculum study modules covering core theory, key concepts, vocabulary, and problem statements for Class 5 Maths Chapter 10.",
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U02-C10",
   "textbook_metadata": {
     "curriculum_framework": "NCF-SE 2023 / NEP 2020",
     "grade": "Class 5",
@@ -27,6 +30,24 @@
         "definition": "The number of times a shape looks identical to its original position during a complete 360-degree rotation.",
         "chapter_context": "Chapter 10: Symmetrical Designs",
         "source": "eemm110.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Sexagesimal System (Base-60)",
+        "definition": "A numeral system with 60 as its base, used for measuring time (1 hour = 60 minutes, 1 minute = 60 seconds).",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Elapsed Time / Duration",
+        "definition": "The total amount of time that passes from the start of an event to its conclusion.",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
       }
     },
     {
@@ -60,12 +81,56 @@
       }
     },
     {
+      "category": "definitions",
+      "item": {
+        "concept_defined": "Sexagesimal Conversion Identity",
+        "formal_definition": "The standard conversion rule where 1 hour = 60 minutes = 3,600 seconds, and 1 minute = 60 seconds.",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
       "category": "concepts",
       "item": {
         "title": "Reflectional & Rotational Symmetry Orders",
         "description": "Analyzing 2D figures and block print motifs for mirror line symmetry and quarter-turn (90°) or half-turn (180°) rotational invariance.",
         "chapter_context": "Chapter 10: Symmetrical Designs",
         "source": "eemm110.pdf"
+      }
+    },
+    {
+      "category": "concepts",
+      "item": {
+        "title": "Sexagesimal Base-60 Time Calculations",
+        "description": "Tracking elapsed time durations and converting between seconds, minutes, and hours using base-60 regrouping rules.",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "rules",
+      "item": {
+        "rule_name": "24-Hour Railway Time Conversion Rule",
+        "rule_statement": "To convert PM times on a 12-hour clock to 24-hour time, add 12 to the hour value (e.g., 9:45 PM + 12:00 = 21:45 hours).",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "rules",
+      "item": {
+        "rule_name": "Cross-Midnight Duration Rule",
+        "rule_statement": "To calculate elapsed time across midnight, add the remaining time until 24:00 to the morning arrival time.",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "symbols_notation",
+      "item": {
+        "symbol_or_notation": "AM / PM",
+        "meaning": "Ante Meridiem (before noon) / Post Meridiem (after noon) 12-hour time designators.",
+        "chapter_context": "Chapter 12: Racing Seconds"
       }
     },
     {
@@ -199,6 +264,68 @@
             "conversion": "1 Full Turn = 360°; 1/2 Turn = 180°; 1/4 Turn = 90°"
           }
         ]
+      }
+    },
+    {
+      "category": "correction_editing_formatting_exercises",
+      "item": {
+        "exercise_id": "CE_006",
+        "category": "Railway Time Formatting",
+        "incorrect_statement_or_expression": "9:45 PM on a 24-hour clock is written as 09:45 hours.",
+        "error_type": "Omitted PM 12-hour addition rule",
+        "corrected_statement_or_expression": "9:45 PM on a 24-hour clock is written as 21:45 hours.",
+        "rule_explanation": "To convert PM hours to 24-hour format, add 12 to the hour value (9 + 12 = 21).",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "scrambled_tile_sets",
+      "item": {
+        "set_id": "ST_010",
+        "type": "Equation Unscrambling",
+        "scrambled_tiles": [
+          "1",
+          "Hour",
+          "=",
+          "60",
+          "Minutes",
+          "=",
+          "3,600",
+          "Seconds"
+        ],
+        "unscrambled_correct_sequence": "1 Hour = 60 Minutes = 3,600 Seconds",
+        "rule_or_concept": "Sexagesimal Time Conversion Rule",
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "classification_and_differentiation_matrices",
+      "item": {
+        "matrix_id": "DM_004",
+        "concept_pair_or_category": "12-Hour AM/PM vs. 24-Hour Railway Clock",
+        "dimension_1_name": "12-Hour Clock System",
+        "dimension_2_name": "24-Hour Railway Clock System",
+        "comparison_points": [
+          {
+            "feature": "Format Display",
+            "dimension_1_val": "Uses numbers 1 to 12 with AM/PM designators.",
+            "dimension_2_val": "Uses continuous 4-digit hours 00:00 to 23:59."
+          },
+          {
+            "feature": "Evening / PM Representation",
+            "dimension_1_val": "9:45 PM",
+            "dimension_2_val": "21:45 hours (9:45 + 12:00)"
+          },
+          {
+            "feature": "Primary Real-World Usage",
+            "dimension_1_val": "Wall clocks, wristwatches, daily conversation.",
+            "dimension_2_val": "Railway timetables, airline schedules, military operations."
+          }
+        ],
+        "chapter_context": "Chapter 12: Racing Seconds",
+        "source": "eemm112.pdf"
       }
     }
   ]

@@ -1,9 +1,12 @@
 {
   "chapter_number": 12,
-  "chapter_title": "Volume and Capacity",
+  "chapter_title": "Maps and Locations",
+  "unit": "U12",
+  "chapter_id": "G5-MAT-U01-C12",
+  "summary": "Exhaustive NCERT overview and foundational learning modules for Class 5 Maths Chapter 12 (Maps and Locations).",
+  "description": "Comprehensive NCERT curriculum study modules covering core theory, key concepts, vocabulary, and problem statements for Class 5 Maths Chapter 12.",
   "grade": "5",
   "subject": "Maths",
-  "chapter_id": "G5-MAT-U01-C12",
   "textbook_metadata": {
     "curriculum_framework": "NCF-SE 2023 / NEP 2020",
     "grade": "Class 5",
@@ -27,6 +30,24 @@
         "definition": "The total amount of time that passes from the start of an event to its conclusion.",
         "chapter_context": "Chapter 12: Racing Seconds",
         "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Cartesian Coordinate Pair (x, y)",
+        "definition": "A pair of numbers defining the exact position of a point on a grid relative to a horizontal x-axis and vertical y-axis.",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
+      }
+    },
+    {
+      "category": "mathematical_vocabulary",
+      "item": {
+        "term": "Taxicab Distance",
+        "definition": "The distance between two points on a grid measured strictly along horizontal and vertical grid lines.",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
       }
     },
     {
@@ -60,12 +81,30 @@
       }
     },
     {
+      "category": "definitions",
+      "item": {
+        "concept_defined": "Grid Coordinate System",
+        "formal_definition": "A two-dimensional mapping layout where positions are specified using ordered pairs (x, y) relative to a fixed origin (0, 0).",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
+      }
+    },
+    {
       "category": "concepts",
       "item": {
         "title": "Sexagesimal Base-60 Time Calculations",
         "description": "Tracking elapsed time durations and converting between seconds, minutes, and hours using base-60 regrouping rules.",
         "chapter_context": "Chapter 12: Racing Seconds",
         "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "concepts",
+      "item": {
+        "title": "Cartesian Grid Positioning & Map Scale Translation",
+        "description": "Plotting positions via ordered pairs (x, y) and converting map centimetre distances to ground kilometre distances.",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
       }
     },
     {
@@ -87,11 +126,41 @@
       }
     },
     {
+      "category": "formulas",
+      "item": {
+        "formula_name": "Taxicab Grid Distance Formula",
+        "expression": "Distance = |x2 - x1| + |y2 - y1|",
+        "derived_forms": [
+          "Grid Blocks = Horizontal Shift + Vertical Shift"
+        ],
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
+      }
+    },
+    {
+      "category": "symbols_notation",
+      "item": {
+        "symbol_or_notation": "(x, y)",
+        "meaning": "Cartesian grid coordinate pair (x = horizontal column, y = vertical row).",
+        "chapter_context": "Chapter 14: Maps and Locations"
+      }
+    },
+    {
       "category": "symbols_notation",
       "item": {
         "symbol_or_notation": "AM / PM",
         "meaning": "Ante Meridiem (before noon) / Post Meridiem (after noon) 12-hour time designators.",
         "chapter_context": "Chapter 12: Racing Seconds"
+      }
+    },
+    {
+      "category": "relationships",
+      "item": {
+        "relationship_name": "Proportional Map Scale Ratio Translation",
+        "expression_or_rule": "Ground Distance (km) = Map Distance (cm) × Scale Factor (km/cm)",
+        "description": "Linear map measurements in centimetres scale proportionally to real-world ground distances in kilometres.",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
       }
     },
     {
@@ -238,6 +307,19 @@
         "rule_explanation": "To convert PM hours to 24-hour format, add 12 to the hour value (9 + 12 = 21).",
         "chapter_context": "Chapter 12: Racing Seconds",
         "source": "eemm112.pdf"
+      }
+    },
+    {
+      "category": "correction_editing_formatting_exercises",
+      "item": {
+        "exercise_id": "CE_010",
+        "category": "Grid Coordinate Formatting",
+        "incorrect_statement_or_expression": "A point at 4 units East and 3 units North is written as (y=3, x=4).",
+        "error_type": "Reversed standard Cartesian coordinate order (y, x) instead of (x, y)",
+        "corrected_statement_or_expression": "A point at 4 units East and 3 units North is written as (4, 3).",
+        "rule_explanation": "Standard Cartesian grid coordinates are always written as (x, y), with horizontal column x first and vertical row y second.",
+        "chapter_context": "Chapter 14: Maps and Locations",
+        "source": "eemm114.pdf"
       }
     },
     {
