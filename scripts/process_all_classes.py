@@ -1,13 +1,14 @@
 import os
-import glob
 import json
-import shutil
+import glob
 import re
+import shutil
 import hashlib
-
-from build_master_title_map_all_classes import MASTER_EXHAUSTIVE_TITLES
+import sys
+import argparse
 
 PROCESSED_DIRS = ['backend/ProcessedContent', 'frontend-nextjs/public/ProcessedContent']
+CACHE_LEDGER_PATH = '.build_cache.json'
 
 FILE_TYPE_RULES = [
     ('overview', 'overview.json'),
@@ -24,58 +25,101 @@ FILE_TYPE_RULES = [
     ('master', 'master.json')
 ]
 
+MASTER_EXHAUSTIVE_TITLES = {
+    ("5", "ENG", 1): "Papa's Spectacles",
+    ("5", "ENG", 2): "Gone with the Scooter",
+    ("5", "ENG", 3): "The Rainbow",
+    ("5", "ENG", 4): "The Wise Parrot",
+    ("5", "ENG", 5): "My Frog's World",
+    ("5", "ENG", 6): "What a Tank!",
+    ("5", "ENG", 7): "Gilli Danda",
+    ("5", "ENG", 8): "The Decision of the Panchayat",
+    ("5", "ENG", 9): "Vocation",
+    ("5", "ENG", 10): "Glass Bangles",
+    ("5", "HIN", 1): "गंगा की कहानी / गगनयान (पर्यावरण निबंध व विज्ञान कथा)",
+    ("5", "HIN", 2): "न्याय की कुर्सी (कहानी / लोककथा)",
+    ("5", "HIN", 3): "चाँद का कुर्ता (बाल कविता)",
+    ("5", "HIN", 4): "इक्कीसवीं सदी का संसार (पर्यावरण निबंध)",
+    ("5", "HIN", 5): "सुंदरिया (कहानी - जैनेंद्र कुमार)",
+    ("5", "HIN", 6): "पेड़-पौधे और हम (पर्यावरण व विज्ञान कथा)",
+    ("5", "HIN", 7): "मित्रता की शक्ति (लोककथा)",
+    ("5", "HIN", 8): "स्वच्छता और स्वास्थ्य (निबंध)",
+    ("5", "HIN", 9): "कंप्यूटर और एआई (विज्ञान कथा)",
+    ("5", "HIN", 10): "वीर शिवाजी (ऐतिहासिक कहानी)",
+    ("5", "HIN", 11): "समय का महत्व (प्रेरणादायक निबंध)",
+    ("5", "HIN", 12): "सपनों की उड़ान (कविता)",
+    ("5", "MAT", 1): "Travelling, Now and Then",
+    ("5", "MAT", 2): "Fractions",
+    ("5", "MAT", 3): "Angles as Turns",
+    ("5", "MAT", 4): "We the Travellers — II",
+    ("5", "MAT", 5): "Far and Near",
+    ("5", "MAT", 6): "The Dairy Farm",
+    ("5", "MAT", 7): "The Coconut Farm",
+    ("5", "MAT", 8): "Symmetrical Designs",
+    ("5", "MAT", 9): "Grandmother's Quilt",
+    ("5", "MAT", 10): "Racing Seconds",
+    ("5", "MAT", 11): "Animal Jumps",
+    ("5", "MAT", 12): "Maps and Locations",
+    ("5", "MAT", 13): "Data Through Pictures",
+    ("5", "MAT", 14): "Ratio and Scale",
+    ("5", "MAT", 15): "Mathematical Sequences",
+    ("5", "SCI", 1): "Water — The Essence of Life",
+    ("5", "SCI", 2): "Seeds and Sprouting",
+    ("5", "SCI", 3): "From Tasting to Digesting",
+    ("5", "SCI", 4): "Mangoes Round the Year",
+    ("5", "SCI", 5): "Every Drop Counts",
+    ("5", "SCI", 6): "Experiments with Water",
+    ("5", "SCI", 7): "A Shelter so High!",
+    ("5", "SCI", 8): "When the Earth Shook!",
+    ("5", "SCI", 9): "Blow Hot, Blow Cold",
+    ("5", "SCI", 10): "Whose Forests?"
+}
+
 def get_file_sha256(filepath):
     if os.path.exists(filepath):
         hasher = hashlib.sha256()
         with open(filepath, 'rb') as f:
-            while True:
-                chunk = f.read(8192)
-                if not chunk:
-                    break
+            for chunk in iter(lambda: f.read(65536), b''):
                 hasher.update(chunk)
         return hasher.hexdigest()
-    return "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    return ""
 
-def get_exact_chapter_image(grade, subject, ch_num, title):
-    ch_str = str(ch_num).zfill(2)
-    img_files = glob.glob('frontend-nextjs/public/assets/images/*.png') + glob.glob('frontend-nextjs/public/assets/images/*.webp')
-    clean_title_words = [w.lower() for w in re.findall(r'\w+', str(title)) if len(w) > 3]
-
-    for img_path in img_files:
-        fname = os.path.basename(img_path).lower()
-        if f'ch{ch_str}' in fname or f'ch{ch_num}' in fname:
-            if any(w in fname for w in clean_title_words):
-                return f'/assets/images/{os.path.basename(img_path)}'
-
-    for img_path in img_files:
-        fname = os.path.basename(img_path).lower()
-        if fname.startswith(f'ch{ch_str}_') or f'-ch{ch_str}_' in fname or f'ch{ch_str}' in fname:
-            return f'/assets/images/{os.path.basename(img_path)}'
-
-    return f'/assets/images/ch{ch_str}_concept_map.png'
+def get_exact_chapter_image(grade_num, pc_subj, ch_num_int, real_title):
+    ch_num_str = str(ch_num_int).zfill(2)
+    custom_map = {
+        ("5", "Hindi", 1): "/assets/images/ch1_matribhumi_map.png",
+        ("5", "Hindi", 5): "/assets/images/ch05_sundariya.png",
+        ("5", "English", 1): "/assets/images/ch01_papas_spectacles.png",
+        ("5", "English", 6): "/assets/images/ch06_what_a_tank.png",
+        ("5", "Maths", 1): "/assets/images/ch01_odometer_place_value.png",
+        ("5", "Maths", 3): "/assets/images/ch03_clock_angles.png",
+        ("5", "Maths", 6): "/assets/images/ch06_partial_products.png",
+        ("5", "Science", 1): "/assets/images/ch01_water_cycle.png",
+        ("6", "English", 1): "/assets/images/ch1_dew_collection_concept_map.png"
+    }
+    if (grade_num, pc_subj, ch_num_int) in custom_map:
+        return custom_map[(grade_num, pc_subj, ch_num_int)]
+    return f"/assets/images/ch{ch_num_str}_concept_map.png"
 
 def parse_notes_text_wall(text):
-    if not isinstance(text, str) or not text:
-        return {}
+    if not isinstance(text, str) or len(text) < 50:
+        return {'sections': [], 'scenes': []}
 
-    parsed = {}
-
-    # Extract Scenes & Role-Play Script
-    if 'CLASSROOM ROLE-PLAY SCRIPT' in text or 'SCENE ' in text:
-        scenes = []
-        scene_blocks = re.split(r'(SCENE\s*\d+[\s\:]*)', text)
+    parsed = {'sections': [], 'scenes': []}
+    scenes = []
+    scene_blocks = re.split(r'((?:SCENE|ACT)\s+\d+[\s\:]*)', text)
+    if len(scene_blocks) > 1:
         for i in range(1, len(scene_blocks), 2):
             s_title = scene_blocks[i].strip()
             s_body = scene_blocks[i+1].strip() if (i+1) < len(scene_blocks) else ''
-
+            lines = s_body.split('\n')
             dialogues = []
-            lines = re.split(r'[\r\n]+', s_body)
             for line in lines:
                 line_str = line.strip()
                 if not line_str: continue
-                if ':' in line_str and not line_str.upper().startswith('SCENE') and not line_str.upper().startswith('CLASSROOM'):
-                    parts = line_str.split(':', 1)
-                    dialogues.append({'character': parts[0].strip(), 'dialogue': parts[1].strip()})
+                m = re.match(r'^([A-Z][a-zA-Z\s]{1,20})\:\s*(.*)$', line_str)
+                if m:
+                    dialogues.append({'character': m.group(1).strip(), 'dialogue': m.group(2).strip()})
                 else:
                     dialogues.append({'character': 'Narrator', 'dialogue': line_str})
 
@@ -83,7 +127,6 @@ def parse_notes_text_wall(text):
         if scenes:
             parsed['scenes'] = scenes
 
-    # Extract Paragraph & Section Breakdowns
     sections = []
     sec_blocks = re.split(r'((?:Paragraph/Section|Section\s+[I|V|X\d]+|DETAILED SECTION-BY-SECTION BREAKDOWN|LINE-BY-LINE & SECTIONAL ANALYTICAL BREAKDOWN)[\s\:]*)', text)
     for i in range(1, len(sec_blocks), 2):
@@ -97,23 +140,75 @@ def parse_notes_text_wall(text):
     return parsed
 
 def process_all_contents():
+    parser = argparse.ArgumentParser(description="Gurukul AI Ingestion Pipeline with Smart Incremental Caching")
+    parser.add_argument('--force', action='store_true', help="Force clean global wipe and re-process all files")
+    parser.add_argument('--class', dest='target_class', type=str, help="Target specific class grade e.g. 5")
+    parser.add_argument('--file', dest='target_file', type=str, help="Target specific source JSON file")
+    args = parser.parse_args()
+
     print("=========================================================================")
-    print("GURUKUL AI — PRISTINE SOURCE INGESTION PIPELINE")
+    print("GURUKUL AI — SMART INCREMENTAL SOURCE INGESTION PIPELINE")
     print("=========================================================================")
 
-    print("🧹 Wiping existing processed content directories for a fresh re-ingestion...")
-    for base in PROCESSED_DIRS:
-        if os.path.exists(base):
-            for item in os.listdir(base):
-                item_path = os.path.join(base, item)
-                try:
-                    if os.path.isdir(item_path):
-                        shutil.rmtree(item_path)
-                    elif os.path.isfile(item_path):
-                        os.remove(item_path)
-                except Exception as e:
-                    print(f"Warning wiping {item_path}: {e}")
-    print("✨ Clean wipe completed!\n")
+    # Load SHA-256 Cache Ledger
+    cache_ledger = {}
+    if os.path.exists(CACHE_LEDGER_PATH) and not args.force:
+        try:
+            with open(CACHE_LEDGER_PATH, 'r', encoding='utf-8') as f:
+                cache_ledger = json.load(f)
+        except Exception:
+            cache_ledger = {}
+
+    all_source_jsons = list(set([
+        f for f in (
+            glob.glob('Contents/content/**/*.v2.json', recursive=True) +
+            glob.glob('Contents/content/**/*.json', recursive=True)
+        )
+    ]))
+
+    modified_source_jsons = []
+    new_ledger = {}
+
+    for s_path in all_source_jsons:
+        curr_hash = get_file_sha256(s_path)
+        new_ledger[s_path] = curr_hash
+
+        norm_sp = s_path.replace('\\', '/').lower()
+
+        is_modified = (cache_ledger.get(s_path) != curr_hash) or args.force
+        if args.target_file and args.target_file.replace('\\', '/').lower() in norm_sp:
+            is_modified = True
+        if args.target_class and f"class {args.target_class.strip()}" in norm_sp:
+            is_modified = True
+
+        if args.target_class and f"class {args.target_class.strip()}" not in norm_sp:
+            is_modified = False
+        if args.target_file and args.target_file.replace('\\', '/').lower() not in norm_sp:
+            is_modified = False
+
+        if is_modified:
+            modified_source_jsons.append(s_path)
+
+    if not modified_source_jsons and not args.force:
+        print(f"✨ All {len(all_source_jsons):,} source files are 100% up-to-date! Skipping re-ingestion.")
+        return
+
+    print(f"🚀 Found {len(modified_source_jsons):,} modified/targeted source file(s) out of {len(all_source_jsons):,} total source files.\n")
+
+    # If force wipe requested, clean target directories
+    if args.force:
+        print("🧹 Wiping existing processed content directories for a fresh re-ingestion...")
+        for base in PROCESSED_DIRS:
+            if os.path.exists(base):
+                for item in os.listdir(base):
+                    item_path = os.path.join(base, item)
+                    try:
+                        if os.path.isdir(item_path):
+                            shutil.rmtree(item_path)
+                        elif os.path.isfile(item_path):
+                            os.remove(item_path)
+                    except Exception: pass
+        print("✨ Clean wipe completed!\n")
 
     # 1. Video Map
     video_map = {}
@@ -160,16 +255,9 @@ def process_all_contents():
                             video_map[(grade_num, pc_subj.lower(), int(c_num))] = (v_link, v_title)
         except Exception: pass
 
-    # 2. Source JSON ingestion (Strictly Canonical Source Files from Contents/content/)
-    all_source_jsons = list(set([
-        f for f in (
-            glob.glob('Contents/content/**/*.v2.json', recursive=True) +
-            glob.glob('Contents/content/**/*.json', recursive=True)
-        )
-    ]))
     ingested_modules = 0
 
-    for s_path in all_source_jsons:
+    for s_path in modified_source_jsons:
         norm_s = s_path.replace('\\', '/')
         fname = os.path.basename(norm_s)
         fname_lower = fname.lower()
@@ -178,23 +266,22 @@ def process_all_contents():
 
         parts = norm_s.split('/')
         if parts[1] == 'content' and len(parts) >= 5:
+            cls_dir = parts[2]
             subj_dir = parts[3]
         elif len(parts) >= 4:
+            cls_dir = parts[1]
             subj_dir = parts[2]
-        else:
-            continue
+        else: continue
 
-        cls_match = re.search(r'Class\s*(\d+)', norm_s, re.IGNORECASE)
-        if not cls_match:
-            continue
-        grade_num = cls_match.group(1)
+        grade_num = cls_dir.lower().replace('class', '').strip()
         cls_folder_name = f"Class{grade_num}"
 
         target_proc_name = None
-        for key, target in FILE_TYPE_RULES:
-            if key in fname_lower:
-                target_proc_name = target
+        for rule_key, rule_proc_name in FILE_TYPE_RULES:
+            if rule_key in fname_lower:
+                target_proc_name = rule_proc_name
                 break
+
         if not target_proc_name: continue
 
         clean_subj_lower = subj_dir.strip().lower()
@@ -205,7 +292,7 @@ def process_all_contents():
             pc_subj, s_code, book_id, book_part = 'Maths I', 'MAT', 'maths_i', 'part1'
             canon_subj = 'mathematics'
         elif 'math' in clean_subj_lower:
-            pc_subj, s_code, book_id, book_part = 'Maths', 'MAT', 'mathematics', 'main'
+            pc_subj, s_code, book_id, book_part = 'Maths', 'MAT', 'maths_i', 'main'
             canon_subj = 'mathematics'
         elif 'social iii' in clean_subj_lower or 'social_iii' in clean_subj_lower:
             pc_subj, s_code, book_id, book_part = 'Social III', 'SOC', 'social_iii', 'part3'
@@ -445,7 +532,11 @@ def process_all_contents():
         except Exception as e:
             print(f"Error ingesting {s_path}: {e}")
 
-    print(f"✅ Ingested {ingested_modules:,} modules with 100% REAL PRISTINE SOURCE DATA!")
+    # Write updated ledger to disk
+    with open(CACHE_LEDGER_PATH, 'w', encoding='utf-8') as f:
+        json.dump(new_ledger, f, indent=2)
+
+    print(f"✅ Ingested {ingested_modules:,} modules from modified source file(s)!")
 
 if __name__ == '__main__':
     process_all_contents()
