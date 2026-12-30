@@ -218,9 +218,17 @@ def process_all_contents():
         norm_f = fpath.replace('\\', '/')
         parts = norm_f.split('/')
         if len(parts) < 3: continue
-        cls_dir = parts[1]
-        subj_dir = parts[2]
+
+        cls_dirs = [p for p in parts if 'class' in p.lower() and p.lower() != 'classification']
+        if not cls_dirs: continue
+        cls_dir = cls_dirs[0]
         grade_num = cls_dir.lower().replace('class', '').strip()
+
+        try:
+            cls_idx = parts.index(cls_dir)
+            subj_dir = parts[cls_idx + 1] if cls_idx + 1 < len(parts) else parts[2]
+        except Exception:
+            subj_dir = parts[2]
 
         clean_subj_lower = subj_dir.strip().lower()
         if 'maths ii' in clean_subj_lower or 'maths_ii' in clean_subj_lower: pc_subj = 'Maths II'
@@ -252,7 +260,14 @@ def process_all_contents():
                         v_link = ch.get('video_link') or ch.get('video_url')
                         v_title = ch.get('video_title') or ch.get('chapter_title')
                         if c_num and v_link and str(v_link).startswith('http'):
-                            video_map[(grade_num, pc_subj.lower(), int(c_num))] = (v_link, v_title)
+                            s_key = pc_subj.lower()
+                            video_map[(grade_num, s_key, int(c_num))] = (v_link, v_title)
+                            if 'math' in s_key:
+                                video_map[(grade_num, 'maths', int(c_num))] = (v_link, v_title)
+                                video_map[(grade_num, 'mathematics', int(c_num))] = (v_link, v_title)
+                            if 'soc' in s_key:
+                                video_map[(grade_num, 'social', int(c_num))] = (v_link, v_title)
+                                video_map[(grade_num, 'social_science', int(c_num))] = (v_link, v_title)
         except Exception: pass
 
     ingested_modules = 0
