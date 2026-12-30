@@ -40,6 +40,7 @@ function shuffleOptions(options: string[]) {
 }
 
 export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
+  const [activePaperIdx, setActivePaperIdx] = useState<number>(0);
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
   const [showAnswers, setShowAnswers] = useState<Record<string, boolean>>({});
@@ -90,8 +91,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
   const rawPapers = chData.question_papers || chData.papers || chData.questions || data.question_papers || data.papers || (Array.isArray(data) ? data : [data]);
   const papers = Array.isArray(rawPapers) ? rawPapers : [rawPapers];
-  const activePaperIdx = 0;
-  const currentPaper = papers[activePaperIdx] || {};
+  const currentPaper = papers[activePaperIdx] || papers[0] || {};
   const sections = currentPaper.sections || currentPaper.question_banks || (Array.isArray(chData.sections) ? chData.sections : Array.isArray(data.sections) ? data.sections : [currentPaper]);
 
   // Collect all questions across all sections and assign categories
@@ -124,6 +124,38 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
 
   return (
     <div className="space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
+      {/* Multiple Paper Sets Selector Bar */}
+      {papers.length > 1 && (
+        <div className="flex flex-wrap items-center gap-2 p-3 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs">
+          <span className="text-xs font-mono font-black text-indigo-900 uppercase tracking-wider px-2">
+            📋 SELECT EXAMINATION SET ({papers.length} SETS AVAILABLE):
+          </span>
+          {papers.map((p: any, pIdx: number) => {
+            const isSel = activePaperIdx === pIdx;
+            const setLabel = p.paper_title || p.title || `Set ${pIdx + 1} Examination Paper`;
+            return (
+              <button
+                key={pIdx}
+                type="button"
+                onClick={() => {
+                  setActivePaperIdx(pIdx);
+                  setSelectedCategory('All');
+                  setSelectedOptions({});
+                  setShowAnswers({});
+                }}
+                className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+                  isSel
+                    ? 'bg-indigo-600 text-white shadow-md scale-105'
+                    : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                }`}
+              >
+                {setLabel}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {/* Header */}
       <div className="border-b border-slate-100 pb-4 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-4">
