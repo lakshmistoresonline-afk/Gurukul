@@ -1546,19 +1546,19 @@ function resolveChapterTitle(grade: string, subjectCode: string, chapterNum: num
     if (subjectCode === 'MAT') {
       const matTitles = [
         "Travelling, Now and Then", "Fractions", "Angles as Turns",
-        "Shapes and Spatial Understanding", "Numbers and Operations", "Multiplication and Division",
-        "Shapes and Patterns", "Weight and Capacity", "Coconut Farm",
-        "Symmetrical Designs", "Grandmother's Quilt", "Racing Seconds",
-        "Animal Jumps", "Maps and Locations", "Data Through Pictures"
+        "We the Travellers — II", "Far and Near", "The Dairy Farm",
+        "The Coconut Farm", "Symmetrical Designs", "Grandmother's Quilt",
+        "Racing Seconds", "Animal Jumps", "Maps and Locations",
+        "Data Through Pictures", "Ratio and Scale", "Mathematical Sequences"
       ];
       if (matTitles[chapterNum - 1]) return matTitles[chapterNum - 1];
     }
     if (subjectCode === 'SCI') {
       const sciTitles = [
-        "Earth — Our Shared Home", "Journey of a River", "The Mystery of Food",
-        "Our School — A Happy Place", "Our Vibrant Country", "Some Unique Places",
-        "Energy — How Things Work", "Clothes — How Things Are Made", "Rhythms of Nature",
-        "Science in Daily Life"
+        "Water — The Essence of Life", "Seeds and Sprouting", "From Tasting to Digesting",
+        "Mangoes Round the Year", "Every Drop Counts", "Experiments with Water",
+        "A Shelter so High!", "When the Earth Shook!", "Blow Hot, Blow Cold",
+        "Whose Forests?"
       ];
       if (sciTitles[chapterNum - 1]) return sciTitles[chapterNum - 1];
     }
