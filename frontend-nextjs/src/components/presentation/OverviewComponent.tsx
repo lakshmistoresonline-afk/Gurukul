@@ -71,21 +71,16 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
 
   const masterLink = (masterVideoLinks as Record<string, string>)[lookupKey] || (masterVideoLinks as Record<string, string>)[`G${gNum}-${subjCode}-${chData.unit || 'U01'}-C${chNumStr}`] || '';
 
-  let rawVideo = (chData.video_url && chData.video_url.includes('notebooklm.link.google'))
-    ? chData.video_url
-    : (chData.video_link && chData.video_link.includes('notebooklm.link.google'))
-    ? chData.video_link
-    : masterLink;
-
-  // Filter out any generic homepage / studio template links completely
-  if (rawVideo.includes('studio?') || rawVideo.includes('?grade=') || rawVideo.includes('notebook.google.com')) {
-    rawVideo = masterLink.includes('notebooklm.link.google/') ? masterLink : '';
+  let rawVideo = chData.video_url || chData.video_link || masterLink || '';
+  if (rawVideo.includes('studio?') || rawVideo.includes('?grade=')) {
+    rawVideo = masterLink || '';
   }
 
   const maskedToken = maskVideoUrl(rawVideo);
   const unmaskedUrl = unmaskVideoUrl(maskedToken) || rawVideo;
   const isNotebookLm = isNotebookLmVideo(maskedToken) || rawVideo.includes('notebooklm') || rawVideo.includes('google');
-  const isYoutube = isYoutubeVideo(maskedToken);
+  const isYoutube = isYoutubeVideo(maskedToken) || unmaskedUrl.includes('youtube.com') || unmaskedUrl.includes('youtu.be');
+  const isDirectMp4 = unmaskedUrl.includes('.mp4') || unmaskedUrl.includes('.webm');
 
   const rawImageAsset = chData.image_asset || chData.visual_asset || data.image_asset || null;
 
@@ -210,6 +205,13 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                   className="w-full h-full border-0 rounded-2xl"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
+                />
+              ) : isDirectMp4 ? (
+                <video
+                  controls
+                  controlsList="nodownload"
+                  className="w-full h-full object-contain rounded-2xl"
+                  src={unmaskedUrl}
                 />
               ) : (
                 <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
