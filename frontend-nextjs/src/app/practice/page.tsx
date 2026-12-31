@@ -274,11 +274,11 @@ export default function PracticeArenaPage() {
               <select
                 value={selectedChapterId}
                 onChange={(e) => setSelectedChapterId(e.target.value)}
-                className="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-slate-900 font-mono font-bold focus:outline-none max-w-[280px] truncate cursor-pointer hover:border-teal-400 transition-all"
+                className="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-slate-900 font-bold focus:outline-none max-w-[320px] truncate cursor-pointer hover:border-teal-500 transition-all"
               >
-                {availableChapters.map((ch: any) => (
+                {availableChapters.map((ch: any, idx: number) => (
                   <option key={ch.chapter_id} value={ch.chapter_id}>
-                    {ch.chapter_id}: {ch.chapter_title}
+                    Chapter {ch.chapter_number || idx + 1}: {ch.chapter_title}
                   </option>
                 ))}
               </select>

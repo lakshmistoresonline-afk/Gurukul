@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from '../../lib/firebase';
-import { Bot, Send, Sparkles, BookOpen, Lightbulb, Loader2, Globe, GraduationCap, Calculator, Mic, MicOff, ShieldCheck, Volume2, VolumeX } from 'lucide-react';
+import { Bot, Send, Sparkles, BookOpen, Lightbulb, Loader2, Globe, GraduationCap, Calculator, Mic, MicOff, ShieldCheck, Volume2, VolumeX, RotateCcw } from 'lucide-react';
 import { getCurriculumHierarchy } from '../../lib/curriculumClient';
 import { sendHybridTutorChat } from '../../lib/webLlmClient';
 import { getStudentProgress, syncStudentProgressFromFirestore, getAuthoritativeClassForUser } from '../../lib/studentProgressStore';
@@ -493,6 +493,35 @@ export default function AiTutorPage() {
           >
             {autoSpeak ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
             <span>Auto Voice Read {autoSpeak ? 'ON' : 'OFF'}</span>
+          </button>
+
+          {/* Start New Topic / Clear Chat Action Button */}
+          <button
+            type="button"
+            onClick={() => {
+              const freshMsg: ChatMessage = {
+                id: `welcome-fresh-${Date.now()}`,
+                sender: 'ai',
+                text: "🤖 Welcome to Gurukul AI Universal Tutor! Ask any new question — Science, Math, Python & Coding, World History, or Textbook Lessons!",
+                question: '',
+                grade: selectedGrade,
+                subject: selectedSubject,
+                book: activeBook || 'main',
+                part: activePart || 'main',
+                unit: activeUnit || 'U01',
+                chapter_id: selectedChapterId,
+                mode: 'GENERAL_KNOWLEDGE',
+                model: 'Gurukul AI Universal Tutor'
+              };
+              setNcertChatHistory([freshMsg]);
+              setWorldChatHistory([freshMsg]);
+              setQuestion('');
+            }}
+            className="px-4 py-2 rounded-xl text-xs font-black bg-rose-50 hover:bg-rose-100 text-rose-900 border border-rose-200 transition-all flex items-center gap-1.5 cursor-pointer shadow-2xs hover:scale-105"
+            title="Start a fresh chat topic"
+          >
+            <RotateCcw className="w-4 h-4 text-rose-700" />
+            <span>🧹 Start New Topic</span>
           </button>
         </div>
 
