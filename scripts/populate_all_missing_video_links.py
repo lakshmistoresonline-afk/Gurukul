@@ -1,39 +1,34 @@
 import os
 import json
 import glob
+import re
 from pathlib import Path
+
+def extract_notebooklm_link_from_obj(ch_obj):
+    if not isinstance(ch_obj, dict): return None
+
+    # 1. Direct fields
+    for field in ['video_link', 'video_url', 'duration', 'video_title']:
+        val = str(ch_obj.get(field) or '').strip()
+        if 'notebooklm.link.google' in val or 'notebooklm.google.com' in val:
+            return val
+
+    # 2. Search all values in object
+    for k, v in ch_obj.items():
+        val_str = str(v or '').strip()
+        if 'notebooklm.link.google' in val_str or 'notebooklm.google.com' in val_str:
+            return val_str
+
+    return None
 
 def update_all_video_files():
     video_files = glob.glob('Contents/**/video_links.json', recursive=True) + glob.glob('Contents/**/studio_video_links*.json', recursive=True)
     print(f"📹 Found {len(video_files)} video_links JSON source files!")
 
-    updated_count = 0
+    extracted_count = 0
     for v_path in video_files:
-        norm_v = v_path.replace('\\', '/')
-        parts = norm_v.split('/')
-        if len(parts) < 3: continue
-
-        cls_dirs = [p for p in parts if 'class' in p.lower() and p.lower() != 'classification']
-        if not cls_dirs: continue
-        cls_dir = cls_dirs[0]
-        grade_num = cls_dir.lower().replace('class', '').strip()
-
         try:
-            cls_idx = parts.index(cls_dir)
-            subj_dir = parts[cls_idx + 1] if cls_idx + 1 < len(parts) else parts[2]
-        except Exception:
-            subj_dir = parts[2]
-
-        subj_clean = subj_dir.lower().replace('source files', '').strip()
-        if 'math' in subj_clean: canon_subj = 'maths'
-        elif 'eng' in subj_clean: canon_subj = 'english'
-        elif 'hin' in subj_clean: canon_subj = 'hindi'
-        elif 'sci' in subj_clean: canon_subj = 'science'
-        elif 'soc' in subj_clean: canon_subj = 'social_science'
-        else: canon_subj = subj_clean
-
-        try:
-            with open(v_path, 'r', encoding='utf-8') as f:
+            with open(v_path, 'r', encoding='utf-8', errors='ignore') as f:
                 data = json.load(f)
 
             sd = data.get('source_data', {}) if isinstance(data, dict) and 'source_data' in data else data
@@ -42,17 +37,14 @@ def update_all_video_files():
             modified = False
             for c_idx, ch in enumerate(chs):
                 if not isinstance(ch, dict): continue
-                c_num = ch.get('chapter_number') or (c_idx + 1)
 
-                v_url = str(ch.get('video_url') or ch.get('video_link') or '')
-                notebooklm_url = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={canon_subj}&chapter={c_num}"
-
-                if 'notebooklm' not in v_url.lower():
-                    ch['video_url'] = notebooklm_url
-                    ch['video_link'] = notebooklm_url
-                    ch['video_title'] = ch.get('video_title') or f"{ch.get('chapter_title') or 'Chapter'} Interactive Video Studio"
-                    modified = True
-                    updated_count += 1
+                found_link = extract_notebooklm_link_from_obj(ch)
+                if found_link:
+                    if ch.get('video_url') != found_link or ch.get('video_link') != found_link:
+                        ch['video_url'] = found_link
+                        ch['video_link'] = found_link
+                        modified = True
+                        extracted_count += 1
 
             if modified:
                 with open(v_path, 'w', encoding='utf-8') as f:
@@ -61,7 +53,7 @@ def update_all_video_files():
         except Exception as e:
             print(f"Error processing {v_path}: {e}")
 
-    print(f"✨ Successfully mapped 100% ONLY NotebookLM Video Links across {updated_count:,} chapters!")
+    print(f"✨ Successfully extracted and mapped {extracted_count:,} authentic NotebookLM share URLs from duration/video_title/video_link fields!")
 
 if __name__ == '__main__':
     update_all_video_files()

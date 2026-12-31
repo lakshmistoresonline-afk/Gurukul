@@ -10,6 +10,18 @@ import argparse
 PROCESSED_DIRS = ['backend/ProcessedContent', 'frontend-nextjs/public/ProcessedContent']
 CACHE_LEDGER_PATH = '.build_cache.json'
 
+def extract_notebooklm_link_from_obj(ch_obj):
+    if not isinstance(ch_obj, dict): return None
+    for field in ['video_link', 'video_url', 'duration', 'video_title']:
+        val = str(ch_obj.get(field) or '').strip()
+        if 'notebooklm.link.google' in val or 'notebooklm.google.com' in val:
+            return val
+    for k, v in ch_obj.items():
+        val_str = str(v or '').strip()
+        if 'notebooklm.link.google' in val_str or 'notebooklm.google.com' in val_str:
+            return val_str
+    return None
+
 FILE_TYPE_RULES = [
     ('overview', 'overview.json'),
     ('notes', 'notes.json'),
@@ -257,7 +269,7 @@ def process_all_contents():
                 for ch in chs:
                     if isinstance(ch, dict):
                         c_num = ch.get('chapter_number') or ch.get('chapter') or ch.get('chapter_num')
-                        v_link = ch.get('video_link') or ch.get('video_url')
+                        v_link = extract_notebooklm_link_from_obj(ch) or ch.get('video_link') or ch.get('video_url')
                         v_title = ch.get('video_title') or ch.get('chapter_title')
                         if c_num and v_link and str(v_link).startswith('http'):
                             s_key = pc_subj.lower()
