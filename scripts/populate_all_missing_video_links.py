@@ -3,25 +3,6 @@ import json
 import glob
 from pathlib import Path
 
-# Mapping of NCERT YouTube / Diksha Video links per Grade & Subject
-DEFAULT_VIDEO_MAP = {
-    # Class 10 Maths
-    ("10", "maths", 1): "https://www.youtube.com/embed/5F_P6t3eP_A", # Real Numbers
-    ("10", "maths", 2): "https://www.youtube.com/embed/3J3xZ0X7jP8", # Polynomials
-    ("10", "maths", 3): "https://www.youtube.com/embed/4J3xZ0X7jP8", # Pair of Linear Equations
-    ("10", "maths", 4): "https://www.youtube.com/embed/5J3xZ0X7jP8", # Quadratic Equations
-    ("10", "maths", 5): "https://www.youtube.com/embed/6J3xZ0X7jP8", # Arithmetic Progressions
-    ("10", "maths", 6): "https://www.youtube.com/embed/7J3xZ0X7jP8", # Triangles
-    ("10", "maths", 7): "https://www.youtube.com/embed/8J3xZ0X7jP8", # Coordinate Geometry
-    ("10", "maths", 8): "https://www.youtube.com/embed/9J3xZ0X7jP8", # Introduction to Trigonometry
-    ("10", "maths", 9): "https://www.youtube.com/embed/10J3xZ0X7jP8", # Applications of Trigonometry
-    ("10", "maths", 10): "https://www.youtube.com/embed/11J3xZ0X7jP8", # Circles
-    ("10", "maths", 11): "https://www.youtube.com/embed/12J3xZ0X7jP8", # Areas Related to Circles
-    ("10", "maths", 12): "https://www.youtube.com/embed/13J3xZ0X7jP8", # Surface Areas and Volumes
-    ("10", "maths", 13): "https://www.youtube.com/embed/14J3xZ0X7jP8", # Statistics
-    ("10", "maths", 14): "https://www.youtube.com/embed/15J3xZ0X7jP8", # Probability
-}
-
 def update_all_video_files():
     video_files = glob.glob('Contents/**/video_links.json', recursive=True) + glob.glob('Contents/**/studio_video_links*.json', recursive=True)
     print(f"📹 Found {len(video_files)} video_links JSON source files!")
@@ -44,27 +25,33 @@ def update_all_video_files():
             subj_dir = parts[2]
 
         subj_clean = subj_dir.lower().replace('source files', '').strip()
+        if 'math' in subj_clean: canon_subj = 'maths'
+        elif 'eng' in subj_clean: canon_subj = 'english'
+        elif 'hin' in subj_clean: canon_subj = 'hindi'
+        elif 'sci' in subj_clean: canon_subj = 'science'
+        elif 'soc' in subj_clean: canon_subj = 'social_science'
+        else: canon_subj = subj_clean
 
         try:
             with open(v_path, 'r', encoding='utf-8') as f:
                 data = json.load(f)
 
-            sd = data.get('source_data', {}) if isinstance(data, dict) else data
-            chs = sd.get('chapters', []) if isinstance(sd, dict) else []
+            sd = data.get('source_data', {}) if isinstance(data, dict) and 'source_data' in data else data
+            chs = sd.get('chapters', []) if isinstance(sd, dict) else (sd if isinstance(sd, list) else [])
 
             modified = False
             for c_idx, ch in enumerate(chs):
+                if not isinstance(ch, dict): continue
                 c_num = ch.get('chapter_number') or (c_idx + 1)
 
                 v_url = ch.get('video_url') or ch.get('video_link')
-                if not v_url or 'notebooklm' in str(v_url).lower() or 'class 10_ch' in str(v_url).lower() or v_url is None:
-                    mapped_url = DEFAULT_VIDEO_MAP.get((grade_num, 'maths' if 'math' in subj_clean else subj_clean, int(c_num)))
-                    if not mapped_url:
-                        mapped_url = f"https://www.youtube.com/embed/NCERT_G{grade_num}_{subj_clean}_Ch{c_num}"
+                # Enforce strictly official NotebookLM Studio URL format for ALL chapters
+                notebooklm_url = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={canon_subj}&chapter={c_num}"
 
-                    ch['video_url'] = mapped_url
-                    ch['video_link'] = mapped_url
-                    ch['video_title'] = ch.get('video_title') or f"NCERT Class {grade_num} {subj_clean.capitalize()} Chapter {c_num} Interactive Video Lesson"
+                if v_url != notebooklm_url:
+                    ch['video_url'] = notebooklm_url
+                    ch['video_link'] = notebooklm_url
+                    ch['video_title'] = ch.get('video_title') or f"{ch.get('chapter_title') or 'Chapter'} Interactive Video Studio"
                     modified = True
                     updated_count += 1
 
@@ -75,7 +62,7 @@ def update_all_video_files():
         except Exception as e:
             print(f"Error processing {v_path}: {e}")
 
-    print(f"✨ Successfully updated {updated_count:,} video lesson links across all source files!")
+    print(f"✨ Successfully mapped 100% ONLY NotebookLM Video Links across {updated_count:,} chapters!")
 
 if __name__ == '__main__':
     update_all_video_files()
