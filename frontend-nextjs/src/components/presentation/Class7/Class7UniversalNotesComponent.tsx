@@ -137,19 +137,19 @@ export default React.memo(function Class7UniversalNotesComponent({ data }: Class
           </div>
           {(m1.summary || m1.chapter_executive_summary) && (
             <div className="space-y-1">
-              <h4 className="text-xs font-black uppercase tracking-widest text-indigo-600">Executive Summary</h4>
-              <p className="text-slate-700 text-sm leading-relaxed whitespace-pre-wrap">{renderSafeText(m1.summary || m1.chapter_executive_summary)}</p>
+              <h4 className="text-sm font-black uppercase tracking-widest text-indigo-700">Executive Summary</h4>
+              <p className="text-base sm:text-lg text-slate-800 font-semibold leading-relaxed whitespace-pre-wrap">{renderSafeText(m1.summary || m1.chapter_executive_summary)}</p>
             </div>
           )}
 
           {(Array.isArray(m1.detailed_sections) || Array.isArray(m1.detailed_section_hierarchy)) && (
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h4 className="text-xs font-black uppercase tracking-widest text-indigo-600">Detailed Sections</h4>
+              <h4 className="text-sm font-black uppercase tracking-widest text-indigo-700">Detailed Sections</h4>
               {(m1.detailed_sections || m1.detailed_section_hierarchy).map((ds: any, idx: number) => (
-                <div key={idx} className="p-5 bg-slate-50 border border-slate-100 rounded-2xl space-y-2">
-                  <div className="text-xs font-bold text-indigo-700 uppercase">{ds.section || ds.section_number_title || `Section #${idx + 1}`}</div>
-                  <div className="text-xs text-slate-700 leading-relaxed whitespace-pre-wrap">{renderSafeText(ds.full_notes || ds.full_explanation || ds.notes || ds)}</div>
-                  {ds.margin_boxes_and_in_text_notes && renderSafeText(ds.margin_boxes_and_in_text_notes)}
+                <div key={idx} className="p-6 bg-slate-50 border border-slate-100 rounded-2xl space-y-3">
+                  <div className="text-sm font-black text-indigo-800 uppercase font-mono">{ds.section || ds.section_number_title || `Section #${idx + 1}`}</div>
+                  <div className="text-base sm:text-lg text-slate-800 leading-relaxed font-semibold whitespace-pre-wrap">{renderSafeText(ds.full_notes || ds.full_explanation || ds.notes || ds)}</div>
+                  {ds.margin_boxes_and_in_text_notes && <div className="text-sm font-semibold text-slate-700 pt-1">{renderSafeText(ds.margin_boxes_and_in_text_notes)}</div>}
                 </div>
               ))}
             </div>

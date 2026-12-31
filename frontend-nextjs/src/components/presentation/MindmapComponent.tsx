@@ -66,18 +66,18 @@ export default function MindmapComponent({ data }: MindmapProps) {
                         const details = typeof child === 'object' ? (child.details || child.explanation || child.full_explanation || child.tooltip_popover || '') : '';
 
                         return (
-                          <div key={cIdx} className="p-4 bg-slate-50 border border-slate-100 rounded-2xl space-y-2">
-                            {childTitle && <div className="text-xs font-bold text-indigo-900">{childTitle}</div>}
+                          <div key={cIdx} className="p-5 bg-slate-50 border border-slate-200/90 rounded-2xl space-y-2">
+                            {childTitle && <div className="text-base sm:text-lg font-black text-indigo-950">{childTitle}</div>}
 
                             {details && (
-                              <div className="text-xs text-slate-700 leading-relaxed font-medium">
+                              <div className="text-base sm:text-lg text-slate-800 leading-relaxed font-semibold">
                                 <SafeStructuredCard item={details} />
                               </div>
                             )}
 
                             {/* Key Points / Key Details */}
                             {Array.isArray(child.key_points) && child.key_points.length > 0 && (
-                              <ul className="list-disc list-inside text-xs text-slate-700 space-y-1 pt-1">
+                              <ul className="list-disc list-inside text-base sm:text-lg text-slate-800 font-semibold space-y-1.5 pt-1">
                                 {child.key_points.map((kp: any, kpIdx: number) => (
                                   <li key={kpIdx}>{renderSafeText(kp)}</li>
                                 ))}
