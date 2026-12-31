@@ -10,6 +10,21 @@ interface OverviewProps {
   subject?: string;
 }
 
+function cleanOverviewText(text: any): string {
+  if (!text || typeof text !== 'string') return text || '';
+  return text
+    .replace(/\(\/'[^']+'\)/g, '')
+    .replace(/\/[^\/]{2,25}\//g, '')
+    .replace(/\[voh-kab-\d+\]/gi, '')
+    .replace(/\[voh-kab\]/gi, '')
+    .replace(/\(NCF-SE\s*\d*.*?\)/gi, '')
+    .replace(/\(NEP\s*\d*.*?\)/gi, '')
+    .replace(/NCF-[A-Z]+-\d+[\.\d]*/gi, '')
+    .replace(/CH\d+-CON-\d+/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export default React.memo(function OverviewComponent({ data, chapterTitle, unitTitle, subject }: OverviewProps) {
   const [activeSubTab, setActiveSubTab] = useState<string>('summary');
   const [showStudioModal, setShowStudioModal] = useState<boolean>(false);
@@ -160,8 +175,8 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
               </div>
               <h2 className="text-3xl sm:text-4xl font-black tracking-tight">{chapterTitle || 'Chapter Overview'}</h2>
               {summary && (
-                <blockquote className="border-l-4 border-teal-400 pl-4 py-1 text-indigo-100 text-base sm:text-lg leading-relaxed opacity-90 font-medium">
-                  {renderSafeText(summary)}
+                <blockquote className="border-l-4 border-teal-400 pl-4 py-2 text-white text-xl sm:text-2xl leading-relaxed font-semibold">
+                  {renderSafeText(cleanOverviewText(summary))}
                 </blockquote>
               )}
             </div>

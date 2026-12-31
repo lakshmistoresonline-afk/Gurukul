@@ -10,6 +10,22 @@ interface NotesProps {
   subject?: string;
 }
 
+function stripNotesTechnicalCodesAndIPA(text: any): string {
+  if (!text || typeof text !== 'string') return text || '';
+  return text
+    .replace(/\(\/'[^']+'\)/g, '')
+    .replace(/\/[^\/]{2,25}\//g, '')
+    .replace(/\[voh-kab-\d+\]/gi, '')
+    .replace(/\[voh-kab\]/gi, '')
+    .replace(/\(NCF-SE\s*\d*.*?\)/gi, '')
+    .replace(/\(NEP\s*\d*.*?\)/gi, '')
+    .replace(/NCF-[A-Z]+-\d+[\.\d]*/gi, '')
+    .replace(/CH\d+-CON-\d+/gi, '')
+    .replace(/Q-G\d+-[A-Z]+-C\d+/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export function FormattedNotesText({ text }: { text: string }) {
   if (!text || typeof text !== 'string') return null;
 
@@ -81,14 +97,14 @@ export function FormattedNotesText({ text }: { text: string }) {
           const paragraphs = sec.content.split(/(?=(?:Paragraph\/Section\s*\d+|Stanza\s*\d+|- Section\s+[I|V|X\d]+))/g).filter(Boolean);
           return (
             <div key={idx} className="p-6 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4">
-              <h4 className="text-sm font-black uppercase text-indigo-700 tracking-wider border-b border-slate-100 pb-3 flex items-center gap-2">
+              <h4 className="text-base font-black uppercase text-indigo-700 tracking-wider border-b border-slate-100 pb-3 flex items-center gap-2">
                 <span>🔬</span>
                 <span>{sec.title}</span>
               </h4>
               <div className="space-y-3">
                 {paragraphs.map((p, pIdx) => (
                   <div key={pIdx} className="p-4 bg-slate-50 border border-slate-100 rounded-2xl space-y-1">
-                    <p className="text-xs text-slate-700 leading-relaxed font-medium">{renderSafeText(p.trim())}</p>
+                    <p className="text-base sm:text-lg text-slate-800 leading-relaxed font-semibold">{renderSafeText(stripNotesTechnicalCodesAndIPA(p.trim()))}</p>
                   </div>
                 ))}
               </div>
@@ -97,9 +113,9 @@ export function FormattedNotesText({ text }: { text: string }) {
         }
 
         return (
-          <div key={idx} className={`p-6 rounded-3xl border shadow-sm space-y-3 ${isAnalysis ? 'bg-gradient-to-br from-teal-950 to-slate-900 text-white border-teal-800' : 'bg-white border-slate-200 text-slate-900'}`}>
-            <h4 className={`text-xs font-black uppercase tracking-wider ${isAnalysis ? 'text-teal-300' : 'text-indigo-600'}`}>{sec.title}</h4>
-            <p className={`text-sm leading-relaxed ${isAnalysis ? 'text-teal-100 font-medium' : 'text-slate-700'}`}>{renderSafeText(sec.content)}</p>
+          <div key={idx} className={`p-6 sm:p-8 rounded-3xl border shadow-sm space-y-3 ${isAnalysis ? 'bg-gradient-to-br from-indigo-900 to-slate-900 text-white border-indigo-800' : 'bg-white border-slate-200 text-slate-900'}`}>
+            <h4 className={`text-sm font-black uppercase tracking-wider ${isAnalysis ? 'text-teal-300' : 'text-indigo-700'}`}>{sec.title}</h4>
+            <p className={`text-base sm:text-lg leading-relaxed ${isAnalysis ? 'text-white font-semibold' : 'text-slate-800 font-semibold'}`}>{renderSafeText(stripNotesTechnicalCodesAndIPA(sec.content))}</p>
           </div>
         );
       })}
