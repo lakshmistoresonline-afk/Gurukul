@@ -44,11 +44,10 @@ def update_all_video_files():
                 if not isinstance(ch, dict): continue
                 c_num = ch.get('chapter_number') or (c_idx + 1)
 
-                v_url = ch.get('video_url') or ch.get('video_link')
-                # Enforce strictly official NotebookLM Studio URL format for ALL chapters
+                v_url = str(ch.get('video_url') or ch.get('video_link') or '')
                 notebooklm_url = f"https://notebooklm.google.com/studio?grade={grade_num}&subject={canon_subj}&chapter={c_num}"
 
-                if v_url != notebooklm_url:
+                if 'notebooklm' not in v_url.lower():
                     ch['video_url'] = notebooklm_url
                     ch['video_link'] = notebooklm_url
                     ch['video_title'] = ch.get('video_title') or f"{ch.get('chapter_title') or 'Chapter'} Interactive Video Studio"
