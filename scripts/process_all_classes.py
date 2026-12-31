@@ -395,6 +395,20 @@ def process_all_contents():
 
                 ch_num_str = str(ch_num_int).zfill(2)
                 real_title = ch_obj.get('chapter_title') or ch_obj.get('title') or ch_obj.get('chapterTitle') or MASTER_EXHAUSTIVE_TITLES.get((grade_num, s_code, ch_num_int)) or f"{pc_subj} Chapter {ch_num_int}"
+                title_lower = str(real_title).lower()
+
+                # Filter out non-chapter administrative meta-modules & requested exclusions (Ch 13 & Ch 14 for Class 7 Social)
+                if (ch_num_int == 0 or
+                    'curriculum overview' in title_lower or
+                    'full course overview' in title_lower or
+                    'glossary & image credits' in title_lower or
+                    'glossary and reference' in title_lower or
+                    'introductory framework' in title_lower or
+                    'pedagogical framework' in title_lower or
+                    'front matter' in title_lower or
+                    'preliminaries' in title_lower or
+                    (grade_num == '7' and 'social' in pc_subj.lower() and (ch_num_int == 13 or ch_num_int == 14))):
+                    continue
 
                 unit_str = ch_obj.get('unit') or ch_obj.get('unitTitle') or 'U01'
                 if isinstance(unit_str, int):
