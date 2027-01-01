@@ -166,18 +166,18 @@ export default React.memo(function Class7UniversalNotesComponent({ data }: Class
       {/* Tab 2: Key Terms & Rules */}
       {activeSubTab === 'm2' && hasM2 && (
         <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4 animate-in fade-in duration-200">
-          <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Key Terms, Formulas & Rules</h3>
+          <h3 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">Key Terms, Formulas & Rules</h3>
           {Array.isArray(m2) ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {m2.map((term: any, idx: number) => (
-                <div key={idx} className="p-4 bg-slate-50 border border-slate-100 rounded-2xl space-y-1">
-                  <div className="text-sm font-extrabold text-indigo-600">{term.term || term.rule_name || `Term #${idx + 1}`}</div>
-                  <div className="text-xs text-slate-700">{renderSafeText(term.definition || term.rule || term)}</div>
+                <div key={idx} className="p-5 bg-slate-50 border border-slate-200/90 rounded-2xl space-y-2">
+                  <div className="text-lg sm:text-xl font-black text-indigo-900">{term.term || term.rule_name || `Term #${idx + 1}`}</div>
+                  <div className="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed">{renderSafeText(term.definition || term.rule || term)}</div>
                 </div>
               ))}
             </div>
           ) : (
-            <div className="space-y-4">
+            <div className="space-y-4 text-base sm:text-lg font-semibold text-slate-800 leading-relaxed">
               {renderSafeText(m2)}
             </div>
           )}
@@ -187,12 +187,12 @@ export default React.memo(function Class7UniversalNotesComponent({ data }: Class
       {/* Tab 3: Practical Activities */}
       {activeSubTab === 'm3' && hasM3 && (
         <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4 animate-in fade-in duration-200">
-          <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Practical Activities & Procedures</h3>
-          <div className="space-y-3">
+          <h3 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">Practical Activities & Procedures</h3>
+          <div className="space-y-4">
             {m3.map((act: any, idx: number) => (
-              <div key={idx} className="p-4 bg-emerald-50/50 border border-emerald-100 rounded-2xl space-y-2">
-                <div className="text-sm font-extrabold text-emerald-900">{act.activity_title || act.title || `Activity #${idx + 1}`}</div>
-                <div className="text-xs text-slate-700 leading-relaxed">{renderSafeText(act.procedure || act.description || act)}</div>
+              <div key={idx} className="p-5 bg-emerald-50/50 border border-emerald-200 rounded-2xl space-y-2">
+                <div className="text-lg sm:text-xl font-black text-emerald-950">{act.activity_title || act.title || `Activity #${idx + 1}`}</div>
+                <div className="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed">{renderSafeText(act.procedure || act.description || act)}</div>
               </div>
             ))}
           </div>
@@ -202,12 +202,12 @@ export default React.memo(function Class7UniversalNotesComponent({ data }: Class
       {/* Tab 4: Diagrams & Tables */}
       {activeSubTab === 'm4' && hasM4 && (
         <div className="p-6 sm:p-8 bg-white border border-slate-200 rounded-3xl shadow-sm space-y-4 animate-in fade-in duration-200">
-          <h3 className="text-xl font-black text-slate-900 border-b border-slate-100 pb-3">Diagrams & Tabular Data</h3>
-          <div className="space-y-3">
+          <h3 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">Diagrams & Tabular Data</h3>
+          <div className="space-y-4">
             {m4.map((diag: any, idx: number) => (
-              <div key={idx} className="p-4 bg-slate-50 border border-slate-100 rounded-2xl space-y-1">
-                <div className="text-sm font-extrabold text-indigo-600">{diag.title || diag.table_title || `Item #${idx + 1}`}</div>
-                <div className="text-xs text-slate-700 leading-relaxed">{renderSafeText(diag.description || diag.data || diag)}</div>
+              <div key={idx} className="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
+                <div className="text-lg sm:text-xl font-black text-indigo-900">{diag.title || diag.table_title || `Item #${idx + 1}`}</div>
+                <div className="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed">{renderSafeText(diag.description || diag.data || diag)}</div>
               </div>
             ))}
           </div>
