@@ -10,24 +10,35 @@ function cleanQuestionText(text: string): string {
   return text
     .replace(/^Q\d+\.\s*/i, '')
     .replace(/^Question\s*\d*[\.:-]?\s*/i, '')
+    .replace(/\(\/'[^']+'\)/g, '')
+    .replace(/\/[^\/]{2,25}\//g, '')
+    .replace(/\[voh-kab-\d+\]/gi, '')
+    .replace(/\[voh-kab\]/gi, '')
+    .replace(/\(NCF-SE\s*\d*.*?\)/gi, '')
+    .replace(/\(NEP\s*\d*.*?\)/gi, '')
+    .replace(/NCF-[A-Z]+-\d+[\.\d]*/gi, '')
+    .replace(/CH\d+-CON-\d+/gi, '')
+    .replace(/Q-G\d+-[A-Z]+-C\d+/gi, '')
+    .replace(/\s+/g, ' ')
     .trim();
 }
 
 function getQuestionCategory(q: any, sectionName: string = ''): string {
   const typeStr = (q.type || q.question_type || sectionName || '').toLowerCase();
   const hasOptions = (Array.isArray(q.options) && q.options.length > 0) || (q.options && typeof q.options === 'object' && Object.keys(q.options).length > 0);
-  if (hasOptions || typeStr.includes('mcq') || typeStr.includes('multiple choice')) {
+
+  if (hasOptions || (typeStr.includes('mcq') && hasOptions)) {
     return 'MCQ';
   } else if (typeStr.includes('short') || typeStr.includes('vsa') || typeStr.includes('very short')) {
     return 'Short Answer';
-  } else if (typeStr.includes('long') || typeStr.includes('detail') || typeStr.includes('descriptive')) {
-    return 'Long Answer';
+  } else if (typeStr.includes('long') || typeStr.includes('detail') || typeStr.includes('descriptive') || typeStr.includes('case')) {
+    return 'Case-Study / Long Answer';
   } else if (typeStr.includes('fill') || typeStr.includes('blank')) {
     return 'Fill in Blanks';
   } else if (typeStr.includes('true') || typeStr.includes('false')) {
     return 'True/False';
   }
-  return 'Assessment';
+  return hasOptions ? 'MCQ' : 'Short Answer';
 }
 
 function shuffleOptions(options: string[]) {
@@ -45,7 +56,6 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>({});
   const [showAnswers, setShowAnswers] = useState<Record<string, boolean>>({});
 
-  // Dynamically shuffle options on component mount to prevent answer always being the first option
   const [shuffledMap] = useState<Record<string, string[]>>(() => {
     const map: Record<string, string[]> = {};
     if (!data) return map;
@@ -70,7 +80,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               opts = opts.filter(opt => {
                 if (!opt) return false;
                 const s = String(opt).toLowerCase();
-                return !s.includes('incorrect distractor') && !s.includes('correct ncert grounded answer') && !s.includes('unrelated topic') && !s.includes('irrelevant statement') && !s.includes('false conclusion') && !s.includes('an incorrect definition') && !s.includes('a temporary condition') && !s.includes('an opposite meaning');
+                return !s.includes('incorrect distractor') && !s.includes('correct ncert grounded answer') && !s.includes('unrelated topic') && !s.includes('irrelevant statement') && !s.includes('false conclusion');
               });
 
               if (opts.length > 0) {
@@ -85,7 +95,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   });
 
   if (!data) {
-    return <div className="p-8 text-center text-slate-500">No question papers are available for this chapter yet.</div>;
+    return <div className="p-8 text-center text-slate-500 font-bold text-lg">No question papers are available for this chapter yet.</div>;
   }
 
   const chData = data?.source_data?.chapters?.[0] || data?.source_data || data?.chapters?.[0] || data || {};
@@ -115,7 +125,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               const cat = getQuestionCategory(q, secName);
               const cleanedQ = {
                 ...q,
-                question_text: (q.question_text || q.question || '').replace(/\[case study passage set \d+\]\s*/gi, '').trim()
+                question_text: cleanQuestionText(q.question_text || q.question || '').replace(/\[case study passage set \d+\]\s*/gi, '').trim()
               };
               allUniqueQuestions.push({ q: cleanedQ, pIdx, sIdx, qIdx, sectionName: secName, category: cat });
             }
@@ -144,7 +154,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
   }
 
   const questionsToDisplay = activeSetIdx >= 0 ? singleSetQuestions : allUniqueQuestions;
-  const categories = ['All', 'MCQ', 'Short Answer', 'Long Answer', 'Fill in Blanks', 'True/False'];
+  const categories = ['All', 'MCQ', 'Short Answer', 'Case-Study / Long Answer', 'Fill in Blanks', 'True/False'];
   const filteredQuestions = selectedCategory === 'All'
     ? questionsToDisplay
     : questionsToDisplay.filter(item => item.category === selectedCategory);
@@ -162,17 +172,17 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
     : `CHAPTER UNIFIED QUESTION BANK (${allUniqueQuestions.length} UNIQUE QUESTIONS)`;
 
   return (
-    <div className="space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
+    <div className="space-y-8 bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-sm select-none">
       {/* Paper Set Selector Bar */}
       {papers.length > 1 && (
-        <div className="flex flex-wrap items-center gap-2 p-3 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs">
+        <div className="flex flex-wrap items-center gap-2 p-3.5 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs">
           <span className="text-xs font-mono font-black text-indigo-900 uppercase tracking-wider px-2">
             📋 SELECT EXAMINATION SET:
           </span>
           <button
             type="button"
             onClick={() => { setActiveSetIdx(-1); setSelectedCategory('All'); }}
-            className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+            className={`px-4.5 py-2.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer ${
               activeSetIdx === -1 ? 'bg-indigo-600 text-white shadow-md scale-105' : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
             }`}
           >
@@ -183,7 +193,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               key={pIdx}
               type="button"
               onClick={() => { setActiveSetIdx(pIdx); setSelectedCategory('All'); }}
-              className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer ${
+              className={`px-4.5 py-2.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer ${
                 activeSetIdx === pIdx ? 'bg-indigo-600 text-white shadow-md scale-105' : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
               }`}
             >
@@ -192,18 +202,19 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
           ))}
         </div>
       )}
+
       {/* Header */}
       <div className="border-b border-slate-100 pb-4 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <span className="px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-black uppercase tracking-wider font-mono">
+            <span className="px-3.5 py-1.5 bg-indigo-50 text-indigo-800 rounded-full text-xs font-black uppercase tracking-wider font-mono border border-indigo-200">
               {activeSetTitle}
             </span>
-            <h3 className="text-2xl font-black text-slate-900 tracking-tight mt-2">
+            <h3 className="text-3xl font-black text-slate-900 tracking-tight mt-2">
               CBSE / NCERT Board Practice Assessment
             </h3>
           </div>
-          <div className="flex items-center gap-3 text-xs font-bold text-slate-500 font-mono">
+          <div className="flex items-center gap-3 text-xs font-bold text-slate-600 font-mono">
             <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Total Marks: 50</span>
             <span className="px-3 py-1.5 bg-slate-100 rounded-xl">Time: 90 mins</span>
           </div>
@@ -213,15 +224,15 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
       {/* Question Type Filter Tabs */}
       <div className="space-y-4">
         <div className="flex items-center justify-between">
-          <div className="text-xs font-black tracking-widest text-slate-500 uppercase">
+          <div className="text-xs font-black tracking-widest text-slate-500 uppercase font-mono">
             Showing Category: {selectedCategory}
           </div>
-          <div className="text-xs font-bold text-slate-500">
+          <div className="text-xs font-bold text-slate-500 font-mono">
             {filteredQuestions.length} Questions
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2.5">
           {categories.map((cat) => {
             const count = cat === 'All' ? questionsToDisplay.length : questionsToDisplay.filter(item => item.category === cat).length;
             if (count === 0 && cat !== 'All') return null;
@@ -229,7 +240,7 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                className={`px-4.5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-indigo-600 text-white shadow-md'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -291,39 +302,41 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
               return false;
             };
 
+            const isMcq = optionsToRender.length > 0;
+
             return (
-              <div key={index} className="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-3">
+              <div key={index} className="p-6 sm:p-8 bg-white border border-slate-200/90 rounded-3xl shadow-sm space-y-4 hover:border-indigo-300 transition-all">
                 <div className="flex items-center justify-between text-xs font-bold text-slate-500">
                   <div className="flex items-center gap-2">
-                    <span>Q{index + 1}.</span>
-                    <span className="px-2 py-0.5 bg-slate-200 text-slate-700 rounded text-[10px] font-bold">{sectionName}</span>
+                    <span className="font-mono text-sm font-black text-indigo-700">QUESTION #{index + 1}</span>
+                    <span className="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-lg text-xs font-black uppercase font-mono">{isMcq ? 'MULTIPLE CHOICE' : sectionName}</span>
                   </div>
-                  <span className="px-2.5 py-0.5 bg-indigo-50 text-indigo-700 rounded-md font-extrabold">[{q.marks || 1} Mark{q.marks > 1 ? 's' : ''}]</span>
+                  <span className="px-3 py-1 bg-indigo-50 text-indigo-800 rounded-full font-black font-mono border border-indigo-200">[{q.marks || 1} Mark{q.marks > 1 ? 's' : ''}]</span>
                 </div>
 
-                <div className="text-sm font-bold text-slate-900 leading-snug">
-                  {displayQuestionText}
-                </div>
+                <h5 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+                  {renderSafeText(displayQuestionText)}
+                </h5>
 
                 {/* Shuffled Options if MCQ */}
-                {Array.isArray(optionsToRender) && optionsToRender.length > 0 && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                {isMcq ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                     {optionsToRender.map((opt: string, oIdx: number) => {
                       const selectedOpt = selectedOptions[qKey];
                       const isSelected = selectedOpt === opt;
                       const isCorrect = isCorrectOption(opt);
                       const isAnswered = selectedOpt !== undefined;
 
-                      let optStyle = 'bg-white border-slate-200 text-slate-700 hover:border-indigo-400 cursor-pointer';
+                      let optStyle = 'bg-slate-50 border-slate-200 text-slate-800 hover:border-indigo-400 cursor-pointer';
 
                       if (isAnswered || isAnswerVisible) {
                         if (isCorrect) {
-                          optStyle = 'bg-emerald-50 border-emerald-500 text-emerald-900 font-bold shadow-md';
+                          optStyle = 'bg-emerald-50 border-emerald-500 text-emerald-950 font-black shadow-md';
                         } else if (isSelected && !isCorrect) {
-                          optStyle = 'bg-rose-50 border-rose-500 text-rose-900 font-bold shadow-md';
+                          optStyle = 'bg-rose-50 border-rose-500 text-rose-950 font-black shadow-md';
                         }
                       } else if (isSelected) {
-                        optStyle = 'bg-indigo-50 border-indigo-300 text-indigo-900 font-bold shadow-sm';
+                        optStyle = 'bg-indigo-50 border-indigo-400 text-indigo-950 font-black shadow-sm';
                       }
 
                       return (
@@ -331,55 +344,86 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
                           key={oIdx}
                           type="button"
                           onClick={() => handleSelectOption(qKey, opt)}
-                          className={`p-3 rounded-xl text-xs font-medium border text-left transition-all flex items-center justify-between ${optStyle}`}
+                          className={`p-4 rounded-2xl text-sm sm:text-base font-bold border text-left transition-all flex items-center justify-between ${optStyle}`}
                         >
                           <span>{renderSafeText(opt)}</span>
-                          {(isAnswered || isAnswerVisible) && isCorrect && <span className="text-emerald-700 font-black text-xs">✓ Correct</span>}
-                          {(isAnswered || isAnswerVisible) && isSelected && !isCorrect && <span className="text-rose-700 font-black text-xs">✗ Incorrect</span>}
+                          {(isAnswered || isAnswerVisible) && isCorrect && <span className="text-emerald-700 font-black text-xs sm:text-sm">✓ Correct</span>}
+                          {(isAnswered || isAnswerVisible) && isSelected && !isCorrect && <span className="text-rose-700 font-black text-xs sm:text-sm">✗ Incorrect</span>}
                         </button>
                       );
                     })}
+                  </div>
+                ) : (
+                  /* Practice Answer Input Box for Short / Long / Case Study Questions */
+                  <div className="pt-2 space-y-2">
+                    <div className="flex items-center gap-2">
+                      <input
+                        type="text"
+                        placeholder="Type your response / working steps here..."
+                        value={selectedOptions[qKey] || ''}
+                        onChange={(e) => handleSelectOption(qKey, e.target.value)}
+                        className="flex-1 px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm sm:text-base text-slate-900 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => toggleAnswer(qKey)}
+                        className="px-5 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm shadow-md transition-all cursor-pointer shrink-0"
+                      >
+                        Check Model Answer
+                      </button>
+                    </div>
                   </div>
                 )}
 
                 {/* Marking Scheme / Step-by-step Solution Toggle */}
                 {(correctAnswer || modelAnswer || explanation || keyMarkingPoints || rubric) && (
-                  <div className="pt-2 border-t border-slate-200/60 mt-2">
+                  <div className="pt-3 border-t border-slate-100 mt-3">
                     <button
+                      type="button"
                       onClick={() => toggleAnswer(qKey)}
-                      className="text-xs font-bold text-indigo-700 hover:text-indigo-900 transition-colors cursor-pointer"
+                      className="text-xs sm:text-sm font-black text-indigo-700 hover:text-indigo-900 transition-colors cursor-pointer"
                     >
                       {isAnswerVisible ? 'Hide Step-by-Step Solution & Marking Scheme ▴' : 'Show Step-by-Step Solution & Marking Scheme ▾'}
                     </button>
 
                     {isAnswerVisible && (
-                      <div className="mt-2 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 space-y-3 animate-in fade-in duration-200">
+                      <div className="mt-3 p-5 bg-emerald-50 border border-emerald-200 rounded-2xl text-sm sm:text-base text-emerald-950 space-y-3 animate-in fade-in duration-200">
                         <div className="flex items-center justify-between border-b border-emerald-200/80 pb-2">
-                          <span className="font-mono font-black uppercase text-emerald-800 text-[11px]">
+                          <span className="font-mono font-black uppercase text-emerald-900 text-xs">
                             🎓 NCERT Senior Educator Commentary &amp; CBSE Marking Scheme
                           </span>
-                          <span className="font-mono text-[10px] bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded font-bold">
-                            CBSE Board Verified
-                          </span>
                         </div>
 
-                        {modelAnswer && <div><strong className="text-emerald-900 font-bold">Model Answer:</strong> <span className="font-serif text-slate-900 leading-relaxed text-sm">{renderSafeText(modelAnswer)}</span></div>}
-                        {explanation && <div><strong className="text-emerald-900 font-bold">Educator Explanation:</strong> <span className="font-serif text-slate-900 leading-relaxed text-sm">{renderSafeText(explanation)}</span></div>}
-                        {keyMarkingPoints && <div><strong className="text-emerald-900 font-bold">Key Marking Points:</strong> <span className="font-mono text-slate-800">{renderSafeText(keyMarkingPoints)}</span></div>}
-
-                        {/* CBSE Board Examiner Mark Distribution Table */}
-                        <div className="p-3 bg-white/90 rounded-xl border border-emerald-200 text-[11px] font-mono space-y-1 shadow-2xs">
-                          <div className="font-bold text-emerald-900 border-b border-emerald-200 pb-1 uppercase">CBSE Board Exam Mark Distribution Breakdown:</div>
-                          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-slate-800">
-                            <div>• Concept Identification: <strong>40%</strong></div>
-                            <div>• Textual Evidence: <strong>40%</strong></div>
-                            <div>• Grammar &amp; Structure: <strong>20%</strong></div>
+                        {correctAnswer && (
+                          <div className="space-y-1">
+                            <strong className="text-xs font-black uppercase text-emerald-800 tracking-wider font-mono">Model Answer / Solution:</strong>
+                            <div className="font-semibold text-emerald-950 leading-relaxed">
+                              {renderSafeText(correctAnswer)}
+                            </div>
                           </div>
-                        </div>
+                        )}
+
+                        {explanation && explanation !== correctAnswer && (
+                          <div className="space-y-1 pt-2 border-t border-emerald-200/60">
+                            <strong className="text-xs font-black uppercase text-emerald-800 tracking-wider font-mono">Pedagogical Explanation:</strong>
+                            <div className="font-semibold text-emerald-950 leading-relaxed">
+                              {renderSafeText(explanation)}
+                            </div>
+                          </div>
+                        )}
+
+                        {keyMarkingPoints && (
+                          <div className="space-y-1 pt-2 border-t border-emerald-200/60">
+                            <strong className="text-xs font-black uppercase text-emerald-800 tracking-wider font-mono">CBSE Examiner Key Marking Points:</strong>
+                            <div className="font-semibold text-emerald-950 leading-relaxed">
+                              {renderSafeText(keyMarkingPoints)}
+                            </div>
+                          </div>
+                        )}
 
                         {rubric && (
                           <div className="pt-2 border-t border-emerald-200/60">
-                            <strong className="text-emerald-900 font-bold">Evaluation Rubric:</strong>
+                            <strong className="text-xs font-black uppercase text-emerald-800 tracking-wider font-mono block mb-1">Scoring Rubric:</strong>
                             <SafeStructuredCard item={rubric} />
                           </div>
                         )}
@@ -391,7 +435,9 @@ export default function QuestionPapersComponent({ data }: QuestionPapersProps) {
             );
           })
         ) : (
-          <div className="p-8 text-center text-slate-500">No questions found for category: {selectedCategory}.</div>
+          <div className="p-8 text-center text-slate-500 font-bold text-lg">
+            No questions found for category: {selectedCategory}.
+          </div>
         )}
       </div>
     </div>
