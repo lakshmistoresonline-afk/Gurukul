@@ -34,26 +34,6 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const [imageFailed, setImageFailed] = useState<boolean>(false);
   const [isPlayingAudio, setIsPlayingAudio] = useState<boolean>(false);
 
-  const toggleAudioPlayback = () => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-
-    if (isPlayingAudio) {
-      window.speechSynthesis.cancel();
-      setIsPlayingAudio(false);
-    } else {
-      window.speechSynthesis.cancel();
-      const textToSpeak = `${chapterTitle || 'Chapter Overview'}. ${summary}`;
-      const utterance = new SpeechSynthesisUtterance(textToSpeak);
-      utterance.rate = 0.95;
-
-      utterance.onend = () => setIsPlayingAudio(false);
-      utterance.onerror = () => setIsPlayingAudio(false);
-
-      window.speechSynthesis.speak(utterance);
-      setIsPlayingAudio(true);
-    }
-  };
-
   if (!data) {
     return (
       <div className="p-12 text-center text-slate-600 bg-white rounded-3xl border border-slate-200 space-y-3 shadow-sm">
@@ -72,6 +52,26 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const summary = chData.executive_summary || chData.core_summary || chData.summary || chData.overview || chData.description || chData.storyboard_narrative || data.summary || data.overview || '';
   const theme = chData.centralTheme || chData.central_theme || chData.theme_and_moral || data.centralTheme || (summary ? (summary.length > 200 ? summary.slice(0, 200) + '...' : summary) : chapterTitle) || 'Chapter Core Concept';
 
+  const toggleAudioPlayback = () => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+
+    if (isPlayingAudio) {
+      window.speechSynthesis.cancel();
+      setIsPlayingAudio(false);
+    } else {
+      window.speechSynthesis.cancel();
+      const textToSpeak = `${chapterTitle || 'Chapter Overview'}. ${cleanOverviewText(summary)}`;
+      const utterance = new SpeechSynthesisUtterance(textToSpeak);
+      utterance.rate = 0.95;
+
+      utterance.onend = () => setIsPlayingAudio(false);
+      utterance.onerror = () => setIsPlayingAudio(false);
+
+      window.speechSynthesis.speak(utterance);
+      setIsPlayingAudio(true);
+    }
+  };
+
   const safeArray = (val: any) => Array.isArray(val) ? val : (val && typeof val === 'object') ? Object.values(val) : [];
   const objectives = safeArray(chData.learningObjectives || chData.pedagogical_objectives || chData.key_concepts || data.learningObjectives || []);
   const takeaways = safeArray(chData.importantTakeaways || chData.key_takeaways || data.importantTakeaways || []);
@@ -87,9 +87,6 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
   const masterLink = (masterVideoLinks as Record<string, string>)[lookupKey] || (masterVideoLinks as Record<string, string>)[`G${gNum}-${subjCode}-${chData.unit || 'U01'}-C${chNumStr}`] || '';
 
   let rawVideo = chData.video_url || chData.video_link || masterLink || '';
-  if (rawVideo.includes('studio?') || rawVideo.includes('?grade=')) {
-    rawVideo = masterLink || '';
-  }
 
   const maskedToken = maskVideoUrl(rawVideo);
   const unmaskedUrl = unmaskVideoUrl(maskedToken) || rawVideo;
@@ -212,8 +209,8 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
               </span>
             </div>
 
-            <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
-              {isYoutube ? (
+            {isYoutube ? (
+              <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
                 <iframe
                   src={unmaskedUrl.replace('watch?v=', 'embed/')}
                   title="NCERT Video Lesson"
@@ -221,53 +218,55 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 />
-              ) : isDirectMp4 ? (
+              </div>
+            ) : isDirectMp4 ? (
+              <div className="relative aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-inner max-h-[460px]">
                 <video
                   controls
                   controlsList="nodownload"
                   className="w-full h-full object-contain rounded-2xl"
                   src={unmaskedUrl}
                 />
-              ) : (
-                <div className="w-full h-full p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-indigo-950 to-teal-950 flex flex-col items-center justify-center text-center space-y-4 animate-in fade-in duration-200">
-                  <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
-                    🎥
-                  </div>
-                  <div className="space-y-1.5 max-w-lg">
-                    <h4 className="text-lg sm:text-xl font-black text-white tracking-tight">
-                      {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
-                    </h4>
-                    <p className="text-xs text-teal-200/90 font-medium leading-relaxed">
-                      Protected NCERT Interactive Video &amp; Audio Studio Lesson for Class {data.grade || '5'} {subject || 'NCERT'}
-                    </p>
-                  </div>
-
-                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                    {unmaskedUrl ? (
-                      <a
-                        href={unmaskedUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-8 py-4 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
-                      >
-                        <span>▶ Launch NotebookLM Interactive Studio 🚀 ↗</span>
-                      </a>
-                    ) : null}
-
-                    <button
-                      onClick={toggleAudioPlayback}
-                      className={`px-8 py-4 rounded-2xl font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30 ${
-                        isPlayingAudio
-                          ? 'bg-rose-500 text-white animate-pulse'
-                          : 'bg-indigo-600/80 hover:bg-indigo-600 text-white'
-                      }`}
-                    >
-                      <span>{isPlayingAudio ? '⏹ Stop Audio Stream' : '🔊 Play Interactive Lesson Audio Stream'}</span>
-                    </button>
-                  </div>
+              </div>
+            ) : (
+              <div className="p-8 sm:p-10 bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 rounded-3xl text-white shadow-xl space-y-6 flex flex-col items-center justify-center text-center">
+                <div className="w-16 h-16 rounded-2xl bg-teal-500/20 text-teal-300 flex items-center justify-center text-3xl shadow-lg border border-teal-400/30 animate-pulse">
+                  🚀
                 </div>
-              )}
-            </div>
+                <div className="space-y-2 max-w-2xl">
+                  <h4 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                    {data.video_title || `${chapterTitle || 'Chapter'} Interactive Video Studio`}
+                  </h4>
+                  <p className="text-sm sm:text-base text-indigo-200 font-semibold leading-relaxed">
+                    Official NCERT Socratic NotebookLM Studio &amp; Audio Lesson Stream
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
+                  {unmaskedUrl ? (
+                    <a
+                      href={unmaskedUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-8 py-4 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
+                    >
+                      <span>▶ Launch NotebookLM Interactive Studio 🚀 ↗</span>
+                    </a>
+                  ) : null}
+
+                  <button
+                    onClick={toggleAudioPlayback}
+                    className={`px-8 py-4 rounded-2xl font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30 ${
+                      isPlayingAudio
+                        ? 'bg-rose-500 text-white animate-pulse'
+                        : 'bg-indigo-600/90 hover:bg-indigo-600 text-white'
+                    }`}
+                  >
+                    <span>{isPlayingAudio ? '⏹ Stop Audio Stream' : '🔊 Play Interactive Lesson Audio Stream'}</span>
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
 
           {theme && (
@@ -491,13 +490,37 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                     ✕
                   </button>
                 </div>
-                <div className="overflow-auto flex-1 flex items-center justify-center p-2">
+                <div className="overflow-auto flex-1 flex items-center justify-center p-2 relative min-h-[420px]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={data.image_asset.asset_url || data.image_asset.url || `/assets/images/${data.image_asset.filename}`}
                     alt={data.image_asset.alt_text || 'Expanded Chapter Diagram'}
-                    className="max-h-[75vh] w-auto object-contain rounded-2xl shadow-xl"
+                    className="max-h-[70vh] w-auto object-contain rounded-2xl shadow-xl opacity-90"
                   />
+
+                  {/* Superimposed High-Contrast Text Overlay Cards in Lightbox */}
+                  <div className="absolute inset-0 p-4 pointer-events-none flex flex-col justify-between items-center z-10">
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-5 py-3 bg-gradient-to-r from-teal-600 via-indigo-600 to-purple-600 text-white rounded-2xl shadow-2xl text-center border border-white/50 max-w-[280px] sm:max-w-[400px]">
+                      <div className="text-[10px] font-mono uppercase font-black tracking-widest text-teal-200">CENTRAL CONCEPT</div>
+                      <div className="text-sm sm:text-base font-black tracking-tight leading-snug line-clamp-2">{renderSafeText(chapterTitle || 'Core Chapter Concept')}</div>
+                    </div>
+
+                    <div className="absolute top-[6%] left-1/2 -translate-x-1/2 px-4 py-2 bg-slate-900/95 text-white rounded-xl shadow-lg text-center border border-indigo-400/60 max-w-[220px] sm:max-w-[320px]">
+                      <div className="text-xs sm:text-sm font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[0]?.label || 'Core Mechanism')}</div>
+                    </div>
+
+                    <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 px-4 py-2 bg-slate-900/95 text-white rounded-xl shadow-lg text-center border border-purple-400/60 max-w-[220px] sm:max-w-[320px]">
+                      <div className="text-xs sm:text-sm font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[1]?.label || 'Practical Application')}</div>
+                    </div>
+
+                    <div className="absolute top-1/2 left-[3%] -translate-y-1/2 px-4 py-2 bg-slate-900/95 text-white rounded-xl shadow-lg text-center border border-amber-400/60 max-w-[160px] sm:max-w-[240px]">
+                      <div className="text-xs sm:text-sm font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[2]?.label || 'Key Definition')}</div>
+                    </div>
+
+                    <div className="absolute top-1/2 right-[3%] -translate-y-1/2 px-4 py-2 bg-slate-900/95 text-white rounded-xl shadow-lg text-center border border-emerald-400/60 max-w-[160px] sm:max-w-[240px]">
+                      <div className="text-xs sm:text-sm font-black leading-snug">{renderSafeText(imageAsset.hotspots?.[3]?.label || 'Exam Synthesis')}</div>
+                    </div>
+                  </div>
                 </div>
                 <div className="text-center pt-2 text-xs text-slate-400 font-medium">
                   Tap <strong>✕</strong> or anywhere outside to exit full-screen diagram view
