@@ -243,30 +243,26 @@ export default React.memo(function OverviewComponent({ data, chapterTitle, unitT
                   </div>
 
                   <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                    {unmaskedUrl && isSpecificNotebookLmShareLink(unmaskedUrl) ? (
+                    {unmaskedUrl ? (
                       <a
                         href={unmaskedUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
+                        className="px-8 py-4 rounded-2xl bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950 font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30"
                       >
-                        <span>▶ Launch Interactive Video Studio Lesson 🔒 ↗</span>
+                        <span>▶ Launch NotebookLM Interactive Studio 🚀 ↗</span>
                       </a>
                     ) : null}
 
                     <button
                       onClick={toggleAudioPlayback}
-                      className={`px-8 py-3.5 rounded-2xl font-black text-xs sm:text-sm shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30 ${
+                      className={`px-8 py-4 rounded-2xl font-black text-sm sm:text-base shadow-2xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer border border-white/30 ${
                         isPlayingAudio
-                          ? 'bg-rose-600 hover:bg-rose-500 text-white shadow-rose-500/30 animate-pulse'
-                          : 'bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-300 hover:from-teal-300 hover:to-emerald-200 text-slate-950'
+                          ? 'bg-rose-500 text-white animate-pulse'
+                          : 'bg-indigo-600/80 hover:bg-indigo-600 text-white'
                       }`}
                     >
-                      {isPlayingAudio ? (
-                        <span>⏹ Stop Interactive Studio Lesson Audio Stream 🔊</span>
-                      ) : (
-                        <span>▶ Play Interactive Studio Lesson Audio Stream 🔊</span>
-                      )}
+                      <span>{isPlayingAudio ? '⏹ Stop Audio Stream' : '🔊 Play Interactive Lesson Audio Stream'}</span>
                     </button>
                   </div>
                 </div>
